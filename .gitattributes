@@ -6,5 +6,6 @@
 /cluster/atcase_qa_cpu_20261113.py text eol=lf
 /cluster/aperture_distance_cpu_20261116.py text eol=lf
 /cluster/week8_cpu_20261110.py text eol=lf
-/cluster/compositional_qa_cpu_20261114.py text eol=crlf
-/cluster/aperture512_cpu_20261116.py text eol=lf
+/cluster/pocket_qa_cpu_20261114.py text eol=lf
+/cluster/fab_pocket_cpu_20261115.py text eol=lf
+/cluster/native_completion_cpu_20261116.py text eol=lf

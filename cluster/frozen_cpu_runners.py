@@ -1,15 +1,19 @@
-"""Build the byte-exact standalone runners for the original supplementary CPU packets."""
+"""Build the byte-exact standalone runners for historical experiment packets."""
 import argparse
 import hashlib
+import json
 from pathlib import Path
 
 
 BASE_RUNNER = "remaining_qa_cpu_20261111.py"
+SOURCE_DIR = Path(__file__).resolve().parent
+ARCHIVED_VARIANTS = json.loads((SOURCE_DIR / "frozen_runner_variants.json").read_text(encoding="utf-8"))
 FROZEN_SHA256 = {
     BASE_RUNNER: "2ad84d878d06ce58c2a788cb301830da45a9f3080b798ccd9c578e4046f980bb",
     "atcase_qa_cpu_20261113.py": "36ec25118ef16f39d22462a9176b6e6d3f4e76778b0ac616ccd21aad6462c321",
     "aperture_distance_cpu_20261116.py": "269ce91d76d5d2849e5f2d244cca7791f5fb4feb12e58fc8a2c31649a0bee7f7",
     "week8_cpu_20261110.py": "532cb42797f27696ba4f3e7e9648b785f82473930debc34d172283b118ce55d6",
+    **{name: rule["sha256"] for name, rule in ARCHIVED_VARIANTS.items()},
 }
 # The common runner is also the frozen November 11 entry point. Job names, export
 # paths, line endings and the week-eight scheduling choices are part of the packets.
@@ -29,8 +33,8 @@ WEEK8_OVERRIDES = (
 
 
 def frozen_sources():
-    """Render each standalone source from the November 11 implementation."""
-    base_path = Path(__file__).with_name(BASE_RUNNER)
+    """Reconstruct the original standalone sources without modifying their base files."""
+    base_path = SOURCE_DIR / BASE_RUNNER
     base = base_path.read_text(encoding="utf-8")
     sources = {BASE_RUNNER: base.replace("\n", "\r\n").encode("utf-8")}
     for name, (job, archive) in VARIANTS.items():
@@ -46,6 +50,21 @@ def frozen_sources():
                 raise ValueError(f"Expected one {original!r} in {BASE_RUNNER}")
             source = source.replace(original, replacement)
         sources[name] = source.encode("utf-8")
+    for name, rule in ARCHIVED_VARIANTS.items():
+        parent = rule["base"]
+        base_bytes = sources[parent] if parent in sources else (SOURCE_DIR / parent).read_bytes()
+        base_lf = base_bytes.replace(b"\r\n", b"\n")
+        if hashlib.sha256(base_lf).hexdigest() != rule["base_lf_sha256"]:
+            raise ValueError(f"Base source for {name} has changed: {parent}")
+
+        # Work from the bottom so edits keep their original one-based line numbers.
+        lines = base_lf.decode("utf-8").split("\n")
+        for edit in reversed(rule["edits"]):
+            start = edit["start_line"] - 1
+            lines[start:start + edit["remove"]] = edit["lines"]
+        eol = {"lf": "\n", "crlf": "\r\n"}[rule["eol"]]
+        sources[name] = eol.join(lines).encode("utf-8")
+
     for name, body in sources.items():
         if hashlib.sha256(body).hexdigest() != FROZEN_SHA256[name]:
             raise ValueError(f"Generated runner has a different frozen SHA-256: {name}")
