@@ -1,9 +1,16 @@
 """Build the byte-exact standalone runners for the original supplementary CPU packets."""
 import argparse
+import hashlib
 from pathlib import Path
 
 
 BASE_RUNNER = "remaining_qa_cpu_20261111.py"
+FROZEN_SHA256 = {
+    BASE_RUNNER: "2ad84d878d06ce58c2a788cb301830da45a9f3080b798ccd9c578e4046f980bb",
+    "atcase_qa_cpu_20261113.py": "36ec25118ef16f39d22462a9176b6e6d3f4e76778b0ac616ccd21aad6462c321",
+    "aperture_distance_cpu_20261116.py": "269ce91d76d5d2849e5f2d244cca7791f5fb4feb12e58fc8a2c31649a0bee7f7",
+    "week8_cpu_20261110.py": "532cb42797f27696ba4f3e7e9648b785f82473930debc34d172283b118ce55d6",
+}
 # The common runner is also the frozen November 11 entry point. Job names, export
 # paths, line endings and the week-eight scheduling choices are part of the packets.
 VARIANTS = {
@@ -39,27 +46,24 @@ def frozen_sources():
                 raise ValueError(f"Expected one {original!r} in {BASE_RUNNER}")
             source = source.replace(original, replacement)
         sources[name] = source.encode("utf-8")
+    for name, body in sources.items():
+        if hashlib.sha256(body).hexdigest() != FROZEN_SHA256[name]:
+            raise ValueError(f"Generated runner has a different frozen SHA-256: {name}")
     return sources
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, help="Write the runners to a separate directory.")
+    parser.add_argument("--output", type=Path, help="Write the runners to this directory.")
     args = parser.parse_args()
-    source_dir = Path(__file__).resolve().parent
-    output = args.output.resolve() if args.output else None
-    if output == source_dir:
-        parser.error("--output must be separate from the source directory")
-
     sources = frozen_sources()
-    for name, source in sources.items():
-        if (source_dir / name).read_bytes() != source:
-            raise ValueError(f"Frozen source differs from its generated version: {name}")
-
-    if output:
-        output.mkdir(parents=True, exist_ok=True)
-        for name, source in sources.items():
-            path = output / name
+    if args.output:
+        args.output.mkdir(parents=True, exist_ok=True)
+        targets = {args.output / name: source for name, source in sources.items()}
+        for path, source in targets.items():
+            if path.exists() and path.read_bytes() != source:
+                raise ValueError(f"Existing runner differs: {path}")
+        for path, source in targets.items():
             try:
                 with path.open("xb") as stream:
                     stream.write(source)

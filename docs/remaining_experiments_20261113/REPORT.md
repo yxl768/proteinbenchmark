@@ -64,7 +64,7 @@ ATCase 的另一个 **80 请求**问答包及 E6 备用续跑程序已经上传�
 
 ![E5 三个家族的原生链边界与移除链边界对照](figures/native_multichain_families.png)
 
-[可编辑矢量图 SVG](figures/native_multichain_families.svg) · [PDF](figures/native_multichain_families.pdf) · [逐家族计数](../../review/remaining_tasks_20261113/native_family_table.json)
+[逐家族计数](../../review/remaining_tasks_20261113/native_family_table.json)
 
 ATCase 的 10 题 × 8 条件问答沿用原模板和评分法，最大模板长度 1,214 token（不含聊天包装），哈希锁定，尚待调度名额释放后提交。它属于显式多链坐标文本的 Qwen 问答，仍与原生结构编码器实验分别报告。[问答协议](../../experiments/atcase_qa_20261113/protocol.json)
 

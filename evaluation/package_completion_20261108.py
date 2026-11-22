@@ -79,7 +79,7 @@ def build():
     modules += ["evaluation/"+n+".py" for n in ("local_native_probe","local_candidate_followup","local_boundary_verify",
                 "local_completion_inputs","local_completion_audit","plot_local_completion","package_completion_20261108")]
     names = [EXP+"/"+n for n in inputs] + [REV+"/"+n for n in reports] + modules
-    names += [DOC+"/"+n for n in ("REPORT.md","DATA_CARD.md","REPRODUCE.md","contact_diagnostics.png","contact_diagnostics.svg")]
+    names += [DOC+"/"+n for n in ("REPORT.md","DATA_CARD.md","REPRODUCE.md","contact_diagnostics.png")]
     objects={n:(ROOT/n).read_bytes() for n in names}
     objects[EXP+"/replay_inputs.lock.json"]=formatted({"files":{n:sha256(ROOT/EXP/n) for n in inputs}})
     objects["replay.py"]=RUNNER.encode()

@@ -22,18 +22,17 @@ foreach ($track in 'strong','native') {
 
 ## 运行器与监控脚本
 
-11 月 11 日补充问答、ATCase、入口距离和第八周 CPU 包的独立运行器共用 [11 月 11 日的实现](remaining_qa_cpu_20261111.py)。各包仍使用原文件名及原 SHA-256。运行以下命令可以校验源码能否逐字节重建四份运行器：
+11 月 11 日补充问答、ATCase、入口距离和第八周 CPU 包共用 [11 月 11 日的实现](remaining_qa_cpu_20261111.py)。运行以下命令会按原文件名恢复四份独立运行器，并逐一验证原始 SHA-256。新克隆在补齐本地实验数据后，可先执行这条命令再运行历史打包及评分入口。
 
-```powershell
-python -m cluster.frozen_cpu_runners
+```
+python -m cluster.frozen_cpu_runners --output cluster
 ```
 
-可用 `--output <目录>` 在独立目录中导出这些文件。组合问答分片和 512 token 批次沿用各自的打包与校验入口。
+省略 `--output` 时只验证生成内容。组合问答分片和 512 token 批次沿用各自的打包与校验入口。
 
-监控脚本仍用各批次原来的文件名运行。从仓库重新复制到超算时，将入口及其导入的公共模块放在同一目录：
+`monitor_experiments_20261115_v5.py` 汇总该批次的所有阶段。重新复制其余监控脚本到超算时，将入口及其导入的公共模块放在同一目录。
 
 - `guide_completion_monitor_*.py`、`native_*_monitor_*.py` 对应 [slurm_result_snapshot.py](slurm_result_snapshot.py)。
-- `monitor_experiments_20261115_v*.py` 对应 [experiment_snapshot.py](experiment_snapshot.py)。
 - `monitor_pocket_chunked*_20261114.py` 对应 [pocket_retry_snapshot.py](pocket_retry_snapshot.py)。
 
 ## 本轮 27B
