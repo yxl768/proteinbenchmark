@@ -20,6 +20,22 @@ foreach ($track in 'strong','native') {
 }
 ```
 
+## 运行器与监控脚本
+
+11 月 11 日补充问答、ATCase、入口距离和第八周 CPU 包的独立运行器共用 [11 月 11 日的实现](remaining_qa_cpu_20261111.py)。各包仍使用原文件名及原 SHA-256。运行以下命令可以校验源码能否逐字节重建四份运行器：
+
+```powershell
+python -m cluster.frozen_cpu_runners
+```
+
+可用 `--output <目录>` 在独立目录中导出这些文件。组合问答分片和 512 token 批次沿用各自的打包与校验入口。
+
+监控脚本仍用各批次原来的文件名运行。从仓库重新复制到超算时，将入口及其导入的公共模块放在同一目录：
+
+- `guide_completion_monitor_*.py`、`native_*_monitor_*.py` 对应 [slurm_result_snapshot.py](slurm_result_snapshot.py)。
+- `monitor_experiments_20261115_v*.py` 对应 [experiment_snapshot.py](experiment_snapshot.py)。
+- `monitor_pocket_chunked*_20261114.py` 对应 [pocket_retry_snapshot.py](pocket_retry_snapshot.py)。
+
 ## 本轮 27B
 
 [原启动包](../deliverables/week3_27b.pyz)提交的 CPU 准备作业 `20483826` 在 12 秒后以 `FAILED 1:0` 退出；获取 Hugging Face 上的第一个 `LICENSE` 文件时三次出现域名解析错误。改用魔搭的 CPU 作业 `20484498` 也在 6 秒后以 `FAILED 1:0` 退出；用户回传的错误记录为 `urllib.error.URLError`，含 `service not known`。这两次都没有提交 GPU 推理，不要在网络和权重条件都未改变时再次提交。账号缓存及已查公共目录（深度最多四层）未返回候选名称；这不能排除中心在其他位置保存了相同权重。
