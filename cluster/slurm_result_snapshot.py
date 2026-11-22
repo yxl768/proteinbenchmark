@@ -1,9 +1,35 @@
 """Collect Slurm receipts and archive original shard results."""
+import argparse
 import hashlib
 import json
+from pathlib import Path
 import subprocess
 import time
 from zipfile import ZIP_DEFLATED, ZipFile
+
+
+GUIDE_RUNS = (
+    ("native_completion_20261116", ("0", "1", "2")),
+    ("aperture_distance_20261116", ()),
+)
+PROFILES = {
+    "guide-original": (GUIDE_RUNS, "guide_completion_snapshot.zip", True),
+    "guide-512": (
+        GUIDE_RUNS + (("aperture512_20261116", ("0", "1", "2")),),
+        "guide_completion_512_snapshot.zip",
+        True,
+    ),
+    "native-completion": (
+        (("native_completion_20261116", None),),
+        "native_completion_snapshot.zip",
+        False,
+    ),
+    "native-supplement": (
+        (("native_controls_20261115", None), ("native_family_qa_20261115", None)),
+        "native_supplement_snapshot.zip",
+        False,
+    ),
+}
 
 
 def collect_snapshot(base, runs, archive_name, *, report_completion=False):
@@ -73,3 +99,15 @@ def collect_snapshot(base, runs, archive_name, *, report_completion=False):
     print("EXPORT", output.name, len(raw))
     print("SHA256_FIRST32", digest[:32])
     print("SHA256_LAST32", digest[32:])
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("profile", choices=PROFILES, help="Archived set of jobs to inspect.")
+    args = parser.parse_args()
+    runs, filename, report_completion = PROFILES[args.profile]
+    collect_snapshot(Path.home(), runs, filename, report_completion=report_completion)
+
+
+if __name__ == "__main__":
+    main()

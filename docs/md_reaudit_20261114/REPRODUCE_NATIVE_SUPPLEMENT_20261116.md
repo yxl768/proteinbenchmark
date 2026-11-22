@@ -27,7 +27,7 @@
 
 CPU FP32、batch 1、贪心、种子 20261115、输入上限 4096、输出上限 256。每个分片生成前再次校验模型／包文件，并对完整多链输入做实际编码器前向和标识变换审计。新问题来自冻结筛查，私有真值未上传给模型。
 
-`deliverables/nc.py` 与 `nf.py` 是提交安装器，不应为核验结果而再次执行。新家族首次提交因并发数量限制未获 ID，`cluster/native_capacity_dispatch_20261115.py` 等前批正常结束后才提交一次；导出使用 `cluster/native_controls_monitor_20261115.py`。重跑模型需新的独立执行目录与回执，不能覆盖本次原始结果。
+`deliverables/nc.py` 与 `nf.py` 是提交安装器，不应为核验结果而再次执行。新家族首次提交因并发数量限制未获 ID，`cluster/native_capacity_dispatch_20261115.py` 等前批正常结束后才提交一次；运行 `python -m cluster.slurm_result_snapshot native-supplement` 导出 `native_supplement_snapshot.zip`。重跑模型需新的独立执行目录与回执，不能覆盖本次原始结果。
 
 ## 严格口袋筛查与边界
 

@@ -22,3 +22,9 @@
 
 # Preserve the worker bytes used for the native stable control packet.
 /cluster/native_stable_free_20261120.py text eol=lf
+
+# The historical delivery manifest records the LF monitor sources.
+/cluster/guide_completion_monitor_20261116.py text eol=lf
+/cluster/guide_completion_monitor_512_20261116.py text eol=lf
+/cluster/native_completion_monitor_20261116.py text eol=lf
+/cluster/native_controls_monitor_20261115.py text eol=lf

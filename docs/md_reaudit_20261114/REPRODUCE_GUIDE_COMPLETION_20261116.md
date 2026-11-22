@@ -90,7 +90,7 @@ paired 提示与父批逐字相同。single_A/single_B 独立调用，同题措�
 
 ## 远端程序
 
-`cluster/native_completion_cpu_20261116.py`、`cluster/aperture_distance_cpu_20261116.py`、`cluster/aperture512_cpu_20261116.py` 是三个批次的冻结推理运行器；只使用 `freecpuQ`、每作业 32 CPU、96 GB、6 小时上限，不申请 GPU。`cluster/guide_completion_monitor_512_20261116.py`（上传副本 `gp.py`）查询三个批次的调度回执并导出 `guide_completion_512_snapshot.zip`，不提交任务。安装器 `deliverables/nx.py`、`az.py`、`ab.py` 已执行，不应为检查结果重复提交。
+`cluster/native_completion_cpu_20261116.py`、`cluster/aperture_distance_cpu_20261116.py`、`cluster/aperture512_cpu_20261116.py` 是三个批次的冻结推理运行器；只使用 `freecpuQ`、每作业 32 CPU、96 GB、6 小时上限，不申请 GPU。从仓库运行 `python -m cluster.slurm_result_snapshot guide-512` 可查询三个批次的调度回执并导出 `guide_completion_512_snapshot.zip`。历史上传脚本为 `gp.py`，按[集群运行说明](../../cluster/README.md#运行器与监控脚本)可取回与交付清单一致的版本。安装器 `deliverables/nx.py`、`az.py`、`ab.py` 已执行，不应为检查结果重复提交。
 
 最终评分目录分别是 `review/native_completion_20261116/scored`、`review/aperture_distance_20261116/scored`、`review/aperture512_20261116/scored`。独立输入复核、预算审计、分析协议与回执位于 `review/guide_completion_20261116`。数据库来源缓存和旧报告继续保留；发现的新证据单独归档，不覆盖旧批答案或把筛查失败改成成功。
 

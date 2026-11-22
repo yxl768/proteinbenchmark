@@ -32,10 +32,22 @@ python -m cluster.frozen_cpu_runners --output cluster
 
 Fab 两次重试使用同一个打包入口。运行 `python -m evaluation.build_fab_retry_20261115 --attempt 1` 或将参数改为 `--attempt 2`。各自的运行器、修订记录和交付文件沿用原名称。
 
-`monitor_experiments_20261115_v5.py` 汇总该批次的所有阶段。重新复制其余监控脚本到超算时，将入口及其导入的公共模块放在同一目录。
+阶段回执和结果归档使用 [slurm_result_snapshot.py](slurm_result_snapshot.py)。在项目根目录运行 `python -m cluster.slurm_result_snapshot <批次>`。若在超算单独复制脚本，则运行 `python slurm_result_snapshot.py <批次>`。各批次沿用原归档名称。
 
-- `guide_completion_monitor_*.py`、`native_*_monitor_*.py` 对应 [slurm_result_snapshot.py](slurm_result_snapshot.py)。
-- `monitor_pocket_chunked*_20261114.py` 对应 [pocket_retry_snapshot.py](pocket_retry_snapshot.py)。
+| 批次 | 归档 |
+|---|---|
+| `guide-original` | `guide_completion_snapshot.zip` |
+| `guide-512` | `guide_completion_512_snapshot.zip` |
+| `native-completion` | `native_completion_snapshot.zip` |
+| `native-supplement` | `native_supplement_snapshot.zip` |
+
+若要核对历史交付清单的脚本 SHA-256，可从[首次导入提交](https://github.com/yxl768/proteinbenchmark/tree/fe8e844e2a0c66441e44d786609fd9cb3f5f1676/cluster)取回当时的独立脚本。以下命令恢复 512 token 批次的监控脚本。
+
+```
+git -c core.autocrlf=false restore --source=fe8e844 --worktree -- cluster/guide_completion_monitor_512_20261116.py
+```
+
+`monitor_experiments_20261115_v5.py` 汇总 11 月 15 日的各阶段。复制口袋分块监控入口时，同目录放置 [pocket_retry_snapshot.py](pocket_retry_snapshot.py)。
 
 ## 本轮 27B
 
