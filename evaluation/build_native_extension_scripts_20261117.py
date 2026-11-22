@@ -6,8 +6,7 @@ def write(name,code):
     if p.exists():assert p.read_text(encoding='utf8')==code,name
     else:p.write_text(code,encoding='utf8',newline='\n')
 
-def main():
-    old=ROOT/'evaluation/native_family_packet_20261115.py';code=old.read_text(encoding='utf8')
+def render_base_packet(code):
     code=code.replace("EXP=ROOT/'experiments/native_family_qa_20261115'","EXP=ROOT/'experiments/native_extension_qa_base_20261117'")
     code=code.replace("OUT=ROOT/'review/native_family_expansion_20261115'","OUT=ROOT/'review/native_pool_extension_20261117'")
     code=code.replace("'selected_cases_pending_family_audit.jsonl');assert len(cases)==2","'eligible_cases.jsonl');assert len(cases)==1")
@@ -20,8 +19,10 @@ def main():
     code=code.replace('Native joint-chain external diagnostics, two added domain families. Homo-interface and heterointerface remain separate; no strict pocket or family-blind generalization claim.','Native joint-chain diagnostic, one additional native-panel family, already present in historical benchmark CATH registry; no family-blind or strict-pocket claim.')
     code=code.replace('First SHA eligible pair in each annotated Pfam group from all480 frozen pairs, verified with CATH and panel-wide sequence homology. All17 resulting frozen questions, no output selection.','Sole eligible pair from1134 frozen unused native candidates; all9 generated questions; CATH coverage100percent and native-panel MMseqs audit passed. No output selection.')
     code=code.replace('native_family_qa_20261115.zip','native_extension_qa_base_20261117.zip').replace("/'native_family_qa_20261115'","/'native_extension_qa_base_20261117'").replace('deliverables/nf.py','deliverables/nebase.py').replace('new_native_families=2,archive_bytes','new_native_families=1,archive_bytes')
-    write('evaluation/native_extension_base_packet_20261117.py',code)
-    old2=ROOT/'evaluation/native_completion_packet_20261116.py';code=old2.read_text(encoding='utf8')
+    return code
+
+
+def render_extension_packet(code):
     code=code.replace('native_completion_20261116','native_extension_qa_20261117')
     code=code.replace("PARENTS = ['native_controls_20261115', 'native_family_qa_20261115']","PARENTS = ['native_extension_qa_base_20261117']")
     code=code.replace("conditions = ['paired','identical_A'] if parent == PARENTS[0] else CONDITIONS","conditions = CONDITIONS")
@@ -44,7 +45,14 @@ def main():
     code=code.replace('native_completion_cpu_20261116.py','native_extension_cpu_20261117.py').replace('deliverables/nx.py','deliverables/ne.py')
     # The old builder's namespace replacement does not rename the runner by itself.
     code=code.replace('native_extension_qa_20261117_cpu','native_extension_cpu_20261117')
-    write('evaluation/native_extension_packet_20261117.py',code)
+    return code
+
+
+def main():
+    old=ROOT/'evaluation/native_family_packet_20261115.py'
+    old2=ROOT/'evaluation/native_completion_packet_20261116.py'
+    write('evaluation/native_extension_base_packet_20261117.py',render_base_packet(old.read_text(encoding='utf8')))
+    write('evaluation/native_extension_packet_20261117.py',render_extension_packet(old2.read_text(encoding='utf8')))
     old3=ROOT/'cluster/native_completion_cpu_20261116.py';code=old3.read_text(encoding='utf8')
     code=code.replace("['paired','identical_A']+(['se3'] if 'se3' in by else [])","['paired','identical_A','se3','renumber','anonymous']")
     anchor='            checks.append(dict(pair_id=pair,passed=True,'

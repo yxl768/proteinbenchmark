@@ -13,7 +13,7 @@
 
 ATCase 原生表示始终读取旧开发集固定头。复现时若重新执行编码，属于新的运行成本；已有失败尝试记录仍保留。SE(3) 表示差异超过容差须报告，不通过修改官方模型、放宽容差或删除样本消除失败。
 
-口袋批次为不同冻结候选扩展，按顺序执行；已有缓存必须与来源哈希一致：
+口袋批次按冻结候选范围分批，顺序执行。新检出先运行 `python -m evaluation.frozen_sources --output evaluation` 恢复历史源码。已有缓存须与来源哈希一致。
 
 ```powershell
 .\.encoder_venv\Scripts\python.exe -B -m evaluation.pocket_extension_20261113

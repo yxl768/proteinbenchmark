@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from cluster import frozen_cpu_runners
+from evaluation import frozen_sources as frozen_evaluation
 
 
 class FrozenCpuRunnerTests(unittest.TestCase):
@@ -27,6 +28,22 @@ class FrozenCpuRunnerTests(unittest.TestCase):
 
                 conflict = output / "atcase_qa_cpu_20261113.py"
                 conflict.write_bytes(b"local edits")
-                with self.assertRaisesRegex(ValueError, "Existing runner differs"):
+                with self.assertRaisesRegex(ValueError, "Existing source differs"):
                     frozen_cpu_runners.main()
                 self.assertEqual(conflict.read_bytes(), b"local edits")
+
+
+class FrozenEvaluationSourceTests(unittest.TestCase):
+    def test_restore_produces_valid_historical_modules(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with patch("sys.argv", ["frozen_sources", "--output", directory]):
+                frozen_evaluation.main()
+                frozen_evaluation.main()
+
+            output = Path(directory)
+            self.assertEqual({path.name for path in output.iterdir()}, set(frozen_evaluation.SOURCE_SPECS))
+            for name, (_, expected) in frozen_evaluation.SOURCE_SPECS.items():
+                with self.subTest(script=name):
+                    body = (output / name).read_bytes()
+                    self.assertEqual(hashlib.sha256(body).hexdigest(), expected)
+                    compile(body, name, "exec")

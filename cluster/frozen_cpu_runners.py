@@ -71,24 +71,28 @@ def frozen_sources():
     return sources
 
 
+def write_frozen_sources(output, sources):
+    output.mkdir(parents=True, exist_ok=True)
+    targets = {output / name: source for name, source in sources.items()}
+    for path, source in targets.items():
+        if path.exists() and path.read_bytes() != source:
+            raise ValueError(f"Existing source differs: {path}")
+    for path, source in targets.items():
+        try:
+            with path.open("xb") as stream:
+                stream.write(source)
+        except FileExistsError:
+            if path.read_bytes() != source:
+                raise ValueError(f"Existing source differs: {path}") from None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, help="Write the runners to this directory.")
     args = parser.parse_args()
     sources = frozen_sources()
     if args.output:
-        args.output.mkdir(parents=True, exist_ok=True)
-        targets = {args.output / name: source for name, source in sources.items()}
-        for path, source in targets.items():
-            if path.exists() and path.read_bytes() != source:
-                raise ValueError(f"Existing runner differs: {path}")
-        for path, source in targets.items():
-            try:
-                with path.open("xb") as stream:
-                    stream.write(source)
-            except FileExistsError:
-                if path.read_bytes() != source:
-                    raise ValueError(f"Existing runner differs: {path}") from None
+        write_frozen_sources(args.output, sources)
     print(f"Verified {len(sources)} frozen cluster scripts.")
 
 

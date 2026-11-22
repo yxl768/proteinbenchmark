@@ -1,5 +1,7 @@
 # 评分与诊断入口
 
+旧实验的组合问答 v2、原生扩展、口袋剩余配对及两批严格筛查可从各自的基础实现逐字节重建。新检出在项目根目录运行 `python -m evaluation.frozen_sources --output evaluation`，再通过原模块名运行实验或复算。恢复命令会核对冻结 SHA-256。
+
 | 新命令 | 原实现 | 用途 |
 |---|---|---|
 | `python -m evaluation.evaluate --help` | `conformation_grounding.paper_evaluate` | 核心接触、蛋白宏平均、分组bootstrap、变化/稳定子集、证据PairAcc与技术失败 |

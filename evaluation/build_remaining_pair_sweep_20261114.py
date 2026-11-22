@@ -1,9 +1,7 @@
 """Create a readable finite remainder sweep while preserving earlier frozen scripts."""
 from conformation_grounding.io import ROOT
 
-def main():
-    old=ROOT/'evaluation/pocket_sequence_next48_20261114.py'
-    text=old.read_text(encoding='utf8')
+def render_source(text):
     substitutions={
         'Pre-frozen next 48 sequence-matched pairs per sampling key; unchanged strict geometry.':'Pre-frozen entire remaining exact-sequence pair list; unchanged strict geometry.',
         "pocket_next48'":"pocket_remainder'",
@@ -24,6 +22,12 @@ def main():
     for before,after in substitutions.items():
         assert before in text,before
         text=text.replace(before,after)
+    return text
+
+
+def main():
+    old=ROOT/'evaluation/pocket_sequence_next48_20261114.py'
+    text=render_source(old.read_text(encoding='utf8'))
     dest=ROOT/'evaluation/pocket_sequence_remainder_20261114.py'
     if dest.exists():assert dest.read_text(encoding='utf8')==text
     else:dest.write_text(text,encoding='utf8',newline='\n')

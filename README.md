@@ -8,6 +8,8 @@
 
 在仓库根目录安装依赖后，可用 `python -m baselines.run --help` 和 `python -m evaluation.evaluate --help` 查看命令。依赖版本见 [requirements.lock.txt](requirements.lock.txt)。
 
+历史版本的独立脚本可按原 SHA-256 恢复。方法见[集群运行说明](cluster/README.md#运行器与监控脚本)和[评测入口](evaluation/README.md)。
+
 ## 八周实验报告
 
 作业 20577797 及续跑的严格口袋迁移 **336/336 条**、新增天然门控 **23/23 条**、三个界面重排体系的全长原生多链问答 **423/423 条**均已取回并评分。严格口袋累计筛查 995 对结构，新增通过完整准入条件的家族为 0。报告逐项列出 E1–E6、八周交付和仍缺的科学证据。[八周实验结果与缺项](docs/md_reaudit_20261114/EXPERIMENT_STATUS_20261121_REAUDIT.md)
