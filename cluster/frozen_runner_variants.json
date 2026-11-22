@@ -410,5 +410,205 @@
         ]
       }
     ]
+  },
+  "rr19.sh": {
+    "base": "fixed_roi_recover_gui_20261119.sh",
+    "base_lf_sha256": "8811f73a3a82e20452c72938b4f6bc427a01b0d5f2cfe3e11154ab6727ce1cb9",
+    "sha256": "698527cdff0f9474b4654dd620de522becdbca5677989f5e8cf887b0d3a5606d",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 2,
+        "remove": 0,
+        "lines": [
+          "set -euo pipefail",
+          "exec 9> /public/home/hpc8205250602/.roi_recover19.lock",
+          "flock -n 9"
+        ]
+      }
+    ]
+  },
+  "week3_recovery_20261026.sbatch": {
+    "base": "week3_recovery_v2_20261026.sbatch",
+    "base_lf_sha256": "9ac6286c19917d91613a0fb4ec9751250c43ab3d76eee642516104a069addf6d",
+    "sha256": "210585f7104ebd513a15b3a084430a6f1e558178ebc8f8b903bf537c6ccadc78",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 2,
+        "remove": 1,
+        "lines": [
+          "#SBATCH --job-name=proteinbenchmark_week3_recovery"
+        ]
+      },
+      {
+        "start_line": 12,
+        "remove": 0,
+        "lines": [
+          "#SBATCH --dependency=afterany:20433962"
+        ]
+      },
+      {
+        "start_line": 13,
+        "remove": 2,
+        "lines": [
+          "#SBATCH --output=/public/home/hpc8205250602/proteinbenchmark_week3_recovery.%j.out",
+          "#SBATCH --error=/public/home/hpc8205250602/proteinbenchmark_week3_recovery.%j.err"
+        ]
+      },
+      {
+        "start_line": 21,
+        "remove": 11,
+        "lines": []
+      },
+      {
+        "start_line": 68,
+        "remove": 1,
+        "lines": [
+          "dump(root/'token_tensor_audit.json',dict(created_at_utc=stamp(),all_checks_passed=True,input_track='text_local_CA',native_encoder_features_evaluated=False,questions=len(checks),pairs=len({r['pair_id'] for r in requests}),token_rows=token_rows,checks=checks))"
+        ]
+      }
+    ]
+  },
+  "evolllama_stage2_20261115.py": {
+    "base": "evolllama_stage_20261115.py",
+    "base_lf_sha256": "c627dc6ee2bed281f8a6790c2eb53d7eae7a7fc618f232a0287ff99867ff8370",
+    "sha256": "f9a959bedbdc297f84948d7484ecd3eebb284361acc6c5f2da8c2ccc52768acd",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 28,
+        "remove": 1,
+        "lines": [
+          "    import urllib.request"
+        ]
+      },
+      {
+        "start_line": 38,
+        "remove": 3,
+        "lines": [
+          "            request=urllib.request.Request(url,headers={'Range':f'bytes={start}-{stop}','User-Agent':'proteinbenchmark-reproducibility/1.0'})",
+          "            with urllib.request.urlopen(request,timeout=180) as response:",
+          "                if response.status==206:"
+        ]
+      },
+      {
+        "start_line": 42,
+        "remove": 1,
+        "lines": [
+          "                else:assert start==0 and response.status==200,'Server did not honor a resumed byte range'"
+        ]
+      },
+      {
+        "start_line": 44,
+        "remove": 1,
+        "lines": [
+          "                    for chunk in iter(lambda:response.read(1<<20),b''):"
+        ]
+      },
+      {
+        "start_line": 60,
+        "remove": 1,
+        "lines": [
+          "    lock=json.loads((ROOT/'stage2.lock.json').read_text());assert sha(Path(__file__))==lock['stage_script_sha256']"
+        ]
+      },
+      {
+        "start_line": 62,
+        "remove": 1,
+        "lines": [
+          "    started=time.time();save(ROOT/'stage2_status.json',dict(status='downloading',started_epoch=started,job=os.environ['SLURM_JOB_ID'],gpu_seconds=0))"
+        ]
+      },
+      {
+        "start_line": 64,
+        "remove": 1,
+        "lines": [
+          "    save(ROOT/'stage2_status.json',dict(status='installing_isolated_environment',started_epoch=started,job=os.environ['SLURM_JOB_ID'],gpu_seconds=0))"
+        ]
+      },
+      {
+        "start_line": 72,
+        "remove": 1,
+        "lines": [
+          "    save(ROOT/'stage2_completion.json',result);save(ROOT/'stage_completion.json',result);save(ROOT/'stage2_status.json',result);print('STAGE_COMPLETE',versions,flush=True)"
+        ]
+      },
+      {
+        "start_line": 77,
+        "remove": 1,
+        "lines": [
+          "        p=ROOT/'stage2_submission.json'"
+        ]
+      },
+      {
+        "start_line": 81,
+        "remove": 1,
+        "lines": [
+          "            '--mem=8G','--time=04:00:00','--job-name=pb_evolllama_stage2','--chdir='+str(ROOT),'--output='+str(ROOT/'stage2.%j.log'),"
+        ]
+      },
+      {
+        "start_line": 86,
+        "remove": 1,
+        "lines": [
+          "        except BaseException as e:save(ROOT/'stage2_failure.json',dict(error=repr(e),job=os.environ.get('SLURM_JOB_ID')));raise"
+        ]
+      }
+    ]
+  },
+  "evolllama_native_20261115.py": {
+    "base": "evolllama_native_cpu_v2_20261115.py",
+    "base_lf_sha256": "ebe9b45bef8b46fc5be5f6c1197682fd12b9419835577b5ea18e041f0aab5afd",
+    "sha256": "4ca661e7cbf98d3953eaf3d98707da18dd8ef325004ef94f98e19b124dce7beb",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 109,
+        "remove": 2,
+        "lines": [
+          "    out=ROOT/'qa_results'/str(shard);out.mkdir(parents=True,exist_ok=True);started=time.monotonic();job=os.environ['SLURM_JOB_ID']",
+          "    lock=load(ROOT/'packet.lock.json');assert sha(__file__)==lock['runner_sha256']"
+        ]
+      },
+      {
+        "start_line": 125,
+        "remove": 1,
+        "lines": [
+          "        official_classes_unchanged=True,execution_port='Exclude optional TorchDrug/GearNet imports; load fixed Llama weights on CPU in FP32. Official prepare_inputs/generate; no learned adaptation.')"
+        ]
+      },
+      {
+        "start_line": 134,
+        "remove": 2,
+        "lines": []
+      },
+      {
+        "start_line": 150,
+        "remove": 1,
+        "lines": []
+      },
+      {
+        "start_line": 159,
+        "remove": 1,
+        "lines": [
+          "        dest=ROOT/'qa_submission.json'"
+        ]
+      },
+      {
+        "start_line": 161,
+        "remove": 1,
+        "lines": [
+          "        dependency=load(ROOT/'stage_submission.json')['job'].split(';')[0];assert dependency.isdecimal()"
+        ]
+      },
+      {
+        "start_line": 170,
+        "remove": 1,
+        "lines": [
+          "        except BaseException as exc:save(ROOT/'qa_results'/str(shard)/'failure.json',dict(error=repr(exc),job=os.environ.get('SLURM_JOB_ID')));raise"
+        ]
+      }
+    ]
   }
 }

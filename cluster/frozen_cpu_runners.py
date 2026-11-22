@@ -1,4 +1,4 @@
-"""Build the byte-exact standalone runners for historical experiment packets."""
+"""Build the byte-exact cluster scripts for historical experiment packets."""
 import argparse
 import hashlib
 import json
@@ -89,7 +89,7 @@ def main():
             except FileExistsError:
                 if path.read_bytes() != source:
                     raise ValueError(f"Existing runner differs: {path}") from None
-    print(f"Verified {len(sources)} frozen standalone CPU runners.")
+    print(f"Verified {len(sources)} frozen cluster scripts.")
 
 
 if __name__ == "__main__":

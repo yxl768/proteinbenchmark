@@ -49,6 +49,10 @@ cluster.env
 /cluster/fab_pocket_retry_20261115.py
 /cluster/fab_pocket_retry2_20261115.py
 /cluster/native_extension_cpu_20261117.py
+/cluster/rr19.sh
+/cluster/week3_recovery_20261026.sbatch
+/cluster/evolllama_stage2_20261115.py
+/cluster/evolllama_native_20261115.py
 
 # Alternate exports of figures tracked as PNG
 /docs/contact_paper_20261109/auxiliary_geometry.pdf
