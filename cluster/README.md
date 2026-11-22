@@ -28,7 +28,7 @@ foreach ($track in 'strong','native') {
 python -m cluster.frozen_cpu_runners --output cluster
 ```
 
-命令恢复补充问答、ATCase、入口距离（含 512 token 批次）、第八周 CPU、组合问答、口袋分块两版、Fab 重试两版及原生扩展的运行器。不同批次的分片、预算、预填充校验和输入控制由各自的版本定义保留。命令也恢复 EvolLlama 的原版运行器和第二阶段准备脚本、Week 3 初版恢复脚本及固定 ROI 历史命令副本。省略 `--output` 时只验证生成内容。
+命令恢复补充问答、ATCase、入口距离（含 512 token 批次）、第八周 CPU、组合问答、口袋分块两版、Fab 重试两版及原生扩展的运行器。不同批次的分片、预算、预填充校验和输入控制由各自的版本定义保留。命令也恢复 EvolLlama 的原版运行器和第二阶段准备脚本、Week 3 初版恢复脚本及固定 ROI 历史命令副本。口袋 v2 的部署与监控入口、原生稳定题的替代作业入口也由该命令恢复。省略 `--output` 时只验证生成内容。
 
 Fab 两次重试使用同一个打包入口。运行 `python -m evaluation.build_fab_retry_20261115 --attempt 1` 或将参数改为 `--attempt 2`。各自的运行器、修订记录和交付文件沿用原名称。
 

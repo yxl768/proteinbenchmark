@@ -1,5 +1,4 @@
 """Permit the processor's all-text modality metadata; retain the rejected v1 attempt."""
-from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
 from conformation_grounding.io import ROOT,load,dump,sha256
 
@@ -22,14 +21,49 @@ def main():
     else:dump(ap,amendment)
     original=ROOT/'experiments/pocket_qa_20261114'
     archive=ROOT/'deliverables/pocket_qa_chunked_v2_20261114.zip'
-    with ZipFile(archive,'w',ZIP_DEFLATED) as z:
-        for p,n in [(runner,'runner.py'),(original/'requests.jsonl','requests.jsonl'),(original/'protocol.json','protocol.json'),
-            (original/'packet.lock.json','packet.lock.json'),(ROOT/'deliverables/formal_coordinates_20261029_v3/checkpoint_expected.json','base.lock.json'),(ap,'amendment.json')]:z.write(p,n)
-    oldzip=ROOT/'deliverables/pocket_qa_chunked_20261114.zip'
-    deploy=(ROOT/'cluster/deploy_pocket_chunked_20261114.py').read_text(encoding='utf8').replace('pocket_qa_chunked_20261114','pocket_qa_chunked_v2_20261114').replace(sha256(oldzip),sha256(archive))
-    (ROOT/'cluster/deploy_pocket_chunked_v2_20261114.py').write_text(deploy,encoding='utf8',newline='\n')
-    monitor=(ROOT/'cluster/monitor_pocket_chunked_20261114.py').read_text(encoding='utf8').replace('pocket_qa_chunked_20261114','pocket_qa_chunked_v2_20261114').replace('pocket_chunked_progress','pocket_chunked_v2_progress').replace('pocket_chunked_results','pocket_chunked_v2_results')
-    (ROOT/'cluster/monitor_pocket_chunked_v2_20261114.py').write_text(monitor,encoding='utf8',newline='\n')
+    sources = {
+        'runner.py': runner,
+        'requests.jsonl': original/'requests.jsonl',
+        'protocol.json': original/'protocol.json',
+        'packet.lock.json': original/'packet.lock.json',
+        'base.lock.json': ROOT/'deliverables/formal_coordinates_20261029_v3/checkpoint_expected.json',
+        'amendment.json': ap,
+    }
+    if not archive.exists():
+        with ZipFile(archive,'x',ZIP_DEFLATED) as z:
+            for name, path in sources.items():
+                z.write(path, name)
+    with ZipFile(archive) as z:
+        if len(z.namelist()) != len(sources) or set(z.namelist()) != sources.keys():
+            raise ValueError(f'Unexpected members in {archive}')
+        for name, path in sources.items():
+            if z.read(name) != path.read_bytes():
+                raise ValueError(f'Existing packet member differs: {name}')
+
+    old_digest = sha256(ROOT/'deliverables/pocket_qa_chunked_20261114.zip')
+    deploy = (ROOT/'cluster/deploy_pocket_chunked_20261114.py').read_text(encoding='utf-8')
+    if deploy.count(old_digest) != 1:
+        raise ValueError('The v1 installer does not pin the existing v1 archive')
+    deploy = deploy.replace('pocket_qa_chunked_20261114','pocket_qa_chunked_v2_20261114')
+    deploy = deploy.replace(old_digest, sha256(archive))
+
+    monitor = (ROOT/'cluster/monitor_pocket_chunked_20261114.py').read_text(encoding='utf-8')
+    if monitor.count("'pocket_chunked'") != 1:
+        raise ValueError('Expected one v1 monitor output prefix')
+    monitor = monitor.replace('pocket_qa_chunked_20261114','pocket_qa_chunked_v2_20261114')
+    monitor = monitor.replace("'pocket_chunked'", "'pocket_chunked_v2'")
+    for name, source in (
+        ('deploy_pocket_chunked_v2_20261114.py', deploy),
+        ('monitor_pocket_chunked_v2_20261114.py', monitor),
+    ):
+        path = ROOT/'cluster'/name
+        body = source.encode('utf-8')
+        try:
+            with path.open('xb') as stream:
+                stream.write(body)
+        except FileExistsError:
+            if path.read_bytes() != body:
+                raise ValueError(f'Existing v2 helper differs: {path}') from None
     print(dict(sha256=sha256(archive),bytes=archive.stat().st_size,runner_sha256=sha256(runner)))
 
 if __name__=='__main__':main()

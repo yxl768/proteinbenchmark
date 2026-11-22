@@ -103,7 +103,7 @@ E6 最终汇总入口拒绝不完整运行。它保留每个种子的成绩，�
 
 `cluster/monitor_pocket_chunked_20261114.py --bundle` 归档三个重跑分片、运行校验和调度状态。用 `evaluation.receive_pocket_chunked_20261114 <ZIP> --sha256 <远端SHA> --output <新目录>` 核验外层、分片、原请求哈希、新运行程序及一致性检查回执，再评分。评分逻辑与原包一致；`--allow-partial` 仅用于中途审计，不能让缺失答案从分母消失。
 
-第一版分块重跑在输入字段检查处停止，因此另用 `evaluation.build_pocket_chunked_v2_20261114` 生成第二版，并保留旧包。第二版运行目录、调度回执和结果均独立；新增字段仅允许已返回的全零 `mm_token_type_ids`，正式输入字段不删除。其监控入口为 `cluster/monitor_pocket_chunked_v2_20261114.py`。
+第一版分块重跑在输入字段检查处停止，因此另用 `evaluation.build_pocket_chunked_v2_20261114` 生成第二版，并保留旧包。第二版运行目录、调度回执和结果均独立；新增字段仅允许已返回的全零 `mm_token_type_ids`，正式输入字段不删除。其监控入口为 `cluster/monitor_pocket_chunked_v2_20261114.py`。新检出可先用 `python -m cluster.frozen_cpu_runners --output cluster` 按原哈希恢复该入口。
 
 统一归档入口 `cluster/monitor_all_20261114.py --bundle` 调用三个只读监控器，分别封装 E6／补充问答／原口袋失败、分块第一版、分块第二版，避免混合不同尝试的答案。使用 `evaluation.receive_all_snapshot_20261114 <ZIP> --sha256 <远端SHA> --output <新目录>` 对各层白名单及哈希逐一检查后评分。程序的 `allow_partial` 仅容许保留中途／失败证据，最终完成仍由各评分器的 `complete` 字段确定。
 

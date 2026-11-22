@@ -610,5 +610,65 @@
         ]
       }
     ]
+  },
+  "deploy_pocket_chunked_v2_20261114.py": {
+    "base": "deploy_pocket_chunked_20261114.py",
+    "base_lf_sha256": "b71a40dbaaa36cc17cfd062e6b338f284e25f506df15dcca976a937e16ae0fc9",
+    "sha256": "26bf3d03be5e3c374eb27fd009931e543ab0b766da85718199c57d3cfde6a49d",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 5,
+        "remove": 2,
+        "lines": [
+          "source=Path(__file__).resolve().parent/'pocket_qa_chunked_v2_20261114.zip'",
+          "expected='2db6fae6150e69d6431cbf59997c8bde5fa14513004369fad85e77267149d056'"
+        ]
+      },
+      {
+        "start_line": 8,
+        "remove": 1,
+        "lines": [
+          "target=Path.home()/'pocket_qa_chunked_v2_20261114'"
+        ]
+      }
+    ]
+  },
+  "monitor_pocket_chunked_v2_20261114.py": {
+    "base": "monitor_pocket_chunked_20261114.py",
+    "base_lf_sha256": "6ec58a3ff1f489759c5031d28a41d5c59ddba1f12252f05066bd6074d2090dd2",
+    "sha256": "0f9394b2c854a4dc0f77f9117866b2fb69035d56f2006421b0595fa801e55a02",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 13,
+        "remove": 1,
+        "lines": [
+          "        Path.home(), 'pocket_qa_chunked_v2_20261114', 'pocket_chunked_v2', bundle=\"--bundle\" in sys.argv"
+        ]
+      }
+    ]
+  },
+  "native_distinct_stable_free_20261120.py": {
+    "base": "native_stable_free_20261120.py",
+    "base_lf_sha256": "793f0f83c0bebe6b3206f035969070999c7083d7c21fef9615d7482286726fbd",
+    "sha256": "615e8da62e12fc8a2d5f42442977ec29e7aa0584710f76ea2ef168ab08139f20",
+    "eol": "lf",
+    "edits": [
+      {
+        "start_line": 1,
+        "remove": 1,
+        "lines": [
+          "\"\"\"Run the original native generator for the diffraction-verified pair.\"\"\""
+        ]
+      },
+      {
+        "start_line": 8,
+        "remove": 1,
+        "lines": [
+          "    assert sys.argv[1:]==['run','0'] and os.environ['SLURM_JOB_NAME']=='pb_stable20_data'"
+        ]
+      }
+    ]
   }
 }

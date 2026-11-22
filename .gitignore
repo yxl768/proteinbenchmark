@@ -53,6 +53,9 @@ cluster.env
 /cluster/week3_recovery_20261026.sbatch
 /cluster/evolllama_stage2_20261115.py
 /cluster/evolllama_native_20261115.py
+/cluster/deploy_pocket_chunked_v2_20261114.py
+/cluster/monitor_pocket_chunked_v2_20261114.py
+/cluster/native_distinct_stable_free_20261120.py
 
 # Alternate exports of figures tracked as PNG
 /docs/contact_paper_20261109/auxiliary_geometry.pdf

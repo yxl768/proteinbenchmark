@@ -19,3 +19,6 @@
 /evaluation/native_family_packet_20261115.py text eol=lf
 /evaluation/native_completion_packet_20261116.py text eol=lf
 /evaluation/strict_unselected_final_20261119.py text eol=crlf
+
+# Preserve the worker bytes used for the native stable control packet.
+/cluster/native_stable_free_20261120.py text eol=lf
