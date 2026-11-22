@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-10-25T13:54:08.744712+00:00",
+  "audit_scope": "Source licensing, scientific claim boundaries, and reproduction readiness; does not supersede the new geometry/split audit",
+  "public_release_authorized": false,
+  "final_open_release_ready": false,
+  "internal_review_package": {
+    "permitted_in_this_task": true,
+    "conditions": [
+      "Local preparation only; no external publication or messages.",
+      "Preserve original restrictions and actual source rights.",
+      "Include source and input hashes; exclude credentials, model weights and unnecessary full paper text.",
+      "Run package in a new directory before asserting standalone reproduction; this audit has not performed that execution."
+    ]
+  },
+  "blockers": [
+    {
+      "id": "UPSTREAM_PROMISE_RIGHTS",
+      "applies_to": "public distribution including ProMiSE curated material or inherited compilation",
+      "evidence": "source_rights_register.json",
+      "resolution": "Obtain an explicit applicable upstream license/permission, or build and validate a genuinely independent source-selection release. Removing the word ProMiSE or merely dropping CSV files is not a rights determination.",
+      "closed": false
+    },
+    {
+      "id": "PROJECT_OWNER_LICENSE",
+      "applies_to": "claim that project code/data are freely reusable under an open license",
+      "evidence": "No project-level license file found at audit start.",
+      "resolution": "Project rights holder chooses code license and derived-data license, confirms copyright holders and approves notice scope; no assistant-made authorship or grant.",
+      "closed": false
+    },
+    {
+      "id": "MIXED_DOMAIN_ANNOTATION_RIGHTS",
+      "applies_to": "public redistribution of full SCOPe/SCOP2/ECOD annotation caches",
+      "evidence": "RCSB explicitly defers external source terms; current checked endpoints did not provide a clear grant.",
+      "resolution": "Confirm source-specific terms or exclude raw caches from public payload and provide fetch metadata; retaining derived classifications must preserve source attribution and cannot be blanket CC0.",
+      "closed": false
+    },
+    {
+      "id": "STANDALONE_REPRODUCTION",
+      "applies_to": "claim that delivered artifact alone reproduces all admitted labels",
+      "evidence": "Existing Week2 ZIP explicitly needs historical workspace; new internal standalone packaging work is separate.",
+      "resolution": "New-folder unpack, dependency resolution, all admitted-track independent recomputation, input/output checksums and regression evidence.",
+      "closed": false,
+      "verification_owner": "root packaging agent"
+    },
+    {
+      "id": "ALL_ROWS_SCIENTIFIC_ADMISSION",
+      "applies_to": "claim all 246 historical pairs are final main-test samples",
+      "evidence": "Historical domain audit quarantines 147/155 test candidates and lacks coverage for one; expanded216 not covered by Week2 pilot-only independent audit.",
+      "resolution": "Apply full-dataset validation and honest admission strata; quarantine excluded/uncertain rows rather than force acceptance.",
+      "closed": false,
+      "verification_owner": "geometry/split audit agents"
+    }
+  ],
+  "conditional": [
+    {
+      "id": "COVERAGE_MATCH_CLAIMS",
+      "condition": "Generalization across families/tasks requires suitable independent family coverage and uncertainty; narrow coordinate-grounding claims may use current admitted core with limits.",
+      "evidence": "Strict gates: one PotF family; interface: one 1HHP/1HSG pair; genuine pocket opening labels: zero.",
+      "universal_blocker": false
+    },
+    {
+      "id": "HUMAN_REVIEW_DISCLOSURE",
+      "condition": "Describe AI review as AI. If paper claims human expert validation or source adjudication genuinely requires domain judgment not evidenced, obtain that review.",
+      "evidence": "User requested AI replacement; human approvals0.",
+      "universal_blocker": false
+    },
+    {
+      "id": "FINAL_MODEL_EXPERIMENTS",
+      "condition": "A dataset label release can be complete before model experiments; paper conclusions on model behavior require correctly controlled and documented model results.",
+      "universal_blocker": false
+    },
+    {
+      "id": "PUBLIC_RELEASE_ACTION",
+      "condition": "Prepare local files now. Actual remote publishing, account ownership, final citation authors and release destination are outside this audit; do not fabricate or execute.",
+      "universal_blocker": false
+    },
+    {
+      "id": "FORMAL_TEST_ACCESS",
+      "condition": "Preserve existing formal test score authorization unless changed by a distinct valid instruction and admission evidence. Reading for data QC is not model scoring.",
+      "universal_blocker": false
+    }
+  ],
+  "verified": [
+    {
+      "id": "PDB_DATA_CC0",
+      "evidence": "https://www.wwpdb.org/about/usage-policies"
+    },
+    {
+      "id": "CRYPTOBENCH_DATA_MIT",
+      "evidence": "source_cache/cryptobench_osf_node.json + cryptobench_osf_license.json; exact dataset hash matches"
+    },
+    {
+      "id": "CRYPTOBENCH_CODE_MIT",
+      "evidence": "CryptoBench_CODE_LICENSE_MIT.txt"
+    },
+    {
+      "id": "CATH_CC_BY_4",
+      "evidence": "source_cache/cath_license_page.html"
+    },
+    {
+      "id": "PFAM_INTERPRO_CC0",
+      "evidence": "source_cache/interpro_license_post.html"
+    },
+    {
+      "id": "WEEK2_TECHNICAL_EVIDENCE_PRESENT",
+      "evidence": "review/week2_20261025/acceptance_checks.json; this audit reads the results, does not claim another execution"
+    }
+  ],
+  "not_asserted": [
+    "paper acceptance",
+    "general readiness for all possible journals",
+    "human expert approval",
+    "universal biological pocket labels",
+    "full BSA benchmark",
+    "new owner license",
+    "public permission from ProMiSE maintainers"
+  ]
+}

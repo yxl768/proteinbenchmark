@@ -1,0 +1,166 @@
+{
+  "source": "review\\cluster_execution_20261113\\snapshot_all_0313\\extended\\e6_final\\summary.json",
+  "source_sha256": "11cb73b2065ca1f5c54b3684ea4689df36a0d69df0969ca3361a487af46c7dd5",
+  "plotted_rows": [
+    {
+      "arm": "single_state",
+      "condition": "paired",
+      "metric": "change_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.328125,
+      "seed_group_macros": {
+        "7": 0.265625,
+        "17": 0.296875,
+        "27": 0.28125
+      },
+      "three_seed_mean": 0.28125,
+      "between_seed_sample_sd": 0.015625,
+      "mean_adapted_minus_base": -0.046875000000000014,
+      "paired_group_bootstrap_ci95": [
+        -0.14062500000000003,
+        0.05208333333333333
+      ]
+    },
+    {
+      "arm": "paired",
+      "condition": "paired",
+      "metric": "change_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.328125,
+      "seed_group_macros": {
+        "7": 0.28125,
+        "17": 0.359375,
+        "27": 0.28125
+      },
+      "three_seed_mean": 0.30729166666666663,
+      "between_seed_sample_sd": 0.04510548978043951,
+      "mean_adapted_minus_base": -0.020833333333333343,
+      "paired_group_bootstrap_ci95": [
+        -0.13020833333333334,
+        0.0834635416666648
+      ]
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "condition": "paired",
+      "metric": "change_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.328125,
+      "seed_group_macros": {
+        "7": 0.28125,
+        "17": 0.359375,
+        "27": 0.28125
+      },
+      "three_seed_mean": 0.30729166666666663,
+      "between_seed_sample_sd": 0.04510548978043951,
+      "mean_adapted_minus_base": -0.020833333333333343,
+      "paired_group_bootstrap_ci95": [
+        -0.140625,
+        0.09375
+      ]
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "condition": "paired",
+      "metric": "change_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.328125,
+      "seed_group_macros": {
+        "7": 0.265625,
+        "17": 0.3125,
+        "27": 0.25
+      },
+      "three_seed_mean": 0.27604166666666663,
+      "between_seed_sample_sd": 0.03252603124165832,
+      "mean_adapted_minus_base": -0.05208333333333335,
+      "paired_group_bootstrap_ci95": [
+        -0.171875,
+        0.06770833333333331
+      ]
+    },
+    {
+      "arm": "single_state",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.03125,
+      "seed_group_macros": {
+        "7": 0.015625,
+        "17": 0.0,
+        "27": 0.015625
+      },
+      "three_seed_mean": 0.010416666666666666,
+      "between_seed_sample_sd": 0.009021097956087902,
+      "mean_adapted_minus_base": -0.020833333333333336,
+      "paired_group_bootstrap_ci95": [
+        -0.05729166666666667,
+        0.0
+      ]
+    },
+    {
+      "arm": "paired",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.03125,
+      "seed_group_macros": {
+        "7": 0.015625,
+        "17": 0.03125,
+        "27": 0.015625
+      },
+      "three_seed_mean": 0.020833333333333332,
+      "between_seed_sample_sd": 0.009021097956087902,
+      "mean_adapted_minus_base": -0.010416666666666668,
+      "paired_group_bootstrap_ci95": [
+        -0.03125,
+        0.0
+      ]
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.03125,
+      "seed_group_macros": {
+        "7": 0.015625,
+        "17": 0.015625,
+        "27": 0.015625
+      },
+      "three_seed_mean": 0.015625,
+      "between_seed_sample_sd": 0.0,
+      "mean_adapted_minus_base": -0.015625,
+      "paired_group_bootstrap_ci95": [
+        -0.046875,
+        0.0
+      ]
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "questions": 64,
+      "groups": 32,
+      "base_group_macro": 0.03125,
+      "seed_group_macros": {
+        "7": 0.015625,
+        "17": 0.015625,
+        "27": 0.015625
+      },
+      "three_seed_mean": 0.015625,
+      "between_seed_sample_sd": 0.0,
+      "mean_adapted_minus_base": -0.015625,
+      "paired_group_bootstrap_ci95": [
+        -0.046875,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "gating_sites_v1",
+  "date_local": "2026-10-11",
+  "scope": "Literature-anchored development pilot. Definitions fixed before new gate distance measurements or model responses.",
+  "numeric_tolerances_angstrom": [0.25, 0.5, 1.0],
+  "primary_tolerance_angstrom": 0.5,
+  "direction_stable_band_angstrom": 0.5,
+  "direction_definition": "B-A > 0.5: increased; B-A < -0.5: decreased; otherwise stable. This is a geometric deadband, not a universal opening threshold.",
+  "selection": "Four existing development pairs chosen by available primary literature residue definitions, never by newly measured distance changes. No test-candidate structures used.",
+  "human_review": "deferred_by_user; zero human approvals",
+  "sources": {
+    "moda": {"url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.903146/full", "doi": "10.3389/fmicb.2022.903146", "locator": "Structural Analyses of Metal-Bound ModA; Supplementary Figure S1", "evidence": "Gly61-Thr138 closes the entrance; Asn33/Thr60 and Tyr141/Ile168 belong to opposite ligand-binding lobes.", "metric_adaptation": "Use CA distances/centroids for this benchmark; these are not the hydrogen-bond distances reported in the paper."},
+    "potf": {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666671/", "doi": "10.1016/j.jbc.2021.101419", "locator": "Approaching polyamine specificity from the conformational perspective; Figures 2-4", "evidence": "D39-R254 and R91-E184 are interlobe salt bridges flanking the binding pocket.", "metric_adaptation": "Measure CA separation at the named residues; do not identify salt-bridge formation from CA distance alone."},
+    "liv": {"url": "https://pubs.acs.org/doi/10.1021/acsomega.5c12025", "doi": "10.1021/acsomega.5c12025", "locator": "Figures 2-3 and ligand-contact discussion", "evidence": "Ser79/Thr102 and Tyr202/Glu226 line opposing domains of the ligand cleft.", "metric_adaptation": "CA group-centroid separation is a predeclared cleft-width measure; not independently validated entrance accessibility."},
+    "mbp": {"url": "https://elifesciences.org/articles/37248", "doi": "10.7554/eLife.37248", "locator": "Figure 1 and Video 1; positions 295/237 and 322/309", "evidence": "Two FRET position pairs monitor opposite sides of the clamshell.", "metric_adaptation": "CA distance instead of FRET or CB distance. These are auxiliary conformation markers. Article state/PDB naming conflicts with local deposited titles; no state names or literature distances used as truth."}
+  },
+  "pairs": [
+    {"dataset_root": "datasets/expanded_v2", "pair_id": "pair_0032", "protein": "Pseudomonas aeruginosa ModA", "source": "moda", "numbering": "PDB author residue numbering, verified amino acid identity", "definitions": [
+      {"id": "moda_gate", "tier": "literature_gate", "groups": [[61], [138]], "expected_residues": {"61":"GLY","138":"THR"}},
+      {"id": "moda_gate_patch", "tier": "gate_neighborhood_rule", "groups": [[60,61,62], [137,138,139]], "expected_residues": {"61":"GLY","138":"THR"}},
+      {"id": "moda_cleft", "tier": "literature_cleft", "groups": [[33,60], [141,168]], "expected_residues": {"33":"ASN","60":"THR","141":"TYR","168":"ILE"}},
+      {"id": "moda_lobe_a_control", "tier": "within_lobe_control", "groups": [[33], [60]], "expected_residues": {"33":"ASN","60":"THR"}},
+      {"id": "moda_lobe_b_control", "tier": "within_lobe_control", "groups": [[141], [168]], "expected_residues": {"141":"TYR","168":"ILE"}}
+    ]},
+    {"dataset_root": ".", "pair_id": "pair_0026", "protein": "Escherichia coli PotF", "source": "potf", "numbering": "PDB author residue numbering, verified amino acid identity", "definitions": [
+      {"id": "potf_proximal_gate", "tier": "literature_gate", "groups": [[39], [254]], "expected_residues": {"39":"ASP","254":"ARG"}},
+      {"id": "potf_distal_gate", "tier": "literature_gate", "groups": [[91], [184]], "expected_residues": {"91":"ARG","184":"GLU"}},
+      {"id": "potf_proximal_patch", "tier": "gate_neighborhood_rule", "groups": [[38,39,40], [253,254,255]], "expected_residues": {"39":"ASP","254":"ARG"}},
+      {"id": "potf_distal_patch", "tier": "gate_neighborhood_rule", "groups": [[90,91,92], [183,184,185]], "expected_residues": {"91":"ARG","184":"GLU"}}
+    ]},
+    {"dataset_root": ".", "pair_id": "pair_0030", "protein": "Escherichia coli LIV-binding protein", "source": "liv", "numbering": "PDB author residue numbering, verified amino acid identity", "definitions": [
+      {"id": "liv_cleft_centroids", "tier": "literature_cleft", "groups": [[79,102], [202,226]], "expected_residues": {"79":"SER","102":"THR","202":"TYR","226":"GLU"}},
+      {"id": "liv_cleft_79_202", "tier": "literature_cleft", "groups": [[79], [202]], "expected_residues": {"79":"SER","202":"TYR"}},
+      {"id": "liv_cleft_79_226", "tier": "literature_cleft", "groups": [[79], [226]], "expected_residues": {"79":"SER","226":"GLU"}},
+      {"id": "liv_cleft_102_202", "tier": "literature_cleft", "groups": [[102], [202]], "expected_residues": {"102":"THR","202":"TYR"}},
+      {"id": "liv_cleft_102_226", "tier": "literature_cleft", "groups": [[102], [226]], "expected_residues": {"102":"THR","226":"GLU"}},
+      {"id": "liv_lobe_2_control", "tier": "within_lobe_control", "groups": [[79], [102]], "expected_residues": {"79":"SER","102":"THR"}},
+      {"id": "liv_lobe_1_control", "tier": "within_lobe_control", "groups": [[202], [226]], "expected_residues": {"202":"TYR","226":"GLU"}}
+    ]},
+    {"dataset_root": "datasets/expanded_v2", "pair_id": "pair_0044", "protein": "Escherichia coli high-affinity maltose-binding protein variant", "source": "mbp", "numbering": "PDB author residue numbering; experimental FRET labels absent from supplied structure", "definitions": [
+      {"id": "mbp_upper_marker", "tier": "auxiliary_conformation_marker", "groups": [[237], [295]], "expected_residues": {}},
+      {"id": "mbp_lower_marker", "tier": "auxiliary_conformation_marker", "groups": [[309], [322]], "expected_residues": {}},
+      {"id": "mbp_upper_patch", "tier": "auxiliary_neighborhood_rule", "groups": [[236,237,238], [294,295,296]], "expected_residues": {}},
+      {"id": "mbp_lower_patch", "tier": "auxiliary_neighborhood_rule", "groups": [[308,309,310], [321,322,323]], "expected_residues": {}}
+    ]}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "created_at_utc": "2026-10-08T05:10:11.711192+00:00",
+  "mmseqs_version": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+  "command": [
+    "E:\\proteinbenchmark\\resources\\mmseqs2\\18-8cc5c\\mmseqs\\mmseqs.bat",
+    "easy-search",
+    "E:\\proteinbenchmark\\splits\\pilot_family_v1\\sequences.fasta",
+    "E:\\proteinbenchmark\\splits\\pilot_family_v1\\sequences.fasta",
+    "E:\\proteinbenchmark\\splits\\pilot_family_v1\\all_vs_all.tsv",
+    "E:\\proteinbenchmark\\splits\\pilot_family_v1\\mmseqs_tmp",
+    "--min-seq-id",
+    "0.3",
+    "-s",
+    "7.5",
+    "-e",
+    "0.001",
+    "-c",
+    "0",
+    "--max-seqs",
+    "100000",
+    "--threads",
+    "4",
+    "--format-output",
+    "query,target,pident,alnlen,qcov,tcov,qlen,tlen,evalue"
+  ],
+  "sequences": 30,
+  "family_components": 30,
+  "pilot_components_forced_development": 30,
+  "pairs_by_split": {
+    "development": 30
+  },
+  "components_by_split": {
+    "development": 30
+  },
+  "alignment_edges": 0,
+  "all_cross_split_edge_checks_pass": true,
+  "annotation_failures": 0,
+  "domain_annotation_status": "Pfam supplemented, further structural-domain review pending",
+  "human_review_status": "pending",
+  "formal_test_release_status": "NOT_APPROVED; candidate partition only",
+  "limitations": "Operational homology/Pfam groups are conservative; not proof of zero remote evolutionary relatedness; no model scores used for partitioning"
+}

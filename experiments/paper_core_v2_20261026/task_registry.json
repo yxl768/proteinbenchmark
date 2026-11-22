@@ -1,0 +1,149 @@
+[
+  {
+    "tier": "basic_symmetric_CA_interface",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 436,
+        "pairs": 8
+      },
+      "auxiliary_heldout": {
+        "questions": 19,
+        "pairs": 2
+      },
+      "quarantine": {
+        "questions": 131,
+        "pairs": 18
+      }
+    }
+  },
+  {
+    "tier": "basic_symmetric_heavy_interface",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 160,
+        "pairs": 1
+      }
+    }
+  },
+  {
+    "tier": "intrachain_CA_contact",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "primary",
+    "intended_inference_scope": "contact primary evaluation",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "main_development": {
+        "questions": 606,
+        "pairs": 57
+      },
+      "main_heldout": {
+        "questions": 2006,
+        "pairs": 223
+      },
+      "quarantine": {
+        "questions": 3510,
+        "pairs": 381
+      }
+    }
+  },
+  {
+    "tier": "literature_conformation_marker_CA",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 1,
+        "pairs": 1
+      }
+    }
+  },
+  {
+    "tier": "literature_domain_closure",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 3,
+        "pairs": 1
+      }
+    }
+  },
+  {
+    "tier": "literature_gate_CA_proxy",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 56,
+        "pairs": 10
+      }
+    }
+  },
+  {
+    "tier": "literature_gate_geometry_CA",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 3,
+        "pairs": 3
+      }
+    }
+  },
+  {
+    "tier": "predeclared_within_domain_control",
+    "data_status": "ready",
+    "evaluation_status": "not_run",
+    "accuracy": null,
+    "role": "auxiliary_descriptive",
+    "intended_inference_scope": "limited descriptive cases",
+    "performance_claim_supported_before_model_runs": false,
+    "by_pool": {
+      "auxiliary_development": {
+        "questions": 1,
+        "pairs": 1
+      }
+    }
+  },
+  {
+    "tier": "pocket_opening",
+    "data_status": "no_validated_ground_truth",
+    "evaluation_status": "not_evaluated",
+    "reason_code": "NO_VALIDATED_GROUND_TRUTH",
+    "accuracy": null,
+    "eligible_questions": 0,
+    "quarantined_protocols": 64,
+    "role": "data_quality_diagnostic_only",
+    "counts_as_model_failure": false
+  }
+]

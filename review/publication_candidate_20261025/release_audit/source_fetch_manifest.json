@@ -1,0 +1,128 @@
+[
+  {
+    "file": "source_cache\\wwpdb_usage.html",
+    "url": "https://www.wwpdb.org/about/usage-policies",
+    "checked_at_utc": "2026-10-25T13:50:55.124393+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "file": "source_cache\\promise_tree.json",
+    "url": "https://api.github.com/repos/seoklab/promise-bench/git/trees/bfcaac9f63aa58975f9a55b5502d9ffcf4669a2e?recursive=1",
+    "status": "cached",
+    "sha256": "3bde336cfba195b477734e2f10df311008aca3493c1ef350a84b9b04e8fe595d"
+  },
+  {
+    "file": "source_cache\\promise_repo.json",
+    "url": "https://api.github.com/repos/seoklab/promise-bench",
+    "status": "cached",
+    "sha256": "bdaa03064e2ec438408da74828a81beb89735c8d4972e7b5de2ef2665ec50303"
+  },
+  {
+    "file": "source_cache\\promise_readme.md",
+    "url": "https://raw.githubusercontent.com/seoklab/promise-bench/bfcaac9f63aa58975f9a55b5502d9ffcf4669a2e/README.md",
+    "status": "cached",
+    "sha256": "9926d137faf9665529eea71724899f7953f1d957f832c53512519bf035397c06"
+  },
+  {
+    "file": "source_cache\\promise_pyproject.toml",
+    "url": "https://raw.githubusercontent.com/seoklab/promise-bench/bfcaac9f63aa58975f9a55b5502d9ffcf4669a2e/pyproject.toml",
+    "status": "cached",
+    "sha256": "b4eaae4d9ce2f158b892ab2e05dcf6a0f9988a15e48d963fa16cfa2844b8ab50"
+  },
+  {
+    "file": "source_cache\\cryptobench_repo.json",
+    "url": "https://api.github.com/repos/skrhakv/CryptoBench",
+    "status": "cached",
+    "sha256": "447205fc6a245b06a2321e17d18e1a0e61df7841221db16ec9260f5128531e9d"
+  },
+  {
+    "file": "source_cache\\cryptobench_license_api.json",
+    "url": "https://api.github.com/repos/skrhakv/CryptoBench/license",
+    "status": "cached",
+    "sha256": "a783f3fb28709570ec3589b3f3bb5ebfc16ee3fa46efcd002b961c3f42eaedeb"
+  },
+  {
+    "file": "source_cache\\cryptobench_osf_node.json",
+    "url": "https://api.osf.io/v2/nodes/pz4a9/",
+    "status": "cached",
+    "sha256": "b7d0b27fb335beaa38a3095d4daf57c4bc68655e2c210787f3f60727276d2054"
+  },
+  {
+    "file": "source_cache\\cryptobench_osf_file.json",
+    "url": "https://api.osf.io/v2/files/66c328c87352852f68dbeac4/",
+    "status": "cached",
+    "sha256": "891c2fcf28d3b7b562d97a680cbeb3578cddd305753fdbfdfecfba79f4c6684a"
+  },
+  {
+    "file": "source_cache\\cryptobench_osf_license.json",
+    "url": "https://api.osf.io/v2/licenses/563c1cf88c5e4a3877f9e972/",
+    "status": "cached",
+    "sha256": "a3d77651b975ecf2e74cd348edaf97e3ff074a9d240363545f43724c3c4a83cd"
+  },
+  {
+    "file": "source_cache\\cryptobench_commit.json",
+    "url": "https://api.github.com/repos/skrhakv/CryptoBench/commits/master",
+    "status": "cached",
+    "sha256": "8ccf68030158fdb64d0a4c1106355125225877b396c03117fec27cfc46b0a4e2"
+  },
+  {
+    "file": "source_cache\\github_licensing.html",
+    "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+    "status": "cached",
+    "sha256": "ce2c7db713af1c2acdcbf1efaa837bbc3f7b9503f11434382cfdd7e90856c1b5"
+  },
+  {
+    "file": "source_cache\\neurips_checklist.html",
+    "url": "https://neurips.cc/public/guides/PaperChecklist",
+    "status": "cached",
+    "sha256": "7463feb4b8dac46407bd6dbd18761eeb9b673b4779cba7a327fd56a4323736e7"
+  },
+  {
+    "file": "source_cache\\rcsb_policies.html",
+    "url": "https://www.rcsb.org/pages/policies",
+    "checked_at_utc": "2026-10-25T13:50:55.129026+00:00",
+    "status": "retrieved",
+    "http_status": 200,
+    "final_url": "https://www.rcsb.org/pages/policies",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 56921,
+    "sha256": "f1a0fc892ce4deb6c3e42c5354ac74c025a51febb6c8932684d8924c1c3feda2"
+  },
+  {
+    "file": "source_cache\\cath_license_page.html",
+    "url": "https://www.cathdb.info/wiki/doku/?id=start",
+    "checked_at_utc": "2026-10-25T13:50:55.129026+00:00",
+    "status": "retrieved",
+    "http_status": 200,
+    "final_url": "https://www.cathdb.info/wiki/doku/?id=start",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 15124,
+    "sha256": "7088f3397fca0906b900b880f7bb774361aa0bf574172dc6eedd460da2376991"
+  },
+  {
+    "file": "source_cache\\interpro_license_post.html",
+    "url": "https://proteinswebteam.github.io/interpro-blog/2023/03/15/InterPro-93.0-new-features-and-updates/",
+    "checked_at_utc": "2026-10-25T13:50:55.129026+00:00",
+    "status": "retrieved",
+    "http_status": 200,
+    "final_url": "https://proteinswebteam.github.io/interpro-blog/2023/03/15/InterPro-93.0-new-features-and-updates/",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7403,
+    "sha256": "1b0f3c48546baf705297739d2b438281c770827c71e43c07ca790b623674f418"
+  },
+  {
+    "file": "source_cache\\scope_downloads.html",
+    "url": "https://scop.berkeley.edu/about/downloads/",
+    "checked_at_utc": "2026-10-25T13:50:55.129026+00:00",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "source_cache\\ecod_home.html",
+    "url": "https://prodata.swmed.edu/ecod/",
+    "checked_at_utc": "2026-10-25T13:50:55.720686+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+]

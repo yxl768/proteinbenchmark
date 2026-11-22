@@ -1,0 +1,178 @@
+{
+  "schema": "proteinbenchmark_functional_layout_v3",
+  "method": "Functional junction entrypoints with original frozen data and source paths preserved",
+  "links": [
+    {
+      "entry": "baselines/cluster",
+      "target": "cluster",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "baselines/model_inputs",
+      "target": "model_inputs",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "results/runs",
+      "target": "runs",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "results/review",
+      "target": "review",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "results/week3_20261026",
+      "target": "review/week3_20261026/cluster_results",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "configs/experiments",
+      "target": "experiments",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "data_manifest/versions/expanded_v2",
+      "target": "datasets/expanded_v2/data_manifest",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "structures/versions/expanded_v2",
+      "target": "datasets/expanded_v2/structures",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "mapping/versions/expanded_v2",
+      "target": "datasets/expanded_v2/mapping",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "labels_private/versions/expanded_v2",
+      "target": "datasets/expanded_v2/labels_private",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "questions/versions/expanded_v2",
+      "target": "datasets/expanded_v2/questions",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "data_manifest/versions/rcsb_release_20261025",
+      "target": "datasets/rcsb_release_20261025/data_manifest",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "structures/versions/rcsb_release_20261025",
+      "target": "datasets/rcsb_release_20261025/structures",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "mapping/versions/rcsb_release_20261025",
+      "target": "datasets/rcsb_release_20261025/mapping",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "labels_private/versions/rcsb_release_20261025",
+      "target": "datasets/rcsb_release_20261025/labels_private",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "data_manifest/versions/rcsb_release_r6_20261026",
+      "target": "datasets/rcsb_release_r6_20261026/data_manifest",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "structures/versions/rcsb_release_r6_20261026",
+      "target": "datasets/rcsb_release_r6_20261026/structures",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "mapping/versions/rcsb_release_r6_20261026",
+      "target": "datasets/rcsb_release_r6_20261026/mapping",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "labels_private/versions/rcsb_release_r6_20261026",
+      "target": "datasets/rcsb_release_r6_20261026/labels_private",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "data_manifest/versions/rcsb_release_v3_20261025",
+      "target": "datasets/rcsb_release_v3_20261025/data_manifest",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "structures/versions/rcsb_release_v3_20261025",
+      "target": "datasets/rcsb_release_v3_20261025/structures",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "mapping/versions/rcsb_release_v3_20261025",
+      "target": "datasets/rcsb_release_v3_20261025/mapping",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "labels_private/versions/rcsb_release_v3_20261025",
+      "target": "datasets/rcsb_release_v3_20261025/labels_private",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "data_manifest/versions/release_expansion_20261025",
+      "target": "datasets/release_expansion_20261025/data_manifest",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "structures/versions/release_expansion_20261025",
+      "target": "datasets/release_expansion_20261025/structures",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "mapping/versions/release_expansion_20261025",
+      "target": "datasets/release_expansion_20261025/mapping",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "labels_private/versions/release_expansion_20261025",
+      "target": "datasets/release_expansion_20261025/labels_private",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "splits/release_joint_v3",
+      "target": "review/release_completion_20261025/joint_split_v3",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "baselines/resources",
+      "target": "resources",
+      "kind": "directory_junction"
+    },
+    {
+      "entry": "results/deliverables",
+      "target": "deliverables",
+      "kind": "directory_junction"
+    }
+  ],
+  "cli_wrappers": {
+    "baselines/run": "conformation_grounding.paper_run",
+    "baselines/pilot_run": "conformation_grounding.run",
+    "baselines/week3": "conformation_grounding.week3",
+    "baselines/gating_run": "conformation_grounding.gating_run",
+    "evaluation/evaluate": "conformation_grounding.paper_evaluate",
+    "evaluation/pilot_evaluate": "conformation_grounding.evaluate",
+    "evaluation/gating_evaluate": "conformation_grounding.gating_evaluate"
+  },
+  "hidden_support_paths": [
+    "cluster",
+    "model_inputs",
+    "runs",
+    "review",
+    "experiments",
+    "datasets",
+    "resources",
+    "deliverables",
+    ".venv",
+    ".encoder_venv",
+    "同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md"
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-07",
+  "frozen_missing_inventory": "review/heldout_completion_20261106/missing_QA_runs.json",
+  "expected_requests": 1868,
+  "verified_requests": 1868,
+  "missing_requests": 0,
+  "development_requests": 572,
+  "heldout_requests": 1296,
+  "per_run": [
+    {
+      "run": "week3_qwen35_27b_hf_20261029",
+      "pool": "main_development",
+      "cohort": "diagnostic",
+      "expected": 456,
+      "verified": 456,
+      "missing": 0,
+      "raw_responses_sha256": "315e23360bb242ab3d1dbf071780199433a9c1a0f095f3663a869391f9708e64",
+      "recorded_errors": 9
+    },
+    {
+      "run": "week3_qwen35_27b_hf_fixed_tools_20261029",
+      "pool": "main_development",
+      "cohort": "diagnostic",
+      "expected": 48,
+      "verified": 48,
+      "missing": 0,
+      "raw_responses_sha256": "f0c63794cfe64b0de56b9a5605a57181169206f055990ca8a47f5112bd125664",
+      "recorded_errors": 0
+    },
+    {
+      "run": "week3_qwen35_27b_hf_agent_20261029",
+      "pool": "main_development",
+      "cohort": "diagnostic",
+      "expected": 48,
+      "verified": 48,
+      "missing": 0,
+      "raw_responses_sha256": "811123b49b33c599b2e567359d42d3e62494e0a8de49f7f24becfa21fa0a8a0d",
+      "recorded_errors": 0
+    },
+    {
+      "run": "prot2chat_week3_development_20261029",
+      "pool": "legacy_development",
+      "cohort": "two_predeclared_questions_controls",
+      "expected": 20,
+      "verified": 20,
+      "missing": 0,
+      "raw_responses_sha256": "c67b95de125012d27ce83f0fe56cdc615008c402bd996fb5168a08071af43cbf",
+      "recorded_errors": 20
+    },
+    {
+      "run": "qwen35_27b_heldout_diagnostic",
+      "pool": "main_heldout",
+      "cohort": "diagnostic",
+      "expected": 128,
+      "verified": 128,
+      "missing": 0,
+      "raw_responses_sha256": "054790a6c111622bafc8e2663d5324ffd95f4fe82bb50a1d3b9f6622e7d565c7",
+      "recorded_errors": 0
+    },
+    {
+      "run": "prot2chat_heldout_native",
+      "pool": "main_heldout",
+      "cohort": "full_native_eligible",
+      "expected": 292,
+      "verified": 292,
+      "missing": 0,
+      "raw_responses_sha256": "b719bbeeb1fa1fbf48bb01073a07fd6d9af825d724180035c06e2cc53f48923e",
+      "recorded_errors": 292
+    },
+    {
+      "run": "prot2chat_heldout_sequence",
+      "pool": "main_heldout",
+      "cohort": "full_native_eligible",
+      "expected": 292,
+      "verified": 292,
+      "missing": 0,
+      "raw_responses_sha256": "6b24e1c00747e76c45b546dc44e27e9c2775892386f930d99b2f621236c59750",
+      "recorded_errors": 292
+    },
+    {
+      "run": "prot2chat_heldout_controls",
+      "pool": "main_heldout",
+      "cohort": "full_native_eligible",
+      "expected": 584,
+      "verified": 584,
+      "missing": 0,
+      "raw_responses_sha256": "7bf5f4e3e156fca66a2edf0968718c6c2a8935a203a19e21ebbc5dcca9552712",
+      "recorded_errors": 584
+    }
+  ],
+  "heldout_archive": {
+    "path": "review/missing_runs_20261107/received/heldout_results_20261107.zip",
+    "bytes": 270906,
+    "remote_sha256": "5510527ac396ef1c42077e2574db50b640d5e6148c879e89313409d4eeebd360",
+    "inner_remote_sha256": {
+      "native": "67ba318507530f48d091f6c93cab8ca3a15d47cd8f5054ff2918dad30d24913f",
+      "strong": "3cbf4fa9e7c817a94bb217d449af92ee462b7762aac30c4f5d3833f7fedd372d"
+    }
+  },
+  "strong_heldout": {
+    "scope": "Frozen local-CA coordinate diagnostic on 32 pairs and 64 questions",
+    "metrics": {
+      "status": "completed",
+      "reason_code": null,
+      "eligible_questions": 64,
+      "scheduled_requests": 128,
+      "attempt_records": 128,
+      "missing_attempt_records": 0,
+      "denominator": "all frozen scheduled A/B units; explicit technical failures count as incorrect",
+      "accuracy": 0.359375,
+      "pair_acc_micro": 0.359375,
+      "pair_acc_macro_protein": 0.359375,
+      "pair_acc_macro_group": 0.359375,
+      "pair_acc_ci95": [
+        0.25,
+        0.46875
+      ],
+      "evidence_pair_acc_macro_protein": 0.046875,
+      "technical_failure_rate": 0.0,
+      "abstain_rate": 0.0,
+      "technical_failure_count": 0,
+      "abstain_count": 0,
+      "protein_pairs": 32,
+      "statistical_blocks": 32,
+      "ci_status": "CLUSTER_BOOTSTRAP_ESTIMATE",
+      "changed_pair_acc": 0.125,
+      "stable_pair_acc": 0.59375,
+      "refusal_protocol_accuracy": null,
+      "measurement_scope": "deposited-coordinate contact",
+      "provisional_fixed_denominator_accuracy": null,
+      "eligible_for_primary_result_table": false
+    },
+    "both_states_correct": 23,
+    "counts_from_raw_replay": {
+      "changed": {
+        "questions": 32,
+        "both_correct": 4,
+        "both_evidence_correct": 0
+      },
+      "stable": {
+        "questions": 32,
+        "both_correct": 19,
+        "both_evidence_correct": 3
+      }
+    },
+    "raw_predictions_reparsed": 128,
+    "import_receipt": "review/missing_runs_20261107/strong_heldout/import_receipt.json",
+    "metrics_file": "review/missing_runs_20261107/strong_heldout/scored/qwen35_27b_heldout_diagnostic/metrics.json"
+  },
+  "native_heldout": {
+    "scope": "Frozen native-compatible subset of 16 pairs, 146 questions and 12 statistical blocks",
+    "conditions": {
+      "native_structure": {
+        "metrics": {
+          "status": "completed",
+          "reason_code": null,
+          "eligible_questions": 146,
+          "scheduled_requests": 292,
+          "attempt_records": 292,
+          "missing_attempt_records": 0,
+          "denominator": "all frozen scheduled A/B units; explicit technical failures count as incorrect",
+          "accuracy": 0.0,
+          "pair_acc_micro": 0.0,
+          "pair_acc_macro_protein": 0.0,
+          "pair_acc_macro_group": 0.0,
+          "pair_acc_ci95": [
+            0.0,
+            0.0
+          ],
+          "evidence_pair_acc_macro_protein": 0.0,
+          "technical_failure_rate": 1.0,
+          "abstain_rate": 0.0,
+          "technical_failure_count": 292,
+          "abstain_count": 0,
+          "protein_pairs": 16,
+          "statistical_blocks": 12,
+          "ci_status": "CLUSTER_BOOTSTRAP_ESTIMATE",
+          "changed_pair_acc": 0.0,
+          "stable_pair_acc": 0.0,
+          "refusal_protocol_accuracy": null,
+          "measurement_scope": "deposited-coordinate contact",
+          "provisional_fixed_denominator_accuracy": null,
+          "eligible_for_primary_result_table": false,
+          "scope": "native-compatible subset; full backbone; not a visibility-matched ranking"
+        },
+        "raw_replay": {
+          "structure_bindings_checked": 292,
+          "requests": 292,
+          "format_errors_reproduced": 292,
+          "hit_512_output_tokens": 34
+        }
+      },
+      "sequence_only": {
+        "metrics": {
+          "status": "completed",
+          "reason_code": null,
+          "eligible_questions": 146,
+          "scheduled_requests": 292,
+          "attempt_records": 292,
+          "missing_attempt_records": 0,
+          "denominator": "all frozen scheduled A/B units; explicit technical failures count as incorrect",
+          "accuracy": null,
+          "pair_acc_micro": null,
+          "pair_acc_macro_protein": null,
+          "pair_acc_macro_group": null,
+          "pair_acc_ci95": null,
+          "evidence_pair_acc_macro_protein": null,
+          "technical_failure_rate": 1.0,
+          "abstain_rate": 0.0,
+          "technical_failure_count": 292,
+          "abstain_count": 0,
+          "protein_pairs": 16,
+          "statistical_blocks": 12,
+          "ci_status": "CLUSTER_BOOTSTRAP_ESTIMATE",
+          "changed_pair_acc": null,
+          "stable_pair_acc": null,
+          "refusal_protocol_accuracy": 0.0,
+          "measurement_scope": "evidence-insufficiency diagnostic",
+          "provisional_fixed_denominator_accuracy": null,
+          "eligible_for_primary_result_table": false,
+          "scope": "native-compatible subset; full backbone; not a visibility-matched ranking"
+        },
+        "raw_replay": {
+          "requests": 292,
+          "format_errors_reproduced": 292,
+          "hit_512_output_tokens": 292
+        }
+      },
+      "native_se3": {
+        "metrics": {
+          "status": "completed",
+          "reason_code": null,
+          "eligible_questions": 146,
+          "scheduled_requests": 292,
+          "attempt_records": 292,
+          "missing_attempt_records": 0,
+          "denominator": "all frozen scheduled A/B units; explicit technical failures count as incorrect",
+          "accuracy": 0.0,
+          "pair_acc_micro": 0.0,
+          "pair_acc_macro_protein": 0.0,
+          "pair_acc_macro_group": 0.0,
+          "pair_acc_ci95": [
+            0.0,
+            0.0
+          ],
+          "evidence_pair_acc_macro_protein": 0.0,
+          "technical_failure_rate": 1.0,
+          "abstain_rate": 0.0,
+          "technical_failure_count": 292,
+          "abstain_count": 0,
+          "protein_pairs": 16,
+          "statistical_blocks": 12,
+          "ci_status": "CLUSTER_BOOTSTRAP_ESTIMATE",
+          "changed_pair_acc": 0.0,
+          "stable_pair_acc": 0.0,
+          "refusal_protocol_accuracy": null,
+          "measurement_scope": "deposited-coordinate contact",
+          "provisional_fixed_denominator_accuracy": null,
+          "eligible_for_primary_result_table": false,
+          "scope": "native-compatible subset; full backbone; not a visibility-matched ranking"
+        },
+        "raw_replay": {
+          "structure_bindings_checked": 292,
+          "requests": 292,
+          "format_errors_reproduced": 292,
+          "hit_512_output_tokens": 25
+        }
+      },
+      "native_replaced": {
+        "metrics": {
+          "status": "completed",
+          "reason_code": null,
+          "eligible_questions": 146,
+          "scheduled_requests": 292,
+          "attempt_records": 292,
+          "missing_attempt_records": 0,
+          "denominator": "all frozen scheduled A/B units; explicit technical failures count as incorrect",
+          "accuracy": 0.0,
+          "pair_acc_micro": 0.0,
+          "pair_acc_macro_protein": 0.0,
+          "pair_acc_macro_group": 0.0,
+          "pair_acc_ci95": [
+            0.0,
+            0.0
+          ],
+          "evidence_pair_acc_macro_protein": 0.0,
+          "technical_failure_rate": 1.0,
+          "abstain_rate": 0.0,
+          "technical_failure_count": 292,
+          "abstain_count": 0,
+          "protein_pairs": 16,
+          "statistical_blocks": 12,
+          "ci_status": "CLUSTER_BOOTSTRAP_ESTIMATE",
+          "changed_pair_acc": 0.0,
+          "stable_pair_acc": 0.0,
+          "refusal_protocol_accuracy": null,
+          "measurement_scope": "deposited-coordinate contact",
+          "provisional_fixed_denominator_accuracy": null,
+          "eligible_for_primary_result_table": false,
+          "scope": "native-compatible subset; full backbone; not a visibility-matched ranking"
+        },
+        "raw_replay": {
+          "structure_bindings_checked": 292,
+          "requests": 292,
+          "format_errors_reproduced": 292,
+          "hit_512_output_tokens": 34
+        }
+      }
+    },
+    "nonempty_raw_outputs_with_reproduced_JSON_failure": 1168,
+    "distinct_structure_input_digests": 64,
+    "structure_input_digests_with_multiple_feature_hashes": 0,
+    "import_receipt": "review/missing_runs_20261107/native_heldout/import_receipt.json"
+  },
+  "cumulative_GPU_seconds": 95121,
+  "cumulative_GPU_hours": 26.4225,
+  "authorized_GPU_seconds": 108000,
+  "paid_API_calls": 0,
+  "reviewer_type": "AI"
+}

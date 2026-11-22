@@ -1,0 +1,3065 @@
+{
+  "archive_sha256": "dd2a106e2b5ee9b8877e142e471b814c9091df74f00f3a8e3cbd00e492276557",
+  "input_sha256": {
+    "experiments/e6_adapter_20261111/evaluation_requests.jsonl": "ec2f0a12d51878c91143c2a22bd73dcf5098d825dc238845b295f6140403ed4a",
+    "experiments/e6_adapter_20261111/evaluation_targets_private.jsonl": "f0c40da9395f2d9fd77bbf53fcd8ef9523348d4e59baaa5a7f0133441b271a66",
+    "experiments/native_contact_readout_20261120/requests.jsonl": "d66b7fa11b037d0dd58a7e6addfad4ca72c386aff72270fb8978dbd865186179",
+    "experiments/native_contact_readout_20261120/targets_private.jsonl": "bd0c2ea5a248a660f46c8bb4a1ebdb0e26fd737f51adbdb72f5927cc08c256cc",
+    "review/remaining_units_20261120/scored/remaining_experiments_20261121_111209/e6_development100_20261120.jsonl": "b4e23dc98c2a58195984e93135bceb9790b6dff49d4c5248cee3a7a598ffaf74",
+    "review/remaining_units_20261120/scored/remaining_experiments_20261121_111209/native_contact_readout_20261120.jsonl": "22e370f6ae6189de0eab92313bfb3e3dddc3d65ff1acd68394c513311c5840c5",
+    "evaluation/score_e6_20261113.py": "fe7d28fa77dfdbe54b0de776bdfde6b799695898e472b4bd934dcc4afb75358e",
+    "evaluation/guide_reaudit_metrics_20261121.py": "94f28bba6afccdaa5cd9ba539464016958625d419b90548e859e81be373f6801"
+  },
+  "e6": {
+    "base": {
+      "se3": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.4375,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6875
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.3125
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6875
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 7,
+            "denominator": 32,
+            "micro": 0.21875,
+            "groups": 32,
+            "group_macro": 0.21875,
+            "group_bootstrap_ci95": [
+              0.09375,
+              0.375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 3.02782198780615,
+          "delta_absolute_error_A": 4.109980263930226
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 14,
+            "denominator": 32,
+            "micro": 0.4375,
+            "groups": 32,
+            "group_macro": 0.4375,
+            "group_bootstrap_ci95": [
+              0.28125,
+              0.625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.301439778021933,
+          "delta_absolute_error_A": 1.9113073599303902
+        }
+      }
+    },
+    "paired/seed_17": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8571428571428571
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 8,
+            "denominator": 32,
+            "micro": 0.25,
+            "groups": 32,
+            "group_macro": 0.25,
+            "group_bootstrap_ci95": [
+              0.09375,
+              0.40625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.755312536264447,
+          "delta_absolute_error_A": 3.522078071300784
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 14,
+            "denominator": 32,
+            "micro": 0.4375,
+            "groups": 32,
+            "group_macro": 0.4375,
+            "group_bootstrap_ci95": [
+              0.28125,
+              0.59375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.173553111444619,
+          "delta_absolute_error_A": 1.5082854299468196
+        }
+      }
+    },
+    "paired/seed_27": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8666666666666667
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.9285714285714286
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 31,
+          "triplet": {
+            "success": 3,
+            "denominator": 32,
+            "micro": 0.09375,
+            "groups": 32,
+            "group_macro": 0.09375,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.1875
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 31,
+          "pair_mean_absolute_error_A": 2.658994178721187,
+          "delta_absolute_error_A": 3.4960138303609787
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 29,
+          "triplet": {
+            "success": 13,
+            "denominator": 32,
+            "micro": 0.40625,
+            "groups": 32,
+            "group_macro": 0.40625,
+            "group_bootstrap_ci95": [
+              0.25,
+              0.59375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 29,
+          "pair_mean_absolute_error_A": 2.104985782466837,
+          "delta_absolute_error_A": 1.4019646710224558
+        }
+      }
+    },
+    "paired/seed_7": {
+      "se3": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8125
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.375,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.25
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6875
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 6,
+            "denominator": 32,
+            "micro": 0.1875,
+            "groups": 32,
+            "group_macro": 0.1875,
+            "group_bootstrap_ci95": [
+              0.0625,
+              0.34375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.705910041166436,
+          "delta_absolute_error_A": 3.3949350301114816
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 31,
+          "triplet": {
+            "success": 14,
+            "denominator": 32,
+            "micro": 0.4375,
+            "groups": 32,
+            "group_macro": 0.4375,
+            "group_bootstrap_ci95": [
+              0.28125,
+              0.625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 31,
+          "pair_mean_absolute_error_A": 2.1268503861360295,
+          "delta_absolute_error_A": 1.743806996181896
+        }
+      }
+    },
+    "paired_plus_evidence/seed_17": {
+      "se3": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8571428571428571
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.5609375000000005,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.25
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8461538461538461
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 31,
+          "triplet": {
+            "success": 7,
+            "denominator": 32,
+            "micro": 0.21875,
+            "groups": 32,
+            "group_macro": 0.21875,
+            "group_bootstrap_ci95": [
+              0.09375,
+              0.375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 31,
+          "pair_mean_absolute_error_A": 2.7529797144183914,
+          "delta_absolute_error_A": 3.445751028341847
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 29,
+          "triplet": {
+            "success": 12,
+            "denominator": 32,
+            "micro": 0.375,
+            "groups": 32,
+            "group_macro": 0.375,
+            "group_bootstrap_ci95": [
+              0.21875,
+              0.53125
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 29,
+          "pair_mean_absolute_error_A": 2.0709658375107427,
+          "delta_absolute_error_A": 1.6264692869612383
+        }
+      }
+    },
+    "paired_plus_evidence/seed_27": {
+      "se3": {
+        "both_schema": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.4375,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8461538461538461
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.5609375000000005,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.3125
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.9166666666666666
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 3,
+            "denominator": 32,
+            "micro": 0.09375,
+            "groups": 32,
+            "group_macro": 0.09375,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.1875
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.9903801892889885,
+          "delta_absolute_error_A": 3.677596533751321
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 29,
+          "triplet": {
+            "success": 13,
+            "denominator": 32,
+            "micro": 0.40625,
+            "groups": 32,
+            "group_macro": 0.40625,
+            "group_bootstrap_ci95": [
+              0.25,
+              0.59375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 2,
+            "denominator": 32,
+            "micro": 0.0625,
+            "groups": 32,
+            "group_macro": 0.0625,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.15625
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 29,
+          "pair_mean_absolute_error_A": 2.0027586147548684,
+          "delta_absolute_error_A": 1.4028852809766978
+        }
+      }
+    },
+    "paired_plus_evidence/seed_7": {
+      "se3": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.4375,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.3125
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.7857142857142857
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 10,
+          "denominator": 16,
+          "micro": 0.625,
+          "groups": 8,
+          "group_macro": 0.625,
+          "group_bootstrap_ci95": [
+            0.375,
+            0.8125
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.7692307692307693
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 3,
+            "denominator": 32,
+            "micro": 0.09375,
+            "groups": 32,
+            "group_macro": 0.09375,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.1875
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.6606049936471705,
+          "delta_absolute_error_A": 3.4857404112720833
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 28,
+          "triplet": {
+            "success": 11,
+            "denominator": 32,
+            "micro": 0.34375,
+            "groups": 32,
+            "group_macro": 0.34375,
+            "group_bootstrap_ci95": [
+              0.1875,
+              0.5
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 28,
+          "pair_mean_absolute_error_A": 2.1159186679134936,
+          "delta_absolute_error_A": 1.6837312627744556
+        }
+      }
+    },
+    "paired_plus_invariance/seed_17": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.5625,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8666666666666667
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8571428571428571
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 7,
+            "denominator": 32,
+            "micro": 0.21875,
+            "groups": 32,
+            "group_macro": 0.21875,
+            "group_bootstrap_ci95": [
+              0.09375,
+              0.375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.709375036264447,
+          "delta_absolute_error_A": 3.430203071300784
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 15,
+            "denominator": 32,
+            "micro": 0.46875,
+            "groups": 32,
+            "group_macro": 0.46875,
+            "group_bootstrap_ci95": [
+              0.3125,
+              0.65625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.1752197781112854,
+          "delta_absolute_error_A": 1.5109520966134862
+        }
+      }
+    },
+    "paired_plus_invariance/seed_27": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8666666666666667
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.9285714285714286
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 31,
+          "triplet": {
+            "success": 3,
+            "denominator": 32,
+            "micro": 0.09375,
+            "groups": 32,
+            "group_macro": 0.09375,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.1875
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 31,
+          "pair_mean_absolute_error_A": 2.6530264367857033,
+          "delta_absolute_error_A": 3.4969815722964626
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 29,
+          "triplet": {
+            "success": 14,
+            "denominator": 32,
+            "micro": 0.4375,
+            "groups": 32,
+            "group_macro": 0.4375,
+            "group_bootstrap_ci95": [
+              0.28125,
+              0.625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 29,
+          "pair_mean_absolute_error_A": 2.1222453317089918,
+          "delta_absolute_error_A": 1.471619843436249
+        }
+      }
+    },
+    "paired_plus_invariance/seed_7": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 12,
+          "denominator": 16,
+          "micro": 0.75,
+          "groups": 8,
+          "group_macro": 0.75,
+          "group_bootstrap_ci95": [
+            0.5,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.9285714285714286
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 5,
+            "denominator": 32,
+            "micro": 0.15625,
+            "groups": 32,
+            "group_macro": 0.15625,
+            "group_bootstrap_ci95": [
+              0.03125,
+              0.28125
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.713722541166436,
+          "delta_absolute_error_A": 3.4105600301114816
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 13,
+            "denominator": 32,
+            "micro": 0.40625,
+            "groups": 32,
+            "group_macro": 0.40625,
+            "group_bootstrap_ci95": [
+              0.25,
+              0.5625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.1195832894138102,
+          "delta_absolute_error_A": 1.6456096768677855
+        }
+      }
+    },
+    "single_state/seed_17": {
+      "se3": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.4375,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.3125
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6875
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 16,
+          "denominator": 16,
+          "micro": 1.0,
+          "groups": 8,
+          "group_macro": 1.0,
+          "group_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 13,
+          "denominator": 16,
+          "micro": 0.8125,
+          "groups": 8,
+          "group_macro": 0.8125,
+          "group_bootstrap_ci95": [
+            0.625,
+            0.9375
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 2,
+          "denominator": 16,
+          "micro": 0.125,
+          "groups": 8,
+          "group_macro": 0.125,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.3125
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.8125
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 6,
+            "denominator": 32,
+            "micro": 0.1875,
+            "groups": 32,
+            "group_macro": 0.1875,
+            "group_bootstrap_ci95": [
+              0.0625,
+              0.34375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.5689492960215294,
+          "delta_absolute_error_A": 3.122891057402217
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 12,
+            "denominator": 32,
+            "micro": 0.375,
+            "groups": 32,
+            "group_macro": 0.375,
+            "group_bootstrap_ci95": [
+              0.21875,
+              0.5625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 0,
+            "denominator": 32,
+            "micro": 0.0,
+            "groups": 32,
+            "group_macro": 0.0,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.0
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 1.9749538190759761,
+          "delta_absolute_error_A": 1.957577654194818
+        }
+      }
+    },
+    "single_state/seed_27": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 9,
+          "denominator": 16,
+          "micro": 0.5625,
+          "groups": 8,
+          "group_macro": 0.5625,
+          "group_bootstrap_ci95": [
+            0.3125,
+            0.8125
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.7857142857142857
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 5,
+            "denominator": 32,
+            "micro": 0.15625,
+            "groups": 32,
+            "group_macro": 0.15625,
+            "group_bootstrap_ci95": [
+              0.03125,
+              0.28125
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.9414407298197083,
+          "delta_absolute_error_A": 3.9393238120715774
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 13,
+            "denominator": 32,
+            "micro": 0.40625,
+            "groups": 32,
+            "group_macro": 0.40625,
+            "group_bootstrap_ci95": [
+              0.25,
+              0.59375
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.183624416578382,
+          "delta_absolute_error_A": 1.924936371603002
+        }
+      }
+    },
+    "single_state/seed_7": {
+      "se3": {
+        "both_schema": {
+          "success": 15,
+          "denominator": 16,
+          "micro": 0.9375,
+          "groups": 8,
+          "group_macro": 0.9375,
+          "group_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 9,
+          "denominator": 16,
+          "micro": 0.5625,
+          "groups": 8,
+          "group_macro": 0.5625,
+          "group_bootstrap_ci95": [
+            0.3125,
+            0.8125
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 4,
+          "denominator": 16,
+          "micro": 0.25,
+          "groups": 8,
+          "group_macro": 0.25,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.4375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 0,
+          "denominator": 16,
+          "micro": 0.0,
+          "groups": 8,
+          "group_macro": 0.0,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.6
+      },
+      "renumber": {
+        "both_schema": {
+          "success": 14,
+          "denominator": 16,
+          "micro": 0.875,
+          "groups": 8,
+          "group_macro": 0.875,
+          "group_bootstrap_ci95": [
+            0.6875,
+            1.0
+          ],
+          "ci_note": null
+        },
+        "both_schema_and_same_labels": {
+          "success": 11,
+          "denominator": 16,
+          "micro": 0.6875,
+          "groups": 8,
+          "group_macro": 0.6875,
+          "group_bootstrap_ci95": [
+            0.5625,
+            0.875
+          ],
+          "ci_note": null
+        },
+        "both_triplets_correct": {
+          "success": 3,
+          "denominator": 16,
+          "micro": 0.1875,
+          "groups": 8,
+          "group_macro": 0.1875,
+          "group_bootstrap_ci95": [
+            0.0625,
+            0.375
+          ],
+          "ci_note": null
+        },
+        "both_complete": {
+          "success": 1,
+          "denominator": 16,
+          "micro": 0.0625,
+          "groups": 8,
+          "group_macro": 0.0625,
+          "group_bootstrap_ci95": [
+            0.0,
+            0.1875
+          ],
+          "ci_note": null
+        },
+        "agreement_given_both_schema": 0.7857142857142857
+      },
+      "by_truth": {
+        "changed": {
+          "total": 32,
+          "finite_pairs": 32,
+          "triplet": {
+            "success": 5,
+            "denominator": 32,
+            "micro": 0.15625,
+            "groups": 32,
+            "group_macro": 0.15625,
+            "group_bootstrap_ci95": [
+              0.03125,
+              0.28125
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 32,
+          "pair_mean_absolute_error_A": 2.7926631262651096,
+          "delta_absolute_error_A": 3.6661988120715776
+        },
+        "stable": {
+          "total": 32,
+          "finite_pairs": 30,
+          "triplet": {
+            "success": 12,
+            "denominator": 32,
+            "micro": 0.375,
+            "groups": 32,
+            "group_macro": 0.375,
+            "group_bootstrap_ci95": [
+              0.21875,
+              0.5625
+            ],
+            "ci_note": null
+          },
+          "complete": {
+            "success": 1,
+            "denominator": 32,
+            "micro": 0.03125,
+            "groups": 32,
+            "group_macro": 0.03125,
+            "group_bootstrap_ci95": [
+              0.0,
+              0.09375
+            ],
+            "ci_note": null
+          },
+          "finite_groups": 30,
+          "pair_mean_absolute_error_A": 2.2225886727573263,
+          "delta_absolute_error_A": 1.7672697049363353
+        }
+      }
+    }
+  },
+  "native": {
+    "native_AB": {
+      "responses": 52,
+      "questions": 26,
+      "groups": 3,
+      "micro": {
+        "restricted_correct": 0.17307692307692307,
+        "greedy_correct": 0,
+        "option_mass": 0.010889727579976185,
+        "conditional_brier": 1.0272743009542382,
+        "six_class_brier": 1.9749481478011435,
+        "conditional_nll": 2.0483681685462605,
+        "six_class_nll": 6.866540967472041,
+        "conditional_confidence": 0.5725849100724372
+      },
+      "by_group": {
+        "CDK2_cyclin_A": {
+          "restricted_correct": 0.2777777777777778,
+          "greedy_correct": 0,
+          "option_mass": 0.005121159519690968,
+          "conditional_brier": 0.8850579678414897,
+          "six_class_brier": 1.9874768114437684,
+          "conditional_nll": 1.799874034987827,
+          "six_class_nll": 7.078966216805609,
+          "conditional_confidence": 0.5200102377719632
+        },
+        "human_hemoglobin": {
+          "restricted_correct": 0.1111111111111111,
+          "greedy_correct": 0,
+          "option_mass": 0.022512570188106266,
+          "conditional_brier": 1.1952840184685731,
+          "six_class_brier": 1.9490123188835422,
+          "conditional_nll": 2.298966292649688,
+          "six_class_nll": 6.094071818900847,
+          "conditional_confidence": 0.6809690850022266
+        },
+        "native_P01857": {
+          "restricted_correct": 0.125,
+          "greedy_correct": 0,
+          "option_mass": 0.004303668713650712,
+          "conditional_brier": 0.9982567435024537,
+          "six_class_brier": 1.9900312087354917,
+          "conditional_nll": 2.0460011791831416,
+          "six_class_nll": 7.49659035411437,
+          "conditional_confidence": 0.5097992196144574
+        }
+      },
+      "group_denominators": {
+        "CDK2_cyclin_A": 18,
+        "human_hemoglobin": 18,
+        "native_P01857": 16
+      },
+      "group_macro": {
+        "restricted_correct": 0.1712962962962963,
+        "greedy_correct": 0,
+        "option_mass": 0.010645799473815982,
+        "conditional_brier": 1.0261995766041723,
+        "six_class_brier": 1.9755067796876007,
+        "conditional_nll": 2.048280502273552,
+        "six_class_nll": 6.8898761299402755,
+        "conditional_confidence": 0.5702595141295491
+      },
+      "selective_risk": [
+        {
+          "target_coverage": 0.25,
+          "threshold": 0.6699113367396567,
+          "accepted": 13,
+          "total": 52,
+          "coverage": 0.25,
+          "errors": 11,
+          "error_rate": 0.8461538461538461
+        },
+        {
+          "target_coverage": 0.5,
+          "threshold": 0.5250039486423875,
+          "accepted": 26,
+          "total": 52,
+          "coverage": 0.5,
+          "errors": 22,
+          "error_rate": 0.8461538461538461
+        },
+        {
+          "target_coverage": 0.75,
+          "threshold": 0.5108716520932984,
+          "accepted": 39,
+          "total": 52,
+          "coverage": 0.75,
+          "errors": 33,
+          "error_rate": 0.8461538461538461
+        },
+        {
+          "target_coverage": 1,
+          "threshold": 0.48453501417037786,
+          "accepted": 52,
+          "total": 52,
+          "coverage": 1.0,
+          "errors": 43,
+          "error_rate": 0.8269230769230769
+        }
+      ],
+      "by_group_selective_risk": {
+        "CDK2_cyclin_A": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.5278225015321732,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 4,
+            "error_rate": 0.8
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.524750670617907,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 7,
+            "error_rate": 0.7777777777777778
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.49363480753710465,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 9,
+            "error_rate": 0.6428571428571429
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.48783831677542716,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 13,
+            "error_rate": 0.7222222222222222
+          }
+        ],
+        "human_hemoglobin": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.6916965390340871,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 5,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.686006914832752,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 9,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.6686060022223036,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 12,
+            "error_rate": 0.8571428571428571
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.6493702100893567,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 16,
+            "error_rate": 0.8888888888888888
+          }
+        ],
+        "native_P01857": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.5138134943844641,
+            "accepted": 4,
+            "total": 16,
+            "coverage": 0.25,
+            "errors": 4,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.5118363022186154,
+            "accepted": 8,
+            "total": 16,
+            "coverage": 0.5,
+            "errors": 7,
+            "error_rate": 0.875
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.5070625557210653,
+            "accepted": 12,
+            "total": 16,
+            "coverage": 0.75,
+            "errors": 10,
+            "error_rate": 0.8333333333333334
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.48453501417037786,
+            "accepted": 16,
+            "total": 16,
+            "coverage": 1.0,
+            "errors": 14,
+            "error_rate": 0.875
+          }
+        ]
+      }
+    },
+    "sequence": {
+      "responses": 52,
+      "questions": 26,
+      "groups": 3,
+      "micro": {
+        "restricted_correct": 0.19230769230769232,
+        "greedy_correct": 0,
+        "option_mass": 0.013350351398643276,
+        "conditional_brier": 0.9146239600313929,
+        "six_class_brier": 1.9687629942968532,
+        "conditional_nll": 1.8252781258382713,
+        "six_class_nll": 6.328747399160621,
+        "conditional_confidence": 0.5117844736946248
+      },
+      "by_group": {
+        "CDK2_cyclin_A": {
+          "restricted_correct": 0.2222222222222222,
+          "greedy_correct": 0,
+          "option_mass": 0.010271621242300036,
+          "conditional_brier": 0.8784988533373984,
+          "six_class_brier": 1.975389976466523,
+          "conditional_nll": 1.7734368117683792,
+          "six_class_nll": 6.354518473751493,
+          "conditional_confidence": 0.48130696357188063
+        },
+        "human_hemoglobin": {
+          "restricted_correct": 0.2777777777777778,
+          "greedy_correct": 0,
+          "option_mass": 0.005778378680429044,
+          "conditional_brier": 0.9075408194974287,
+          "six_class_brier": 1.9858671986601444,
+          "conditional_nll": 1.7927820461461395,
+          "six_class_nll": 6.953220674708413,
+          "conditional_confidence": 0.5975300129849632
+        },
+        "native_P01857": {
+          "restricted_correct": 0.0625,
+          "greedy_correct": 0,
+          "option_mass": 0.02533239213252043,
+          "conditional_brier": 0.9632332381628465,
+          "six_class_brier": 1.9420654094472718,
+          "conditional_nll": 1.9201576938205482,
+          "six_class_nll": 5.597222505254624,
+          "conditional_confidence": 0.44960794088108114
+        }
+      },
+      "group_denominators": {
+        "CDK2_cyclin_A": 18,
+        "human_hemoglobin": 18,
+        "native_P01857": 16
+      },
+      "group_macro": {
+        "restricted_correct": 0.1875,
+        "greedy_correct": 0,
+        "option_mass": 0.01379413068508317,
+        "conditional_brier": 0.9164243036658912,
+        "six_class_brier": 1.9677741948579797,
+        "conditional_nll": 1.828792183911689,
+        "six_class_nll": 6.30165388457151,
+        "conditional_confidence": 0.509481639145975
+      },
+      "selective_risk": [
+        {
+          "target_coverage": 0.25,
+          "threshold": 0.5885038929169063,
+          "accepted": 13,
+          "total": 52,
+          "coverage": 0.25,
+          "errors": 8,
+          "error_rate": 0.6153846153846154
+        },
+        {
+          "target_coverage": 0.5,
+          "threshold": 0.4828448103897277,
+          "accepted": 26,
+          "total": 52,
+          "coverage": 0.5,
+          "errors": 17,
+          "error_rate": 0.6538461538461539
+        },
+        {
+          "target_coverage": 0.75,
+          "threshold": 0.45897417080716746,
+          "accepted": 39,
+          "total": 52,
+          "coverage": 0.75,
+          "errors": 29,
+          "error_rate": 0.7435897435897436
+        },
+        {
+          "target_coverage": 1,
+          "threshold": 0.42925438606809874,
+          "accepted": 52,
+          "total": 52,
+          "coverage": 1.0,
+          "errors": 42,
+          "error_rate": 0.8076923076923077
+        }
+      ],
+      "by_group_selective_risk": {
+        "CDK2_cyclin_A": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.48397382418405677,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 1,
+            "error_rate": 0.2
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.48234502076090624,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 5,
+            "error_rate": 0.5555555555555556
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.4644260285909125,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 10,
+            "error_rate": 0.7142857142857143
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.46097308511929097,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 14,
+            "error_rate": 0.7777777777777778
+          }
+        ],
+        "human_hemoglobin": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.6181710122483626,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 0,
+            "error_rate": 0
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.604591258633529,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 4,
+            "error_rate": 0.4444444444444444
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.5825347368054792,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 9,
+            "error_rate": 0.6428571428571429
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.5605501633905189,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 13,
+            "error_rate": 0.7222222222222222
+          }
+        ],
+        "native_P01857": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.4587795036656868,
+            "accepted": 4,
+            "total": 16,
+            "coverage": 0.25,
+            "errors": 3,
+            "error_rate": 0.75
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.4518609742705237,
+            "accepted": 8,
+            "total": 16,
+            "coverage": 0.5,
+            "errors": 7,
+            "error_rate": 0.875
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.4406339465241545,
+            "accepted": 12,
+            "total": 16,
+            "coverage": 0.75,
+            "errors": 11,
+            "error_rate": 0.9166666666666666
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.42925438606809874,
+            "accepted": 16,
+            "total": 16,
+            "coverage": 1.0,
+            "errors": 15,
+            "error_rate": 0.9375
+          }
+        ]
+      }
+    },
+    "swapped": {
+      "responses": 52,
+      "questions": 26,
+      "groups": 3,
+      "micro": {
+        "restricted_correct": 0.17307692307692307,
+        "greedy_correct": 0,
+        "option_mass": 0.010555204017957757,
+        "conditional_brier": 1.0216068010323909,
+        "six_class_brier": 1.9756562326775855,
+        "conditional_nll": 2.042621337840855,
+        "six_class_nll": 6.876013035076914,
+        "conditional_confidence": 0.5669207704694933
+      },
+      "by_group": {
+        "CDK2_cyclin_A": {
+          "restricted_correct": 0.2222222222222222,
+          "greedy_correct": 0,
+          "option_mass": 0.0051606151102068076,
+          "conditional_brier": 0.9327121176697822,
+          "six_class_brier": 1.9876453052507403,
+          "conditional_nll": 1.8923771953032829,
+          "six_class_nll": 7.163618668477783,
+          "conditional_confidence": 0.5212091570734694
+        },
+        "human_hemoglobin": {
+          "restricted_correct": 0.1111111111111111,
+          "greedy_correct": 0,
+          "option_mass": 0.021538619018729874,
+          "conditional_brier": 1.174302701417929,
+          "six_class_brier": 1.9510049072800304,
+          "conditional_nll": 2.265692252972553,
+          "six_class_nll": 6.105104073656999,
+          "conditional_confidence": 0.6650082729437385
+        },
+        "native_P01857": {
+          "restricted_correct": 0.1875,
+          "greedy_correct": 0,
+          "option_mass": 0.0042677746633089444,
+          "conditional_brier": 0.9498304318815955,
+          "six_class_brier": 1.9899012671050356,
+          "conditional_nll": 1.9606912186724634,
+          "six_class_nll": 7.419729279098341,
+          "conditional_confidence": 0.5079978952564943
+        }
+      },
+      "group_denominators": {
+        "CDK2_cyclin_A": 18,
+        "human_hemoglobin": 18,
+        "native_P01857": 16
+      },
+      "group_macro": {
+        "restricted_correct": 0.1736111111111111,
+        "greedy_correct": 0,
+        "option_mass": 0.010322336264081876,
+        "conditional_brier": 1.018948416989769,
+        "six_class_brier": 1.9761838265452687,
+        "conditional_nll": 2.0395868889827664,
+        "six_class_nll": 6.8961506737443745,
+        "conditional_confidence": 0.5647384417579008
+      },
+      "selective_risk": [
+        {
+          "target_coverage": 0.25,
+          "threshold": 0.6553492587076092,
+          "accepted": 13,
+          "total": 52,
+          "coverage": 0.25,
+          "errors": 12,
+          "error_rate": 0.9230769230769231
+        },
+        {
+          "target_coverage": 0.5,
+          "threshold": 0.5260843807459278,
+          "accepted": 26,
+          "total": 52,
+          "coverage": 0.5,
+          "errors": 22,
+          "error_rate": 0.8461538461538461
+        },
+        {
+          "target_coverage": 0.75,
+          "threshold": 0.5096753895000923,
+          "accepted": 39,
+          "total": 52,
+          "coverage": 0.75,
+          "errors": 32,
+          "error_rate": 0.8205128205128205
+        },
+        {
+          "target_coverage": 1,
+          "threshold": 0.48267640345601825,
+          "accepted": 52,
+          "total": 52,
+          "coverage": 1.0,
+          "errors": 43,
+          "error_rate": 0.8269230769230769
+        }
+      ],
+      "by_group_selective_risk": {
+        "CDK2_cyclin_A": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.5290094629713497,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 4,
+            "error_rate": 0.8
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.5258828575373572,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 7,
+            "error_rate": 0.7777777777777778
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.49483965734769736,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 11,
+            "error_rate": 0.7857142857142857
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.4890710228682315,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 14,
+            "error_rate": 0.7777777777777778
+          }
+        ],
+        "human_hemoglobin": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.6761848193941113,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 5,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.669453744718842,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 9,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.651986730909472,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 13,
+            "error_rate": 0.9285714285714286
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.6337584928340476,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 16,
+            "error_rate": 0.8888888888888888
+          }
+        ],
+        "native_P01857": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.5121302994155422,
+            "accepted": 4,
+            "total": 16,
+            "coverage": 0.25,
+            "errors": 3,
+            "error_rate": 0.75
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.5099816815522035,
+            "accepted": 8,
+            "total": 16,
+            "coverage": 0.5,
+            "errors": 6,
+            "error_rate": 0.75
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.5051570670576037,
+            "accepted": 12,
+            "total": 16,
+            "coverage": 0.75,
+            "errors": 9,
+            "error_rate": 0.75
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.48267640345601825,
+            "accepted": 16,
+            "total": 16,
+            "coverage": 1.0,
+            "errors": 13,
+            "error_rate": 0.8125
+          }
+        ]
+      }
+    },
+    "text_facts": {
+      "responses": 52,
+      "questions": 26,
+      "groups": 3,
+      "micro": {
+        "restricted_correct": 0.2692307692307692,
+        "greedy_correct": 0.23076923076923078,
+        "option_mass": 0.6099768351550566,
+        "conditional_brier": 1.0755281012961375,
+        "six_class_brier": 1.068915657022477,
+        "conditional_nll": 2.6153779994263116,
+        "six_class_nll": 3.1413605396444537,
+        "conditional_confidence": 0.756581247254573
+      },
+      "by_group": {
+        "CDK2_cyclin_A": {
+          "restricted_correct": 0.2777777777777778,
+          "greedy_correct": 0.2777777777777778,
+          "option_mass": 0.6364093764577885,
+          "conditional_brier": 1.1141862344565585,
+          "six_class_brier": 1.066667526160286,
+          "conditional_nll": 3.018010608695722,
+          "six_class_nll": 3.502295917924982,
+          "conditional_confidence": 0.7968804127664062
+        },
+        "human_hemoglobin": {
+          "restricted_correct": 0.4444444444444444,
+          "greedy_correct": 0.3888888888888889,
+          "option_mass": 0.6416309590328091,
+          "conditional_brier": 0.8328924365736289,
+          "six_class_brier": 0.8822734863498161,
+          "conditional_nll": 1.9987232823198307,
+          "six_class_nll": 2.4741952684027364,
+          "conditional_confidence": 0.7878040968996819
+        },
+        "native_P01857": {
+          "restricted_correct": 0.0625,
+          "greedy_correct": 0,
+          "option_mass": 0.5446293368270118,
+          "conditional_brier": 1.3050028243034864,
+          "six_class_brier": 1.2814172462491848,
+          "conditional_nll": 2.856152870743016,
+          "six_class_nll": 3.485869169225792,
+          "conditional_confidence": 0.6761189802030131
+        }
+      },
+      "group_denominators": {
+        "CDK2_cyclin_A": 18,
+        "human_hemoglobin": 18,
+        "native_P01857": 16
+      },
+      "group_macro": {
+        "restricted_correct": 0.26157407407407407,
+        "greedy_correct": 0.22222222222222224,
+        "option_mass": 0.6075565574392031,
+        "conditional_brier": 1.0840271651112245,
+        "six_class_brier": 1.0767860862530956,
+        "conditional_nll": 2.624295587252856,
+        "six_class_nll": 3.1541201185178367,
+        "conditional_confidence": 0.7536011632897004
+      },
+      "selective_risk": [
+        {
+          "target_coverage": 0.25,
+          "threshold": 0.9392521813411073,
+          "accepted": 13,
+          "total": 52,
+          "coverage": 0.25,
+          "errors": 8,
+          "error_rate": 0.6153846153846154
+        },
+        {
+          "target_coverage": 0.5,
+          "threshold": 0.8153451498936415,
+          "accepted": 26,
+          "total": 52,
+          "coverage": 0.5,
+          "errors": 15,
+          "error_rate": 0.5769230769230769
+        },
+        {
+          "target_coverage": 0.75,
+          "threshold": 0.6172044048988007,
+          "accepted": 39,
+          "total": 52,
+          "coverage": 0.75,
+          "errors": 26,
+          "error_rate": 0.6666666666666666
+        },
+        {
+          "target_coverage": 1,
+          "threshold": 0.410208264668391,
+          "accepted": 52,
+          "total": 52,
+          "coverage": 1.0,
+          "errors": 38,
+          "error_rate": 0.7307692307692307
+        }
+      ],
+      "by_group_selective_risk": {
+        "CDK2_cyclin_A": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.9624467322677126,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 3,
+            "error_rate": 0.6
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.9129468943041987,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 5,
+            "error_rate": 0.5555555555555556
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.6736620914319279,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 9,
+            "error_rate": 0.6428571428571429
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.41102027776645444,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 13,
+            "error_rate": 0.7222222222222222
+          }
+        ],
+        "human_hemoglobin": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.9392521813411073,
+            "accepted": 5,
+            "total": 18,
+            "coverage": 0.2777777777777778,
+            "errors": 2,
+            "error_rate": 0.4
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.8189092060444019,
+            "accepted": 9,
+            "total": 18,
+            "coverage": 0.5,
+            "errors": 3,
+            "error_rate": 0.3333333333333333
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.6687214076185057,
+            "accepted": 14,
+            "total": 18,
+            "coverage": 0.7777777777777778,
+            "errors": 7,
+            "error_rate": 0.5
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.410208264668391,
+            "accepted": 18,
+            "total": 18,
+            "coverage": 1.0,
+            "errors": 10,
+            "error_rate": 0.5555555555555556
+          }
+        ],
+        "native_P01857": [
+          {
+            "target_coverage": 0.25,
+            "threshold": 0.8441564155270791,
+            "accepted": 4,
+            "total": 16,
+            "coverage": 0.25,
+            "errors": 4,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.5,
+            "threshold": 0.6739847248106363,
+            "accepted": 8,
+            "total": 16,
+            "coverage": 0.5,
+            "errors": 8,
+            "error_rate": 1
+          },
+          {
+            "target_coverage": 0.75,
+            "threshold": 0.48275892254236835,
+            "accepted": 12,
+            "total": 16,
+            "coverage": 0.75,
+            "errors": 11,
+            "error_rate": 0.9166666666666666
+          },
+          {
+            "target_coverage": 1,
+            "threshold": 0.42829210975082294,
+            "accepted": 16,
+            "total": 16,
+            "coverage": 1.0,
+            "errors": 15,
+            "error_rate": 0.9375
+          }
+        ]
+      }
+    }
+  }
+}

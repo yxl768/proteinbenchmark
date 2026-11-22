@@ -1,0 +1,45 @@
+{
+  "systems": {
+    "IDH3": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 5,
+      "sequence_correct_abstentions": 5,
+      "facts_correct": 7,
+      "only_native": 4,
+      "only_facts": 6,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6,
+      "score_sha256": "63a89804c938da5d84ff6d892060e7d842827439e4c16e8392e49b7a9730773a",
+      "prompts_sha256": "3be9d2939fe53db92871f1423606a4f99e0b50873c82876a95be52f3dbfb4412"
+    },
+    "甘氨酸脱羧酶": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 3,
+      "sequence_correct_abstentions": 4,
+      "facts_correct": 7,
+      "only_native": 3,
+      "only_facts": 7,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6,
+      "score_sha256": "47be18afb69571520f2ad8fd37faf0485c4696812571e9180b04a059d19b94db",
+      "prompts_sha256": "dc0d70c74bf6fe5a6eae79728c4e5da514aec42178c88ff18f2ac235d2af929c"
+    },
+    "支链酮酸脱氢酶": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 5,
+      "sequence_correct_abstentions": 5,
+      "facts_correct": 2,
+      "only_native": 5,
+      "only_facts": 2,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6,
+      "score_sha256": "55a616b1914f9e8ba57bc6f63ca89dbfbbba37755801bda5d762fdca3cc4c5f2",
+      "prompts_sha256": "e6dd27bf0ff69027db8ad94f1733103c5a638bf2f6446740624487221acc5e97"
+    }
+  },
+  "rows_sha256": "9850e6fa6cc3ae9b68ffdb2b342ffd9bfefd803d2b333c614be5fed4397a620c",
+  "total_presentations": 54
+}
