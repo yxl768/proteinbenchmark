@@ -1,46 +1,66 @@
-# 数据与模型配置
+# 数据卡
 
-本版本整合截至2026年12月3日的接触、距离、功能门控、表示诊断、训练消融及完整原子补充结果。主稿与表格采用各实验冻结分母，正文选择可组成同一论证的比较，历史阶段报告保存在证据目录。
+本版本汇总残基接触与距离变化、口袋开放程度、界面几何、结构表示探针和配对监督实验。任务和指标沿用原研究方案。
 
-## 数据单位与来源
+[原研究方案](reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md)
 
-主接触集包含223个完整序列组、223对构象、132个保守组和2,006道题。438份不重复的原始mmCIF以内容SHA-256登记，可从冻结归档按校验和提取；[结构索引](../mapping/contact_states.json)连接构象对、来源、两态文件、链、实体和查询残基映射。来源包括PDB直接筛选、ProMiSE与CryptoBench候选。化学序列按完整`entity_poly_seq`核对，坐标与序列编号分别保存。
+## 数据来源与划分
 
-主接触同源组与数据依赖组在开发／留出之间无交集。见[接触开发／留出划分](../splits/contact_members.json)及[E6 训练／验证／冻结测试划分](../splits/e6_train_dev_test.jsonl)。功能14题中的9题／8组作为与本地E6训练分离的外部诊断，其余5题／2组保留独立分层。家族标识代表冻结的操作性分组。
+接触测试集包含223个精确序列组、223对构象、2,006道配对题。按同源关系和数据复用情况合并后得到132组，统计时先在构象对内平均，再在组内平均，最后对组等权。
 
-接触面板的[准入与排除日志](../data_manifest/selection/paper_core_v2_20261026/admission_index.jsonl)按问题 ID 关联[几何判定](../labels_private/admission_geometry.jsonl)。[入选题号](../data_manifest/contact/selected_question_ids.jsonl)标记主接触集的 2,006 道题。
+候选来自PDB直接筛选、ProMiSE和CryptoBench。完整化学序列按mmCIF的entity_poly_seq核对。438份原始mmCIF按SHA-256登记，结构索引记录构象对、来源、链、实体及查询残基映射。
 
-## 输入和评分
+[结构索引](../mapping/contact_states.json) · [原始结构引用与校验和](../structures/raw_index.json)
 
-| 任务 | 原子与测量 | 评分容差 | 主要统计单位 |
+接触开发集与测试集的序列组、同源组和数据依赖组标识均不重叠。E6使用100对开发结构，92对训练、8对验证。14道功能注释位点题中，9题／8组与E6训练和验证家族分离，5题／2组与其重叠。
+
+[接触开发／测试划分](../splits/contact_members.json) · [E6训练／验证／测试划分](../splits/e6_train_dev_test.jsonl)
+
+准入与排除日志按问题ID关联几何判定，入选题号文件记录接触测试集的2,006道题。
+
+[准入与排除日志](../data_manifest/selection/paper_core_v2_20261026/admission_index.jsonl) · [几何判定](../labels_private/admission_geometry.jsonl) · [入选题号](../data_manifest/contact/selected_question_ids.jsonl)
+
+## 任务与评分
+
+| 原方案任务 | 测量定义 | 输出数值容差 | 统计单位 |
 |---|---|---|---|
-| 接触 | 同链Cα，d＜8 Å；两态清晰余量7/9 Å | 距离0.5 Å | 两态配对题；构象对后按组平均 |
-| 固定距离／功能门控 | 两组Cα的无权质心距离；变化阈值±0.5 Å | 两态距离与差值各0.5 Å | 配对题；组平均 |
-| 原子界面BSA | 单链SASA之和减复合体SASA | 已知面积及差值各50 Å² | 构象对／保守组 |
-| 严格口袋 | 固定入口距离、区域空间及通达终点 | 入口0.1 Å；空间max(1 Å³, 2%)；终点计数精确 | 前瞻家族案例 |
+| 残基接触 | 指定Cα距离d<8 Å，选入状态满足d≤7 Å或d≥9 Å | 距离0.5 Å | 配对题，按构象对与分组平均 |
+| 距离变化 | 预先指定两组Cα的质心距离，Δd=dB−dA，变化阈值±0.5 Å | 两态距离及差值各0.5 Å | 配对题，按组平均 |
+| 界面面积变化 | BSA_total=SASA(chain 1)+SASA(chain 2)−SASA(complex) | 已知面积及差值各50 Å² | 构象对／分组 |
+| 证据一致的口袋开放程度 | 入口距离、固定位点可容纳空间、入口通达性 | 入口0.1 Å，空间max(1 Å³, 2%)，通达终点计数精确匹配 | PPT、PRPP各一个构象对 |
 
-模型运行时只读取对应条件的[冻结题面](../questions)。评分器将[逐次原始响应](../results/responses)与[评测真值](../labels_private)关联。原始答案保留原文，可解析性与几何正确性分别计分。
+配对正确率PairAcc要求A、B两态答案均正确。有证据配对正确率还要求原方案规定的必需证据字段通过核验。接触题的证据包括距离和原子引用，距离变化题还检查差值及变化方向。格式错误、空白输出和错误拒答均计入固定分母。
 
-## 模型路线
+原始模型回答保存于results/responses，评测器从labels_private读取标签与必需证据，以request_id及prompt_sha256关联。模型运行时读取questions中的相应输入条件。
 
-| 面板 | 模型与精度 | 生成预算 |
+[模型题面](../questions) · [原始模型响应](../results/responses) · [评测器标签](../labels_private)
+
+## 模型与生成预算
+
+| 实验 | 模型与精度 | 生成预算 |
 |---|---|---|
-| 接触主集 | Qwen3.5-9B BF16；Qwen3.5-27B BF16；GPT-OSS-20B MXFP4 | 512输出token |
-| 距离四路线 | Qwen9B BF16；Fold2Reason BF16；Llama3-8B FP16；Qwen27B CPU FP32 | 1,024输出token |
-| 功能四路线 | 同上四模型，全部CPU FP32 | 1,024输出token |
-| GPT-OSS距离对照 | GPT-OSS-20B MXFP4，SYCL b12757 | 1,024输出token |
-| 局部／全链接触 | Qwen3.5-9B FP16 | 随包冻结运行配置 |
-| E6训练 | Qwen3.5-9B FP32，四目标、种子7/17/27 | 每次64更新；原评测128输出token |
-| BSA六组 | GPT-OSS-20B MXFP4 | 随包冻结BSA协议 |
+| 残基接触 | Qwen3.5-9B BF16、Qwen3.5-27B BF16、GPT-OSS-20B MXFP4 | 512输出token |
+| 86道距离变化题 | Qwen3.5-9B BF16、Qwen3.5-9B＋Fold2Reason BF16、Llama3-8B FP16、Qwen3.5-27B CPU FP32 | 1,024输出token |
+| 14道功能注释位点题 | 同上四种模型，全部CPU FP32 | 1,024输出token |
+| GPT-OSS距离变化对照 | GPT-OSS-20B MXFP4，SYCL b12757 | 1,024输出token |
+| 局部／完整结构输入 | Qwen3.5-9B FP16 | 按保存的配置运行 |
+| E6迁移与改进 | Qwen3.5-9B FP32，四种监督方式，种子7／17／27 | 每次64次参数更新，评测128输出token |
+| 六组界面面积变化题 | GPT-OSS-20B MXFP4 | 按保存的BSA配置运行 |
 
-模型版本、运行参数和已保存的权重指纹保留在原始配置中。9B接触基线与27B的128条早期锚点响应没有当次完整权重SHA-256，复现实验以其归档修订版本、配置与原始回答定位；其余已记录的权重指纹按原样提供。
+模型修订版本、精度、种子与运行参数保存在configs。9B接触实验及27B的128条早期回答缺少当次完整权重SHA-256，重跑时依据归档的模型修订版本和配置定位。
 
-## 复现层次
+[运行配置](../configs) · [模型接入说明](MODEL_ADAPTERS.md)
 
-提交包支持从原始回答重新解析、评分、聚合，支持从保存的特征与权重重新运行28个探针头，并支持用Gemmi和Biopython独立读取全部438份主集mmCIF、重算4,012个状态标签。距离与功能任务同时从可见坐标复算标签；BSA和口袋保存冻结测量值、原子数据或独立几何核验记录，按原评分器重算回答。
+## 独立复算
 
-模型重新推理和编码器重新前向需要另外取得相应权重。训练运行的原始配置、种子、预算与答卷随包保存，权重下载入口及运行步骤见[复现说明](REPRODUCE.md)。
+复现程序从18,892条原始模型回答重新解析、评分和汇总，从保存的特征与参数重算28个探针的预测。Gemmi与Biopython分别读取438份主集mmCIF，核对223对完整化学序列及4,012个状态的接触标签。距离变化与组合推理题还从题面坐标重算。界面面积与口袋开放程度保存计算协议及独立几何复核记录。
+
+原方案安排的人工抽查尚待完成，现有核验包括确定性几何程序、两套独立实现与AI复核。重新运行模型或编码器需要按保存的版本取得相应权重。
+
+[重现实验说明](REPRODUCE.md)
 
 ## 来源署名
 
-PDB结构保留条目身份和内容指纹；CryptoBench 提供 [数据 MIT 通知](reference/publication_candidate_20261025/release_audit/CryptoBench_DATA_LICENSE_MIT.txt)和[代码 MIT 通知](reference/publication_candidate_20261025/release_audit/CryptoBench_CODE_LICENSE_MIT.txt)。原始来源文献见主稿参考文献。提交包不捆绑基础模型权重或Python运行环境。
+PDB结构保留条目身份、来源和校验和。CryptoBench的数据与代码MIT通知随项目保存，来源文献见主稿参考文献。
+
+[数据MIT通知](reference/publication_candidate_20261025/release_audit/CryptoBench_DATA_LICENSE_MIT.txt) · [代码MIT通知](reference/publication_candidate_20261025/release_audit/CryptoBench_CODE_LICENSE_MIT.txt) · [主稿](MANUSCRIPT.md)

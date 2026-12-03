@@ -426,36 +426,36 @@
       "sha256": "377f143dcf822103208575796026967cf3b8bf4f973c26a2ae3aaf8b02ee181c"
     },
     "docs/DATA_CARD.md": {
-      "bytes": 4279,
-      "sha256": "177b4e427e3e34f7cd20720393e196bc4c0cddb8cb79321258f265b4127d3953"
+      "bytes": 5042,
+      "sha256": "8d9f3fbc41d5287829ad60374858477df67b3b7a00c4f81577cde56f02ff3f95"
     },
     "docs/figures/contact_results.png": {
-      "bytes": 112044,
-      "sha256": "cc489bd30000cb150fbd90dae1fcf6175e56131482e38e577238283e1df6bc7c"
+      "bytes": 107268,
+      "sha256": "63e3390cfc3f0c021264a55afe80e2153317de210563bc5c8ab88f1d7b858867"
     },
     "docs/figures/distance_and_training.png": {
-      "bytes": 111994,
-      "sha256": "78d8939893b198906cfb0ec080368b9b551e750a588023978c0735458bf90e7e"
+      "bytes": 120522,
+      "sha256": "49bb0e447261db62e482d018034e61d9f2de955f3169a12efc45d4d020369c20"
     },
     "docs/MANUSCRIPT.md": {
-      "bytes": 18585,
-      "sha256": "ec773bc181dd22ada1e86cae382f4de1d4314b9e67d889f23e9d44733caf9c1f"
+      "bytes": 17655,
+      "sha256": "5580d63b6d9fffd2d447f09bc71474fe4bb3abaf4ab9e339c48c16b74258d236"
     },
     "docs/MODEL_ADAPTERS.md": {
-      "bytes": 2380,
-      "sha256": "1d7520774ea8ce4bd1b592771ab4f77d499bc39e514c857943e9af123206d9d7"
+      "bytes": 3474,
+      "sha256": "45c4010774ea6349c6e4ca4def9ff93904b945aef57d38aadf7a36f47fb20ea1"
     },
     "docs/PROGRESS_REPORT.md": {
-      "bytes": 9068,
-      "sha256": "20bdf918c16d7c2d7f469877d5f59655d49a09ec41cc6c7a5f39e7c2344108c7"
+      "bytes": 7590,
+      "sha256": "5ee0465927077af6a986ac0daa962fe102d6cd41dbb816822d283c3c51cf47d9"
     },
     "docs/reference/contact_paper_20261109/TOOL_RESULTS.md": {
-      "bytes": 5683,
-      "sha256": "7bda2ad5f836c841dba6534ebeff89170b40846b1f08f611dffe429694102d82"
+      "bytes": 5357,
+      "sha256": "be55429689ea6f7958a1ad60b6261f1acf6361a966dca48643c9f67ff5efb788"
     },
     "docs/reference/publication_candidate/source_rights.md": {
-      "bytes": 9976,
-      "sha256": "a25715462df0847adadce2c0e69ee3dc11735a4b6ebd883d68147051463e9c9b"
+      "bytes": 3446,
+      "sha256": "27c57804593f8ea0a839b009d244bdad6686351936352419655287ebe91ba60f"
     },
     "docs/reference/publication_candidate_20261025/release_audit/CryptoBench_CODE_LICENSE_MIT.txt": {
       "bytes": 1070,
@@ -470,12 +470,12 @@
       "sha256": "e337320e36460e75cf049ba05ec9ab85dd10e293063874336241b364787f3e2d"
     },
     "docs/REPRODUCE.md": {
-      "bytes": 2106,
-      "sha256": "a6152aa63f3cf47c49789708740313e50a7884daf4c264d00829c28c773c64d0"
+      "bytes": 2594,
+      "sha256": "f9f65046e7ba1769312a84a2973dcf91ed0c45dc23076443c2b6105faf927adc"
     },
     "docs/SUPPLEMENT.md": {
-      "bytes": 12218,
-      "sha256": "d57e394c41a97e5347918d5c079c4c105e6960f17dba79f3a2c7a5427da4c29d"
+      "bytes": 12681,
+      "sha256": "03dd002ff227acf5986c79d2d41d8245582557825029447dccad1eb39d7dbf29"
     },
     "evaluation/frozen/__init__.py": {
       "bytes": 0,
@@ -526,8 +526,8 @@
       "sha256": "db09bd3590eca08598e1b2fc4038d21dcd8c572e82c99e6cc1318737b24af2af"
     },
     "evaluation/make_figures.py": {
-      "bytes": 5884,
-      "sha256": "a9eba5d33fa486f101c9af410723c66aa911a0f516d63f34b9375c02c7fef00a"
+      "bytes": 5953,
+      "sha256": "48c5020cca0f96cb35097e5b7a1b5ae629e67c18c85cab2b4f5ceb3007157f69"
     },
     "evaluation/reproduce.py": {
       "bytes": 21478,

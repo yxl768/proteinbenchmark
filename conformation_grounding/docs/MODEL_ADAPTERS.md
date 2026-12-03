@@ -1,26 +1,48 @@
 # 模型接入说明
 
-模型只读 questions 中的 JSONL。每条请求保留原 request_id、prompt、prompt_sha256 和条件。模型读取题目文本和当前条件允许的输入。固定工具和 facts 条件按原协议提供测量信息。真值及独立复核留在 labels_private，仅评分器可以读取。将测试真值、逐题评分、模型原响应和工具轨迹留在模型可见目录之外。
+运行模型时，从questions读取相应输入条件的JSONL，以request_id记录回答，保留prompt与prompt_sha256。评分器从labels_private读取标准答案，通过请求ID和提示哈希关联模型响应。
 
-新适配器按 request_id 原样返回每条回答，并保存原始生成文本、完成原因、预算、版本、精度及工具调用轨迹。正式比较须核对请求全集和 prompt SHA-256。运行配置见 [锁定配置索引](../configs/inference_packets.json)。
+原方案定义单态隔离协议和双态比较协议，并按可见信息划分S序列与问题、C显式坐标、E结构编码器、V结构图像、F派生几何特征、T工具agent。当前接触实验采用单态隔离协议，距离变化实验采用双态比较协议。
 
-| 实验 | 冻结入口 |
-| --- | --- |
-| 接触主集 | questions/contact.jsonl、configs/evidence/scale_extension_20261129/strong_protocol.json、baselines/source/experiments/scale_extension_20261129 |
-| 固定距离 | baselines/packets/distance_common_20261129.zip、distance_llama3_fp16_20261130.zip、distance_qwen27b_cpu_20261130.zip |
-| 功能门控 | baselines/packets 中三个 functional_all_*_cpu_20261201.zip 和四个 Qwen27B CPU 分轮包 |
-| 全链和接触工具对照 | baselines/packets/fullchain_contact_20261202.pyz、heldout_tools_20261109.pyz |
-| 四目标训练 | baselines/packets/e6flo27v2.zip |
-| PPT 和 PRPP 前瞻口袋 | baselines/packets/prospective_ppt_blind_20261125.zip、prpp_transfer_20261127.zip |
-| 组合推理和 ATLAS | baselines/packets/compositional_qa_20261114.zip、atlas_contact_qa_20261121.zip |
+[原研究方案](reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md) · [模型题面](../questions)
 
-在独立运行目录解压执行包，参考包内的 packet.lock.json、base.lock.json 以及 [数据卡](DATA_CARD.md)。模型、分词器和适配器权重按原锁匹配。原集群入口使用 Linux Slurm。以距离 9B 为例，配置对应环境后执行：
+## 输入与输出
+
+| 原方案中的输入或方法 | 本项目的执行方式 | 保存的条件字段 |
+|---|---|---|
+| 序列单独输入 | 给定序列、编号与任务定义 | sequence、sequence_only |
+| 显式坐标 | 给定查询位点及可见坐标 | coordinates、paired |
+| 结构编码器 | 从实际输入结构提取表示，在开发集训练探针 | 结构特征与探针参数 |
+| 派生几何特征 | 给定已计算的距离或表面积 | facts、surface_facts |
+| 固定几何工具工作流 | 程序按任务确定测量及调用顺序 | 确定性程序直接生成JSON |
+| 预设测距后由模型作答 | 程序先测量，模型再读取返回值并作答 | fixed_tools |
+| 几何工具agent | 模型决定是否调用测量工具并使用返回值 | agent |
+
+每条回答保存原始生成文本、结束原因、模型修订版本、精度、生成预算、工具调用及返回值。运行后核对请求全集及prompt_sha256，再使用evaluation中的评分程序。
+
+[模型和运行配置](../configs/inference_packets.json) · [数据卡](DATA_CARD.md)
+
+## 冻结运行入口
+
+| 实验 | 入口 |
+|---|---|
+| 残基接触 | questions/contact.jsonl、configs/evidence/scale_extension_20261129/strong_protocol.json、baselines/source/experiments/scale_extension_20261129 |
+| 距离变化 | baselines/packets/distance_common_20261129.zip、distance_llama3_fp16_20261130.zip、distance_qwen27b_cpu_20261130.zip |
+| 功能注释位点的距离变化 | baselines/packets中三个functional_all_*_cpu_20261201.zip及四个Qwen27B CPU分批运行包 |
+| 完整结构输入与接触工具实验 | baselines/packets/fullchain_contact_20261202.pyz、heldout_tools_20261109.pyz |
+| E6迁移与改进 | baselines/packets/e6flo27v2.zip |
+| PPT、PRPP口袋开放程度 | baselines/packets/prospective_ppt_blind_20261125.zip、prpp_transfer_20261127.zip |
+| 组合推理与模拟压力测试 | baselines/packets/compositional_qa_20261114.zip、atlas_contact_qa_20261121.zip |
+
+在独立运行目录解压相应文件，依据packet.lock.json与base.lock.json取得模型、分词器及适配器权重。原运行环境采用Linux Slurm，距离实验中的Qwen3.5-9B示例命令如下。
 
 ~~~sh
 python runner.py submit --arm qwen9b --device gpu --minutes 120
 python runner.py collect
 ~~~
 
-等 FLOPs 训练包使用 dispatch.py 的 submit 和 collect 子命令。在正式 12 个训练单元前完成自带的 profiling 和数值检查。更换平台时记录硬件与运行时，保持冻结配置及输入哈希一致。已存答卷可以完整离线评分。
+E6训练使用dispatch.py的submit与collect子命令。先执行运行包中的计算量测量和数值检查，再运行四种监督方式、三个种子的12次训练。更换平台时记录硬件、运行时与精度，沿用冻结题目、模型版本及生成设置。
 
-接触工具对照的 128 个单态请求 ID 见 [题目子集](../questions/contact_tools_request_ids.json)。按 ID 从主接触题面读取共同输入，由原工具流程组装各条件消息。
+接触工具实验的128个单态请求由题目子集列出，按ID从接触题面读取共同输入，再按保存的工具协议组装消息。
+
+[接触工具实验题目子集](../questions/contact_tools_request_ids.json)

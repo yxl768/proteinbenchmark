@@ -1,21 +1,29 @@
-# 同序列异构象 Benchmark
+# 同序列异构象条件下大语言模型的蛋白质三维结构依据能力评测
 
-2026-12-03 冻结交付以 [主稿](conformation_grounding/docs/MANUSCRIPT.md) 和 [补充材料](conformation_grounding/docs/SUPPLEMENT.md) 使用的实验为准。包含接触、固定距离、功能门控、固定及自主工具、表示探针、等 FLOPs 训练、前瞻口袋、BSA、组合推理和 ATLAS 快照。
+项目固定蛋白质序列与问题，改变实际输入构象，评价残基接触与距离变化、口袋开放程度和界面几何。实验按原方案E1核心能力、E2输入消融、E3必要对照、E4工具作用、E5表示瓶颈、E6迁移与改进组织。
 
-| 目录 | 内容 |
-| --- | --- |
-| [data_manifest](conformation_grounding/data_manifest) | 数据集、源版本、精确序列组、准入和排除记录、文件校验和 |
-| [splits](conformation_grounding/splits) | 冻结开发／留出划分、训练／验证划分和家族隔离证据 |
-| [structures](conformation_grounding/structures) | 原始沉积结构引用、SHA-256、标准化 Cα 坐标 |
-| [mapping](conformation_grounding/mapping) | 原始链和查询残基编号的双向映射 |
-| [labels_private](conformation_grounding/labels_private) | 评测器真值和独立复算记录 |
-| [questions](conformation_grounding/questions) | 单态及双态模型可见请求 |
-| [baselines](conformation_grounding/baselines) | 冻结推理与训练入口、探针头和工具流程 |
-| [evaluation](conformation_grounding/evaluation) | 冻结评分、组置信区间、失败分类和图表生成 |
-| [configs](conformation_grounding/configs) | 版本锁、评分阈值、精度、种子和预算 |
-| [results](conformation_grounding/results) | 18,892 条响应、工具轨迹、逐行失败表及汇总 |
-| [docs](conformation_grounding/docs) | 研究文稿、数据卡、模型接入说明与复现步骤 |
+[原研究方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [实验进度](conformation_grounding/docs/PROGRESS_REPORT.md)
 
-阅读 [导师汇报](conformation_grounding/docs/PROGRESS_REPORT.md)，或从 [复现说明](conformation_grounding/docs/REPRODUCE.md)、[数据卡](conformation_grounding/docs/DATA_CARD.md) 或 [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md) 开始。仓库含冻结评测真值，模型运行环境只挂载指定题面及所需输入。
+接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存18,892条模型回答、28个探针及438份原始结构的引用与校验和。
 
-[原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03)保存 438 份 mmCIF。交付树中的标准化坐标、双向映射及评测文件由[校验清单](conformation_grounding/data_manifest/MANIFEST.json)覆盖。
+| 目录 | 原方案中的用途 |
+|---|---|
+| [data_manifest](conformation_grounding/data_manifest) | 原始来源、版本、精确序列组和排除日志 |
+| [splits](conformation_grounding/splits) | 蛋白／家族隔离的训练、开发、冻结测试划分 |
+| [structures](conformation_grounding/structures) | 原始结构引用与标准化结构，附校验和 |
+| [mapping](conformation_grounding/mapping) | 原始链和残基编号的双向映射 |
+| [labels_private](conformation_grounding/labels_private) | 评测器侧几何真值和独立复算记录 |
+| [questions](conformation_grounding/questions) | 不含答案的单态及双态问题 |
+| [baselines](conformation_grounding/baselines) | 模型适配与固定工具流程 |
+| [evaluation](conformation_grounding/evaluation) | 评分、置信区间和失败分类 |
+| [configs](conformation_grounding/configs) | 阈值、工具版本、模型版本和预算 |
+| [results](conformation_grounding/results) | 原始模型响应、工具日志和汇总表 |
+| [docs](conformation_grounding/docs) | 数据卡、模型接入说明、重现实验说明 |
+
+数据来源、划分与数值容差见数据卡，结果表及失败类型见补充材料。重现实验说明提供重新评分、独立几何复算和绘图命令。
+
+[数据卡](conformation_grounding/docs/DATA_CARD.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md) · [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md) · [重现实验说明](conformation_grounding/docs/REPRODUCE.md)
+
+438份原始mmCIF通过GitHub Release提供，交付文件由SHA-256清单校验。
+
+[原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03) · [文件校验和](conformation_grounding/data_manifest/MANIFEST.json)

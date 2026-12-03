@@ -32,12 +32,12 @@ def contact():
     summaries=[load(folder/(name+'.summary.json')) for name in models]
     fig,axes=plt.subplots(1,2,figsize=(12.2,4.3),gridspec_kw={'width_ratios':[1.12,1]})
     x=np.arange(3);width=.23
-    for k,(category,label,color) in enumerate(zip(('all','changed','evidence'),('Pair correct','Changed pair correct','Evidence pair correct'),COLORS)):
+    for k,(category,label,color) in enumerate(zip(('all','changed','evidence'),('PairAcc','PairAcc, changed pairs','PairAcc with evidence'),COLORS)):
         values=np.array([s[category]['group_macro']*100 for s in summaries]);ci=np.array([s[category]['CI95'] for s in summaries])*100
         axes[0].bar(x+(k-1)*width,values,width,color=color,label=label,yerr=np.vstack([values-ci[:,0],ci[:,1]-values]),capsize=3)
     axes[0].set_xticks(x,['Qwen 9B\nBF16','Qwen 27B\nBF16','GPT-OSS 20B\nMXFP4'])
-    axes[0].set_ylabel('Group macro accuracy (%)');axes[0].set_ylim(0,85)
-    axes[0].set_title('A   Contact recognition and evidence',loc='left',pad=13)
+    axes[0].set_ylabel('Accuracy, averaged by group (%)');axes[0].set_ylim(0,85)
+    axes[0].set_title('A   Residue contacts',loc='left',pad=13)
     axes[0].legend(frameon=False,loc='upper left',fontsize=8)
     axes[0].grid(axis='y',alpha=.18);axes[0].set_axisbelow(True)
     fail=load(folder/'raw_replay_and_cost.json')['models']
@@ -50,7 +50,7 @@ def contact():
         axes[1].barh(x,values,left=left,color=color,label=label,height=.58)
         left+=values
     axes[1].set_yticks(x,['Qwen 9B','Qwen 27B','GPT-OSS 20B']);axes[1].invert_yaxis();axes[1].set_xlim(0,100)
-    axes[1].set_xlabel('Share of 4,012 state answers (%)');axes[1].set_title('B   Mutually exclusive answer outcomes',loc='left',pad=13)
+    axes[1].set_xlabel('Share of 4,012 state answers (%)');axes[1].set_title('B   Answer types',loc='left',pad=13)
     axes[1].legend(frameon=False,loc='upper center',bbox_to_anchor=(.5,-.20),ncol=2,fontsize=8)
     fig.subplots_adjust(wspace=.32,bottom=.27,top=.88)
     finish(fig,'contact_results')
@@ -69,15 +69,16 @@ def distance_training():
     axes[0].imshow(values,cmap='YlGnBu',vmin=0,vmax=1,aspect='auto')
     for i in range(4):
         for j in range(4):axes[0].text(j,i,f'{counts[i,j]}/59',ha='center',va='center',color='white' if values[i,j]>.6 else '#102a43',fontsize=11)
-    axes[0].set_xticks(range(4),['Coordinates','Facts','Fixed tools','Agent']);axes[0].set_yticks(range(4),['Qwen 9B BF16','Fold2Reason BF16','Llama3 FP16','Qwen 27B FP32'])
-    axes[0].set_title('A   Complete distance answers',loc='left',pad=13)
+    axes[0].set_xticks(range(4),['Coordinates','Derived\nfeatures','Preset tools\nthen model','Tool agent']);axes[0].set_yticks(range(4),['Qwen 9B BF16','Fold2Reason BF16','Llama3 FP16','Qwen 27B FP32'])
+    axes[0].tick_params(axis='x',labelsize=9)
+    axes[0].set_title('A   Distance answers with required evidence',loc='left',pad=13)
     data=load(BASE/'results/training_results.json');arms=['single_state','paired','paired_plus_invariance','paired_plus_evidence']
     rows=[next(r for r in data if r['arm']==a and r['metric']=='labels_correct') for a in arms]
     y=np.arange(4);v=np.array([r['macro']*100 for r in rows]);ci=np.array([r['ci95'] for r in rows])*100
     axes[1].errorbar(v,y,xerr=np.vstack([v-ci[:,0],ci[:,1]-v]),fmt='o',color='#0d8b8d',capsize=4,markersize=7)
-    axes[1].set_yticks(y,['Single state','Paired','Paired + invariance','Paired + evidence']);axes[1].invert_yaxis()
+    axes[1].set_yticks(y,['Single-state supervision','Paired supervision','Paired + invariance','Paired + evidence']);axes[1].invert_yaxis()
     axes[1].axvline(v[0],linestyle='--',color='#829ab1',linewidth=1)
-    axes[1].set_xlim(0,48);axes[1].set_xlabel('Pair label accuracy (%)');axes[1].set_title('B   Matched dense-FLOPs training',loc='left',pad=13)
+    axes[1].set_xlim(0,48);axes[1].set_xlabel('PairAcc (%)');axes[1].set_title('B   Training with matched compute',loc='left',pad=13)
     axes[1].grid(axis='x',alpha=.18)
     fig.subplots_adjust(wspace=.65,bottom=.20,top=.87,left=.17)
     finish(fig,'distance_and_training')

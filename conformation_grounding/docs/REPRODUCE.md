@@ -1,6 +1,8 @@
-# 离线复现
+# 重现实验说明
 
-从交付目录运行。使用 Python 3.10 或更新版本。本次使用 Python 3.13。
+以下命令从conformation_grounding目录运行，使用Python 3.10及以上版本。本次使用Python 3.13。
+
+## 重新评分
 
 ~~~sh
 python -m pip install -r configs/requirements-replay.txt
@@ -9,24 +11,36 @@ python evaluation/reproduce.py --output ../reproduced
 python evaluation/verify_claims.py --results ../reproduced --output ../reproduced/claims_verification.json
 ~~~
 
-回放从保存的原始模型响应重算 18,892 条答卷、28 个探针头和 85 项主稿／补充材料计数。评分器通过注册表中的路径和逐行标签键关联答卷与真值。接触和距离按冻结分组重新计算区间。探针与训练区间使用冻结统计，点估计和逐题预测重新核对。新结果写到交付目录以外。
+程序按文件SHA-256核对交付内容，再从18,892条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料中的85项计数、分母和比例，输出到所指定的目录。
 
-## 从原始结构独立复核
+接触与距离实验重新按分组bootstrap计算置信区间。探针和训练实验重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果。结果表中的n记录该项分母，groups记录分组数。
 
-获取 [冻结原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/download/v2026.12.03/proteinbenchmark_contact_mmcif_20261203.zip)。结构索引包含 PDB 条目、归档成员名、大小和内容 SHA-256。提取工具逐项核对哈希。
+## 从原始结构独立复算
+
+原始结构归档包含438份mmCIF，raw_index.json记录PDB条目、归档成员名、文件大小与SHA-256。restore_raw.py提取时逐文件核对校验和。
+
+[原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/download/v2026.12.03/proteinbenchmark_contact_mmcif_20261203.zip) · [结构索引](../structures/raw_index.json)
 
 ~~~sh
 python structures/restore_raw.py ../proteinbenchmark_contact_mmcif_20261203.zip ../raw_contact
 python evaluation/reproduce.py --raw-structures ../raw_contact --output ../reproduced_full
 ~~~
 
-Gemmi 和 Biopython 分别解析 438 份沉积 mmCIF，核对 223 对结构的完整化学序列，重算 4,012 个状态的 Cα 距离与接触标记。[标准化接触坐标](../structures/contact_normalized_ca.jsonl)保存模型题面使用的 Cα 位点。[正向映射](../mapping/contact_states.json)和[原始编号反查](../mapping/contact_reverse_lookup.jsonl)连接原始链与查询残基。距离、门控和组合任务还使用各自冻结的题面坐标复核。另见[BSA 标准化原子](../structures/bsa_normalized_atoms.jsonl)和[独立核对记录](../labels_private/evidence)。
+Gemmi与Biopython分别解析原始mmCIF，核对223对完整化学序列及4,012个状态的Cα距离与接触标签。标准化接触坐标保存题面中的Cα位点，双向映射连接原始链、作者残基号、插入码与规范序列位置。
 
-## 重绘
+[标准化接触坐标](../structures/contact_normalized_ca.jsonl) · [规范编号到原始编号](../mapping/contact_states.json) · [原始编号到规范编号](../mapping/contact_reverse_lookup.jsonl)
+
+距离变化与组合推理题还从题面坐标复算。界面面积变化的原子输入与口袋开放程度的独立核验记录保存在对应目录。
+
+[界面原子坐标](../structures/bsa_normalized_atoms.jsonl) · [独立复算记录](../labels_private/evidence)
+
+## 重新绘图
 
 ~~~sh
 python -m pip install -r configs/requirements-figures.txt
 python evaluation/make_figures.py --output ../reproduced_figures
 ~~~
 
-重新生成用于主稿的两张图。重新运行模型及获取权重见 [模型接入说明](MODEL_ADAPTERS.md)。
+两张图读取接触评分、距离结果和训练结果，输出PNG、SVG及数据来源索引。模型重新推理、工具调用和训练入口见模型接入说明。
+
+[模型接入说明](MODEL_ADAPTERS.md)
