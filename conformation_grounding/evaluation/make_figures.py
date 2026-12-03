@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse
 import csv
+import shutil
 import json
 import numpy as np
 import matplotlib
@@ -31,7 +32,9 @@ COLORS=['#334e68','#0d8b8d','#e7a23b']
 
 def load(p):return json.loads(Path(p).read_text(encoding='utf-8'))
 def finish(fig,name):
-    for ext in ('png','svg'):fig.savefig(OUT/(name+'.'+ext),dpi=220,facecolor='white')
+    for ext in ('png','svg'):
+        fig.savefig(OUT/(name+'.'+ext),dpi=220,facecolor='white')
+        shutil.copyfile(OUT/(name+'.'+ext),OUT/(name+'_zh.'+ext))
     plt.close(fig)
 
 
