@@ -1,0 +1,25 @@
+{
+  "allocations": [
+    {
+      "job": "20547489",
+      "partition": "freecpuQ",
+      "account": "free",
+      "state": "COMPLETED",
+      "elapsed_seconds": 3887,
+      "allocated_cpus": 32,
+      "allocated_cpu_hours": 34.55111111111111
+    },
+    {
+      "job": "20547488",
+      "partition": "freecpuQ",
+      "account": "free",
+      "state": "COMPLETED",
+      "elapsed_seconds": 3930,
+      "allocated_cpus": 32,
+      "allocated_cpu_hours": 34.93333333333333
+    }
+  ],
+  "allocated_cpu_hours": 69.48444444444445,
+  "additional_gpu_seconds": 0,
+  "scope": "Only the two allocations of job 20547488; batch/extern steps excluded. Not a currency charge."
+}

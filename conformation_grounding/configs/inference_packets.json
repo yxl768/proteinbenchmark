@@ -1,0 +1,82 @@
+[
+  {
+    "path": "baselines/packets/distance_common_20261129.zip",
+    "bytes": 126660,
+    "sha256": "ffc6a75fc367ee661e25ca383b0f5f1f7506fc0bd8e67745a002aa72b7d81c9d"
+  },
+  {
+    "path": "baselines/packets/distance_llama3_fp16_20261130.zip",
+    "bytes": 340433,
+    "sha256": "037fd8c1bd86a9b786430d46db893147292c69fc5bc89a48b6ef1eb0bcd0b38e"
+  },
+  {
+    "path": "baselines/packets/distance_qwen27b_cpu_20261130.zip",
+    "bytes": 540579,
+    "sha256": "a9ba60e6c4f3b92c74315dc9ccf212d70fecbd8e1c26b913730ad5a92f29f34f"
+  },
+  {
+    "path": "baselines/packets/functional_all_qwen9b_cpu_20261201.zip",
+    "bytes": 175144,
+    "sha256": "2ce3797f7987b2568425106d5754848435a196eff0a15297ce23b98b17d18e88"
+  },
+  {
+    "path": "baselines/packets/functional_all_fold2reason_cpu_20261201.zip",
+    "bytes": 176231,
+    "sha256": "7141780ae4f6ca8291c02c685dcd2fb77c553b70ab5398619fde09bc253f7c3d"
+  },
+  {
+    "path": "baselines/packets/functional_all_llama3_cpu_20261201.zip",
+    "bytes": 126938,
+    "sha256": "1459401500fc6e71d2ade28c240e21454d42874c902f9f40fb5053207d69210b"
+  },
+  {
+    "path": "baselines/packets/functional_qwen27b_cpu_20261130.zip",
+    "bytes": 59773,
+    "sha256": "892c0f57c73b124932481d6eb435f4a7d58e23c9197e98819cf49605ae09771c"
+  },
+  {
+    "path": "baselines/packets/functional_wave2_qwen27b_cpu_20261130.zip",
+    "bytes": 13714,
+    "sha256": "2de6f83e505d1676f6d082f604c1177d5d61d322d8eb3a4db035afe01c87e921"
+  },
+  {
+    "path": "baselines/packets/functional_wave3_qwen27b_cpu_20261130.zip",
+    "bytes": 15654,
+    "sha256": "39feaf07db6ee2ca17a0861f3b19c967f4e5c8c67a0c7590a0936de1dd35388a"
+  },
+  {
+    "path": "baselines/packets/functional_wave45_qwen27b_cpu_20261201.zip",
+    "bytes": 16087,
+    "sha256": "70bb86263166a29843269e9bec0a5f1ff2ee16744e4c3d05b58b4664badc8e25"
+  },
+  {
+    "path": "baselines/packets/e6flo27v2.zip",
+    "bytes": 152008,
+    "sha256": "d4fe2d876d64e856962a3bfe0fd180b3c8d06df41f29f1ff0cb791dde7121591"
+  },
+  {
+    "path": "baselines/packets/prospective_ppt_blind_20261125.zip",
+    "bytes": 123117,
+    "sha256": "d17316fa61a4d00fd1ded2e4eff64d01d830d2e414f4b7f42a2fc83001abce7a"
+  },
+  {
+    "path": "baselines/packets/prpp_transfer_20261127.zip",
+    "bytes": 198400,
+    "sha256": "95eab96abf7e8694f1bba3ace0bce394fe5c94ca3d91f3ac63eeeb1f5f51ad37"
+  },
+  {
+    "path": "baselines/packets/atlas_contact_qa_20261121.zip",
+    "bytes": 24887,
+    "sha256": "5b5e9130bb17bc1136ebad4c8667886ec88b40d36f0fcadeabca48994bcf2c2f"
+  },
+  {
+    "path": "baselines/packets/compositional_qa_20261114.zip",
+    "bytes": 75073,
+    "sha256": "d4227296b249112eecbd1a015443ddd036b9a8873308405b664223a5eccdb3b0"
+  },
+  {
+    "path": "baselines/packets/heldout_tools_20261109.pyz",
+    "bytes": 7241,
+    "sha256": "b3871019435d5b8feb17c353b5d5c10e284eda901eb85611c82427d214eb16f5"
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "complete": true,
+  "job": "20578535",
+  "responses": 150,
+  "by_condition": {
+    "coordinates": {
+      "n": 50,
+      "proteins": 50,
+      "free_correct": 13,
+      "restricted_correct": 13,
+      "valid": 50,
+      "by_truth": {
+        "absent": {
+          "n": 16,
+          "free_correct": 5
+        },
+        "gained": {
+          "n": 14,
+          "free_correct": 1
+        },
+        "lost": {
+          "n": 10,
+          "free_correct": 3
+        },
+        "retained": {
+          "n": 10,
+          "free_correct": 4
+        }
+      },
+      "mean_option_mass": 0.9935120495311713
+    },
+    "distances": {
+      "n": 50,
+      "proteins": 50,
+      "free_correct": 45,
+      "restricted_correct": 45,
+      "valid": 50,
+      "by_truth": {
+        "absent": {
+          "n": 16,
+          "free_correct": 14
+        },
+        "gained": {
+          "n": 14,
+          "free_correct": 12
+        },
+        "lost": {
+          "n": 10,
+          "free_correct": 10
+        },
+        "retained": {
+          "n": 10,
+          "free_correct": 9
+        }
+      },
+      "mean_option_mass": 0.9957193959694982
+    },
+    "sequence": {
+      "n": 50,
+      "proteins": 50,
+      "free_correct": 50,
+      "restricted_correct": 50,
+      "valid": 50,
+      "by_truth": {
+        "insufficient_evidence": {
+          "n": 50,
+          "free_correct": 50
+        }
+      },
+      "mean_option_mass": 0.9914413362305734
+    }
+  },
+  "input_tokens": 39655,
+  "output_tokens": 600,
+  "elapsed_seconds": 646.1959714342374,
+  "archive": "review/atlas_contact_qa_20261121/received/atlas_contact_results_20261121_154630.zip",
+  "archive_sha256": "41537d44526d8a191d45758d933fd39b00eb24529e6f31308e5f2024c62a7ccd",
+  "rows": "review/atlas_contact_qa_20261121/scored/atlas_contact_results_20261121_154630/rows.jsonl",
+  "rows_sha256": "ba9073785ed2b4b681520579ac996f4548573349b86107f1efe246613a67a53c"
+}

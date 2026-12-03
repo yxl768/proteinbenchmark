@@ -1,0 +1,177 @@
+{
+  "completed_at_utc": "2026-11-06T13:23:39.001172+00:00",
+  "training_examples": 1212,
+  "heldout_examples_used": 0,
+  "input_lock_sha256": "abcf9efe9e304228155406468c4df7b994fdfe7eb3d63bf0543a6020f43fee2d",
+  "runs": [
+    {
+      "run": "esm3_h0_s7",
+      "track": "esm3",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "esm3_h32_s7",
+      "track": "esm3",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "esm3_h32_s17",
+      "track": "esm3",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "esm3_h32_s27",
+      "track": "esm3",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "dplm2_multimodal_h0_s7",
+      "track": "dplm2_multimodal",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_multimodal_h32_s7",
+      "track": "dplm2_multimodal",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_multimodal_h32_s17",
+      "track": "dplm2_multimodal",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "dplm2_multimodal_h32_s27",
+      "track": "dplm2_multimodal",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "dplm2_sequence_h0_s7",
+      "track": "dplm2_sequence",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_sequence_h32_s7",
+      "track": "dplm2_sequence",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_sequence_h32_s17",
+      "track": "dplm2_sequence",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "dplm2_sequence_h32_s27",
+      "track": "dplm2_sequence",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "dplm2_tokenizer_h0_s7",
+      "track": "dplm2_tokenizer",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_tokenizer_h32_s7",
+      "track": "dplm2_tokenizer",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "dplm2_tokenizer_h32_s17",
+      "track": "dplm2_tokenizer",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "dplm2_tokenizer_h32_s27",
+      "track": "dplm2_tokenizer",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "sequence_h0_s7",
+      "track": "sequence",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "sequence_h32_s7",
+      "track": "sequence",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "sequence_h32_s17",
+      "track": "sequence",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "sequence_h32_s27",
+      "track": "sequence",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "distance_h0_s7",
+      "track": "distance",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "distance_h32_s7",
+      "track": "distance",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "distance_h32_s17",
+      "track": "distance",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "distance_h32_s27",
+      "track": "distance",
+      "hidden_units": 32,
+      "seed": 27
+    },
+    {
+      "run": "esm3_shuffled_labels_h0_s7",
+      "track": "esm3_shuffled_labels",
+      "hidden_units": 0,
+      "seed": 7
+    },
+    {
+      "run": "esm3_shuffled_labels_h32_s7",
+      "track": "esm3_shuffled_labels",
+      "hidden_units": 32,
+      "seed": 7
+    },
+    {
+      "run": "esm3_shuffled_labels_h32_s17",
+      "track": "esm3_shuffled_labels",
+      "hidden_units": 32,
+      "seed": 17
+    },
+    {
+      "run": "esm3_shuffled_labels_h32_s27",
+      "track": "esm3_shuffled_labels",
+      "hidden_units": 32,
+      "seed": 27
+    }
+  ],
+  "numpy": "1.26.4"
+}

@@ -1,0 +1,12 @@
+{
+  "files": 438,
+  "pairs": 223,
+  "state_labels": 4012,
+  "parsers": [
+    "Gemmi",
+    "Bio.PDB.MMCIF2Dict"
+  ],
+  "parser_coordinate_max_error": 0.0,
+  "label_distance_max_error": 7.105427357601002e-15,
+  "full_chemical_sequences_equal": true
+}

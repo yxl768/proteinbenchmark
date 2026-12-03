@@ -1,0 +1,398 @@
+{
+  "track": "gpu",
+  "statistics": {
+    "all": {
+      "hf": {
+        "correct": {
+          "successes": 23,
+          "questions": 64,
+          "mean": 0.359375,
+          "ci95": [
+            0.25,
+            0.46875
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 3,
+          "questions": 64,
+          "mean": 0.046875,
+          "ci95": [
+            0.0,
+            0.09414062499999432
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_fixed_tools": {
+        "correct": {
+          "successes": 64,
+          "questions": 64,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.640625,
+            "ci95": [
+              0.53125,
+              0.75
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 64,
+          "questions": 64,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.953125,
+            "ci95": [
+              0.9058593750000001,
+              1.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_agent": {
+        "correct": {
+          "successes": 58,
+          "questions": 64,
+          "mean": 0.90625,
+          "ci95": [
+            0.828125,
+            0.96875
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.546875,
+            "ci95": [
+              0.421875,
+              0.65625
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 46,
+          "questions": 64,
+          "mean": 0.71875,
+          "ci95": [
+            0.59375,
+            0.828125
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.671875,
+            "ci95": [
+              0.546875,
+              0.796875
+            ],
+            "blocks": 32
+          }
+        }
+      }
+    },
+    "changed": {
+      "hf": {
+        "correct": {
+          "successes": 4,
+          "questions": 32,
+          "mean": 0.125,
+          "ci95": [
+            0.03125,
+            0.25
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 0,
+          "questions": 32,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_fixed_tools": {
+        "correct": {
+          "successes": 32,
+          "questions": 32,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.875,
+            "ci95": [
+              0.75,
+              0.96875
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 32,
+          "questions": 32,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_agent": {
+        "correct": {
+          "successes": 28,
+          "questions": 32,
+          "mean": 0.875,
+          "ci95": [
+            0.75,
+            0.96875
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.75,
+            "ci95": [
+              0.59375,
+              0.875
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 24,
+          "questions": 32,
+          "mean": 0.75,
+          "ci95": [
+            0.59375,
+            0.90625
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.75,
+            "ci95": [
+              0.59375,
+              0.90625
+            ],
+            "blocks": 32
+          }
+        }
+      }
+    },
+    "stable": {
+      "hf": {
+        "correct": {
+          "successes": 19,
+          "questions": 32,
+          "mean": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 3,
+          "questions": 32,
+          "mean": 0.09375,
+          "ci95": [
+            0.0,
+            0.18828124999998863
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_fixed_tools": {
+        "correct": {
+          "successes": 32,
+          "questions": 32,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.40625,
+            "ci95": [
+              0.25,
+              0.59375
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 32,
+          "questions": 32,
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.90625,
+            "ci95": [
+              0.8117187500000003,
+              1.0
+            ],
+            "blocks": 32
+          }
+        }
+      },
+      "hf_agent": {
+        "correct": {
+          "successes": 30,
+          "questions": 32,
+          "mean": 0.9375,
+          "ci95": [
+            0.84375,
+            1.0
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.34375,
+            "ci95": [
+              0.1875,
+              0.5
+            ],
+            "blocks": 32
+          }
+        },
+        "evidence_correct": {
+          "successes": 22,
+          "questions": 32,
+          "mean": 0.6875,
+          "ci95": [
+            0.53125,
+            0.84375
+          ],
+          "blocks": 32,
+          "minus_direct": {
+            "mean": 0.59375,
+            "ci95": [
+              0.4375,
+              0.75
+            ],
+            "blocks": 32
+          }
+        }
+      }
+    }
+  },
+  "cost": {
+    "hf": {
+      "responses": 128,
+      "model_calls": 128,
+      "tool_calls": 0,
+      "with_tool": 0,
+      "input_tokens": 80809,
+      "output_tokens": 10810,
+      "technical_failures": 0,
+      "abstained": 0,
+      "error_types": {
+        "none": 128
+      }
+    },
+    "hf_fixed_tools": {
+      "responses": 128,
+      "model_calls": 128,
+      "tool_calls": 128,
+      "with_tool": 128,
+      "input_tokens": 47579,
+      "output_tokens": 11857,
+      "technical_failures": 0,
+      "abstained": 0,
+      "error_types": {
+        "none": 128
+      }
+    },
+    "hf_agent": {
+      "responses": 128,
+      "model_calls": 231,
+      "tool_calls": 103,
+      "with_tool": 103,
+      "input_tokens": 219452,
+      "output_tokens": 15297,
+      "technical_failures": 0,
+      "abstained": 0,
+      "error_types": {
+        "none": 128
+      }
+    }
+  },
+  "seed": 20261109,
+  "n_bootstrap": 5000,
+  "questions_sha256": "dd810d77e72e886b6813a528ef0177cb7a0b52430a26e6797a72e3c0292c64a8",
+  "human_signatures": 0
+}

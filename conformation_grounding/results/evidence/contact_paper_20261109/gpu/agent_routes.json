@@ -1,0 +1,54 @@
+{
+  "observed_question_routes": {
+    "0": {
+      "questions": 3,
+      "correct": 1,
+      "evidence_correct": 0
+    },
+    "1": {
+      "questions": 19,
+      "correct": 15,
+      "evidence_correct": 4
+    },
+    "2": {
+      "questions": 42,
+      "correct": 42,
+      "evidence_correct": 42
+    }
+  },
+  "observed_state_routes": {
+    "False": {
+      "states": 25,
+      "correct": 19,
+      "evidence_correct": 6,
+      "reported_distance_beyond_tolerance": 17
+    },
+    "True": {
+      "states": 103,
+      "correct": 103,
+      "evidence_correct": 103,
+      "reported_distance_beyond_tolerance": 0
+    }
+  },
+  "tool_names": {
+    "measure_distance": 103
+  },
+  "fixed_minus_agent": {
+    "correct": {
+      "mean": 0.09375,
+      "ci95": [
+        0.03125,
+        0.171875
+      ],
+      "blocks": 32
+    },
+    "evidence_correct": {
+      "mean": 0.28125,
+      "ci95": [
+        0.171875,
+        0.40625
+      ],
+      "blocks": 32
+    }
+  }
+}

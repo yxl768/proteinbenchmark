@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "questions": 62,
+  "input_requests": 248,
+  "independent_geometry": "Reconstructed parent and transformed distances with NumPy from raw visible JSON; compared against archived raw-CIF scalar audit",
+  "identical_and_renumbered_verified": true,
+  "sequence_masks_verified": true,
+  "archived_parent_prompts_verified": true,
+  "control_protocol_sha256": "2998567631e94d4cfaeeca8b3554595f453a22d87c56c1ffb8b716f7e7c6af3b",
+  "code_sha256": "6e03f844ab7eada3b648f840c60f1eebe53dc7e2a911a10412681aec8a5fe39e"
+}

@@ -1,0 +1,223 @@
+{
+  "complete": true,
+  "entry_provenance": {
+    "R": {
+      "date": "2009-08-25",
+      "beam": "08ID-1",
+      "wavelength": "0.97950",
+      "a": "38.576",
+      "b": "141.162",
+      "c": "50.039",
+      "spacegroup": "'P 1 21 1'",
+      "resolution": "1.80"
+    },
+    "T": {
+      "date": "2009-08-25",
+      "beam": "08ID-1",
+      "wavelength": "0.97950",
+      "a": "38.561",
+      "b": "141.563",
+      "c": "49.620",
+      "spacegroup": "'P 1 21 1'",
+      "resolution": "1.75"
+    }
+  },
+  "assemblies": {
+    "R": {
+      "assembly_1": 2
+    },
+    "T": {
+      "assembly_1": 4,
+      "assembly_2": 2
+    }
+  },
+  "aperture_Angstrom": {
+    "R": 9.753510275152225,
+    "T": 9.25219364867057
+  },
+  "paired_aperture_margin_A": 0.001316626481655092,
+  "comparisons": 36,
+  "independent_primary": {
+    "R/local_anchor/chain": {
+      "connected_A3": 378.5,
+      "free_A3": 378.5,
+      "endpoints": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "mc_free_A3": 444.29912744162135,
+      "grid_shape": [
+        113,
+        134,
+        162
+      ]
+    },
+    "R/local_anchor/assembly_1": {
+      "connected_A3": 331.625,
+      "free_A3": 331.625,
+      "endpoints": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17,
+        20,
+        25,
+        27
+      ],
+      "mc_free_A3": 408.23830708000565,
+      "grid_shape": [
+        130,
+        196,
+        195
+      ]
+    },
+    "T/local_anchor/chain": {
+      "connected_A3": 267.375,
+      "free_A3": 267.375,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "mc_free_A3": 351.60680435284354,
+      "grid_shape": [
+        113,
+        130,
+        164
+      ]
+    },
+    "T/local_anchor/assembly_1": {
+      "connected_A3": 253.5,
+      "free_A3": 255.5,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "mc_free_A3": 335.2054817687703,
+      "grid_shape": [
+        141,
+        197,
+        294
+      ]
+    },
+    "T/local_anchor/assembly_2": {
+      "connected_A3": 253.5,
+      "free_A3": 255.5,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "mc_free_A3": 335.2054817687703,
+      "grid_shape": [
+        129,
+        196,
+        195
+      ]
+    },
+    "T/global/chain": {
+      "connected_A3": 260.0,
+      "free_A3": 260.0,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mc_free_A3": 347.0784930670052,
+      "grid_shape": [
+        113,
+        131,
+        164
+      ]
+    },
+    "T/global/assembly_1": {
+      "connected_A3": 243.375,
+      "free_A3": 245.375,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mc_free_A3": 327.63988852291834,
+      "grid_shape": [
+        139,
+        196,
+        294
+      ]
+    },
+    "T/global/assembly_2": {
+      "connected_A3": 243.375,
+      "free_A3": 245.375,
+      "endpoints": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mc_free_A3": 327.63988852291834,
+      "grid_shape": [
+        129,
+        196,
+        195
+      ]
+    }
+  },
+  "all_rigid_sensitivity_checks_passed": true,
+  "geometric_thresholds": {
+    "(40, 0.15)": true,
+    "(50, 0.2)": true,
+    "(60, 0.25)": false
+  },
+  "source_sha256": "54de2d5d8e0fbdb727b55b2b6a0450d841a2ef7ec5b2eee7689f18b41c6896b9",
+  "independent_code_sha256": "86a3879fbe9ed33d1e776e46059ad5656767b4b96e4da0c20b008a1b2651d1e7"
+}

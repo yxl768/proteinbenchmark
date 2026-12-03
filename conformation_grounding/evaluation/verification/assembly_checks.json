@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source_files": 684,
+  "links_checked": 38,
+  "document_format": "Markdown",
+  "answer_records": 18892,
+  "probe_heads": 28,
+  "raw_structure_files": 438,
+  "checks": "All source bytes, Markdown document links and published counts verified."
+}

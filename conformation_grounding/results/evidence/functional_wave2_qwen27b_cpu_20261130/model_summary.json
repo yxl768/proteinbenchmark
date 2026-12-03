@@ -1,0 +1,5358 @@
+{
+  "archive_sha256": "de6531dfd0cf6ebd8d535a3a631bece1c0e651173f1e5b809b351bc4f5c2238d",
+  "models": {
+    "qwen27b_cpu": {
+      "control_consistency": {
+        "swapped": {
+          "denominator": 1,
+          "valid_output_pairs": 1,
+          "consistent": 1,
+          "family": {
+            "mean": 1.0,
+            "groups": 1,
+            "ci95": null
+          },
+          "note": "Consistency does not imply correctness; invalid outputs fail."
+        },
+        "se3": {
+          "denominator": 1,
+          "valid_output_pairs": 1,
+          "consistent": 0,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          },
+          "note": "Consistency does not imply correctness; invalid outputs fail."
+        }
+      },
+      "run_audit": {
+        "output_token_cap": 0,
+        "technical_errors": 0,
+        "jobs": [
+          "20634451"
+        ],
+        "declared_precision": "CPU FP32",
+        "finite_logit_checks": 11
+      },
+      "all/paired": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.690548850689012,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 4.690548850689012,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 8.582545332892586,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 8.582545332892586,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.8919964822035737,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 3.8919964822035737,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/all/paired": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 12.382107794295543,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 12.382107794295543,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.599124922805913,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.599124922805913,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/paired": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "all/facts": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 2.1371793224034263e-15,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 2.1371793224034263e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/all/facts": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/facts": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.216449660063518e-16,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.216449660063518e-16,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "all/fixed_tools": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 2.1371793224034263e-15,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 2.1371793224034263e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/all/fixed_tools": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/fixed_tools": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.216449660063518e-16,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.216449660063518e-16,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "all/agent": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/all/agent": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/agent": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "all/swapped": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/swapped": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "all/se3": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 9.401885170111598,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.401885170111598,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 9.217017128510363,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.217017128510363,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/all/se3": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 9.401885170111598,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.401885170111598,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 9.217017128510363,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.217017128510363,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "all/missing": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 2.2261148298883953,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 2.2261148298883953,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "stratum/stable/all/missing": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 2.2261148298883953,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 2.2261148298883953,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "external_functional_diagnostic/paired": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 2,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.690548850689012,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 4.690548850689012,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 8.582545332892586,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 8.582545332892586,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.8919964822035737,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 3.8919964822035737,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/external_functional_diagnostic/paired": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 12.382107794295543,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 12.382107794295543,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.599124922805913,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.599124922805913,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/paired": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "external_functional_diagnostic/facts": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 2.1371793224034263e-15,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 2.1371793224034263e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/external_functional_diagnostic/facts": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/facts": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.216449660063518e-16,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.216449660063518e-16,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "external_functional_diagnostic/fixed_tools": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 2,
+            "denominator": 2,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 2.1371793224034263e-15,
+          "numeric_predictions": 2,
+          "denominator": 2,
+          "family": {
+            "mean": 2.1371793224034263e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/external_functional_diagnostic/fixed_tools": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/fixed_tools": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 7.216449660063518e-16,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 7.216449660063518e-16,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "external_functional_diagnostic/agent": {
+        "questions": 2,
+        "groups": 1,
+        "responses": 2,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 2,
+            "family": {
+              "mean": 0.5,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 2,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/decreased/external_functional_diagnostic/agent": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 0.0,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.0,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 3.552713678800501e-15,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 3.552713678800501e-15,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/agent": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "external_functional_diagnostic/swapped": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/swapped": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 4.782982871489629,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.782982871489629,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 4.598114829888395,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 4.598114829888395,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "external_functional_diagnostic/se3": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 9.401885170111598,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.401885170111598,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 9.217017128510363,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.217017128510363,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/se3": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 9.401885170111598,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.401885170111598,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": 9.217017128510363,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 9.217017128510363,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "delta_MAE": {
+          "value": 0.18486804160123427,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 0.18486804160123427,
+            "groups": 1,
+            "ci95": null
+          }
+        }
+      },
+      "external_functional_diagnostic/missing": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 2.2261148298883953,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 2.2261148298883953,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "stratum/stable/external_functional_diagnostic/missing": {
+        "questions": 1,
+        "groups": 1,
+        "responses": 1,
+        "metrics": {
+          "schema_valid": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "strict_change_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "distances_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "delta_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "witness_correct": {
+            "correct": 1,
+            "denominator": 1,
+            "family": {
+              "mean": 1.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 1,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "evidence_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          },
+          "complete_correct": {
+            "correct": 0,
+            "denominator": 1,
+            "family": {
+              "mean": 0.0,
+              "groups": 1,
+              "ci95": null
+            },
+            "completely_correct_families": {
+              "correct": 0,
+              "denominator": 1,
+              "wilson95": null
+            }
+          }
+        },
+        "distance_A_MAE": {
+          "value": 2.2261148298883953,
+          "numeric_predictions": 1,
+          "denominator": 1,
+          "family": {
+            "mean": 2.2261148298883953,
+            "groups": 1,
+            "ci95": null
+          }
+        },
+        "distance_B_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        },
+        "delta_MAE": {
+          "value": null,
+          "numeric_predictions": 0,
+          "denominator": 1,
+          "family": null
+        }
+      },
+      "completion": {
+        "complete": true,
+        "expected": 11,
+        "observed": 11,
+        "metrics_provisional": false
+      }
+    }
+  },
+  "paired_complete_accuracy_differences": {},
+  "operational_sharding": false,
+  "quality_subset_available": false,
+  "note": "Missing outputs remain failures; provisional metrics are not completed-run claims. Profile outputs excluded. Strict change accuracy requires the complete output schema; change_correct alone is a label-only diagnostic. Numeric MAE is finite predictions with coverage. Family macro percentile-bootstrap intervals may degenerate at boundaries; Wilson intervals separately refer to the binary event that every question in a family is correct."
+}

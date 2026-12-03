@@ -1,0 +1,18 @@
+{
+  "questions": 86,
+  "qualified": 73,
+  "qualified_groups": 52,
+  "qualified_new_questions": 59,
+  "qualified_new_groups": 45,
+  "flags": {
+    "A:covalent_adduct_or_crosslink": 6,
+    "B:covalent_adduct_or_crosslink": 6,
+    "B:interchain_disulfide": 3,
+    "A:annotated_polymer_modification": 3,
+    "B:annotated_polymer_modification": 3,
+    "A:interchain_disulfide": 2,
+    "disulfide_topology_mismatch": 2
+  },
+  "full_denominator_unchanged": true,
+  "human_review_completed": false
+}

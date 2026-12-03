@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-14",
+  "original_md_lines": [
+    140,
+    141,
+    175,
+    176,
+    177,
+    181,
+    282,
+    315,
+    328,
+    335
+  ],
+  "scope": "New task-level diagnostic on previously inspected structural pools. No new untouched holdout or population-generalization claim. Each task and condition scored separately.",
+  "contact_selection": "Enumerate triples of distinct original CA queries within the same structure pair. Conjunction: up to4 triples per Boolean A/B transition, one per conservative group globally, SHA order. Then ranking:16 further distinct groups, each three absolute distance changes separated by >0.5A, SHA order. Report unattained quotas; never change rule to fill a class. All actual source states and questions retained in provenance.",
+  "ranking": "Rank three labeled pairs by decreasing abs(distance_B-distance_A); also return both distances and signed deltas. No ties in selected source truth.",
+  "conjunction": "Whether all three specified CA pairs simultaneously satisfy distance<8A, separately in A and B. Return two booleans, their four-way transition, and all six distances.",
+  "interface_selection": "Complete previously audited hemoglobin and ATCase assemblies; retain all copies of both partner types. Enumerate fixed common-CA fragments/patches using positions at stride5 (six-residue direction fragments) or stride1 (two-residue contact regions). Per family/task choose first2 changed and first2 stable by hash, and report any missing quota. Selection uses geometry only, before new model generation.",
+  "angle": "Minimum unsigned angle in degrees among all pairs of N-to-C fragment vectors, one from each partner type. All physical chain copies retained. This copy-permutation-invariant assembly descriptor is not a unique matched-subunit rotation. Changed abs(delta)>=5deg; stable abs(delta)<=1deg; other candidates excluded.",
+  "counts": "Number of physical inter-partner CA pairs from the same two positions per partner, across all copies, distance strictly<8A. Every physical pair counted once, no homomer orientation collapse. Require every candidate distance >=0.25A away from8A; changed count differs, stable nonzero count equal.",
+  "BSA": "Two existing matched-complete-heavy-residue homodimer cases. LLM receives isolated monomer SASAs and complex SASA, all from archived 960-point calculations, and computes total_BSA=SASA1+SASA2-SASAcomplex, never divided by2. Facts-only arithmetic/control extension; not all-atom surface calculation by the LLM.",
+  "conditions": [
+    "coordinates",
+    "facts",
+    "se3",
+    "swapped",
+    "sequence",
+    "missing_B"
+  ],
+  "BSA_conditions": [
+    "surface_facts",
+    "swapped_surface_facts",
+    "same_A_surface_facts",
+    "missing_B_surface_facts",
+    "missing_all_surface_facts"
+  ],
+  "controls": "90degree proper rotation plus [11,-7,3] applied to entire assembly; A/B swap; same fixed query identifiers. Sequence or missing-B controls require appropriate nulls, preserve available A measurements, and abstain. No hidden targets or source identities in prompts.",
+  "scoring": "Strict JSON object with exact task fields; no fence stripping or answer repair. Labels/ranking, numerical evidence and complete answer reported separately; fixed denominator includes all failures. Contact distance/signed-delta tolerance0.5A; angle1deg, with0.5/2deg evidence sensitivity, stable direction band abs(delta)<=1deg; counts exact integers; BSA1A2 tolerance. Confidence intervals only for >=8 conservative groups, resampling groups, never chain copies/questions.",
+  "angle_calibration_note": "Exploratory geometric tolerance specified before this run; not claimed to have been tuned using model answers or independently expert-calibrated.",
+  "model": "Qwen/Qwen3.5-9B",
+  "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "generation": {
+    "device": "cpu",
+    "dtype": "float32",
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "max_input_tokens": 4096,
+    "batch": 8
+  },
+  "source_sha256": {
+    "experiments/heldout_representations_20261106/scored/evaluation_rows_private.jsonl": "de86dddb09ad85c740f856d96433c108e24cd6a4bb46da7ce3ddddff7ea2b027",
+    "review/release_completion_20261025/public_exports/filtered_final/payload/contact/manifest.jsonl": "1e0bbd53c2c10e40383c4d51e968a7382cfacc554a6d139bfe647ed714a80c67",
+    "review/remaining_tasks_20261110/heteromers/selected_cases.jsonl": "5ca1a2d845e9d86e2a09570d646a4d4b58baf55208fa70af9bcb41ea71252d6c",
+    "review/remaining_tasks_20261113/atcase/selected_cases.jsonl": "7adcf8730d49e34eb7d193dd5fcf27d12a44d3cd7a55d2d64b83f7be09a66671",
+    "review/contact_paper_20261109/interface/pairs.jsonl": "7390cc28372924a70d6a7a1d8c2b0c1748eef9e79e6861569b8f2a161289fa86"
+  },
+  "script_sha256": "24c85af346ffce8f867cdcf4a33165682bc711bca877c20781c794e0df5d9f49"
+}

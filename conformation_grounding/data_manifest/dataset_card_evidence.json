@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-10-25T13:54:08.744712+00:00",
+  "scope": "Observed historical dataset state before new publication-candidate rebuild; these counts are not final scientific admission",
+  "manifest_inventory": {
+    "pilot_pairs": 30,
+    "expanded_pairs": 216,
+    "total_pairs": 246,
+    "unique_exact_sequence_groups": 246,
+    "questions": 2540,
+    "sources": {
+      "ProMiSE": 53,
+      "CryptoBench": 193
+    }
+  },
+  "historical_split": {
+    "pairs_by_split": {
+      "development": 68,
+      "test_candidate": 155,
+      "train": 23
+    },
+    "sequence_homology_components": 208,
+    "status": "candidate partitions, not final approval"
+  },
+  "domain_admission": {
+    "cross_split_domain_keys": 68,
+    "test_candidate_pairs": 155,
+    "direct_cross_split_test_pairs": 140,
+    "transitive_quarantine_test_pairs": 147,
+    "test_pairs_without_both_state_domain_annotation": 1,
+    "test_pairs_clear_of_detected_conflicts_and_both_annotated": 7,
+    "evaluation_authorized": false,
+    "status": "NOT_APPROVED"
+  },
+  "week2_verified_development": {
+    "contact_recomputed": 327,
+    "contact_recommended": 325,
+    "contact_pairs": 30,
+    "gate_questions": 7,
+    "gate_pdb_pairs": 6,
+    "gate_family_components": 1,
+    "interface_pairs": 1,
+    "interface_CA_eligible": 390,
+    "interface_heavy_eligible": 160,
+    "pocket_candidates": 10,
+    "pocket_protocols": 64,
+    "pocket_numeric_verified": 59,
+    "biological_pocket_labels": 0
+  },
+  "review_provenance": {
+    "AI_assisted_pilot_pair_reviews": 30,
+    "human_approvals": 0,
+    "human_review_waiver": "User explicitly requested AI expert-style review after initially considering self-review. Never convert AI reviews into human signatures.",
+    "electron_density_rerefinement": false
+  },
+  "dataset_card_fields_to_populate": [
+    "release_id and immutable manifest hash",
+    "pair IDs namespaced by dataset_root",
+    "source versions and per-asset rights",
+    "raw CIF and normalized structure checksums",
+    "exact sequence and chemistry criteria",
+    "chain/residue/atom mapping schema and ambiguity reasons",
+    "task-specific distances thresholds buffers deadbands ROI and assembly definitions",
+    "coverage per pair sequence family source label and admissibility stratum",
+    "AI review methodology and preserved limitations",
+    "independent parser/calculator version and agreement bounds",
+    "missingness and exclusion distributions",
+    "model-visible inputs separate from evaluator truth",
+    "split graph method source versions quarantined dependencies and exposure history",
+    "intended use coordinate-grounded reasoning; prohibited interpretation biological causality/dynamics/affinity",
+    "deterministic reproduction commands dependency lock runtime and compute",
+    "owner attribution license maintenance contact versioning and issue process",
+    "formal test and public-release status as separate fields"
+  ]
+}

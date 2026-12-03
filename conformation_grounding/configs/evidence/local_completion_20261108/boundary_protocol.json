@@ -1,0 +1,9 @@
+{
+  "task": "Secondary distance-to-threshold challenge. Frozen split membership and original questions are retained.",
+  "cohort": "All 57 development and 223 heldout pairs. Exclude every existing released or quarantined question on the same pair and residue positions.",
+  "selection": "Use unique finite model-1, occupancy-1 C-alpha atoms without alternate conformers and with the expected canonical residue identity in both states. Sequence positions differ by at least six. Measure both states in float64 from the deposited coordinates. Strict contact cutoff 8 angstrom. Define margin as min(abs(dA-8),abs(dB-8)).",
+  "margin_bands_angstrom": [[0,0.25],[0.25,0.5],[0.5,1],[1,2]],
+  "rule": "In each pair, margin band and changed/stable class, select up to four distinct candidates uniformly without replacement using a deterministic seed from SHA-256 of the pair, band and class with prefix pb-boundary-v1. Selection uses deposited geometry only. Counts in the candidate pool and the sampled set are recorded separately.",
+  "evaluation": "Freeze the new question IDs and source coordinates before opening decoded structures. Evaluate every selected question on the 16 previously reconstructed full chains; record all four joined endpoint coordinates and exact distance per state. Tabulate paired A/B correctness and block bootstrap intervals by margin, with the frozen full-pool conservative block IDs. Keep the original 146 questions separate.",
+  "dates": "Earliest public Structure model revision date per raw mmCIF. Report later and earlier dates per pair."
+}

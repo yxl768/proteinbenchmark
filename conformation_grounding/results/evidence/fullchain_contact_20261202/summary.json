@@ -1,0 +1,207 @@
+{
+  "questions": 64,
+  "conservative_groups": 32,
+  "responses": 256,
+  "model": "Qwen3.5-9B",
+  "dtype": "float16",
+  "evidence_tolerance_angstrom": 0.5,
+  "scope_metrics": {
+    "local": {
+      "pair_accuracy": {
+        "n": 64,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 19,
+        "group_macro": 0.296875,
+        "CI95": [
+          0.203125,
+          0.375
+        ]
+      },
+      "evidence_pair_accuracy": {
+        "n": 64,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 0,
+        "group_macro": 0.0,
+        "CI95": [
+          0.0,
+          0.0
+        ]
+      },
+      "changed_pair_accuracy": {
+        "n": 32,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 0,
+        "group_macro": 0.0,
+        "CI95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_pair_accuracy": {
+        "n": 32,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 19,
+        "group_macro": 0.59375,
+        "CI95": [
+          0.40625,
+          0.75
+        ]
+      },
+      "state_label_correct": 68,
+      "state_technical_scoring_failures": 0,
+      "missing_states": 0,
+      "input_tokens": {
+        "min": 482,
+        "median": 619.5,
+        "max": 950
+      },
+      "inference_seconds_median": 4.2572742332704365
+    },
+    "full_chain": {
+      "pair_accuracy": {
+        "n": 64,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 23,
+        "group_macro": 0.359375,
+        "CI95": [
+          0.25,
+          0.453125
+        ]
+      },
+      "evidence_pair_accuracy": {
+        "n": 64,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 2,
+        "group_macro": 0.03125,
+        "CI95": [
+          0.0,
+          0.078125
+        ]
+      },
+      "changed_pair_accuracy": {
+        "n": 32,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 5,
+        "group_macro": 0.15625,
+        "CI95": [
+          0.03125,
+          0.28125
+        ]
+      },
+      "stable_pair_accuracy": {
+        "n": 32,
+        "blocks": 32,
+        "pairs": 32,
+        "sum": 18,
+        "group_macro": 0.5625,
+        "CI95": [
+          0.375,
+          0.71875
+        ]
+      },
+      "state_label_correct": 76,
+      "state_technical_scoring_failures": 0,
+      "missing_states": 0,
+      "input_tokens": {
+        "min": 2480,
+        "median": 7115.0,
+        "max": 25999
+      },
+      "inference_seconds_median": 6.6846977774985135
+    }
+  },
+  "paired_full_minus_local": {
+    "pair_accuracy": {
+      "n": 64,
+      "blocks": 32,
+      "pairs": 32,
+      "sum": 4,
+      "group_macro": 0.0625,
+      "CI95": [
+        -0.046875,
+        0.171875
+      ]
+    },
+    "evidence_pair_accuracy": {
+      "n": 64,
+      "blocks": 32,
+      "pairs": 32,
+      "sum": 2,
+      "group_macro": 0.03125,
+      "CI95": [
+        0.0,
+        0.078125
+      ]
+    },
+    "label_pair_transitions": {
+      "neither": 35,
+      "both": 13,
+      "local_only": 6,
+      "full_only": 10
+    }
+  },
+  "archive_sha256": "685596465a28b62479b1733584731cbc94955ea48af5f935341381eaaf8930f7",
+  "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+  "targets_sha256": "a24f8419b14b4c2dcc46c7f9d1d528a89afac1920f778fc46828e548696c2889",
+  "shards": [
+    {
+      "job": "20647425",
+      "shard": 0,
+      "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+      "responses": 64,
+      "model": "Qwen3.5-9B",
+      "dtype": "float16",
+      "node": "gpu204",
+      "device": "Tesla V100S-PCIE-32GB",
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "wall_seconds_since_checkpoint_check": 521.778198223561
+    },
+    {
+      "job": "20647952",
+      "shard": 1,
+      "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+      "responses": 64,
+      "model": "Qwen3.5-9B",
+      "dtype": "float16",
+      "node": "gpu204",
+      "device": "Tesla V100S-PCIE-32GB",
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "wall_seconds_since_checkpoint_check": 391.87380671687424
+    },
+    {
+      "job": "20648314",
+      "shard": 2,
+      "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+      "responses": 64,
+      "model": "Qwen3.5-9B",
+      "dtype": "float16",
+      "node": "gpu407",
+      "device": "Tesla V100-SXM2-32GB",
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "wall_seconds_since_checkpoint_check": 737.8626363426447
+    },
+    {
+      "job": "20646904",
+      "shard": 3,
+      "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+      "responses": 64,
+      "model": "Qwen3.5-9B",
+      "dtype": "float16",
+      "node": "gpu407",
+      "device": "Tesla V100-SXM2-32GB",
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "wall_seconds_since_checkpoint_check": 388.1763022476807
+    }
+  ]
+}

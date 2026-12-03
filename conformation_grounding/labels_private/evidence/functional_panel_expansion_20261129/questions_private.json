@@ -1,0 +1,1110 @@
+[
+  {
+    "question_id": "FG98323ff84343539267",
+    "pair_id": "3IUQ_3IUN",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "apPEP D622N",
+    "sequence": "GSHMSGKARLHYPVTRQGEQVDHYFGQAVADPYRWLEDDRSPETEAWVKAQNAVTQDYLAQIPYRAAIKEKLAASWNYAKEGAPFREGRYHYFFKNDGLQNQNVLWRQQEGKPAEVFLDPNTLSPDGTTALDQLSFSRDGRILAYSLSLAGSDWREIHLMDVESKQPLETPLKDVKFSGISWLGNEGFFYSSYDKPDGSELSARTDQHKVYFHRLGTAQEDDRLVFGAIPAQHHRYVGATVTEDDRFLLISAANSTSGNRLYVKDLSQENAPLLTVQGDLDADVSLVDNKGSTLYLLTNRDAPNRRLVTVDAANPGPAHWRDLIPERQQVLTVHSGSGYLFAEYMVDATARVEQFDYEGKRVREVALPGLGSVSGFNGKHDDPALYFGFENYAQPPTLYRFEPKSGAISLYRASAAPFKPEDYVSEQRFYQSKDGTRVPLIISYRKGLKLDGSNPTILYGYGGFDVSLTPSFSVSVANWLDLGGVYAVANLRGGGEYGQAWHLAGTQQNKQNVFDDFIAAAEYLKAEGYTRTDRLAIRGGSNGGLLVGAVMTQRPDLMRVALPAVGVLDMLRYHTFTAGTGWAYDYGTSADSEAMFDYLKGYSPLHNVRPGVSYPSTMVTTADHNDRVVPAHSFKFAATLQADNAGPHPQLIRIETNAGHGAGTPVAKLIEQSADIYAFTLYEMGYRELPRQP",
+    "positions": [
+      [
+        153
+      ],
+      [
+        627
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "153": [
+          -2.392,
+          -2.046,
+          1.6835
+        ],
+        "627": [
+          2.392,
+          2.046,
+          -1.6835
+        ]
+      },
+      "B": {
+        "153": [
+          4.706,
+          -6.6825,
+          6.4335
+        ],
+        "627": [
+          -4.706,
+          6.6825,
+          -6.4335
+        ]
+      }
+    },
+    "distances": {
+      "A": 7.1391742519706,
+      "B": 20.803092510489883
+    },
+    "delta": 13.663918258519283,
+    "change": "increased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/3IUQ.cif",
+        "sha256": "a6da5ecfe02dda8e415a09d6ab004aae90d7443d6b4531242d615c4de8d87b81",
+        "pdb_id": "3IUQ",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/3IUN.cif",
+        "sha256": "ef9939279c060d408cb884bb8ee1c4a490cf9f982c5f1593fa7ff44f27ab2831",
+        "pdb_id": "3IUN",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "98323ff843435392673d92a76eb2a8e04e278c12dafa688f1b8d8084cbd42259",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2898448/",
+      "evidence": "Interdomain closure brings propeller Asp150 and hydrolase Arg624 together at the substrate site. This reports the inner cleft, not the outer aperture.",
+      "author_positions": [
+        [
+          150
+        ],
+        [
+          624
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 0.961038961038961,
+    "global_CA_rmsd": 5.204305192723734,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/00bd5c48ac580bca0562",
+    "family_exposure": [
+      "E6_train",
+      "E6_validation",
+      "historical_aperture"
+    ],
+    "cohort": "E6_family_overlap"
+  },
+  {
+    "question_id": "FG5b31849a0a782cfc91",
+    "pair_id": "1YPI_2YPI",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "yeast_TIM",
+    "sequence": "ARTFFVGGNFKLNGSKQSIKEIVERLNTASIPENVEVVICPPATYLDYSVSLVKKPQVTVGAQNAYLKASGAFTGENSVDQIKDVGAKWVILGHSERRSYFHEDDKFIADKTKFALGQGVGVILCIGETLEEKKAGKTLDVVERQLNAVLEEVKDWTNVVVAYEPVWAIGTGLAATPEDAQDIHASIRKFLASKLGDKAASELRILYGGSANGSNAVTFKDKADVDGFLVGGASLKPEFVDIINSRN",
+    "positions": [
+      [
+        170
+      ],
+      [
+        210
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "170": [
+          0.7815,
+          1.626,
+          5.0235
+        ],
+        "210": [
+          -0.7815,
+          -1.626,
+          -5.0235
+        ]
+      },
+      "B": {
+        "170": [
+          -2.101,
+          0.84,
+          -1.4105
+        ],
+        "210": [
+          2.101,
+          -0.84,
+          1.4105
+        ]
+      }
+    },
+    "distances": {
+      "A": 10.675236859198952,
+      "B": 5.332658342703006
+    },
+    "delta": -5.342578516495946,
+    "change": "decreased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/1YPI.cif",
+        "sha256": "193c41dbec86a149fb1f9fb9e16c51ff528e385098e48af57c08aa3f1d73d3b7",
+        "pdb_id": "1YPI",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/2YPI.cif",
+        "sha256": "32c5fb304ea6938cdad893da8336cb33d8e97cf254cfb807f2c8e2409966c11b",
+        "pdb_id": "2YPI",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "5b31849a0a782cfc91c79e812c6e5adf23713f914bddf3a30ca7f8d041a74ae0",
+    "literature": {
+      "url": "https://www.mdpi.com/1422-0067/13/8/10010",
+      "evidence": "Evaluate yeast phosphate-gripper loop 6 G171 against loop 7 S211. The paper identifies the two phosphate-binding positions. The inter-CA distance is our defined readout.",
+      "author_positions": [
+        [
+          171
+        ],
+        [
+          211
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 1.0,
+    "global_CA_rmsd": 1.3165312559837283,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/00bd5c48ac580bca0562",
+    "family_exposure": [
+      "E6_train",
+      "E6_validation",
+      "historical_aperture"
+    ],
+    "cohort": "E6_family_overlap"
+  },
+  {
+    "question_id": "FG1fe1692c2596ce3044",
+    "pair_id": "1ANK_8RJ4",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "AdK",
+    "sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+    "positions": [
+      [
+        127
+      ],
+      [
+        194
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "127": [
+          -4.2235,
+          -4.8425,
+          -13.086
+        ],
+        "194": [
+          4.2235,
+          4.8425,
+          13.086
+        ]
+      },
+      "B": {
+        "127": [
+          -5.6265,
+          8.6045,
+          10.2385
+        ],
+        "194": [
+          5.6265,
+          -8.6045,
+          -10.2385
+        ]
+      }
+    },
+    "distances": {
+      "A": 29.15689657696786,
+      "B": 29.018739100794846
+    },
+    "delta": -0.13815747617301355,
+    "change": "stable",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/1ANK.cif",
+        "sha256": "05bf7c5e187084cf4cd8eae33d504a2dabdf38ede6eb97c2c5762d640a762ad6",
+        "pdb_id": "1ANK",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/8RJ4.cif",
+        "sha256": "795737933a466665d71ab5d6c5085cbb6e901c1645fcaba1fb4b9b4712397f7b",
+        "pdb_id": "8RJ4",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "1fe1692c2596ce3044353e0dc0cbddc9ad9c888af0eb0c48f33b2717a9f6f2a2",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803350/",
+      "evidence": "Published LID-to-CORE reporter A127/A194. Use native CA atoms.",
+      "author_positions": [
+        [
+          127
+        ],
+        [
+          194
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 1.0,
+    "global_CA_rmsd": 0.6603740940090082,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/00bd5c48ac580bca0562",
+    "family_exposure": [
+      "E6_train",
+      "E6_validation",
+      "historical_aperture"
+    ],
+    "cohort": "E6_family_overlap"
+  },
+  {
+    "question_id": "FG0b03eaf7611701d628",
+    "pair_id": "6YE8_6YED",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "PotF",
+    "sequence": "AEQKTLHIYNWSDYIAPDTVANFEKETGIKVVYDVFDSNEVLEGKLMAGSTGFDLVVPSASFLERQLTAGVFQPLDKSKLPEWKNLDPELLKLVAKHDPDNKFAMPYMWATTGIGYNVDKVKAVLGENAPVDSWDLILKPENLEKLKSCGVSFLDAPEEVFATVLNYLGKDPNSTKADDYTGPATDLLLKLRPNIRYFHSSQYINDLANGDICVAIGWAGDVWQASNRAKEAKNGVNVSFSIPKEGAMAFFDVFAMPADAKNKDEAYQFLNYLLRPDVVAHISDHVFYANANKAATPLVSAEVRENPGIYPPADVRAKLFTLKVQDPKIDRVRTRAWTKVKSGKLEHHHHHH",
+    "positions": [
+      [
+        13
+      ],
+      [
+        228
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "13": [
+          3.4637,
+          1.2093,
+          4.7857
+        ],
+        "228": [
+          -3.4637,
+          -1.2093,
+          -4.7857
+        ]
+      },
+      "B": {
+        "13": [
+          -4.5303,
+          -5.4623,
+          -4.6991
+        ],
+        "228": [
+          4.5303,
+          5.4623,
+          4.6991
+        ]
+      }
+    },
+    "distances": {
+      "A": 12.060259287299754,
+      "B": 17.022553944320457
+    },
+    "delta": 4.962294657020703,
+    "change": "increased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/6YE8.cif",
+        "sha256": "332c83957e1e92f1033500ddd124aed1c2d0546e17cff89e55314b64668bb04c",
+        "pdb_id": "6YE8",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/6YED.cif",
+        "sha256": "984fc054cfcf58ca136c4a3d699a7381067877d0d7b91f231e190904dec0eba9",
+        "pdb_id": "6YED",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "0b03eaf7611701d628372095bab3b71fc771069a571f559bf9f4843840f44524",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666671/",
+      "evidence": "Introduction p0020, Results p0060 and Figures 1-3; two interlobe salt bridges flanking pocket; wildtype PDBs in figure captions",
+      "author_positions": [
+        [
+          39
+        ],
+        [
+          254
+        ]
+      ]
+    },
+    "origin": "development_family_diagnostic",
+    "common_CA_coverage": 0.9119318181818182,
+    "global_CA_rmsd": 4.284537626009267,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/060efab85b65ccb9240d",
+    "family_exposure": [
+      "E6_train"
+    ],
+    "cohort": "E6_family_overlap"
+  },
+  {
+    "question_id": "FGc86032375f8b761ce2",
+    "pair_id": "1JW4_1JW5",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "MalE",
+    "sequence": "KIEEGKLVIWINGDKGYNGLAEVGKKFEKDTGIKVTVEHPDKLEEKFPQVAATGDGPDIIFWAHDRFGGYAQSGLLAEITPDKAFQDKLYPFTWDAVRYNGKLIAYPIAVEALSLIYNKDLLPNPPKTWEEIPALDKELKAKGKSALMFNLQEPYFTWPLIAADGGYAFKYENGKYDIKDVGVDNAGAKAGLTFLVDLIKNKHMNADTDYSIAEAAFNKGETAMTINGPWAWSNIDTSKVNYGVTVLPTFKGQPSKPFVGVLSAGINAASPNKELAKEFLENYLLTDEGLEAVNKDKPLGAVALKSYEEELAKDPRIAATMENAQKGEIMPNIPQMSAFWYAVRTAVINAASGRQTVDEALKDAQTRITK",
+    "positions": [
+      [
+        36
+      ],
+      [
+        352
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "36": [
+          -1.436,
+          -3.945,
+          -25.4075
+        ],
+        "352": [
+          1.436,
+          3.945,
+          25.4075
+        ]
+      },
+      "B": {
+        "36": [
+          -1.8275,
+          -3.9075,
+          -25.296
+        ],
+        "352": [
+          1.8275,
+          3.9075,
+          25.296
+        ]
+      }
+    },
+    "distances": {
+      "A": 51.50402614359386,
+      "B": 51.32235101785576
+    },
+    "delta": -0.18167512573810285,
+    "change": "stable",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/1JW4.cif",
+        "sha256": "c5c621aeb81143d7b9021d8138ac0c6453fb546c03d8bc2ec2f63f0eefc909f6",
+        "pdb_id": "1JW4",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/1JW5.cif",
+        "sha256": "4d14b41738cdb0c0bee00cd5790ee2cab8709854f970acdbdbeff10cbb1404d6",
+        "pdb_id": "1JW5",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "c86032375f8b761ce27eb4d1f6236ed1bbf9387371c2fa133b833e88023e5939",
+    "literature": {
+      "url": "https://doi.org/10.1016/j.jmb.2021.167036",
+      "evidence": "Published T36/S352 maltose-binding cleft closure reporter, figure 2A. Use native CA coordinates without dyes.",
+      "author_positions": [
+        [
+          36
+        ],
+        [
+          352
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 1.0,
+    "global_CA_rmsd": 0.2780629069552535,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/060efab85b65ccb9240d",
+    "family_exposure": [
+      "E6_train"
+    ],
+    "cohort": "E6_family_overlap"
+  },
+  {
+    "question_id": "FG6e6d46c43842d67a59",
+    "pair_id": "1N9M_1N9Y",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "streptavidin S27A",
+    "sequence": "AEAGITGTWYNQLGATFIVTAGADGALTGTYESAVGNAESRYVLTGRYDSAPATDGSGTALGWTVAWKNNYRNAHSATTWSGQYVGGAEARINTQWLLTSGTTEANAWKSTLVGHDTFTKVKPSAAS",
+    "positions": [
+      [
+        33
+      ],
+      [
+        40
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "33": [
+          0.31,
+          -0.9415,
+          -3.6225
+        ],
+        "40": [
+          -0.31,
+          0.9415,
+          3.6225
+        ]
+      },
+      "B": {
+        "33": [
+          -1.9215,
+          -0.2445,
+          -2.003
+        ],
+        "40": [
+          1.9215,
+          0.2445,
+          2.003
+        ]
+      }
+    },
+    "distances": {
+      "A": 7.511332371823262,
+      "B": 5.572773636170769
+    },
+    "delta": -1.9385587356524931,
+    "change": "decreased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/1N9M.cif",
+        "sha256": "f9762f07ecae1df1f6f5f334b077a1b084e0f0f74d45b255ce723ab870155cdc",
+        "pdb_id": "1N9M",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/1N9Y.cif",
+        "sha256": "94be0ce6f4a4f87496d78b05a2f514ea7182b691362b510b359fcbdea1f52d53",
+        "pdb_id": "1N9Y",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "6e6d46c43842d67a599fc1d8a31b01fb28b19b59851b4de422862f3b000f4dc0",
+    "literature": {
+      "url": "https://mediatum.ub.tum.de/doc/1633669/1633669.pdf",
+      "evidence": "The mobile 45-52 lid and its Ser45-Ser52 C-alpha separation are described in Figure 2B. This is a lid-shape marker, reported separately from an opposing-wall gate width.",
+      "author_positions": [
+        [
+          45
+        ],
+        [
+          52
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 0.9133858267716536,
+    "global_CA_rmsd": 1.7615852948477098,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/07502356751784071f29",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  },
+  {
+    "question_id": "FGd7472271f4eeba3dbd",
+    "pair_id": "1HKA_1EQO",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "E. coli HPPK",
+    "sequence": "TVAYIAIGSNLASPLEQVNAALKALGDIPESHILTVSSFYRTPPLGPQDQPDYLNAAVALETSLAPEELLNHTQRIELQQGRVRKAERWGPRTLDLDIMLFGNEVINTERLTVPHYDMKNRGFMLWPLFEIAPELVFPDGEMLRQILHTRAFDKLNKW",
+    "positions": [
+      [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "44": [
+          7.5393,
+          -0.704,
+          1.8438
+        ],
+        "45": [
+          7.2103,
+          3.084,
+          1.7088
+        ],
+        "46": [
+          6.2963,
+          4.691,
+          5.0348
+        ],
+        "47": [
+          7.7533,
+          4.032,
+          8.4878
+        ],
+        "48": [
+          4.6273,
+          2.116,
+          9.4338
+        ],
+        "49": [
+          6.1353,
+          -1.016,
+          7.9598
+        ],
+        "50": [
+          3.7963,
+          -2.475,
+          5.3638
+        ],
+        "51": [
+          4.4073,
+          -5.694,
+          3.4128
+        ],
+        "52": [
+          7.2883,
+          -5.868,
+          0.9578
+        ],
+        "53": [
+          6.6553,
+          -5.173,
+          -2.7102
+        ],
+        "80": [
+          -6.7937,
+          -8.721,
+          -11.0282
+        ],
+        "81": [
+          -6.5027,
+          -6.036,
+          -8.3902
+        ],
+        "82": [
+          -8.2637,
+          -3.267,
+          -6.5212
+        ],
+        "83": [
+          -7.8287,
+          0.123,
+          -4.9562
+        ],
+        "84": [
+          -7.0337,
+          0.441,
+          -1.2312
+        ],
+        "85": [
+          -10.2847,
+          1.586,
+          0.3738
+        ],
+        "86": [
+          -8.4987,
+          3.974,
+          2.7128
+        ],
+        "87": [
+          -6.2207,
+          5.337,
+          0.0058
+        ],
+        "88": [
+          -8.4177,
+          5.183,
+          -3.1172
+        ],
+        "89": [
+          -5.8627,
+          7.437,
+          -4.8582
+        ],
+        "90": [
+          -2.8197,
+          5.482,
+          -3.6612
+        ],
+        "91": [
+          -1.3047,
+          2.575,
+          -5.6392
+        ],
+        "92": [
+          -3.5487,
+          -0.387,
+          -6.5352
+        ],
+        "93": [
+          -3.0137,
+          -3.916,
+          -5.2442
+        ]
+      },
+      "B": {
+        "44": [
+          6.8486,
+          0.6184,
+          2.8107
+        ],
+        "45": [
+          8.5486,
+          -1.5546,
+          0.2157
+        ],
+        "46": [
+          7.4126,
+          -0.3006,
+          -3.1523
+        ],
+        "47": [
+          5.4346,
+          2.8824,
+          -3.8563
+        ],
+        "48": [
+          6.3576,
+          5.5874,
+          -1.3813
+        ],
+        "49": [
+          3.0186,
+          7.3564,
+          -1.3833
+        ],
+        "50": [
+          1.6096,
+          5.1664,
+          1.3837
+        ],
+        "51": [
+          1.8856,
+          4.8904,
+          5.1557
+        ],
+        "52": [
+          4.2086,
+          2.7664,
+          7.2247
+        ],
+        "53": [
+          3.0936,
+          -0.7936,
+          7.8187
+        ],
+        "80": [
+          -11.4614,
+          -6.0026,
+          7.2537
+        ],
+        "81": [
+          -12.2104,
+          -3.9856,
+          4.1777
+        ],
+        "82": [
+          -9.3484,
+          -4.9406,
+          1.9817
+        ],
+        "83": [
+          -9.3744,
+          -3.3566,
+          -1.4383
+        ],
+        "84": [
+          -6.9134,
+          -4.2816,
+          -4.1493
+        ],
+        "85": [
+          -5.6124,
+          -1.1716,
+          -5.9053
+        ],
+        "86": [
+          -4.3344,
+          -1.3426,
+          -9.4553
+        ],
+        "87": [
+          -0.8144,
+          -0.6356,
+          -8.3713
+        ],
+        "88": [
+          1.4746,
+          -3.3406,
+          -7.1453
+        ],
+        "89": [
+          2.5516,
+          -3.1046,
+          -3.5333
+        ],
+        "90": [
+          0.0586,
+          -0.3936,
+          -2.6663
+        ],
+        "91": [
+          -1.6304,
+          0.1174,
+          0.6667
+        ],
+        "92": [
+          -4.0134,
+          -2.3686,
+          2.3277
+        ],
+        "93": [
+          -6.1574,
+          -2.4596,
+          5.4867
+        ]
+      }
+    },
+    "distances": {
+      "A": 14.938292839107774,
+      "B": 11.442008027618298
+    },
+    "delta": -3.496284811489476,
+    "change": "decreased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/1HKA.cif",
+        "sha256": "612c8bb590e7fd9810521520500200fe16a9d505cab9aa232aa76bdb2ada4d36",
+        "pdb_id": "1HKA",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/1EQO.cif",
+        "sha256": "f0fa75554e42c3d965d6046577c5ed667cadcd579b166ea835555acffdd64ad6",
+        "pdb_id": "1EQO",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "d7472271f4eeba3dbd587cdf5bc2b3db06d6ce1cdef278354df684a97d8be664",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1366583/",
+      "evidence": "Figure 1 identifies apo 1HKA and binary 1EQO; introduction defines loops 2 (44-53) and 3 (80-93), and their gate-like motion. Same loop-centroid operationalization as the inherited protocol. Ternary 1Q0N and 1RAO retain historical candidates.",
+      "author_positions": [
+        [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93
+        ]
+      ]
+    },
+    "origin": "new_pair_published_site",
+    "common_CA_coverage": 0.9493670886075949,
+    "global_CA_rmsd": 1.9084760950268898,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/41d32cbef0564f4e6085",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  },
+  {
+    "question_id": "FG7ce12e1e16dcf39ee3",
+    "pair_id": "5JNN_3KDH",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "PYL2",
+    "sequence": "MSSSPAVKGLTDEEQKTLEPVIKTYHQFEPDPTTCTSLITQRIHAPASVVWPLIRRFDNPERYKHFVKRCRLISGDGDVGSVREVTVISGLPASTSTERLEFVDDDHRVLSFRVVGGEHRLKNYKSVTSVNEFLNQDSGKVYTVVLESYTVDIPEGNTEEDTKMFVDTVVKLNLQKLGVAATSAPMHDDE",
+    "positions": [
+      [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      [
+        119,
+        120,
+        121
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "89": [
+          5.6828,
+          -6.6872,
+          -1.1317
+        ],
+        "90": [
+          5.9788,
+          -5.4742,
+          2.4683
+        ],
+        "91": [
+          4.1058,
+          -2.3052,
+          1.5013
+        ],
+        "92": [
+          0.5118,
+          -0.9062,
+          1.0893
+        ],
+        "93": [
+          0.2718,
+          -1.9182,
+          -2.6067
+        ],
+        "119": [
+          -2.7882,
+          1.0968,
+          -1.9037
+        ],
+        "120": [
+          -4.0132,
+          2.9158,
+          1.2023
+        ],
+        "121": [
+          -3.1292,
+          6.3618,
+          -0.0907
+        ]
+      },
+      "B": {
+        "89": [
+          -1.6703,
+          -6.2719,
+          -0.0332
+        ],
+        "90": [
+          1.2927,
+          -7.4699,
+          -2.0752
+        ],
+        "91": [
+          3.3117,
+          -5.0159,
+          0.0308
+        ],
+        "92": [
+          3.8357,
+          -5.3029,
+          3.7928
+        ],
+        "93": [
+          0.8287,
+          -4.5949,
+          5.9908
+        ],
+        "119": [
+          -0.3413,
+          5.0611,
+          1.0808
+        ],
+        "120": [
+          -0.2803,
+          5.5661,
+          -2.6732
+        ],
+        "121": [
+          -3.9373,
+          6.5661,
+          -3.0312
+        ]
+      }
+    },
+    "distances": {
+      "A": 9.588758405317947,
+      "B": 12.252377961486136
+    },
+    "delta": 2.6636195561681895,
+    "change": "increased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/5JNN.cif",
+        "sha256": "af0be2dece93741a20f63234ecce7f4accd90390262f3385190bf2e7e8aaaadf",
+        "pdb_id": "5JNN",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/3KDH.cif",
+        "sha256": "cc5ae37144c839824087c40823d383d01db7055da95f6db8b779ae2ca979c604",
+        "pdb_id": "3KDH",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "7ce12e1e16dcf39ee3a8f23f2e8dcabe844913c17b4a07117a553bea68b2786f",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2810868/",
+      "evidence": "Melcher et al., Nature 2009, Fig. 1: gate SGLPA 89-93 and opposing latch HRL 119-121. CA-centroid distance is a benchmark operationalization. 5JNN/3KDH is the cached exact-sequence candidate; 3KAZ/3KDH is the literature open/bound comparison, subject to exact construct and atom checks.",
+      "author_positions": [
+        [
+          89,
+          90,
+          91,
+          92,
+          93
+        ],
+        [
+          119,
+          120,
+          121
+        ]
+      ]
+    },
+    "origin": "new_published_site",
+    "common_CA_coverage": 0.8526315789473684,
+    "global_CA_rmsd": 1.3417169435925602,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/561c3c7df01257bb5bc7",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  },
+  {
+    "question_id": "FGbc3ca7c303a4fd401f",
+    "pair_id": "2EVL_3RWV",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "GLTP",
+    "sequence": "MALLAEHLLKPLPADKQIETGPFLEAVSHLPPFFDCLGSPVFTPIKADISGNITKIKAVYDTNPAKFRTLQNILEVEKEMYGAEWPKVGATLALMWLKRGLRFIQVFLQSICDGERDENHPNLIRVNATKAYEMALKKYHGWIVQKIFQAALYAAPYKSDFLKALSKGQNVTEEECLEKIRLFLVNYTATIDVIYEMYTQMNAELNYKV",
+    "positions": [
+      [
+        42
+      ],
+      [
+        148
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "42": [
+          -2.313,
+          4.3305,
+          2.295
+        ],
+        "148": [
+          2.313,
+          -4.3305,
+          -2.295
+        ]
+      },
+      "B": {
+        "42": [
+          1.842,
+          -2.8275,
+          -1.8785
+        ],
+        "148": [
+          -1.842,
+          2.8275,
+          1.8785
+        ]
+      }
+    },
+    "distances": {
+      "A": 10.838860502838848,
+      "B": 7.724372466420816
+    },
+    "delta": -3.114488036418032,
+    "change": "decreased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/2EVL.cif",
+        "sha256": "7daedb8fdb70ef3cde32dd50ed39386ede0aa0144239d68125e7b4d8c5bddd18",
+        "pdb_id": "2EVL",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/3RWV.cif",
+        "sha256": "370ade91edab852f934cb22352a99cbb6512efb4c07ef12cf2115d07bde675c5",
+        "pdb_id": "3RWV",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "bc3ca7c303a4fd401fd0c63d7421a3a58afd1cd06cb31b7a76472f16a9b47296",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3220887/",
+      "evidence": "Figure 1D identifies the Phe148 portal door against Phe42, His140 and Tyr132. C-alpha separation is the backbone counterpart of a gating mechanism involving side-chain rotations.",
+      "author_positions": [
+        [
+          42
+        ],
+        [
+          148
+        ]
+      ]
+    },
+    "origin": "historical_site_retest",
+    "common_CA_coverage": 0.9760765550239234,
+    "global_CA_rmsd": 1.2550255772231809,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/7ade6ae29c3be56c180a",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  }
+]

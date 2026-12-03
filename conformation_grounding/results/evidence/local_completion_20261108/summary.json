@@ -1,0 +1,1323 @@
+{
+  "native_probe": {
+    "development": {
+      "questions": 298,
+      "pairs": 51,
+      "blocks": 13
+    },
+    "fit_results": {
+      "all": {
+        "endpoint": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 54,
+          "micro": 0.3698630136986301,
+          "macro": 0.3804127585377585,
+          "ci95": [
+            0.30663780663780665,
+            0.4630353760822511
+          ]
+        },
+        "wrong_address": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 42,
+          "micro": 0.2876712328767123,
+          "macro": 0.29057088744588744,
+          "ci95": [
+            0.2241700487012987,
+            0.3629934388528138
+          ]
+        },
+        "pooled": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 47,
+          "micro": 0.3219178082191781,
+          "macro": 0.3213113275613276,
+          "ci95": [
+            0.28545928030303025,
+            0.36084257756132754
+          ]
+        },
+        "sequence": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 49,
+          "micro": 0.3356164383561644,
+          "macro": 0.3202380952380952,
+          "ci95": [
+            0.23104031385281387,
+            0.4066558441558441
+          ]
+        },
+        "shuffled": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 49,
+          "micro": 0.3356164383561644,
+          "macro": 0.31472011784511783,
+          "ci95": [
+            0.2556702065295815,
+            0.3742530212842711
+          ]
+        },
+        "mlp7": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 54,
+          "micro": 0.3698630136986301,
+          "macro": 0.3832927489177489,
+          "ci95": [
+            0.2799586264430014,
+            0.48305082070707067
+          ]
+        },
+        "mlp17": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 56,
+          "micro": 0.3835616438356164,
+          "macro": 0.3913074194324195,
+          "ci95": [
+            0.30616357022607027,
+            0.48014012896825387
+          ]
+        },
+        "mlp27": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 53,
+          "micro": 0.363013698630137,
+          "macro": 0.3799768518518518,
+          "ci95": [
+            0.3017944699975949,
+            0.46505095598845597
+          ]
+        },
+        "mlp_vote": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 52,
+          "micro": 0.3561643835616438,
+          "macro": 0.36658399470899466,
+          "ci95": [
+            0.2867212301587301,
+            0.45425542628667614
+          ]
+        },
+        "geometry": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 146,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "endpoint_minus_wrong_address": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 12,
+          "micro": 0.0821917808219178,
+          "macro": 0.08984187109187108,
+          "ci95": [
+            0.046893413299663296,
+            0.13128532347282343
+          ]
+        },
+        "endpoint_minus_pooled": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 7,
+          "micro": 0.04794520547945205,
+          "macro": 0.059101430976430974,
+          "ci95": [
+            -0.014911766474266471,
+            0.1325531355218855
+          ]
+        },
+        "endpoint_minus_shuffled": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 5,
+          "micro": 0.03424657534246575,
+          "macro": 0.06569264069264069,
+          "ci95": [
+            -0.05538667929292929,
+            0.1933545274170274
+          ]
+        },
+        "endpoint_minus_sequence": {
+          "questions": 146,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 5,
+          "micro": 0.03424657534246575,
+          "macro": 0.060174663299663304,
+          "ci95": [
+            -0.042854888167388173,
+            0.1545669868326118
+          ]
+        }
+      },
+      "changed": {
+        "endpoint": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 14,
+          "micro": 0.28,
+          "macro": 0.24305555555555555,
+          "ci95": [
+            0.125,
+            0.36527777777777776
+          ]
+        },
+        "wrong_address": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 7,
+          "micro": 0.14,
+          "macro": 0.11805555555555554,
+          "ci95": [
+            0.04579861111111112,
+            0.19722222222222222
+          ]
+        },
+        "pooled": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 2,
+          "micro": 0.04,
+          "macro": 0.041666666666666664,
+          "ci95": [
+            0.0,
+            0.125
+          ]
+        },
+        "sequence": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "shuffled": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 10,
+          "micro": 0.2,
+          "macro": 0.16111111111111112,
+          "ci95": [
+            0.061111111111111116,
+            0.26666666666666666
+          ]
+        },
+        "mlp7": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 15,
+          "micro": 0.3,
+          "macro": 0.2986111111111111,
+          "ci95": [
+            0.15694444444444444,
+            0.4639583333333324
+          ]
+        },
+        "mlp17": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 18,
+          "micro": 0.36,
+          "macro": 0.3347222222222222,
+          "ci95": [
+            0.21940972222222221,
+            0.4444444444444444
+          ]
+        },
+        "mlp27": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 12,
+          "micro": 0.24,
+          "macro": 0.2125,
+          "ci95": [
+            0.09305555555555556,
+            0.33888888888888885
+          ]
+        },
+        "mlp_vote": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 14,
+          "micro": 0.28,
+          "macro": 0.2708333333333333,
+          "ci95": [
+            0.15694444444444444,
+            0.38472222222222224
+          ]
+        },
+        "geometry": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 50,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "endpoint_minus_wrong_address": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 7,
+          "micro": 0.14,
+          "macro": 0.125,
+          "ci95": [
+            0.03333333333333333,
+            0.22222222222222224
+          ]
+        },
+        "endpoint_minus_pooled": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 12,
+          "micro": 0.24,
+          "macro": 0.20138888888888887,
+          "ci95": [
+            0.061111111111111116,
+            0.347256944444444
+          ]
+        },
+        "endpoint_minus_shuffled": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 4,
+          "micro": 0.08,
+          "macro": 0.08194444444444444,
+          "ci95": [
+            -0.06944444444444445,
+            0.2416666666666666
+          ]
+        },
+        "endpoint_minus_sequence": {
+          "questions": 50,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 14,
+          "micro": 0.28,
+          "macro": 0.24305555555555555,
+          "ci95": [
+            0.125,
+            0.36527777777777776
+          ]
+        }
+      },
+      "stable": {
+        "endpoint": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 40,
+          "micro": 0.4166666666666667,
+          "macro": 0.41435185185185186,
+          "ci95": [
+            0.28472222222222215,
+            0.5462962962962963
+          ]
+        },
+        "wrong_address": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 35,
+          "micro": 0.3645833333333333,
+          "macro": 0.3796296296296296,
+          "ci95": [
+            0.2962962962962963,
+            0.47222222222222215
+          ]
+        },
+        "pooled": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 45,
+          "micro": 0.46875,
+          "macro": 0.4791666666666667,
+          "ci95": [
+            0.4375,
+            0.5
+          ]
+        },
+        "sequence": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 49,
+          "micro": 0.5104166666666666,
+          "macro": 0.4976851851851852,
+          "ci95": [
+            0.3703703703703703,
+            0.6087962962962964
+          ]
+        },
+        "shuffled": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 39,
+          "micro": 0.40625,
+          "macro": 0.3888888888888889,
+          "ci95": [
+            0.3055555555555555,
+            0.4583333333333333
+          ]
+        },
+        "mlp7": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 39,
+          "micro": 0.40625,
+          "macro": 0.40972222222222227,
+          "ci95": [
+            0.2847222222222222,
+            0.5347222222222222
+          ]
+        },
+        "mlp17": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 38,
+          "micro": 0.3958333333333333,
+          "macro": 0.3888888888888889,
+          "ci95": [
+            0.27777777777777773,
+            0.5138888888888888
+          ]
+        },
+        "mlp27": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 41,
+          "micro": 0.4270833333333333,
+          "macro": 0.4305555555555556,
+          "ci95": [
+            0.3333333333333333,
+            0.5416666666666666
+          ]
+        },
+        "mlp_vote": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 38,
+          "micro": 0.3958333333333333,
+          "macro": 0.3958333333333333,
+          "ci95": [
+            0.28472222222222215,
+            0.513888888888889
+          ]
+        },
+        "geometry": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 96,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "endpoint_minus_wrong_address": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 5,
+          "micro": 0.052083333333333336,
+          "macro": 0.03472222222222222,
+          "ci95": [
+            -0.06944444444444443,
+            0.13888888888888887
+          ]
+        },
+        "endpoint_minus_pooled": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": -5,
+          "micro": -0.052083333333333336,
+          "macro": -0.06481481481481481,
+          "ci95": [
+            -0.20370370370370372,
+            0.07638888888888888
+          ]
+        },
+        "endpoint_minus_shuffled": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": 1,
+          "micro": 0.010416666666666666,
+          "macro": 0.025462962962962955,
+          "ci95": [
+            -0.14351851851851852,
+            0.19444444444444442
+          ]
+        },
+        "endpoint_minus_sequence": {
+          "questions": 96,
+          "pairs": 16,
+          "blocks": 12,
+          "sum": -9,
+          "micro": -0.09375,
+          "macro": -0.08333333333333333,
+          "ci95": [
+            -0.27777777777777773,
+            0.09722222222222221
+          ]
+        }
+      }
+    },
+    "encoding": {
+      "questions": {
+        "main_development": 298,
+        "main_heldout": 146
+      },
+      "distinct_pdbs": 176,
+      "uncached_branch_forwards_this_invocation": 1584,
+      "cpu_wall_seconds": 253.4100695999996,
+      "torch": "2.6.0+cpu",
+      "numpy": "1.26.4",
+      "files": {
+        "sources.json": "3ddd64c3e9dc32534c949c0cadafa7021f7a3fa32132156e94f5ea254d47586f",
+        "samples.jsonl": "ff7391fe3a22a4261cf5f05b6f4e2406e39a9cc1fd489d160fd92f6b5a24c142",
+        "features.npz": "260a124b9f832ed96476f15042c5b8e4a0fdd98b3122224fd3e7a375fa1cb0c9",
+        "eligibility.jsonl": "f9f4a1145b7b25eaa97c3387b2d43263ccbda0e8af8ccc3ffe93c4acc516aebe"
+      }
+    }
+  },
+  "tools": {
+    "coordinates": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "se3": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "renumber": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "anonymized": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "sequence_only": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "missing_atom": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "facts": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "structure_replaced": {
+      "responses": 4012,
+      "response_pass": 4012,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "dual": {
+      "responses": 2006,
+      "response_pass": 2006,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "dual_swapped": {
+      "responses": 2006,
+      "response_pass": 2006,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    },
+    "identical": {
+      "responses": 2006,
+      "response_pass": 2006,
+      "questions": 2006,
+      "both_or_dual_pass": 2006
+    }
+  },
+  "date_strata": {
+    "all": {
+      "all": {
+        "9B": {
+          "questions": 2006,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 659,
+          "micro": 0.3285144566301097,
+          "macro": 0.3388697277800362,
+          "ci95": [
+            0.32719159797183334,
+            0.35073059427082354
+          ]
+        },
+        "esm3": {
+          "questions": 2006,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 1135,
+          "micro": 0.56580259222333,
+          "macro": 0.5515666006872717,
+          "ci95": [
+            0.5228311780861836,
+            0.5791304976851851
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 2006,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 976,
+          "micro": 0.4865403788634098,
+          "macro": 0.4954260920406754,
+          "ci95": [
+            0.4677955684756111,
+            0.5236446212405019
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 2006,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 750,
+          "micro": 0.37387836490528414,
+          "macro": 0.3776158813428835,
+          "ci95": [
+            0.35351036134180075,
+            0.40108360918307473
+          ]
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 672,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 6,
+          "micro": 0.008928571428571428,
+          "macro": 0.011153198653198653,
+          "ci95": [
+            0.001893939393939394,
+            0.023363846801346726
+          ]
+        },
+        "esm3": {
+          "questions": 672,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 272,
+          "micro": 0.40476190476190477,
+          "macro": 0.34730431605431605,
+          "ci95": [
+            0.29637787270599764,
+            0.39872296684796676
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 672,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 276,
+          "micro": 0.4107142857142857,
+          "macro": 0.40925255300255303,
+          "ci95": [
+            0.3555010498760498,
+            0.4664495776214526
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 672,
+          "pairs": 223,
+          "blocks": 132,
+          "sum": 68,
+          "micro": 0.10119047619047619,
+          "macro": 0.12255880693380693,
+          "ci95": [
+            0.08523538382913383,
+            0.1643361759768009
+          ]
+        }
+      }
+    },
+    "through 2014": {
+      "all": {
+        "9B": {
+          "questions": 551,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 181,
+          "micro": 0.32849364791288566,
+          "macro": 0.3355580884836204,
+          "ci95": [
+            0.31660507046145353,
+            0.35491200953302016
+          ]
+        },
+        "esm3": {
+          "questions": 551,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 336,
+          "micro": 0.6098003629764065,
+          "macro": 0.5997078177929241,
+          "ci95": [
+            0.5568678937295959,
+            0.6434021701308935
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 551,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 275,
+          "micro": 0.49909255898366606,
+          "macro": 0.5063473514271387,
+          "ci95": [
+            0.4545574907509748,
+            0.559826089862659
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 551,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 197,
+          "micro": 0.35753176043557167,
+          "macro": 0.3583935863191182,
+          "ci95": [
+            0.32175561337795383,
+            0.39690838539907686
+          ]
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 192,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 3,
+          "micro": 0.015625,
+          "macro": 0.015957446808510637,
+          "ci95": [
+            0.0,
+            0.040780141843971635
+          ]
+        },
+        "esm3": {
+          "questions": 192,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 91,
+          "micro": 0.4739583333333333,
+          "macro": 0.3552600472813239,
+          "ci95": [
+            0.27582446808510636,
+            0.4358747044917258
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 192,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 81,
+          "micro": 0.421875,
+          "macro": 0.41052009456264776,
+          "ci95": [
+            0.3284869976359338,
+            0.4946808510638297
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 192,
+          "pairs": 60,
+          "blocks": 47,
+          "sum": 31,
+          "micro": 0.16145833333333334,
+          "macro": 0.1877068557919622,
+          "ci95": [
+            0.11914598108747045,
+            0.26927600472813223
+          ]
+        }
+      }
+    },
+    "2015-2019": {
+      "all": {
+        "9B": {
+          "questions": 307,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 104,
+          "micro": 0.33876221498371334,
+          "macro": 0.34735924917376526,
+          "ci95": [
+            0.31813290596052696,
+            0.3751093888190663
+          ]
+        },
+        "esm3": {
+          "questions": 307,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 175,
+          "micro": 0.5700325732899023,
+          "macro": 0.5793109668109667,
+          "ci95": [
+            0.5234607596704371,
+            0.6351436746497229
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 307,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 158,
+          "micro": 0.5146579804560261,
+          "macro": 0.5202148210212727,
+          "ci95": [
+            0.46272989107666523,
+            0.577757529209142
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 307,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 124,
+          "micro": 0.40390879478827363,
+          "macro": 0.4188585160359354,
+          "ci95": [
+            0.3670998871200485,
+            0.47466157834101375
+          ]
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 97,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 2,
+          "micro": 0.020618556701030927,
+          "macro": 0.01075268817204301,
+          "ci95": [
+            0.0,
+            0.026881720430107524
+          ]
+        },
+        "esm3": {
+          "questions": 97,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 35,
+          "micro": 0.36082474226804123,
+          "macro": 0.3629032258064516,
+          "ci95": [
+            0.24946236559139784,
+            0.48333333333333334
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 97,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 44,
+          "micro": 0.4536082474226804,
+          "macro": 0.4620967741935484,
+          "ci95": [
+            0.32391801075268817,
+            0.5967741935483871
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 97,
+          "pairs": 35,
+          "blocks": 31,
+          "sum": 3,
+          "micro": 0.030927835051546393,
+          "macro": 0.053763440860215055,
+          "ci95": [
+            0.0,
+            0.13440860215053763
+          ]
+        }
+      }
+    },
+    "2020 onwards": {
+      "all": {
+        "9B": {
+          "questions": 1148,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 374,
+          "micro": 0.32578397212543553,
+          "macro": 0.3384632684474457,
+          "ci95": [
+            0.32418160623659037,
+            0.35326769837054645
+          ]
+        },
+        "esm3": {
+          "questions": 1148,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 624,
+          "micro": 0.5435540069686411,
+          "macro": 0.5293793027179103,
+          "ci95": [
+            0.49211738295401264,
+            0.5670375505442753
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 1148,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 543,
+          "micro": 0.4729965156794425,
+          "macro": 0.47866592209946635,
+          "ci95": [
+            0.4409145516344884,
+            0.517003161805377
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 1148,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 429,
+          "micro": 0.37369337979094075,
+          "macro": 0.37934735505938033,
+          "ci95": [
+            0.3449496892435975,
+            0.4126154793401629
+          ]
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 383,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 1,
+          "micro": 0.0026109660574412533,
+          "macro": 0.006329113924050633,
+          "ci95": [
+            0.0,
+            0.0189873417721519
+          ]
+        },
+        "esm3": {
+          "questions": 383,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 146,
+          "micro": 0.381201044386423,
+          "macro": 0.35432895163907824,
+          "ci95": [
+            0.28143557962782645,
+            0.43128833982473214
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 383,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 151,
+          "micro": 0.39425587467362927,
+          "macro": 0.38468841285296984,
+          "ci95": [
+            0.31587424267012876,
+            0.45557672022070744
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 383,
+          "pairs": 128,
+          "blocks": 79,
+          "sum": 34,
+          "micro": 0.08877284595300261,
+          "macro": 0.09739532619279455,
+          "ci95": [
+            0.05741642323920805,
+            0.14698217570053004
+          ]
+        }
+      }
+    },
+    "unknown": {
+      "all": {
+        "9B": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "esm3": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "dplm2_tokenizer": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "dplm2_multimodal": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "esm3": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "dplm2_tokenizer": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        },
+        "dplm2_multimodal": {
+          "questions": 0,
+          "pairs": 0,
+          "blocks": 0,
+          "sum": 0,
+          "micro": null,
+          "macro": null,
+          "ci95": null
+        }
+      }
+    },
+    "both states first public since 2020": {
+      "all": {
+        "9B": {
+          "questions": 843,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 281,
+          "micro": 0.3333333333333333,
+          "macro": 0.34791305916305915,
+          "ci95": [
+            0.33132424693362195,
+            0.36404773929773915
+          ]
+        },
+        "esm3": {
+          "questions": 843,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 461,
+          "micro": 0.5468564650059312,
+          "macro": 0.5364827340869007,
+          "ci95": [
+            0.4912594133297258,
+            0.5800474637245469
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 843,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 393,
+          "micro": 0.46619217081850534,
+          "macro": 0.4728831970498637,
+          "ci95": [
+            0.4291760386604137,
+            0.5184712502004168
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 843,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 325,
+          "micro": 0.38552787663107946,
+          "macro": 0.3864242624659291,
+          "ci95": [
+            0.3468031956469456,
+            0.42835643638768633
+          ]
+        }
+      },
+      "changed": {
+        "9B": {
+          "questions": 274,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "esm3": {
+          "questions": 274,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 101,
+          "micro": 0.3686131386861314,
+          "macro": 0.3587777777777778,
+          "ci95": [
+            0.2714149305555556,
+            0.4477791666666666
+          ]
+        },
+        "dplm2_tokenizer": {
+          "questions": 274,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 104,
+          "micro": 0.3795620437956204,
+          "macro": 0.3589259259259259,
+          "ci95": [
+            0.2790740740740741,
+            0.4455476851851851
+          ]
+        },
+        "dplm2_multimodal": {
+          "questions": 274,
+          "pairs": 95,
+          "blocks": 60,
+          "sum": 28,
+          "micro": 0.10218978102189781,
+          "macro": 0.10476851851851852,
+          "ci95": [
+            0.05522916666666667,
+            0.16240972222222216
+          ]
+        }
+      }
+    }
+  },
+  "boundary": {
+    "enumerated": {
+      "main_development": 97849,
+      "main_heldout": 241565
+    },
+    "selected": {
+      "main_development": 1678,
+      "main_heldout": 5995
+    },
+    "selected_by_pool": {
+      "main_development": {
+        "pairs": 57,
+        "blocks": 15
+      },
+      "main_heldout": {
+        "pairs": 223,
+        "blocks": 132
+      }
+    },
+    "original_reconstruction": {
+      "questions": 146,
+      "pairs": 16,
+      "blocks": 12,
+      "sum": 146,
+      "micro": 1.0,
+      "macro": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "minimum_margin_angstrom": 1.0015480997580646,
+      "questions_with_margin_below_one": 0
+    },
+    "reconstruction": {
+      "all": {
+        "questions": 430,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 354,
+        "micro": 0.8232558139534883,
+        "macro": 0.8137669671337817,
+        "ci95": [
+          0.7685017392210279,
+          0.8509902540754566
+        ],
+        "state_errors": 87
+      },
+      "0-0.25": {
+        "questions": 128,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 68,
+        "micro": 0.53125,
+        "macro": 0.5190972222222222,
+        "ci95": [
+          0.42534722222222215,
+          0.59375
+        ],
+        "state_errors": 70
+      },
+      "0.25-0.5": {
+        "questions": 115,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 102,
+        "micro": 0.8869565217391304,
+        "macro": 0.871031746031746,
+        "ci95": [
+          0.7881944444444445,
+          0.9365079365079366
+        ],
+        "state_errors": 14
+      },
+      "0.5-1": {
+        "questions": 111,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 108,
+        "micro": 0.972972972972973,
+        "macro": 0.96875,
+        "ci95": [
+          0.9270833333333334,
+          1.0
+        ],
+        "state_errors": 3
+      },
+      "1-2": {
+        "questions": 76,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 76,
+        "micro": 1.0,
+        "macro": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "state_errors": 0
+      },
+      "changed": {
+        "questions": 174,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 123,
+        "micro": 0.7068965517241379,
+        "macro": 0.6777726902726903,
+        "ci95": [
+          0.5510540674603176,
+          0.7813820843508342
+        ],
+        "state_errors": 53
+      },
+      "stable": {
+        "questions": 256,
+        "pairs": 16,
+        "blocks": 12,
+        "sum": 231,
+        "micro": 0.90234375,
+        "macro": 0.8914930555555555,
+        "ci95": [
+          0.8489583333333334,
+          0.9314453124999996
+        ],
+        "state_errors": 34
+      }
+    }
+  }
+}

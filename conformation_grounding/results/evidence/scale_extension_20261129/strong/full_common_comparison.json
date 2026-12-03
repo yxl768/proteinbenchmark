@@ -1,0 +1,292 @@
+{
+  "questions": 2006,
+  "states_per_model": 4012,
+  "complete_original_main_test": true,
+  "models": {
+    "qwen35_9b_archived": {
+      "name": "qwen35_9b_archived",
+      "questions": 2006,
+      "states": 4012,
+      "attempts": 4012,
+      "complete": true,
+      "missing_states": 0,
+      "state_scoring_failures": 0,
+      "all": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 659,
+        "group_macro": 0.3388697277800362,
+        "CI95": [
+          0.32773185647475417,
+          0.35079670279929
+        ]
+      },
+      "changed": {
+        "n": 672,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 6,
+        "group_macro": 0.011153198653198651,
+        "CI95": [
+          0.001893939393939394,
+          0.0242003367003367
+        ]
+      },
+      "stable": {
+        "n": 1334,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 653,
+        "group_macro": 0.48696338383838383,
+        "CI95": [
+          0.4798603219696969,
+          0.49330808080808086
+        ]
+      },
+      "evidence": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 13,
+        "group_macro": 0.004572324996432138,
+        "CI95": [
+          0.0017733832800797087,
+          0.008034015215934857
+        ]
+      }
+    },
+    "qwen35_27b_bf16_full": {
+      "name": "qwen35_27b_bf16_full",
+      "questions": 2006,
+      "states": 4012,
+      "attempts": 4012,
+      "complete": true,
+      "missing_states": 0,
+      "state_scoring_failures": 40,
+      "all": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 741,
+        "group_macro": 0.3838627039046411,
+        "CI95": [
+          0.36800056455088925,
+          0.4011167926120746
+        ]
+      },
+      "changed": {
+        "n": 672,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 86,
+        "group_macro": 0.1312146187146187,
+        "CI95": [
+          0.09562727203352203,
+          0.17326105029230032
+        ]
+      },
+      "stable": {
+        "n": 1334,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 655,
+        "group_macro": 0.49087902837902847,
+        "CI95": [
+          0.47806776845839344,
+          0.5042423866642617
+        ]
+      },
+      "evidence": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 98,
+        "group_macro": 0.04508524484173834,
+        "CI95": [
+          0.03475382700237272,
+          0.05616505358743588
+        ]
+      }
+    },
+    "gpt_oss_20b_sycl_full": {
+      "name": "gpt_oss_20b_sycl_full",
+      "questions": 2006,
+      "states": 4012,
+      "attempts": 4012,
+      "complete": true,
+      "missing_states": 0,
+      "state_scoring_failures": 609,
+      "all": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 1449,
+        "group_macro": 0.7360562785278695,
+        "CI95": [
+          0.7079422703594104,
+          0.7630984381517052
+        ]
+      },
+      "changed": {
+        "n": 672,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 479,
+        "group_macro": 0.7316109816109816,
+        "CI95": [
+          0.6792077020202021,
+          0.7834933469308468
+        ]
+      },
+      "stable": {
+        "n": 1334,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 970,
+        "group_macro": 0.7353831353831354,
+        "CI95": [
+          0.7025583964646465,
+          0.7676520817145817
+        ]
+      },
+      "evidence": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": 1101,
+        "group_macro": 0.5634329660438968,
+        "CI95": [
+          0.528136613945343,
+          0.5982057915854588
+        ]
+      },
+      "qwen35_9b_archived": {
+        "pair_delta": {
+          "n": 2006,
+          "blocks": 132,
+          "pairs": 223,
+          "sum": 790,
+          "group_macro": 0.39718655074783327,
+          "CI95": [
+            0.36584018821649034,
+            0.42617283048078164
+          ]
+        },
+        "evidence_delta": {
+          "n": 2006,
+          "blocks": 132,
+          "pairs": 223,
+          "sum": 1088,
+          "group_macro": 0.5588606410474648,
+          "CI95": [
+            0.5237813890248109,
+            0.5935554797666708
+          ]
+        }
+      },
+      "qwen35_27b_bf16_archived_anchor": {
+        "pair_delta": {
+          "n": 64,
+          "blocks": 32,
+          "pairs": 32,
+          "sum": 24,
+          "group_macro": 0.375,
+          "CI95": [
+            0.1875,
+            0.546875
+          ]
+        },
+        "evidence_delta": {
+          "n": 64,
+          "blocks": 32,
+          "pairs": 32,
+          "sum": 33,
+          "group_macro": 0.515625,
+          "CI95": [
+            0.359375,
+            0.65625
+          ]
+        }
+      },
+      "new_response_sha256": "3e608d0afc66461add1d15c37dfcca1d16fab7e79edf91d20a782b45a7e85f9e"
+    }
+  },
+  "paired_group_bootstrap": {
+    "qwen35_9b_archived minus qwen35_27b_bf16_full": {
+      "pair_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -82,
+        "group_macro": -0.044992976124604914,
+        "CI95": [
+          -0.06160423856446583,
+          -0.029432769877253805
+        ]
+      },
+      "evidence_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -85,
+        "group_macro": -0.04051291984530621,
+        "CI95": [
+          -0.05247946894312898,
+          -0.029327056527577364
+        ]
+      }
+    },
+    "qwen35_9b_archived minus gpt_oss_20b_sycl_full": {
+      "pair_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -790,
+        "group_macro": -0.39718655074783327,
+        "CI95": [
+          -0.42617283048078164,
+          -0.36584018821649034
+        ]
+      },
+      "evidence_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -1088,
+        "group_macro": -0.5588606410474648,
+        "CI95": [
+          -0.5935554797666708,
+          -0.5237813890248109
+        ]
+      }
+    },
+    "qwen35_27b_bf16_full minus gpt_oss_20b_sycl_full": {
+      "pair_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -708,
+        "group_macro": -0.3521935746232283,
+        "CI95": [
+          -0.3840396641491575,
+          -0.31917002491618635
+        ]
+      },
+      "evidence_delta": {
+        "n": 2006,
+        "blocks": 132,
+        "pairs": 223,
+        "sum": -1003,
+        "group_macro": -0.5183477212021584,
+        "CI95": [
+          -0.5560940843399076,
+          -0.4803626406436878
+        ]
+      }
+    }
+  },
+  "claim_scope": "Three pinned model/configuration combinations on the original main holdout. These data do not establish a statement about every general-purpose model.",
+  "generation_failures_remain_in_denominator": true,
+  "scorer_sha256": "b918ddc598b1680d5726ae649ab40651665fc635730b8a01f32217f1e482af5a"
+}

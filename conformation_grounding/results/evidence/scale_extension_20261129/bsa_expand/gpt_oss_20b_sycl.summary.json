@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "records": 36,
+  "new_conservative_groups": 6,
+  "conditions": {
+    "full_atoms": {
+      "denominator": 6,
+      "json_valid": 6,
+      "schema_valid": 6,
+      "answer_correct": 0,
+      "complete_correct": 0,
+      "missing": 0
+    },
+    "swapped_atoms": {
+      "denominator": 6,
+      "json_valid": 6,
+      "schema_valid": 6,
+      "answer_correct": 0,
+      "complete_correct": 0,
+      "missing": 0
+    },
+    "se3_atoms": {
+      "denominator": 6,
+      "json_valid": 6,
+      "schema_valid": 6,
+      "answer_correct": 0,
+      "complete_correct": 0,
+      "missing": 0
+    },
+    "surface_facts": {
+      "denominator": 6,
+      "json_valid": 5,
+      "schema_valid": 5,
+      "answer_correct": 5,
+      "complete_correct": 5,
+      "missing": 1
+    },
+    "sequence_only": {
+      "denominator": 6,
+      "json_valid": 6,
+      "schema_valid": 6,
+      "answer_correct": 6,
+      "complete_correct": 6,
+      "missing": 0
+    },
+    "missing_B": {
+      "denominator": 6,
+      "json_valid": 6,
+      "schema_valid": 6,
+      "answer_correct": 6,
+      "complete_correct": 0,
+      "missing": 0
+    }
+  },
+  "per_request_sha256": "d0b9f0c387ccf7476197f0e31d1c1aa750e601e93a68e344f37bcb761c5285cb",
+  "protocol_sha256": "9e16f642095cb95afedafc710682ef5f0c473417927dacc3fc9d002717d81160",
+  "limitations": [
+    "Prompt-size-selected panel, not a family population sample.",
+    "Prior hemoglobin, TIM/OMP and SOD1 groups are not independent new groups.",
+    "Family diversity does not establish training-family isolation.",
+    "Numerical surface stability does not quantify coordinate uncertainty."
+  ]
+}

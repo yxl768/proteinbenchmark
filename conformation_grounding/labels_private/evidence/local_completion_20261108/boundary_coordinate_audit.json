@@ -1,0 +1,17 @@
+{
+  "parser": "Biopython MMCIF2Dict, separate from Gemmi candidate generation",
+  "pair_states_checked": 560,
+  "distinct_raw_files": 552,
+  "dates_checked": 560,
+  "questions": 7673,
+  "verified_CA_endpoint_observations": 30692,
+  "max_prompt_distance_difference_angstrom": 0.0,
+  "old_released_or_quarantined_query_overlap": 0,
+  "visible_requests": {
+    "main_development": 3356,
+    "main_heldout": 11990
+  },
+  "model_input_archive_sha256": "b0aacc9694452ccbec47d17c14bc17351d55e0246218fce929ba0ddc3e655d81",
+  "archive_bytes": 5587011,
+  "routing_sha256": "9218ffdca2420a1d79f879eb4468c817a3fcfed41a2a69d436817a4bfd33916a"
+}

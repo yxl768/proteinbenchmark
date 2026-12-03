@@ -1,0 +1,2332 @@
+{
+  "geometry_rows": 67,
+  "annotations": {
+    "cached_2YPI_1YPI": {
+      "chains": [
+        "1YPI|A",
+        "1YPI|B",
+        "2YPI|A",
+        "2YPI|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "c79163f1d8be1936b97a4fa08ca64cd918c6819516a2c24eecbfc0f78d63a0bb"
+        ],
+        "pfam": [
+          "PF00121"
+        ],
+        "cath": [
+          "3.20.20.70"
+        ],
+        "ecod": [
+          "2002.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "0": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "1": {
+          "sequence": [
+            "c79163f1d8be1936b97a4fa08ca64cd918c6819516a2c24eecbfc0f78d63a0bb"
+          ],
+          "pfam": [
+            "PF00121"
+          ],
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1MKV_2BPP": {
+      "chains": [
+        "1MKV|A",
+        "2BPP|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "70bae12827da2f2c07b6a39670065c8f1a25cc3a5c723c8fde62ffaaeb02e279"
+        ],
+        "pfam": [
+          "PF00068"
+        ],
+        "cath": [
+          "1.20.90.10"
+        ],
+        "ecod": [
+          "371.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "06c34cbae81bca67",
+      "group_members": [
+        "cached_1MKV_2BPP"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1P7L_1FUG": {
+      "chains": [
+        "1FUG|A",
+        "1FUG|B",
+        "1P7L|A",
+        "1P7L|B",
+        "1P7L|C",
+        "1P7L|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "ec5d2966ecf1dbff3c5982939eaf20a12899645c31cdf4d0ee20d5baec6bfd34"
+        ],
+        "pfam": [
+          "PF00438",
+          "PF02772",
+          "PF02773"
+        ],
+        "cath": [
+          "3.30.300.10"
+        ],
+        "ecod": [
+          "327.17"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "a2ac33ad56b7143d",
+      "group_members": [
+        "cached_1FUG_1RG9",
+        "cached_1P7L_1FUG"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1FUG_1RG9": {
+      "chains": [
+        "1FUG|A",
+        "1FUG|B",
+        "1RG9|A",
+        "1RG9|B",
+        "1RG9|C",
+        "1RG9|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "ec5d2966ecf1dbff3c5982939eaf20a12899645c31cdf4d0ee20d5baec6bfd34"
+        ],
+        "pfam": [
+          "PF00438",
+          "PF02772",
+          "PF02773"
+        ],
+        "cath": [
+          "3.30.300.10"
+        ],
+        "ecod": [
+          "327.17"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "a2ac33ad56b7143d",
+      "group_members": [
+        "cached_1FUG_1RG9",
+        "cached_1P7L_1FUG"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1DED_1D7F": {
+      "chains": [
+        "1D7F|A",
+        "1D7F|B",
+        "1DED|A",
+        "1DED|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "32ca22f0419974b325e1f63d0cb661fd03fa7f7245e78084756174f83cbe1286"
+        ],
+        "pfam": [
+          "PF00128",
+          "PF00686",
+          "PF01833",
+          "PF02806"
+        ],
+        "cath": [
+          "2.60.40.10",
+          "2.60.40.1180",
+          "3.20.20.80"
+        ],
+        "ecod": [
+          "11.1",
+          "12.1",
+          "2002.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "0": {
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "1": {
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "SOD1": {
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_4DBV_3DBV": {
+      "chains": [
+        "3DBV|O",
+        "3DBV|P",
+        "3DBV|Q",
+        "3DBV|R",
+        "4DBV|O",
+        "4DBV|P",
+        "4DBV|Q",
+        "4DBV|R"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "0799fd218212db7835497aa89a2db22bc9a5104ed2802d6b2017c0bf5b8010da"
+        ],
+        "pfam": [
+          "PF00044",
+          "PF02800"
+        ],
+        "cath": [
+          "3.30.360.10",
+          "3.40.50.720"
+        ],
+        "ecod": [
+          "2003.1",
+          "298.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "203ecfd17d31199d",
+      "group_members": [
+        "cached_1A72_1A71",
+        "cached_4DBV_3DBV"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_2AD8_2AD7": {
+      "chains": [
+        "2AD7|A",
+        "2AD7|B",
+        "2AD7|C",
+        "2AD7|D",
+        "2AD8|A",
+        "2AD8|B",
+        "2AD8|C",
+        "2AD8|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "4b581524ab762116d6060512d1fa25e89537d095bd65ab1b256c6559c6a0cb5e",
+          "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c"
+        ],
+        "pfam": [
+          "PF01011",
+          "PF02315"
+        ],
+        "cath": [
+          "2.140.10.10",
+          "4.10.160.10"
+        ],
+        "ecod": [
+          "5.1",
+          "582.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "ced04e61d8e83aad",
+      "group_members": [
+        "cached_2AD7_4AAH",
+        "cached_2AD8_2AD6",
+        "cached_2AD8_2AD7",
+        "cached_2AD8_4AAH",
+        "cached_4AAH_2AD6"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_2AD8_4AAH": {
+      "chains": [
+        "2AD8|A",
+        "2AD8|B",
+        "2AD8|C",
+        "2AD8|D",
+        "4AAH|A",
+        "4AAH|B",
+        "4AAH|C",
+        "4AAH|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "4b581524ab762116d6060512d1fa25e89537d095bd65ab1b256c6559c6a0cb5e",
+          "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c"
+        ],
+        "pfam": [
+          "PF01011",
+          "PF02315"
+        ],
+        "cath": [
+          "2.140.10.10",
+          "4.10.160.10"
+        ],
+        "ecod": [
+          "5.1",
+          "582.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "ced04e61d8e83aad",
+      "group_members": [
+        "cached_2AD7_4AAH",
+        "cached_2AD8_2AD6",
+        "cached_2AD8_2AD7",
+        "cached_2AD8_4AAH",
+        "cached_4AAH_2AD6"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_2AD8_2AD6": {
+      "chains": [
+        "2AD6|A",
+        "2AD6|B",
+        "2AD6|C",
+        "2AD6|D",
+        "2AD8|A",
+        "2AD8|B",
+        "2AD8|C",
+        "2AD8|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "4b581524ab762116d6060512d1fa25e89537d095bd65ab1b256c6559c6a0cb5e",
+          "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c"
+        ],
+        "pfam": [
+          "PF01011",
+          "PF02315"
+        ],
+        "cath": [
+          "2.140.10.10",
+          "4.10.160.10"
+        ],
+        "ecod": [
+          "5.1",
+          "582.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "ced04e61d8e83aad",
+      "group_members": [
+        "cached_2AD7_4AAH",
+        "cached_2AD8_2AD6",
+        "cached_2AD8_2AD7",
+        "cached_2AD8_4AAH",
+        "cached_4AAH_2AD6"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_2AD7_4AAH": {
+      "chains": [
+        "2AD7|A",
+        "2AD7|B",
+        "2AD7|C",
+        "2AD7|D",
+        "4AAH|A",
+        "4AAH|B",
+        "4AAH|C",
+        "4AAH|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "4b581524ab762116d6060512d1fa25e89537d095bd65ab1b256c6559c6a0cb5e",
+          "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c"
+        ],
+        "pfam": [
+          "PF01011",
+          "PF02315"
+        ],
+        "cath": [
+          "2.140.10.10",
+          "4.10.160.10"
+        ],
+        "ecod": [
+          "5.1",
+          "582.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "ced04e61d8e83aad",
+      "group_members": [
+        "cached_2AD7_4AAH",
+        "cached_2AD8_2AD6",
+        "cached_2AD8_2AD7",
+        "cached_2AD8_4AAH",
+        "cached_4AAH_2AD6"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_4AAH_2AD6": {
+      "chains": [
+        "2AD6|A",
+        "2AD6|B",
+        "2AD6|C",
+        "2AD6|D",
+        "4AAH|A",
+        "4AAH|B",
+        "4AAH|C",
+        "4AAH|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "4b581524ab762116d6060512d1fa25e89537d095bd65ab1b256c6559c6a0cb5e",
+          "613c94f45ca55321225377321bd28ebb612bb22c4ea8d19c9a804f21b7cd7e8c"
+        ],
+        "pfam": [
+          "PF01011",
+          "PF02315"
+        ],
+        "cath": [
+          "2.140.10.10",
+          "4.10.160.10"
+        ],
+        "ecod": [
+          "5.1",
+          "582.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "ced04e61d8e83aad",
+      "group_members": [
+        "cached_2AD7_4AAH",
+        "cached_2AD8_2AD6",
+        "cached_2AD8_2AD7",
+        "cached_2AD8_4AAH",
+        "cached_4AAH_2AD6"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1D5I_1D6V": {
+      "chains": [
+        "1D5I|H",
+        "1D5I|L",
+        "1D6V|H",
+        "1D6V|L"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "a74d11da256f01858328cd90c1ced75fcdc06d27722b0a8b1e00c24563402067",
+          "c5dda330476459995f2cdfe7ee90560eeac9192f8f88ced455d3bed9129bda67"
+        ],
+        "pfam": [
+          "PF07654"
+        ],
+        "cath": [
+          "2.60.40.10"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1YEC_1YEF": {
+      "chains": [
+        "1YEC|H",
+        "1YEC|L",
+        "1YEF|H",
+        "1YEF|L"
+      ],
+      "missing_annotations": [
+        "1YEC|L",
+        "1YEF|L"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "53b80df1d5342adae2054507a58f809fe4a3f43075b4f973d9ac075791c04f0a",
+          "d0e005837ddee0e305e5d2530e79055bbe856900ffeee623530edaa29429ace7"
+        ],
+        "pfam": [
+          "PF07654"
+        ],
+        "cath": [
+          "2.60.40.10"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {
+        "SOD1": {
+          "ecod": [
+            "11.1"
+          ]
+        }
+      }
+    },
+    "cached_1M71_1M7I": {
+      "chains": [
+        "1M71|A",
+        "1M71|B",
+        "1M7I|A",
+        "1M7I|B"
+      ],
+      "missing_annotations": [
+        "1M71|A",
+        "1M7I|A"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "42833009c1709800845fefd545f9fc81e43c5cb3e80fc79a8a17a89ac490db4d",
+          "dcac7cae6f62978a81aae981f0feaefd134733ddeb29cabb75e48c577258fc64"
+        ],
+        "pfam": [
+          "PF07686"
+        ],
+        "cath": [
+          "2.60.40.10"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {
+        "SOD1": {
+          "ecod": [
+            "11.1"
+          ]
+        }
+      }
+    },
+    "cached_9O2A_9O2I": {
+      "chains": [
+        "9O2A|A",
+        "9O2A|B",
+        "9O2I|A",
+        "9O2I|B"
+      ],
+      "missing_annotations": [
+        "9O2A|A",
+        "9O2A|B",
+        "9O2I|A",
+        "9O2I|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "85e3663314c383188c174e6be5d270cdb167074792f21f0d2d23394e4ead8088",
+          "f134cb583f2ff4f3f35ab708911d817d6ce1c70a673afdf23b321303b8b00c99"
+        ],
+        "pfam": [
+          "PF03662",
+          "PF32482"
+        ],
+        "cath": [],
+        "ecod": []
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_1NHG_1NHW": {
+      "chains": [
+        "1NHG|A",
+        "1NHG|B",
+        "1NHG|C",
+        "1NHG|D",
+        "1NHW|A",
+        "1NHW|B",
+        "1NHW|C",
+        "1NHW|D"
+      ],
+      "missing_annotations": [
+        "1NHG|A",
+        "1NHG|B",
+        "1NHG|C",
+        "1NHG|D",
+        "1NHW|A",
+        "1NHW|B",
+        "1NHW|C",
+        "1NHW|D"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "56d87bd668642cc6b5715082e745662694875f618e4798f51ceb77e75a73f3ce",
+          "7d35e16d64ccd5c6755f8444a091937aca96d99ed28c6e6bdfd4af2cd8772759"
+        ],
+        "pfam": [],
+        "cath": [
+          "1.10.8.400",
+          "3.40.50.720"
+        ],
+        "ecod": [
+          "2003.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_1ALW_1ALV": {
+      "chains": [
+        "1ALV|A",
+        "1ALV|B",
+        "1ALW|A",
+        "1ALW|B"
+      ],
+      "missing_annotations": [
+        "1ALV|A",
+        "1ALV|B",
+        "1ALW|A",
+        "1ALW|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "ba482ec1ef3f31835d5da71d0109195450b14dcc26ab9bd2cfbde19dded2b1c1"
+        ],
+        "pfam": [],
+        "cath": [
+          "1.10.238.10"
+        ],
+        "ecod": [
+          "108.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_1RZL_1UVC": {
+      "chains": [
+        "1RZL|A",
+        "1UVC|A",
+        "1UVC|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1RZL_1UVB": {
+      "chains": [
+        "1RZL|A",
+        "1UVB|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1RZL_1UVA": {
+      "chains": [
+        "1RZL|A",
+        "1UVA|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1UVC_1UVB": {
+      "chains": [
+        "1UVB|A",
+        "1UVC|A",
+        "1UVC|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1UVC_1UVA": {
+      "chains": [
+        "1UVA|A",
+        "1UVC|A",
+        "1UVC|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1UVB_1UVA": {
+      "chains": [
+        "1UVA|A",
+        "1UVB|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "23e4198e83c6bdc70e85462662df12c7506df6678e5bdd8aae8cf1ecba3e4315"
+        ],
+        "pfam": [
+          "PF00234"
+        ],
+        "cath": [
+          "1.10.110.10"
+        ],
+        "ecod": [
+          "185.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "509ff0fb3d0dfaa5",
+      "group_members": [
+        "cached_1RZL_1UVA",
+        "cached_1RZL_1UVB",
+        "cached_1RZL_1UVC",
+        "cached_1UVB_1UVA",
+        "cached_1UVC_1UVA",
+        "cached_1UVC_1UVB"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1UBR_1UBM": {
+      "chains": [
+        "1UBM|L",
+        "1UBM|S",
+        "1UBR|L",
+        "1UBR|S"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "5b3bf443cd451a74953a0f3a8b319256a184c044ea33d6bc772a298d2c1ac403",
+          "d604ed3fae4302604003e3b8fff2dca59af3495f24859a66060e0ae83ed0df90"
+        ],
+        "pfam": [
+          "PF00374",
+          "PF01058",
+          "PF14720",
+          "PF27537"
+        ],
+        "cath": [
+          "1.10.645.10",
+          "3.40.50.700",
+          "4.10.480.10"
+        ],
+        "ecod": [
+          "2007.1",
+          "244.4",
+          "4024.1",
+          "4025.1",
+          "4046.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "d21741c437d34ac0",
+      "group_members": [
+        "cached_1UBR_1UBM",
+        "cached_4B1F_2JFY"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1DQX_1DQW": {
+      "chains": [
+        "1DQW|A",
+        "1DQW|B",
+        "1DQX|A",
+        "1DQX|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "ce69b379b84b801d8668b6a72d5822a422435fcc5721f5bc97bd737665fa0b0c"
+        ],
+        "pfam": [
+          "PF00215"
+        ],
+        "cath": [
+          "3.20.20.70"
+        ],
+        "ecod": [
+          "2002.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "0": {
+          "sequence": [
+            "ce69b379b84b801d8668b6a72d5822a422435fcc5721f5bc97bd737665fa0b0c"
+          ],
+          "pfam": [
+            "PF00215"
+          ],
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "1": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_2YZ7_3VDQ": {
+      "chains": [
+        "2YZ7|A",
+        "2YZ7|B",
+        "2YZ7|C",
+        "2YZ7|D",
+        "3VDQ|A",
+        "3VDQ|B",
+        "3VDQ|C",
+        "3VDQ|D"
+      ],
+      "missing_annotations": [
+        "2YZ7|A",
+        "2YZ7|B",
+        "2YZ7|C",
+        "2YZ7|D",
+        "3VDQ|A",
+        "3VDQ|B",
+        "3VDQ|C",
+        "3VDQ|D"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "3ce2bdd8ca6d0687718e1ba9cc9426312718b141626d539e2178a164f5c83c7e"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.40.50.720"
+        ],
+        "ecod": [
+          "2003.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_2YZ7_3VDR": {
+      "chains": [
+        "2YZ7|A",
+        "2YZ7|B",
+        "2YZ7|C",
+        "2YZ7|D",
+        "3VDR|A",
+        "3VDR|B",
+        "3VDR|C",
+        "3VDR|D"
+      ],
+      "missing_annotations": [
+        "2YZ7|A",
+        "2YZ7|B",
+        "2YZ7|C",
+        "2YZ7|D",
+        "3VDR|A",
+        "3VDR|B",
+        "3VDR|C",
+        "3VDR|D"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "3ce2bdd8ca6d0687718e1ba9cc9426312718b141626d539e2178a164f5c83c7e"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.40.50.720"
+        ],
+        "ecod": [
+          "2003.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_3VDQ_3VDR": {
+      "chains": [
+        "3VDQ|A",
+        "3VDQ|B",
+        "3VDQ|C",
+        "3VDQ|D",
+        "3VDR|A",
+        "3VDR|B",
+        "3VDR|C",
+        "3VDR|D"
+      ],
+      "missing_annotations": [
+        "3VDQ|A",
+        "3VDQ|B",
+        "3VDQ|C",
+        "3VDQ|D",
+        "3VDR|A",
+        "3VDR|B",
+        "3VDR|C",
+        "3VDR|D"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "3ce2bdd8ca6d0687718e1ba9cc9426312718b141626d539e2178a164f5c83c7e"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.40.50.720"
+        ],
+        "ecod": [
+          "2003.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_4B1F_2JFY": {
+      "chains": [
+        "2JFY|A",
+        "2JFY|B",
+        "4B1F|A",
+        "4B1F|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "b1a3755012c170ecc5f57659385e17a18913b438f5bfcf77ce6945dd21b81e05"
+        ],
+        "pfam": [
+          "PF01177"
+        ],
+        "cath": [
+          "3.40.50.1860"
+        ],
+        "ecod": [
+          "2007.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "d21741c437d34ac0",
+      "group_members": [
+        "cached_1UBR_1UBM",
+        "cached_4B1F_2JFY"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_5YG0_5GVL": {
+      "chains": [
+        "5GVL|A",
+        "5GVL|B",
+        "5YG0|A",
+        "5YG0|B"
+      ],
+      "missing_annotations": [
+        "5GVL|A",
+        "5GVL|B",
+        "5YG0|A",
+        "5YG0|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "a18bdcd0bc8c6c86765704c8a80998c702b321cee99d0a23a8910fdc0d15d5fc"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.40.640.10",
+          "3.90.1150.10"
+        ],
+        "ecod": [
+          "3016.1",
+          "7577.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_5GVL_5GVK": {
+      "chains": [
+        "5GVK|A",
+        "5GVK|B",
+        "5GVL|A",
+        "5GVL|B"
+      ],
+      "missing_annotations": [
+        "5GVK|A",
+        "5GVK|B",
+        "5GVL|A",
+        "5GVL|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "a18bdcd0bc8c6c86765704c8a80998c702b321cee99d0a23a8910fdc0d15d5fc"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.40.640.10",
+          "3.90.1150.10"
+        ],
+        "ecod": [
+          "3016.1",
+          "7577.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {}
+    },
+    "cached_1CBI_1CBR": {
+      "chains": [
+        "1CBI|A",
+        "1CBI|B",
+        "1CBR|A",
+        "1CBR|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "018f8fea17e181c25b66043134233496e5e77ccfffe9fa3737978f99a2c8ffbc"
+        ],
+        "pfam": [
+          "PF00061"
+        ],
+        "cath": [
+          "2.40.128.20"
+        ],
+        "ecod": [
+          "9.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "e004c6343a546234",
+      "group_members": [
+        "cached_1CBI_1CBR"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_3VI7_1IYH": {
+      "chains": [
+        "1IYH|A",
+        "1IYH|C",
+        "3VI7|A",
+        "3VI7|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b"
+        ],
+        "pfam": [
+          "PF02798",
+          "PF14497"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_3VI7_3VI5": {
+      "chains": [
+        "3VI5|A",
+        "3VI5|D",
+        "3VI7|A",
+        "3VI7|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b"
+        ],
+        "pfam": [
+          "PF02798",
+          "PF14497"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_3VI7_2CVD": {
+      "chains": [
+        "2CVD|A",
+        "2CVD|D",
+        "3VI7|A",
+        "3VI7|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b"
+        ],
+        "pfam": [
+          "PF02798",
+          "PF14497"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1IYH_3VI5": {
+      "chains": [
+        "1IYH|A",
+        "1IYH|C",
+        "3VI5|A",
+        "3VI5|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b"
+        ],
+        "pfam": [
+          "PF02798",
+          "PF14497"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_3VI5_2CVD": {
+      "chains": [
+        "2CVD|A",
+        "2CVD|D",
+        "3VI5|A",
+        "3VI5|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b"
+        ],
+        "pfam": [
+          "PF02798",
+          "PF14497"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_2GTU_1XW5": {
+      "chains": [
+        "1XW5|A",
+        "1XW5|B",
+        "2GTU|A",
+        "2GTU|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "7414de75da2cd77af6c88caa964acd013583bb800928daebbd19c57daae74aec"
+        ],
+        "pfam": [
+          "PF00043",
+          "PF02798"
+        ],
+        "cath": [
+          "1.20.1050.10",
+          "3.40.30.10"
+        ],
+        "ecod": [
+          "109.1",
+          "2485.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "981f5d39daed550e",
+      "group_members": [
+        "cached_1IYH_3VI5",
+        "cached_2GTU_1XW5",
+        "cached_3VI5_2CVD",
+        "cached_3VI7_1IYH",
+        "cached_3VI7_2CVD",
+        "cached_3VI7_3VI5"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_1A72_1A71": {
+      "chains": [
+        "1A71|A",
+        "1A71|B",
+        "1A72|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "5c572f54a020296722e36932f87b7fc925096b737c8cca3d19a7e40bc6336256"
+        ],
+        "pfam": [
+          "PF00107",
+          "PF08240"
+        ],
+        "cath": [
+          "3.40.50.720",
+          "3.90.180.10"
+        ],
+        "ecod": [
+          "2003.1",
+          "236.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {},
+      "conservative_group": "203ecfd17d31199d",
+      "group_members": [
+        "cached_1A72_1A71",
+        "cached_4DBV_3DBV"
+      ],
+      "component_contains_previous_group": false
+    },
+    "cached_3RK8_3PUE": {
+      "chains": [
+        "3PUE|A",
+        "3PUE|B",
+        "3RK8|A",
+        "3RK8|B"
+      ],
+      "missing_annotations": [
+        "3PUE|A",
+        "3PUE|B",
+        "3RK8|A",
+        "3RK8|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "fc5153b373d101d63f20c745a71a4601be7706075b18fefa1e7a25952d1ed44b"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.20.20.70"
+        ],
+        "ecod": [
+          "2002.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {
+        "0": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "1": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        }
+      }
+    },
+    "cached_3PUE_3U8G": {
+      "chains": [
+        "3PUE|A",
+        "3PUE|B",
+        "3U8G|A",
+        "3U8G|B"
+      ],
+      "missing_annotations": [
+        "3PUE|A",
+        "3PUE|B",
+        "3U8G|A",
+        "3U8G|B"
+      ],
+      "state_annotations_agree": false,
+      "signatures": {
+        "sequence": [
+          "fc5153b373d101d63f20c745a71a4601be7706075b18fefa1e7a25952d1ed44b"
+        ],
+        "pfam": [],
+        "cath": [
+          "3.20.20.70"
+        ],
+        "ecod": [
+          "2002.1"
+        ]
+      },
+      "eligible": false,
+      "old_overlap": {
+        "0": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        },
+        "1": {
+          "cath": [
+            "3.20.20.70"
+          ],
+          "ecod": [
+            "2002.1"
+          ]
+        }
+      }
+    },
+    "cached_1YAZ_1B4L": {
+      "chains": [
+        "1B4L|A",
+        "1YAZ|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1YAZ_1JCV": {
+      "chains": [
+        "1JCV|A",
+        "1YAZ|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1YAZ_2JCW": {
+      "chains": [
+        "1YAZ|A",
+        "2JCW|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1YAZ_1YSO": {
+      "chains": [
+        "1YAZ|A",
+        "1YSO|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1B4L_1JCV": {
+      "chains": [
+        "1B4L|A",
+        "1JCV|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1JCV_1YSO": {
+      "chains": [
+        "1JCV|A",
+        "1YSO|A"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "8aaea8d59acbcb495f962cde402a8007bd236f55c7847ab479ec2ee605868203"
+        ],
+        "pfam": [
+          "PF00080"
+        ],
+        "cath": [
+          "2.60.40.200"
+        ],
+        "ecod": [
+          "11.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "SOD1": {
+          "pfam": [
+            "PF00080"
+          ],
+          "cath": [
+            "2.60.40.200"
+          ],
+          "ecod": [
+            "11.1"
+          ]
+        }
+      },
+      "conservative_group": "a19761951cde9b38",
+      "group_members": [
+        "cached_1B4L_1JCV",
+        "cached_1D5I_1D6V",
+        "cached_1DED_1D7F",
+        "cached_1DQX_1DQW",
+        "cached_1JCV_1YSO",
+        "cached_1YAZ_1B4L",
+        "cached_1YAZ_1JCV",
+        "cached_1YAZ_1YSO",
+        "cached_1YAZ_2JCW",
+        "cached_2YPI_1YPI",
+        "old_0",
+        "old_1",
+        "old_SOD1"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_2HHB_1HHO": {
+      "chains": [
+        "1HHO|A",
+        "1HHO|B",
+        "2HHB|A",
+        "2HHB|B",
+        "2HHB|C",
+        "2HHB|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+          "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+            "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_2HHB_1HGC": {
+      "chains": [
+        "1HGC|A",
+        "1HGC|B",
+        "1HGC|C",
+        "1HGC|D",
+        "2HHB|A",
+        "2HHB|B",
+        "2HHB|C",
+        "2HHB|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+          "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+            "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1HHO_1HGC": {
+      "chains": [
+        "1HGC|A",
+        "1HGC|B",
+        "1HGC|C",
+        "1HGC|D",
+        "1HHO|A",
+        "1HHO|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+          "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+            "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1K1K_6L5V": {
+      "chains": [
+        "1K1K|A",
+        "1K1K|B",
+        "6L5V|A",
+        "6L5V|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "08d6fe6bddbba16cb4ef41973d37fed69b27b70349ecded02f28e9ad4b434b1e",
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_1K1K_3S65": {
+      "chains": [
+        "1K1K|A",
+        "1K1K|B",
+        "3S65|A",
+        "3S65|B",
+        "3S65|C",
+        "3S65|D"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "08d6fe6bddbba16cb4ef41973d37fed69b27b70349ecded02f28e9ad4b434b1e",
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    },
+    "cached_6L5V_3S65": {
+      "chains": [
+        "3S65|A",
+        "3S65|B",
+        "3S65|C",
+        "3S65|D",
+        "6L5V|A",
+        "6L5V|B"
+      ],
+      "missing_annotations": [],
+      "state_annotations_agree": true,
+      "signatures": {
+        "sequence": [
+          "08d6fe6bddbba16cb4ef41973d37fed69b27b70349ecded02f28e9ad4b434b1e",
+          "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+        ],
+        "pfam": [
+          "PF00042"
+        ],
+        "cath": [
+          "1.10.490.10"
+        ],
+        "ecod": [
+          "106.1"
+        ]
+      },
+      "eligible": true,
+      "old_overlap": {
+        "2": {
+          "sequence": [
+            "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675"
+          ],
+          "pfam": [
+            "PF00042"
+          ],
+          "cath": [
+            "1.10.490.10"
+          ],
+          "ecod": [
+            "106.1"
+          ]
+        }
+      },
+      "conservative_group": "d29eff4bf2b46a6e",
+      "group_members": [
+        "cached_1HHO_1HGC",
+        "cached_1K1K_3S65",
+        "cached_1K1K_6L5V",
+        "cached_2HHB_1HGC",
+        "cached_2HHB_1HHO",
+        "cached_6L5V_3S65",
+        "old_2"
+      ],
+      "component_contains_previous_group": true
+    }
+  },
+  "prior_groups": {
+    "0": {
+      "sequence": [
+        "ce69b379b84b801d8668b6a72d5822a422435fcc5721f5bc97bd737665fa0b0c"
+      ],
+      "pfam": [
+        "PF00215"
+      ],
+      "ecod": [
+        "2002.1"
+      ],
+      "cath": [
+        "3.20.20.70"
+      ]
+    },
+    "1": {
+      "sequence": [
+        "c79163f1d8be1936b97a4fa08ca64cd918c6819516a2c24eecbfc0f78d63a0bb"
+      ],
+      "pfam": [
+        "PF00121"
+      ],
+      "ecod": [
+        "2002.1"
+      ],
+      "cath": [
+        "3.20.20.70"
+      ]
+    },
+    "2": {
+      "sequence": [
+        "625c708d1e51d4df14c88a2fc08ec59355f96b51c0ea7a0a5eb5a910b92a0675",
+        "f01c9c95659c68488313db7ec922b165fcced63b80efd673e5410e311d20f60e"
+      ],
+      "pfam": [
+        "PF00042"
+      ],
+      "ecod": [
+        "106.1"
+      ],
+      "cath": [
+        "1.10.490.10"
+      ]
+    },
+    "SOD1": {
+      "pfam": [
+        "PF00080"
+      ],
+      "cath": [
+        "2.60.40.200"
+      ],
+      "ecod": [
+        "11.1"
+      ]
+    }
+  },
+  "old_conservative_groups": 3,
+  "chains_sha256": "6992613fb94ea59001e01c4819bb43d5e2e52bbbe2c2266e8373c21e4ba0fb85",
+  "scope": "Independence from previous BSA groups; no claim of training-family isolation. All assembly chains, not only the selected interface, must have matching complete annotations."
+}

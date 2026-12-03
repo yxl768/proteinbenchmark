@@ -1,0 +1,328 @@
+[
+  {
+    "questions": 2006,
+    "structure_pairs": 223,
+    "sequence_groups": 223,
+    "groups": 132,
+    "unit": "paired_question",
+    "main": true,
+    "id": "contact",
+    "rows": 12036,
+    "models": {
+      "Qwen3.5-9B BF16": 4012,
+      "Qwen3.5-27B BF16": 4012,
+      "GPT-OSS-20B MXFP4": 4012
+    },
+    "conditions": {
+      "coordinates": 12036
+    },
+    "labels_path": "labels_private/contact.jsonl",
+    "response_path": "results/responses/contact.jsonl"
+  },
+  {
+    "questions": 86,
+    "groups": 57,
+    "primary_quality_questions": 59,
+    "primary_quality_groups": 45,
+    "requests_per_model": 515,
+    "unit": "paired_question",
+    "main": true,
+    "id": "distance",
+    "rows": 2060,
+    "models": {
+      "Qwen3.5-9B GPU BF16": 515,
+      "Fold2Reason GPU BF16": 515,
+      "Llama3-8B GPU FP16": 515,
+      "Qwen3.5-27B CPU FP32": 515
+    },
+    "conditions": {
+      "paired": 344,
+      "facts": 344,
+      "fixed_tools": 344,
+      "agent": 344,
+      "swapped": 228,
+      "se3": 228,
+      "missing": 228
+    },
+    "labels_path": "labels_private/distance.jsonl",
+    "response_path": "results/responses/distance.jsonl"
+  },
+  {
+    "questions": 14,
+    "groups": 10,
+    "external_questions": 9,
+    "external_groups": 8,
+    "overlap_questions": 5,
+    "overlap_groups": 2,
+    "requests_per_model": 86,
+    "unit": "paired_question",
+    "main": true,
+    "id": "functional",
+    "rows": 344,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 86,
+      "Fold2Reason CPU FP32": 86,
+      "Llama3-8B CPU FP32": 86,
+      "Qwen3.5-27B CPU FP32": 86
+    },
+    "conditions": {
+      "paired": 56,
+      "facts": 56,
+      "fixed_tools": 56,
+      "agent": 56,
+      "swapped": 40,
+      "se3": 40,
+      "missing": 40
+    },
+    "labels_path": "labels_private/functional.jsonl",
+    "response_path": "results/responses/functional.jsonl"
+  },
+  {
+    "questions": 62,
+    "functional_questions": 14,
+    "distance_representatives": 48,
+    "unit": "paired_question",
+    "main": true,
+    "id": "gpt_distance_controls",
+    "rows": 248,
+    "models": {
+      "GPT-OSS-20B MXFP4": 248
+    },
+    "conditions": {
+      "paired": 62,
+      "sequence_only": 62,
+      "identical_A": 62,
+      "renumbered": 62
+    },
+    "labels_path": "labels_private/gpt_distance_controls.jsonl",
+    "response_path": "results/responses/gpt_distance_controls.jsonl"
+  },
+  {
+    "questions": 64,
+    "groups": 32,
+    "unit": "paired_question",
+    "main": false,
+    "id": "fullchain",
+    "rows": 256,
+    "models": {
+      "Qwen3.5-9B FP16": 256
+    },
+    "conditions": {
+      "coordinates": 256
+    },
+    "labels_path": "labels_private/fullchain.jsonl",
+    "response_path": "results/responses/fullchain.jsonl"
+  },
+  {
+    "id": "probes",
+    "unit": "paired_question",
+    "questions": 2006,
+    "groups": 132,
+    "heads": 28,
+    "common_support": 1991,
+    "main": true,
+    "response_path": "results/probes/predictions.npz",
+    "labels_path": "labels_private/probes/evaluation_rows_private.jsonl"
+  },
+  {
+    "questions": 64,
+    "groups": 32,
+    "training_pairs": 92,
+    "validation_pairs": 8,
+    "arms": 4,
+    "seeds": [
+      7,
+      17,
+      27
+    ],
+    "unit": "question_by_seed",
+    "main": true,
+    "id": "training",
+    "rows": 2912,
+    "models": {
+      "single_state/seed_7": 224,
+      "base": 224,
+      "single_state/seed_17": 224,
+      "single_state/seed_27": 224,
+      "paired/seed_7": 224,
+      "paired/seed_17": 224,
+      "paired/seed_27": 224,
+      "paired_plus_invariance/seed_7": 224,
+      "paired_plus_invariance/seed_17": 224,
+      "paired_plus_invariance/seed_27": 224,
+      "paired_plus_evidence/seed_7": 224,
+      "paired_plus_evidence/seed_17": 224,
+      "paired_plus_evidence/seed_27": 224
+    },
+    "conditions": {
+      "single_A": 832,
+      "single_B": 832,
+      "paired": 832,
+      "se3": 208,
+      "renumber": 208
+    },
+    "labels_path": "labels_private/training.jsonl",
+    "response_path": "results/responses/training.jsonl"
+  },
+  {
+    "questions": 6,
+    "groups": 6,
+    "unit": "structure_pair",
+    "main": false,
+    "id": "bsa_six_groups",
+    "rows": 36,
+    "models": {
+      "GPT-OSS-20B MXFP4": 36
+    },
+    "conditions": {
+      "full_atoms": 6,
+      "swapped_atoms": 6,
+      "se3_atoms": 6,
+      "surface_facts": 6,
+      "sequence_only": 6,
+      "missing_B": 6
+    },
+    "labels_path": "labels_private/bsa_six_groups.jsonl",
+    "response_path": "results/responses/bsa_six_groups.jsonl"
+  },
+  {
+    "questions": 64,
+    "groups": 32,
+    "unit": "paired_question",
+    "main": false,
+    "id": "contact_tools",
+    "rows": 384,
+    "models": {
+      "27B direct": 128,
+      "27B fixed tools": 128,
+      "27B autonomous tools": 128
+    },
+    "conditions": {
+      "coordinates": 384
+    },
+    "labels_path": "labels_private/contact_tools.jsonl",
+    "response_path": "results/responses/contact_tools.jsonl"
+  },
+  {
+    "questions": 1,
+    "groups": 1,
+    "configurations": 13,
+    "sampled_responses": 6,
+    "unit": "case_by_configuration",
+    "main": false,
+    "id": "pocket_ppt",
+    "rows": 84,
+    "models": {
+      "base": 6,
+      "base_sample_17": 2,
+      "base_sample_27": 2,
+      "base_sample_7": 2,
+      "single_state_17": 6,
+      "single_state_27": 6,
+      "single_state_7": 6,
+      "paired_17": 6,
+      "paired_27": 6,
+      "paired_7": 6,
+      "paired_plus_invariance_17": 6,
+      "paired_plus_invariance_27": 6,
+      "paired_plus_invariance_7": 6,
+      "paired_plus_evidence_17": 6,
+      "paired_plus_evidence_27": 6,
+      "paired_plus_evidence_7": 6
+    },
+    "conditions": {
+      "sequence": 16,
+      "swapped_facts": 13,
+      "full_atoms": 13,
+      "missing_B_facts": 13,
+      "se3_full_atoms": 13,
+      "facts": 16
+    },
+    "labels_path": "labels_private/pocket_ppt.jsonl",
+    "response_path": "results/responses/pocket_ppt.jsonl"
+  },
+  {
+    "questions": 1,
+    "groups": 1,
+    "configurations": 13,
+    "sampled_responses": 6,
+    "unit": "case_by_configuration",
+    "main": false,
+    "id": "pocket_prpp",
+    "rows": 84,
+    "models": {
+      "base": 6,
+      "base_sample_17": 2,
+      "base_sample_27": 2,
+      "base_sample_7": 2,
+      "single_state_17": 6,
+      "single_state_27": 6,
+      "single_state_7": 6,
+      "paired_17": 6,
+      "paired_27": 6,
+      "paired_7": 6,
+      "paired_plus_invariance_17": 6,
+      "paired_plus_invariance_27": 6,
+      "paired_plus_invariance_7": 6,
+      "paired_plus_evidence_17": 6,
+      "paired_plus_evidence_27": 6,
+      "paired_plus_evidence_7": 6
+    },
+    "conditions": {
+      "swapped_facts": 13,
+      "full_atoms": 13,
+      "se3_full_atoms": 13,
+      "missing_B_facts": 13,
+      "facts": 16,
+      "sequence": 16
+    },
+    "labels_path": "labels_private/pocket_prpp.jsonl",
+    "response_path": "results/responses/pocket_prpp.jsonl"
+  },
+  {
+    "questions": 50,
+    "groups": null,
+    "grouping": "task_specific",
+    "unit": "question",
+    "main": false,
+    "id": "composition",
+    "rows": 298,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 298
+    },
+    "conditions": {
+      "coordinates": 48,
+      "se3": 48,
+      "sequence": 48,
+      "missing_B_surface_facts": 2,
+      "same_A_surface_facts": 2,
+      "missing_all_surface_facts": 2,
+      "surface_facts": 2,
+      "swapped_surface_facts": 2,
+      "facts": 48,
+      "swapped": 48,
+      "missing_B": 48
+    },
+    "labels_path": "labels_private/composition.jsonl",
+    "response_path": "results/responses/composition.jsonl"
+  },
+  {
+    "questions": 50,
+    "groups": 50,
+    "grouping": "protein",
+    "unit": "question",
+    "main": false,
+    "id": "atlas",
+    "rows": 150,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 150
+    },
+    "conditions": {
+      "sequence": 50,
+      "distances": 50,
+      "coordinates": 50
+    },
+    "labels_path": "labels_private/atlas.jsonl",
+    "response_path": "results/responses/atlas.jsonl"
+  }
+]

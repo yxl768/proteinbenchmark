@@ -1,0 +1,152 @@
+{
+  "complete": true,
+  "audited_at_utc": "2026-11-30T18:39:14.815780+00:00",
+  "implementation_sha256": "c2ebcf1c20ffe923c1addc0a99465bd7602be4d1f64271c6824d70a7b190b090",
+  "interpretation": "Post-run descriptive replay and cost accounting; no response-based selection or regenerated answers.",
+  "models": {
+    "qwen35_9b_archived": {
+      "source_sha256": "ef7899cb6c53967a846b84416824a189f146e8ec87eb9445dfe6ae4c6eb8f82a",
+      "raw_replay_identical": true,
+      "pair_score_sha256": "56f3ea238cbf675a4b74ce133abed962042a907ef78da20104e32d0c1a8a61aa",
+      "all_4012_states": {
+        "attempts": 4012,
+        "input_tokens": 2506787,
+        "output_tokens": 332591,
+        "usage_records": 4012,
+        "summed_request_elapsed_seconds": 19624.956672551576,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {
+          "not_recorded": 4012
+        }
+      },
+      "newly_generated_states": {
+        "attempts": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "usage_records": 0,
+        "summed_request_elapsed_seconds": 0.0,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {}
+      },
+      "mutually_exclusive_state_outcomes": {
+        "valid_wrong_label": 1993,
+        "correct_label_incorrect_or_missing_evidence": 1826,
+        "correct_label_and_evidence": 171,
+        "valid_abstention": 22
+      },
+      "blank_final_finish_reason_counts": {},
+      "archived_configuration": {
+        "recorded_inference_dtype": "torch.bfloat16",
+        "revision": "452f94126f5fab63f3b623c2bf3781e30600740d8b733b5f622ed618332ea46e",
+        "max_new_tokens": 512,
+        "max_input_tokens": 4096,
+        "config_sha256": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2",
+        "runtime_sha256": "00e7923e119c53fb8e81bfc061574a128b11b204121a09ff8484119730a5a445",
+        "historical_weight_hash_status": "not_computed; record with cluster/hash_checkpoint.py before publication",
+        "clarification": "This archived contact baseline is BF16; the separately completed original equal-FLOPs training/transfer uses FP32."
+      }
+    },
+    "qwen35_27b_bf16_full": {
+      "source_sha256": "41910a707fa6ea51b92d19dcbca6e35094d9a89956b48ffaabd746f8e156eae3",
+      "raw_replay_identical": true,
+      "pair_score_sha256": "f5174dd2c3ab2784bd245a8e4cd24e64ab135d446463eeca9620cdca0f6d4d50",
+      "all_4012_states": {
+        "attempts": 4012,
+        "input_tokens": 2506787,
+        "output_tokens": 354983,
+        "usage_records": 4012,
+        "summed_request_elapsed_seconds": 57412.81869523041,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {
+          "not_recorded": 4012
+        }
+      },
+      "newly_generated_states": {
+        "attempts": 3484,
+        "input_tokens": 2182246,
+        "output_tokens": 309615,
+        "usage_records": 3484,
+        "summed_request_elapsed_seconds": 49993.75463580433,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {
+          "not_recorded": 3484
+        }
+      },
+      "mutually_exclusive_state_outcomes": {
+        "valid_wrong_label": 1784,
+        "correct_label_incorrect_or_missing_evidence": 1509,
+        "correct_label_and_evidence": 679,
+        "nonblank_technical_scoring_failure": 40
+      },
+      "blank_final_finish_reason_counts": {},
+      "archived_anchor_configuration": {
+        "records": 128,
+        "retained_response_values_identical": true,
+        "recorded_inference_dtype": "torch.bfloat16",
+        "revision": "de6eeddefedce3f7f3eba945dabef2c6ec226023c215fe8f930f91a654410db1",
+        "max_new_tokens": 512,
+        "historical_weight_hash_status": "not_computed; record with cluster/hash_checkpoint.py before publication",
+        "config_sha256": "8bc91726b0fc2b431d733cc8a9f7075a2bdd4467459ddd6479ce3a8a4f3219b9",
+        "runtime_sha256": "77a40efb8830775d1c13d13280a2761eb63c46b25e9e9f992fa0cba4ec7d13ee"
+      }
+    },
+    "gpt_oss_20b_sycl_full": {
+      "source_sha256": "3e608d0afc66461add1d15c37dfcca1d16fab7e79edf91d20a782b45a7e85f9e",
+      "raw_replay_identical": true,
+      "pair_score_sha256": "bfa3ce90f16cd44a4246ad9d35f97ed635609608aea65d7aec392a3327165892",
+      "all_4012_states": {
+        "attempts": 4012,
+        "input_tokens": 2294428,
+        "output_tokens": 693773,
+        "usage_records": 4012,
+        "summed_request_elapsed_seconds": 285033.05199999956,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {
+          "stop": 4011,
+          "length": 1
+        }
+      },
+      "newly_generated_states": {
+        "attempts": 3484,
+        "input_tokens": 1995341,
+        "output_tokens": 600757,
+        "usage_records": 3484,
+        "summed_request_elapsed_seconds": 248076.4460000003,
+        "request_time_is_not_wall_time_or_gpu_time": true,
+        "finish_reason_counts": {
+          "stop": 3484
+        }
+      },
+      "mutually_exclusive_state_outcomes": {
+        "correct_label_and_evidence": 2855,
+        "blank_final_text": 263,
+        "nonblank_technical_scoring_failure": 346,
+        "correct_label_incorrect_or_missing_evidence": 505,
+        "valid_wrong_label": 41,
+        "valid_abstention": 2
+      },
+      "blank_final_finish_reason_counts": {
+        "stop": 262,
+        "length": 1
+      }
+    }
+  },
+  "new_27b_allocated_gpu_hours": 29.072222222222223,
+  "new_27b_allocated_cpu_hours": 116.28888888888889,
+  "new_gpt_run_wall_seconds": 31140.797000000002,
+  "gpt_wall_scope": "New local run, including startup and development probe; 528 archived requests reused without inference. Wall time is not summed per-request latency.",
+  "currency_cost_unknown": true,
+  "source_sha256": {
+    "experiments\\scale_extension_20261129\\strong_protocol.json": "d4a1d6066f091c95c8084113bda908b7c1771985a1056b6d0b87ca42ffdaa557",
+    "review\\scale_extension_20261129\\strong\\targets_private.jsonl": "971109641c416be9a673c6c0cf88fc1d4eae93223c9152fcbecb066e8f24bc4e",
+    "review\\formal_heldout_scored_20261029\\runs\\qwen35_9b_heldout_coordinates_20261027\\run_config.json": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2",
+    "review\\formal_heldout_scored_20261029\\runs\\qwen35_9b_heldout_coordinates_20261027\\runtime.json": "00e7923e119c53fb8e81bfc061574a128b11b204121a09ff8484119730a5a445",
+    "review\\formal_heldout_scored_20261029\\runs\\qwen35_9b_heldout_coordinates_20261027\\completion.json": "a32823354b9d6e9bd893fbac0843fcebe27e8c63354c7f5bc90cfa683b093025",
+    "review\\missing_runs_20261107\\strong_heldout\\runs\\qwen35_27b_heldout_diagnostic\\run_config.json": "8bc91726b0fc2b431d733cc8a9f7075a2bdd4467459ddd6479ce3a8a4f3219b9",
+    "review\\missing_runs_20261107\\strong_heldout\\runs\\qwen35_27b_heldout_diagnostic\\runtime.json": "77a40efb8830775d1c13d13280a2761eb63c46b25e9e9f992fa0cba4ec7d13ee",
+    "review\\missing_runs_20261107\\strong_heldout\\runs\\qwen35_27b_heldout_diagnostic\\completion.json": "7534150d8c041b8d01e80847f5754036421241d2d4cdb448ee0ba9f130846b8c",
+    "review\\missing_runs_20261107\\strong_heldout\\runs\\qwen35_27b_heldout_diagnostic\\responses.jsonl": "054790a6c111622bafc8e2663d5324ffd95f4fe82bb50a1d3b9f6622e7d565c7",
+    "review\\scale_extension_20261129\\strong\\completion_observed.json": "11a2b3cc43de49122ceac555082c0e854fc2e751e45b41dda5a3e8e1a003408c",
+    "review\\scale_extension_20261129\\strong\\generated_gpt_oss_20b_sycl_b12757\\completion.json": "773bde8dbab0d01337cf16b464c9d008733d4af0309361fc0f4be4a961f4ef70"
+  }
+}

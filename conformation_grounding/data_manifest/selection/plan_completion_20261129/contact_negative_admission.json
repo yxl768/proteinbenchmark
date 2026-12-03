@@ -1,0 +1,28 @@
+{
+  "paired_questions": 2006,
+  "change_counts": {
+    "gained": 325,
+    "lost": 347,
+    "retained": 665,
+    "absent": 669
+  },
+  "stable_absent_pairs": 669,
+  "max_absent_distance": 13.999847177737333,
+  "max_absent_state_difference": 0.4972173807697047,
+  "all_states_clear_7_9": true,
+  "minimum_sequence_separation_6": true,
+  "all_absent_within_14_angstrom": true,
+  "inputs": [
+    {
+      "path": "experiments/heldout_representations_20261106/scored/evaluation_rows_private.jsonl",
+      "sha256": "de86dddb09ad85c740f856d96433c108e24cd6a4bb46da7ce3ddddff7ea2b027",
+      "bytes": 2490247
+    },
+    {
+      "path": "experiments/paper_core_v2_20261026/contact_targets_evaluator_only.jsonl",
+      "sha256": "7761db2e265ba5f8e73202b25ee7fa62fa298a38f2e2b2abe93c1ac4acee405f",
+      "bytes": 37041806
+    }
+  ],
+  "scope": "Admission verification of existing coordinates and labels; no inference, label change or new blind sample."
+}

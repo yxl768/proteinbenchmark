@@ -1,0 +1,13 @@
+{
+  "screened_groups": 132,
+  "questions": 506,
+  "groups": 131,
+  "labels": {
+    "absent": 199,
+    "lost": 119,
+    "retained": 62,
+    "gained": 126
+  },
+  "cases_sha256": "8337579b2d4ed434a36c8eb4a2c8f3369b8b47388c4ec847412a43c520dbfd08",
+  "questions_sha256": "41648d725b2848bceedf73eeab3dad0f231abd76650bbd27c5e3dbea65982f1c"
+}

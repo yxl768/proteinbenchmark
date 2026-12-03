@@ -1,0 +1,65 @@
+{
+  "schema": "formal_heldout_representation_v1",
+  "created_at_utc": "2026-11-06T13:23:30.983484+00:00",
+  "track": "full_native_backbone_frozen_representation_plus_small_supervised_probe",
+  "source_plan_sha256": "ca729881c512eca848cffad239cd9c0e0f491d6f25246c182bcf342ee6f83822",
+  "training_input_lock_sha256": "e6b26e89b4f6908098320d2382e0eac0b92784a9cf4b375d3b27545e242003aa",
+  "code_sha256": {
+    "evaluation/heldout_representations_20261106.py": "81797715e6300c2818594d232598973096c7f854758e9220f0962407cbacd206",
+    "evaluation/offline_representation.py": "e6262b9cd4f4ef530ce870e478fbacc64d8b31dbe8d1c45f4c6bce90f5356cdb",
+    "conformation_grounding/esm_encoder_probe.py": "d649fb73ccdbfb554ac4a6fbdd4e1e1bff0463f465f1165f8f0bf7757fc9f86b",
+    "conformation_grounding/dplm_probe.py": "d52828ff615977dd6393dabb60a9ea51c5f4076c46ebfb6ea846eb98ce297b37",
+    "conformation_grounding/dplm_backend.py": "11a2721e7416e66fbee8bdb8b6f8c024afd0c2d03cd847e2bee65d98d8c51bde",
+    "conformation_grounding/dplm_tokenizer.py": "a1b0bbcd212789f240607cbe8e30a2f64d365e92d6019e443b88e476d2c5c6fb",
+    "conformation_grounding/probe_controls.py": "4a7cd5528bd636912f78b2f52ad330950114c5f1c3ca799f60c1290b3c9e11ba",
+    "conformation_grounding/io.py": "af492eacdce4f4f12676a2a66ad7a87778627da4c1bfadc5e4e78f99cd02d34a"
+  },
+  "training_questions": 606,
+  "training_pairs": 57,
+  "training_groups": 15,
+  "heldout_questions": 2006,
+  "heldout_pairs": 223,
+  "heldout_blocks": 132,
+  "overlaps": {
+    "question_id": 0,
+    "pair_id": 0,
+    "homology_component_id": 0,
+    "dependency_group_id": 0,
+    "sequence_group_id": 0
+  },
+  "selection": "Every question in frozen main_heldout; no outcome-dependent filtering",
+  "training": "Same 64-dimensional frozen projections and train-only scaling as development. Equal blocks, then pairs, then state samples; BCE, 400 steps, lr .1, L2 1e-4.",
+  "heads": {
+    "linear": [
+      7
+    ],
+    "MLP32": [
+      7,
+      17,
+      27
+    ]
+  },
+  "tracks": [
+    "esm3",
+    "dplm2_multimodal",
+    "dplm2_sequence",
+    "dplm2_tokenizer",
+    "sequence",
+    "distance",
+    "esm3_shuffled_labels"
+  ],
+  "primary_readout": "linear fixed before extraction; all three MLP seeds and their mean also reported, no best-seed selection",
+  "native_input": "Full sequence-indexed N/CA/C backbone; ambiguous, missing or non-unit-occupancy residues masked; no imputation, truncation or residue collapse",
+  "native_support": "Both query residues must have valid N/CA/C in BOTH states; unsupported and failures remain incorrect in the full-cohort denominator; also report support-only sensitivity",
+  "length": {
+    "maximum_sequence_length": 1158,
+    "pairs_above_legacy_1024_CPU_cutoff": 1,
+    "policy": "Attempt every complete sequence, including the one length-1158 chain; no truncation. Report <=1024 sensitivity separately."
+  },
+  "inference": "Unmodified pinned pretrained models, CPU float32 eval mode, 4 torch threads, seed 20261008; no sequence generation or language-model QA",
+  "bootstrap": "5000 paired conservative-block resamples, seed 20261106; questions averaged within pairs, pairs within blocks, blocks equally weighted",
+  "historical_exposure": "9B outputs on this cohort have already been analyzed. This is a new secondary representation protocol, not an untouched preregistered replication of the 9B input track.",
+  "uploaded_bytes": 0,
+  "GPU_jobs": 0,
+  "paid_API_calls": 0
+}

@@ -1,0 +1,119 @@
+{
+  "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "checkpoints": [
+    {
+      "id": "base",
+      "path": null,
+      "sha256": null,
+      "task": 0
+    },
+    {
+      "id": "single_state_7",
+      "path": "units/a0s7/results/single_state/seed_7/adapter.pt",
+      "sha256": "ba3250ef49342cd588698025b3b18d783de09d99cd5e7eae991479eb12501a4a",
+      "task": 0
+    },
+    {
+      "id": "paired_7",
+      "path": "units/a1s7/results/paired/seed_7/adapter.pt",
+      "sha256": "02f480b706827fca7ce339ab6c54f83b6a9bb45d29aec3439ca6e4f784d78df0",
+      "task": 1
+    },
+    {
+      "id": "paired_plus_invariance_7",
+      "path": "units/a2s7/results/paired_plus_invariance/seed_7/adapter.pt",
+      "sha256": "6a469a2a30de8731347b469d889f7f306049a47cc54a68211561e91a55ae8fa4",
+      "task": 2
+    },
+    {
+      "id": "paired_plus_evidence_7",
+      "path": "units/a3s7/results/paired_plus_evidence/seed_7/adapter.pt",
+      "sha256": "083d0d80885174713b81f6bd3d3c358a7b3e1716dd10966c47dc180f049653b7",
+      "task": 3
+    },
+    {
+      "id": "single_state_17",
+      "path": "units/a0s17/results/single_state/seed_17/adapter.pt",
+      "sha256": "63046f176f43405527304a204274506080e90caed2868e8f9cdf6cd2f59543ab",
+      "task": 0
+    },
+    {
+      "id": "paired_17",
+      "path": "units/a1s17/results/paired/seed_17/adapter.pt",
+      "sha256": "dbcaafa505eb8a89ecb2fa45b82fbf63d0637c0de4d2659d626785ee08c48700",
+      "task": 1
+    },
+    {
+      "id": "paired_plus_invariance_17",
+      "path": "units/a2s17/results/paired_plus_invariance/seed_17/adapter.pt",
+      "sha256": "9d478c27afdb691f16b11ceff9a3ef339353a1c055f44992824ee7577903a86a",
+      "task": 2
+    },
+    {
+      "id": "paired_plus_evidence_17",
+      "path": "units/a3s17/results/paired_plus_evidence/seed_17/adapter.pt",
+      "sha256": "fb068b70367272727f07f084a6e5e2a8dc788680af288147d34f5f0147f6cec8",
+      "task": 3
+    },
+    {
+      "id": "single_state_27",
+      "path": "units/a0s27/results/single_state/seed_27/adapter.pt",
+      "sha256": "2cd148922042a51889963e80af8ac2717f146122bffbfb71db91f1f9f23ba338",
+      "task": 0
+    },
+    {
+      "id": "paired_27",
+      "path": "units/a1s27/results/paired/seed_27/adapter.pt",
+      "sha256": "cccd6f89dcdf3aa7d645315c95bbe0d74abe89e08adc5a69b9c422106a037863",
+      "task": 1
+    },
+    {
+      "id": "paired_plus_invariance_27",
+      "path": "units/a2s27/results/paired_plus_invariance/seed_27/adapter.pt",
+      "sha256": "43267efa863f3da2506c7a7deb248ce25ffc6e509ae34430971eef9e038ec04c",
+      "task": 2
+    },
+    {
+      "id": "paired_plus_evidence_27",
+      "path": "units/a3s27/results/paired_plus_evidence/seed_27/adapter.pt",
+      "sha256": "f06bdd1099f1b93c292b65d29688237ad0ed80b1303c832360356f6a5a2d07ef",
+      "task": 3
+    }
+  ],
+  "family_blind_audit_passed": true,
+  "files": {
+    "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+    "prefill_validation.py": "ad8f8190c5bd695c0f29005ff9feeaae382aa61f670c3354caef1e10e6276f9d",
+    "requests.jsonl": "73713b049379c62c34893f4c945bdf5822e9d9b5ae577f21fc81e74876b816f6",
+    "runner.py": "e5291546123af0a317f272011ca65c2e09a33c2467aaeb538e1183bfb3de895d"
+  },
+  "generation": "Same FP32 base and 12 frozen E6 adapters, greedy 256 tokens; base facts/sequence three-sample diagnostic at original settings. No additional training or model selection. Invalid outputs count as incorrect.",
+  "greedy_responses": 78,
+  "heldout_audit_sha256": "a5ecc1f62e4f6ba942b22c5eeb559e64b6585d7e6fdc190ff3ef0b33134ec0c1",
+  "input_audit_sha256": "f8d4e4be1e260ff0a6e1ab0c04bb4ed5e7311058eb9c8aa4be9ad54b63288bdb",
+  "long_conditions": [
+    "full_atoms",
+    "se3_full_atoms"
+  ],
+  "original_training_archive_sha256": "dd2a106e2b5ee9b8877e142e471b814c9091df74f00f3a8e3cbd00e492276557",
+  "request_count": 6,
+  "sampled_conditions": [
+    "facts",
+    "sequence"
+  ],
+  "sampling_responses": 6,
+  "sampling_seeds": [
+    7,
+    17,
+    27
+  ],
+  "scope": "Prospective single new-family strict-pocket E6 transfer, frozen before model responses. Same-crystal experimental-conformation stratum; one family, one pair and one experimental source. No population interval or independent biological-replicate claim.",
+  "sources": {
+    "prospective_ppt_blind_20261125": {
+      "protocol_sha256": "6e2b3f62e23031080b7c46bbc7d168fcefb01b865aa693c277b4d37da5f9e9cf",
+      "requests_sha256": "73713b049379c62c34893f4c945bdf5822e9d9b5ae577f21fc81e74876b816f6",
+      "target_sha256": "efaf8e023ced65f3591ac3b6fd7fb57d8d048414936cd296c5330c4c339f1a33"
+    }
+  },
+  "strict_positive_family_count": 1
+}

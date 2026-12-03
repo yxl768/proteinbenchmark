@@ -1,0 +1,43 @@
+{
+  "job": "20578535",
+  "response_scores_sha256": "ba9073785ed2b4b681520579ac996f4548573349b86107f1efe246613a67a53c",
+  "group_audit_sha256": "1a198990f9055fe1a3c414738cdd1c367b02f847268764ce028f7aeabdd6f8f8",
+  "independent_groups": 50,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261121,
+  "condition_rates": {
+    "coordinates": {
+      "mean": 0.26,
+      "CI95": [
+        0.14,
+        0.38
+      ]
+    },
+    "distances": {
+      "mean": 0.9,
+      "CI95": [
+        0.82,
+        0.98
+      ]
+    },
+    "sequence": {
+      "mean": 1.0,
+      "CI95": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "distances_minus_coordinates": {
+    "mean": 0.64,
+    "CI95": [
+      0.5,
+      0.78
+    ]
+  },
+  "both_correct": 13,
+  "coordinates_only": 0,
+  "distances_only": 32,
+  "neither": 5,
+  "seq_scoring": "Correct abstention on the matched sequence, not a contact-class score."
+}

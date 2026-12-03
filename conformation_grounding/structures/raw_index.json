@@ -1,0 +1,3068 @@
+{
+  "b1a365ea6453fef9163583f57b298d52ba9eb74bae52a67966d6c78d80b7f705.cif": {
+    "pdb_id": "1N8V",
+    "sha256": "b1a365ea6453fef9163583f57b298d52ba9eb74bae52a67966d6c78d80b7f705",
+    "bytes": 282879,
+    "pdb_url": "https://www.rcsb.org/structure/1N8V",
+    "archive_member_suffix": "data/structures/b1a365ea6453fef9163583f57b298d52ba9eb74bae52a67966d6c78d80b7f705.cif"
+  },
+  "57ac16d05a66605e94791abca38c648ed7884942a9ce95dcf69748be552965d9.cif": {
+    "pdb_id": "1KX9",
+    "sha256": "57ac16d05a66605e94791abca38c648ed7884942a9ce95dcf69748be552965d9",
+    "bytes": 249164,
+    "pdb_url": "https://www.rcsb.org/structure/1KX9",
+    "archive_member_suffix": "data/structures/57ac16d05a66605e94791abca38c648ed7884942a9ce95dcf69748be552965d9.cif"
+  },
+  "8d589acb444498dfc95fadd9d46a8a4e80843771f9e8e3942e5ffd022efc84f8.cif": {
+    "pdb_id": "8GHD",
+    "sha256": "8d589acb444498dfc95fadd9d46a8a4e80843771f9e8e3942e5ffd022efc84f8",
+    "bytes": 3205882,
+    "pdb_url": "https://www.rcsb.org/structure/8GHD",
+    "archive_member_suffix": "data/structures/8d589acb444498dfc95fadd9d46a8a4e80843771f9e8e3942e5ffd022efc84f8.cif"
+  },
+  "c91a1f13d20c3ae9503c7a14b9f1e73903805b91ea293bbebb1e67e74212d542.cif": {
+    "pdb_id": "8GHC",
+    "sha256": "c91a1f13d20c3ae9503c7a14b9f1e73903805b91ea293bbebb1e67e74212d542",
+    "bytes": 1091292,
+    "pdb_url": "https://www.rcsb.org/structure/8GHC",
+    "archive_member_suffix": "data/structures/c91a1f13d20c3ae9503c7a14b9f1e73903805b91ea293bbebb1e67e74212d542.cif"
+  },
+  "2269f2d57fe5a3b0d18388e18c73db1c4991932d6c06b7f073e729cc41d90245.cif": {
+    "pdb_id": "5TVI",
+    "sha256": "2269f2d57fe5a3b0d18388e18c73db1c4991932d6c06b7f073e729cc41d90245",
+    "bytes": 316862,
+    "pdb_url": "https://www.rcsb.org/structure/5TVI",
+    "archive_member_suffix": "data/structures/2269f2d57fe5a3b0d18388e18c73db1c4991932d6c06b7f073e729cc41d90245.cif"
+  },
+  "d6c2b8fa255bd1406e781f7a170a217af3eb8bf50ebfcf2cab61f0c8e202c959.cif": {
+    "pdb_id": "7W9A",
+    "sha256": "d6c2b8fa255bd1406e781f7a170a217af3eb8bf50ebfcf2cab61f0c8e202c959",
+    "bytes": 137177,
+    "pdb_url": "https://www.rcsb.org/structure/7W9A",
+    "archive_member_suffix": "data/structures/d6c2b8fa255bd1406e781f7a170a217af3eb8bf50ebfcf2cab61f0c8e202c959.cif"
+  },
+  "76e621ff8cd5ce3e9af9c839bab534faa3795643219456d85b23c1431774e912.cif": {
+    "pdb_id": "5CT6",
+    "sha256": "76e621ff8cd5ce3e9af9c839bab534faa3795643219456d85b23c1431774e912",
+    "bytes": 665778,
+    "pdb_url": "https://www.rcsb.org/structure/5CT6",
+    "archive_member_suffix": "data/structures/76e621ff8cd5ce3e9af9c839bab534faa3795643219456d85b23c1431774e912.cif"
+  },
+  "28a7c9a18b1c363dfa33a4a31cc1a0a6c6b94363043df788be93a1e307f1ccc3.cif": {
+    "pdb_id": "5CT4",
+    "sha256": "28a7c9a18b1c363dfa33a4a31cc1a0a6c6b94363043df788be93a1e307f1ccc3",
+    "bytes": 980898,
+    "pdb_url": "https://www.rcsb.org/structure/5CT4",
+    "archive_member_suffix": "data/structures/28a7c9a18b1c363dfa33a4a31cc1a0a6c6b94363043df788be93a1e307f1ccc3.cif"
+  },
+  "b545d081523fee380a60d9219cc4c8e94410a02f9b2702f7f1134a36ac1e5e1b.cif": {
+    "pdb_id": "7NLN",
+    "sha256": "b545d081523fee380a60d9219cc4c8e94410a02f9b2702f7f1134a36ac1e5e1b",
+    "bytes": 914129,
+    "pdb_url": "https://www.rcsb.org/structure/7NLN",
+    "archive_member_suffix": "data/structures/b545d081523fee380a60d9219cc4c8e94410a02f9b2702f7f1134a36ac1e5e1b.cif"
+  },
+  "b64a7da08c05c74b329944fabc71ff40b79f6844ebed01558ab5d04fe3b73b20.cif": {
+    "pdb_id": "7NLX",
+    "sha256": "b64a7da08c05c74b329944fabc71ff40b79f6844ebed01558ab5d04fe3b73b20",
+    "bytes": 458911,
+    "pdb_url": "https://www.rcsb.org/structure/7NLX",
+    "archive_member_suffix": "data/structures/b64a7da08c05c74b329944fabc71ff40b79f6844ebed01558ab5d04fe3b73b20.cif"
+  },
+  "70591db78802c571f46c2c3970697280f6f9b017c5af6fb2097a0fae4059fef6.cif": {
+    "pdb_id": "5KCG",
+    "sha256": "70591db78802c571f46c2c3970697280f6f9b017c5af6fb2097a0fae4059fef6",
+    "bytes": 691509,
+    "pdb_url": "https://www.rcsb.org/structure/5KCG",
+    "archive_member_suffix": "data/structures/70591db78802c571f46c2c3970697280f6f9b017c5af6fb2097a0fae4059fef6.cif"
+  },
+  "b60865b2e6379c2ea6606594dd51a2cee568a24230f4f6d0b3c8a515651a4abd.cif": {
+    "pdb_id": "5KCY",
+    "sha256": "b60865b2e6379c2ea6606594dd51a2cee568a24230f4f6d0b3c8a515651a4abd",
+    "bytes": 675910,
+    "pdb_url": "https://www.rcsb.org/structure/5KCY",
+    "archive_member_suffix": "data/structures/b60865b2e6379c2ea6606594dd51a2cee568a24230f4f6d0b3c8a515651a4abd.cif"
+  },
+  "cc04c7681a013e49b4dc0a77317c5d812de3fbf5dd050cebd2d875d9ae55d8fd.cif": {
+    "pdb_id": "4GPI",
+    "sha256": "cc04c7681a013e49b4dc0a77317c5d812de3fbf5dd050cebd2d875d9ae55d8fd",
+    "bytes": 465431,
+    "pdb_url": "https://www.rcsb.org/structure/4GPI",
+    "archive_member_suffix": "data/structures/cc04c7681a013e49b4dc0a77317c5d812de3fbf5dd050cebd2d875d9ae55d8fd.cif"
+  },
+  "6ddfddf016f356d91125fc9a1af62889241a6ec3b3fdb2b39c86fd5aaf22d398.cif": {
+    "pdb_id": "5Y2I",
+    "sha256": "6ddfddf016f356d91125fc9a1af62889241a6ec3b3fdb2b39c86fd5aaf22d398",
+    "bytes": 473734,
+    "pdb_url": "https://www.rcsb.org/structure/5Y2I",
+    "archive_member_suffix": "data/structures/6ddfddf016f356d91125fc9a1af62889241a6ec3b3fdb2b39c86fd5aaf22d398.cif"
+  },
+  "f7ffd4ddb11c80e54ef10353710ed9816f9ede79fc12faf5f36228d2de43a31f.cif": {
+    "pdb_id": "2PE7",
+    "sha256": "f7ffd4ddb11c80e54ef10353710ed9816f9ede79fc12faf5f36228d2de43a31f",
+    "bytes": 439638,
+    "pdb_url": "https://www.rcsb.org/structure/2PE7",
+    "archive_member_suffix": "data/structures/f7ffd4ddb11c80e54ef10353710ed9816f9ede79fc12faf5f36228d2de43a31f.cif"
+  },
+  "d5ffcfbfc29412a68d706d5e7c906c86befdca96ea8f2ddace9b0d9766e230bc.cif": {
+    "pdb_id": "1THV",
+    "sha256": "d5ffcfbfc29412a68d706d5e7c906c86befdca96ea8f2ddace9b0d9766e230bc",
+    "bytes": 213298,
+    "pdb_url": "https://www.rcsb.org/structure/1THV",
+    "archive_member_suffix": "data/structures/d5ffcfbfc29412a68d706d5e7c906c86befdca96ea8f2ddace9b0d9766e230bc.cif"
+  },
+  "0e7faf92b046546cb2c724a2970f46eaee21c5b32fe15bd722f818bc2eef55d8.cif": {
+    "pdb_id": "4GK9",
+    "sha256": "0e7faf92b046546cb2c724a2970f46eaee21c5b32fe15bd722f818bc2eef55d8",
+    "bytes": 337093,
+    "pdb_url": "https://www.rcsb.org/structure/4GK9",
+    "archive_member_suffix": "data/structures/0e7faf92b046546cb2c724a2970f46eaee21c5b32fe15bd722f818bc2eef55d8.cif"
+  },
+  "52114d5c5ba2a820453f6d72d5524c171f0d8d7c0a438ac183a4905e7f871552.cif": {
+    "pdb_id": "4GU8",
+    "sha256": "52114d5c5ba2a820453f6d72d5524c171f0d8d7c0a438ac183a4905e7f871552",
+    "bytes": 1737066,
+    "pdb_url": "https://www.rcsb.org/structure/4GU8",
+    "archive_member_suffix": "data/structures/52114d5c5ba2a820453f6d72d5524c171f0d8d7c0a438ac183a4905e7f871552.cif"
+  },
+  "b7493b149fe85be23c5a1bf079ad40e296dcd9966cdd09f1cf787450d596b8c6.cif": {
+    "pdb_id": "6OGH",
+    "sha256": "b7493b149fe85be23c5a1bf079ad40e296dcd9966cdd09f1cf787450d596b8c6",
+    "bytes": 303172,
+    "pdb_url": "https://www.rcsb.org/structure/6OGH",
+    "archive_member_suffix": "data/structures/b7493b149fe85be23c5a1bf079ad40e296dcd9966cdd09f1cf787450d596b8c6.cif"
+  },
+  "564cb36c861c0a10b642e4d6b5e4d8ebf5a90e82ea4304c95e58d30e7a2beb4f.cif": {
+    "pdb_id": "6OPB",
+    "sha256": "564cb36c861c0a10b642e4d6b5e4d8ebf5a90e82ea4304c95e58d30e7a2beb4f",
+    "bytes": 1734260,
+    "pdb_url": "https://www.rcsb.org/structure/6OPB",
+    "archive_member_suffix": "data/structures/564cb36c861c0a10b642e4d6b5e4d8ebf5a90e82ea4304c95e58d30e7a2beb4f.cif"
+  },
+  "736fe99713fc95bd47846cc65287bc09c1717b9d7b8f1c3f5d75e8e6e20cb678.cif": {
+    "pdb_id": "2E8U",
+    "sha256": "736fe99713fc95bd47846cc65287bc09c1717b9d7b8f1c3f5d75e8e6e20cb678",
+    "bytes": 595889,
+    "pdb_url": "https://www.rcsb.org/structure/2E8U",
+    "archive_member_suffix": "data/structures/736fe99713fc95bd47846cc65287bc09c1717b9d7b8f1c3f5d75e8e6e20cb678.cif"
+  },
+  "d640205b13252e61d974e5d477870a249b6660604b63dfe662c483eca1eeb09d.cif": {
+    "pdb_id": "2DH4",
+    "sha256": "d640205b13252e61d974e5d477870a249b6660604b63dfe662c483eca1eeb09d",
+    "bytes": 629934,
+    "pdb_url": "https://www.rcsb.org/structure/2DH4",
+    "archive_member_suffix": "data/structures/d640205b13252e61d974e5d477870a249b6660604b63dfe662c483eca1eeb09d.cif"
+  },
+  "331db3b95f363c7cadd280e33bf68b58e7464aa78316af9ec9b202d3fd237547.cif": {
+    "pdb_id": "4BY5",
+    "sha256": "331db3b95f363c7cadd280e33bf68b58e7464aa78316af9ec9b202d3fd237547",
+    "bytes": 698392,
+    "pdb_url": "https://www.rcsb.org/structure/4BY5",
+    "archive_member_suffix": "data/structures/331db3b95f363c7cadd280e33bf68b58e7464aa78316af9ec9b202d3fd237547.cif"
+  },
+  "08089b6cb947279b927ddd0747b9912181c3f2cda6d9321347694062e347479e.cif": {
+    "pdb_id": "5AAN",
+    "sha256": "08089b6cb947279b927ddd0747b9912181c3f2cda6d9321347694062e347479e",
+    "bytes": 383560,
+    "pdb_url": "https://www.rcsb.org/structure/5AAN",
+    "archive_member_suffix": "data/structures/08089b6cb947279b927ddd0747b9912181c3f2cda6d9321347694062e347479e.cif"
+  },
+  "c6d01c4168e5bb27a94121fbb31104a0a244a7c2ecccfa50ecd253c669129a17.cif": {
+    "pdb_id": "7E8P",
+    "sha256": "c6d01c4168e5bb27a94121fbb31104a0a244a7c2ecccfa50ecd253c669129a17",
+    "bytes": 1794380,
+    "pdb_url": "https://www.rcsb.org/structure/7E8P",
+    "archive_member_suffix": "data/structures/c6d01c4168e5bb27a94121fbb31104a0a244a7c2ecccfa50ecd253c669129a17.cif"
+  },
+  "efcc6c663ac391109958300633b25a4753631c43433964af4e5ef5683b793df1.cif": {
+    "pdb_id": "6JHM",
+    "sha256": "efcc6c663ac391109958300633b25a4753631c43433964af4e5ef5683b793df1",
+    "bytes": 1675739,
+    "pdb_url": "https://www.rcsb.org/structure/6JHM",
+    "archive_member_suffix": "data/structures/efcc6c663ac391109958300633b25a4753631c43433964af4e5ef5683b793df1.cif"
+  },
+  "76ef0a08e90c3ad36f6262f99e8063171d3c6f0be142129c07f2a734fb0a5504.cif": {
+    "pdb_id": "6A99",
+    "sha256": "76ef0a08e90c3ad36f6262f99e8063171d3c6f0be142129c07f2a734fb0a5504",
+    "bytes": 735446,
+    "pdb_url": "https://www.rcsb.org/structure/6A99",
+    "archive_member_suffix": "data/structures/76ef0a08e90c3ad36f6262f99e8063171d3c6f0be142129c07f2a734fb0a5504.cif"
+  },
+  "e8d4f3288cf2123fe6c8c1f0ee60dd498ba9274a73d5f4b8f208ace327ce88ec.cif": {
+    "pdb_id": "6A98",
+    "sha256": "e8d4f3288cf2123fe6c8c1f0ee60dd498ba9274a73d5f4b8f208ace327ce88ec",
+    "bytes": 820439,
+    "pdb_url": "https://www.rcsb.org/structure/6A98",
+    "archive_member_suffix": "data/structures/e8d4f3288cf2123fe6c8c1f0ee60dd498ba9274a73d5f4b8f208ace327ce88ec.cif"
+  },
+  "98e63929e0413ce2b151a26561e2f9f8fed94416e10ac60dab063d9ca558d324.cif": {
+    "pdb_id": "2PRY",
+    "sha256": "98e63929e0413ce2b151a26561e2f9f8fed94416e10ac60dab063d9ca558d324",
+    "bytes": 225863,
+    "pdb_url": "https://www.rcsb.org/structure/2PRY",
+    "archive_member_suffix": "data/structures/98e63929e0413ce2b151a26561e2f9f8fed94416e10ac60dab063d9ca558d324.cif"
+  },
+  "6cc61898ee27780857a162faf123a80fa015cc8031193d2c1133bc8b0bcd09e3.cif": {
+    "pdb_id": "2PS1",
+    "sha256": "6cc61898ee27780857a162faf123a80fa015cc8031193d2c1133bc8b0bcd09e3",
+    "bytes": 439055,
+    "pdb_url": "https://www.rcsb.org/structure/2PS1",
+    "archive_member_suffix": "data/structures/6cc61898ee27780857a162faf123a80fa015cc8031193d2c1133bc8b0bcd09e3.cif"
+  },
+  "0e95ee2ff45751e81bdde3686acd72499e12b1e9aef3697b227ef59c3ced122e.cif": {
+    "pdb_id": "4RAC",
+    "sha256": "0e95ee2ff45751e81bdde3686acd72499e12b1e9aef3697b227ef59c3ced122e",
+    "bytes": 1294706,
+    "pdb_url": "https://www.rcsb.org/structure/4RAC",
+    "archive_member_suffix": "data/structures/0e95ee2ff45751e81bdde3686acd72499e12b1e9aef3697b227ef59c3ced122e.cif"
+  },
+  "ae85344594863da0614b0c0f43e7001908aa8dca3524fe44f1b0a0c53d3c1166.cif": {
+    "pdb_id": "1Z7G",
+    "sha256": "ae85344594863da0614b0c0f43e7001908aa8dca3524fe44f1b0a0c53d3c1166",
+    "bytes": 727216,
+    "pdb_url": "https://www.rcsb.org/structure/1Z7G",
+    "archive_member_suffix": "data/structures/ae85344594863da0614b0c0f43e7001908aa8dca3524fe44f1b0a0c53d3c1166.cif"
+  },
+  "9a89fd76a7865507aa3842f4bb9f63e3305e16b4ac946ffba4251ef39de2a528.cif": {
+    "pdb_id": "6RXD",
+    "sha256": "9a89fd76a7865507aa3842f4bb9f63e3305e16b4ac946ffba4251ef39de2a528",
+    "bytes": 1710052,
+    "pdb_url": "https://www.rcsb.org/structure/6RXD",
+    "archive_member_suffix": "data/structures/9a89fd76a7865507aa3842f4bb9f63e3305e16b4ac946ffba4251ef39de2a528.cif"
+  },
+  "cff44f06605f49fa927682e634355403998d7ce99866c0b4a5d174ef766f4983.cif": {
+    "pdb_id": "6RXE",
+    "sha256": "cff44f06605f49fa927682e634355403998d7ce99866c0b4a5d174ef766f4983",
+    "bytes": 1029331,
+    "pdb_url": "https://www.rcsb.org/structure/6RXE",
+    "archive_member_suffix": "data/structures/cff44f06605f49fa927682e634355403998d7ce99866c0b4a5d174ef766f4983.cif"
+  },
+  "b0df1acc48bfc79770bf84922f72bd911d550e294d0118ec984aa4cbc7d29ce0.cif": {
+    "pdb_id": "7VU0",
+    "sha256": "b0df1acc48bfc79770bf84922f72bd911d550e294d0118ec984aa4cbc7d29ce0",
+    "bytes": 1100013,
+    "pdb_url": "https://www.rcsb.org/structure/7VU0",
+    "archive_member_suffix": "data/structures/b0df1acc48bfc79770bf84922f72bd911d550e294d0118ec984aa4cbc7d29ce0.cif"
+  },
+  "c7b094d7bc9becc4c0005498d7c9c38d364b8c484a4a4c9354ce4db71cadae5b.cif": {
+    "pdb_id": "7VTZ",
+    "sha256": "c7b094d7bc9becc4c0005498d7c9c38d364b8c484a4a4c9354ce4db71cadae5b",
+    "bytes": 859683,
+    "pdb_url": "https://www.rcsb.org/structure/7VTZ",
+    "archive_member_suffix": "data/structures/c7b094d7bc9becc4c0005498d7c9c38d364b8c484a4a4c9354ce4db71cadae5b.cif"
+  },
+  "1082b5bc7d3e9796301f4652f2c9a582501df3e5ec944fd47092290b900deebc.cif": {
+    "pdb_id": "2YYJ",
+    "sha256": "1082b5bc7d3e9796301f4652f2c9a582501df3e5ec944fd47092290b900deebc",
+    "bytes": 525665,
+    "pdb_url": "https://www.rcsb.org/structure/2YYJ",
+    "archive_member_suffix": "data/structures/1082b5bc7d3e9796301f4652f2c9a582501df3e5ec944fd47092290b900deebc.cif"
+  },
+  "888b222f67d5895e56336f1291a07dcf5e0fb0ba6aaf2689903b5513fd76cba1.cif": {
+    "pdb_id": "2YYG",
+    "sha256": "888b222f67d5895e56336f1291a07dcf5e0fb0ba6aaf2689903b5513fd76cba1",
+    "bytes": 460668,
+    "pdb_url": "https://www.rcsb.org/structure/2YYG",
+    "archive_member_suffix": "data/structures/888b222f67d5895e56336f1291a07dcf5e0fb0ba6aaf2689903b5513fd76cba1.cif"
+  },
+  "2316cd0e8dad75566b2e65edbd39c7c4ce6e63dea24a02fe04bf672b4d0c390b.cif": {
+    "pdb_id": "1QDC",
+    "sha256": "2316cd0e8dad75566b2e65edbd39c7c4ce6e63dea24a02fe04bf672b4d0c390b",
+    "bytes": 839662,
+    "pdb_url": "https://www.rcsb.org/structure/1QDC",
+    "archive_member_suffix": "data/structures/2316cd0e8dad75566b2e65edbd39c7c4ce6e63dea24a02fe04bf672b4d0c390b.cif"
+  },
+  "b3c9ba42ff55e2a80cd488938005b1d8150029096a3c80a487b037096edb8ac9.cif": {
+    "pdb_id": "1DQ2",
+    "sha256": "b3c9ba42ff55e2a80cd488938005b1d8150029096a3c80a487b037096edb8ac9",
+    "bytes": 390207,
+    "pdb_url": "https://www.rcsb.org/structure/1DQ2",
+    "archive_member_suffix": "data/structures/b3c9ba42ff55e2a80cd488938005b1d8150029096a3c80a487b037096edb8ac9.cif"
+  },
+  "dff76e773de9ed69c2ac011eee81f701566704bd3e93e5f6696351080e045436.cif": {
+    "pdb_id": "7JRW",
+    "sha256": "dff76e773de9ed69c2ac011eee81f701566704bd3e93e5f6696351080e045436",
+    "bytes": 525131,
+    "pdb_url": "https://www.rcsb.org/structure/7JRW",
+    "archive_member_suffix": "data/structures/dff76e773de9ed69c2ac011eee81f701566704bd3e93e5f6696351080e045436.cif"
+  },
+  "9c44111d45820899ee01b2a159d07689b237895e6121d5324d2234b442731697.cif": {
+    "pdb_id": "7JRB",
+    "sha256": "9c44111d45820899ee01b2a159d07689b237895e6121d5324d2234b442731697",
+    "bytes": 480261,
+    "pdb_url": "https://www.rcsb.org/structure/7JRB",
+    "archive_member_suffix": "data/structures/9c44111d45820899ee01b2a159d07689b237895e6121d5324d2234b442731697.cif"
+  },
+  "dc56da0c2c087fb87390705a7e36821cb8a3528401343a13d8152c08d92ce4fa.cif": {
+    "pdb_id": "8HYN",
+    "sha256": "dc56da0c2c087fb87390705a7e36821cb8a3528401343a13d8152c08d92ce4fa",
+    "bytes": 369821,
+    "pdb_url": "https://www.rcsb.org/structure/8HYN",
+    "archive_member_suffix": "data/structures/dc56da0c2c087fb87390705a7e36821cb8a3528401343a13d8152c08d92ce4fa.cif"
+  },
+  "2575a176305ba1ebdab2778fc3761b6c4cc010bdea28226a64ce86669a7f4e29.cif": {
+    "pdb_id": "8HY9",
+    "sha256": "2575a176305ba1ebdab2778fc3761b6c4cc010bdea28226a64ce86669a7f4e29",
+    "bytes": 237078,
+    "pdb_url": "https://www.rcsb.org/structure/8HY9",
+    "archive_member_suffix": "data/structures/2575a176305ba1ebdab2778fc3761b6c4cc010bdea28226a64ce86669a7f4e29.cif"
+  },
+  "7daedb8fdb70ef3cde32dd50ed39386ede0aa0144239d68125e7b4d8c5bddd18.cif": {
+    "pdb_id": "2EVL",
+    "sha256": "7daedb8fdb70ef3cde32dd50ed39386ede0aa0144239d68125e7b4d8c5bddd18",
+    "bytes": 248937,
+    "pdb_url": "https://www.rcsb.org/structure/2EVL",
+    "archive_member_suffix": "data/structures/7daedb8fdb70ef3cde32dd50ed39386ede0aa0144239d68125e7b4d8c5bddd18.cif"
+  },
+  "370ade91edab852f934cb22352a99cbb6512efb4c07ef12cf2115d07bde675c5.cif": {
+    "pdb_id": "3RWV",
+    "sha256": "370ade91edab852f934cb22352a99cbb6512efb4c07ef12cf2115d07bde675c5",
+    "bytes": 797328,
+    "pdb_url": "https://www.rcsb.org/structure/3RWV",
+    "archive_member_suffix": "data/structures/370ade91edab852f934cb22352a99cbb6512efb4c07ef12cf2115d07bde675c5.cif"
+  },
+  "7ab4d98e87317a0f490c0e79aa54a94b8a67134688bedd3cc3c0dd02f82c678f.cif": {
+    "pdb_id": "6CWN",
+    "sha256": "7ab4d98e87317a0f490c0e79aa54a94b8a67134688bedd3cc3c0dd02f82c678f",
+    "bytes": 347814,
+    "pdb_url": "https://www.rcsb.org/structure/6CWN",
+    "archive_member_suffix": "data/structures/7ab4d98e87317a0f490c0e79aa54a94b8a67134688bedd3cc3c0dd02f82c678f.cif"
+  },
+  "4b4d3dd5dd783f8f4378fd802928e729820066186878c2993c3087c74fa2b682.cif": {
+    "pdb_id": "6CWM",
+    "sha256": "4b4d3dd5dd783f8f4378fd802928e729820066186878c2993c3087c74fa2b682",
+    "bytes": 352698,
+    "pdb_url": "https://www.rcsb.org/structure/6CWM",
+    "archive_member_suffix": "data/structures/4b4d3dd5dd783f8f4378fd802928e729820066186878c2993c3087c74fa2b682.cif"
+  },
+  "0f55e0ca33c33d4a2c17b58f8589aa9f4bdf1d1f071bce4274f29e8014f98183.cif": {
+    "pdb_id": "3CAB",
+    "sha256": "0f55e0ca33c33d4a2c17b58f8589aa9f4bdf1d1f071bce4274f29e8014f98183",
+    "bytes": 158825,
+    "pdb_url": "https://www.rcsb.org/structure/3CAB",
+    "archive_member_suffix": "data/structures/0f55e0ca33c33d4a2c17b58f8589aa9f4bdf1d1f071bce4274f29e8014f98183.cif"
+  },
+  "0d98ed3f9c596853f060ca0e4d55bdbb1614f89fd267cddd3f50b66870d7cb2a.cif": {
+    "pdb_id": "3CZ0",
+    "sha256": "0d98ed3f9c596853f060ca0e4d55bdbb1614f89fd267cddd3f50b66870d7cb2a",
+    "bytes": 286379,
+    "pdb_url": "https://www.rcsb.org/structure/3CZ0",
+    "archive_member_suffix": "data/structures/0d98ed3f9c596853f060ca0e4d55bdbb1614f89fd267cddd3f50b66870d7cb2a.cif"
+  },
+  "f3291a373fffebd6a19d844ef013a563b7ecaa457bb0ca01f542faca69b01a9b.cif": {
+    "pdb_id": "2RL7",
+    "sha256": "f3291a373fffebd6a19d844ef013a563b7ecaa457bb0ca01f542faca69b01a9b",
+    "bytes": 600013,
+    "pdb_url": "https://www.rcsb.org/structure/2RL7",
+    "archive_member_suffix": "data/structures/f3291a373fffebd6a19d844ef013a563b7ecaa457bb0ca01f542faca69b01a9b.cif"
+  },
+  "45e713194f2d71ea7c5ff5286186be3a7c17a5fab85d511e4a2c949ba2451c3c.cif": {
+    "pdb_id": "2RL9",
+    "sha256": "45e713194f2d71ea7c5ff5286186be3a7c17a5fab85d511e4a2c949ba2451c3c",
+    "bytes": 310727,
+    "pdb_url": "https://www.rcsb.org/structure/2RL9",
+    "archive_member_suffix": "data/structures/45e713194f2d71ea7c5ff5286186be3a7c17a5fab85d511e4a2c949ba2451c3c.cif"
+  },
+  "8e997617c3c559d34afcb787e582db0afb92a714a5773bc40d32e4f3b8e1966b.cif": {
+    "pdb_id": "2NSS",
+    "sha256": "8e997617c3c559d34afcb787e582db0afb92a714a5773bc40d32e4f3b8e1966b",
+    "bytes": 210723,
+    "pdb_url": "https://www.rcsb.org/structure/2NSS",
+    "archive_member_suffix": "data/structures/8e997617c3c559d34afcb787e582db0afb92a714a5773bc40d32e4f3b8e1966b.cif"
+  },
+  "c092e6e901a533db1dba3b3a9cabd973b68a227a337c34e4f815d5b9f92993e6.cif": {
+    "pdb_id": "5AZQ",
+    "sha256": "c092e6e901a533db1dba3b3a9cabd973b68a227a337c34e4f815d5b9f92993e6",
+    "bytes": 357310,
+    "pdb_url": "https://www.rcsb.org/structure/5AZQ",
+    "archive_member_suffix": "data/structures/c092e6e901a533db1dba3b3a9cabd973b68a227a337c34e4f815d5b9f92993e6.cif"
+  },
+  "1dfe2686e82eaa1fe2966beaf0ca8121eaa10bd935b452b96bd388df50d3529d.cif": {
+    "pdb_id": "3O7S",
+    "sha256": "1dfe2686e82eaa1fe2966beaf0ca8121eaa10bd935b452b96bd388df50d3529d",
+    "bytes": 233237,
+    "pdb_url": "https://www.rcsb.org/structure/3O7S",
+    "archive_member_suffix": "data/structures/1dfe2686e82eaa1fe2966beaf0ca8121eaa10bd935b452b96bd388df50d3529d.cif"
+  },
+  "59d31e78a80b9931b5fa7136ead0295ace0eb2abf69cb2f564f16e91774d6924.cif": {
+    "pdb_id": "8J11",
+    "sha256": "59d31e78a80b9931b5fa7136ead0295ace0eb2abf69cb2f564f16e91774d6924",
+    "bytes": 252831,
+    "pdb_url": "https://www.rcsb.org/structure/8J11",
+    "archive_member_suffix": "data/structures/59d31e78a80b9931b5fa7136ead0295ace0eb2abf69cb2f564f16e91774d6924.cif"
+  },
+  "9723212714780bd90680cffe3a099ea74b5cf49af925bd32d8282737726d73c2.cif": {
+    "pdb_id": "8C3U",
+    "sha256": "9723212714780bd90680cffe3a099ea74b5cf49af925bd32d8282737726d73c2",
+    "bytes": 549498,
+    "pdb_url": "https://www.rcsb.org/structure/8C3U",
+    "archive_member_suffix": "data/structures/9723212714780bd90680cffe3a099ea74b5cf49af925bd32d8282737726d73c2.cif"
+  },
+  "ed3c3952f9b96665b6119a8a49cbccd4a92221fc5d653a02ecc16f3e56fde077.cif": {
+    "pdb_id": "5R8C",
+    "sha256": "ed3c3952f9b96665b6119a8a49cbccd4a92221fc5d653a02ecc16f3e56fde077",
+    "bytes": 193774,
+    "pdb_url": "https://www.rcsb.org/structure/5R8C",
+    "archive_member_suffix": "data/structures/ed3c3952f9b96665b6119a8a49cbccd4a92221fc5d653a02ecc16f3e56fde077.cif"
+  },
+  "3c4f9eb8322a7daad06bc24930170b38d05391ed881bbd36a54464974d7a8891.cif": {
+    "pdb_id": "1S8C",
+    "sha256": "3c4f9eb8322a7daad06bc24930170b38d05391ed881bbd36a54464974d7a8891",
+    "bytes": 756669,
+    "pdb_url": "https://www.rcsb.org/structure/1S8C",
+    "archive_member_suffix": "data/structures/3c4f9eb8322a7daad06bc24930170b38d05391ed881bbd36a54464974d7a8891.cif"
+  },
+  "6a1e79f57fef1bffde6f1b8b729e854ba3ec35d9c0af5663a4556ce1458fdf3e.cif": {
+    "pdb_id": "3HOK",
+    "sha256": "6a1e79f57fef1bffde6f1b8b729e854ba3ec35d9c0af5663a4556ce1458fdf3e",
+    "bytes": 449732,
+    "pdb_url": "https://www.rcsb.org/structure/3HOK",
+    "archive_member_suffix": "data/structures/6a1e79f57fef1bffde6f1b8b729e854ba3ec35d9c0af5663a4556ce1458fdf3e.cif"
+  },
+  "a6da5ecfe02dda8e415a09d6ab004aae90d7443d6b4531242d615c4de8d87b81.cif": {
+    "pdb_id": "3IUQ",
+    "sha256": "a6da5ecfe02dda8e415a09d6ab004aae90d7443d6b4531242d615c4de8d87b81",
+    "bytes": 618748,
+    "pdb_url": "https://www.rcsb.org/structure/3IUQ",
+    "archive_member_suffix": "data/structures/a6da5ecfe02dda8e415a09d6ab004aae90d7443d6b4531242d615c4de8d87b81.cif"
+  },
+  "ef9939279c060d408cb884bb8ee1c4a490cf9f982c5f1593fa7ff44f27ab2831.cif": {
+    "pdb_id": "3IUN",
+    "sha256": "ef9939279c060d408cb884bb8ee1c4a490cf9f982c5f1593fa7ff44f27ab2831",
+    "bytes": 596004,
+    "pdb_url": "https://www.rcsb.org/structure/3IUN",
+    "archive_member_suffix": "data/structures/ef9939279c060d408cb884bb8ee1c4a490cf9f982c5f1593fa7ff44f27ab2831.cif"
+  },
+  "a1e406ea8dd32b3e9c631ea3cfd2d682968defbfd6425188b5cf46ac0f3877ec.cif": {
+    "pdb_id": "9MOR",
+    "sha256": "a1e406ea8dd32b3e9c631ea3cfd2d682968defbfd6425188b5cf46ac0f3877ec",
+    "bytes": 17224479,
+    "pdb_url": "https://www.rcsb.org/structure/9MOR",
+    "archive_member_suffix": "data/structures/a1e406ea8dd32b3e9c631ea3cfd2d682968defbfd6425188b5cf46ac0f3877ec.cif"
+  },
+  "71b4835f21db4ecb9beaae4e3e641f7a009b83deb438f3650e9d09087a6f332d.cif": {
+    "pdb_id": "9MQ4",
+    "sha256": "71b4835f21db4ecb9beaae4e3e641f7a009b83deb438f3650e9d09087a6f332d",
+    "bytes": 17390625,
+    "pdb_url": "https://www.rcsb.org/structure/9MQ4",
+    "archive_member_suffix": "data/structures/71b4835f21db4ecb9beaae4e3e641f7a009b83deb438f3650e9d09087a6f332d.cif"
+  },
+  "1cf280515983100245d7b759d81925ab1e914f6061d1cc018c9bc1b9e0210ede.cif": {
+    "pdb_id": "1XZ8",
+    "sha256": "1cf280515983100245d7b759d81925ab1e914f6061d1cc018c9bc1b9e0210ede",
+    "bytes": 339946,
+    "pdb_url": "https://www.rcsb.org/structure/1XZ8",
+    "archive_member_suffix": "data/structures/1cf280515983100245d7b759d81925ab1e914f6061d1cc018c9bc1b9e0210ede.cif"
+  },
+  "97b8b5ead20919ec7f1a3725ef8b8e9a84ab152be96f5ad90f3ae54947aa5598.cif": {
+    "pdb_id": "1NON",
+    "sha256": "97b8b5ead20919ec7f1a3725ef8b8e9a84ab152be96f5ad90f3ae54947aa5598",
+    "bytes": 577619,
+    "pdb_url": "https://www.rcsb.org/structure/1NON",
+    "archive_member_suffix": "data/structures/97b8b5ead20919ec7f1a3725ef8b8e9a84ab152be96f5ad90f3ae54947aa5598.cif"
+  },
+  "e068efe390c546be08e5101cc95e83345000c809072a5343647873fb24edf35e.cif": {
+    "pdb_id": "1MMF",
+    "sha256": "e068efe390c546be08e5101cc95e83345000c809072a5343647873fb24edf35e",
+    "bytes": 1440807,
+    "pdb_url": "https://www.rcsb.org/structure/1MMF",
+    "archive_member_suffix": "data/structures/e068efe390c546be08e5101cc95e83345000c809072a5343647873fb24edf35e.cif"
+  },
+  "edb846b2f7b4dba6e6e581c151f5966daa768078caca23b6183c0bd04e9b39b7.cif": {
+    "pdb_id": "1IWP",
+    "sha256": "edb846b2f7b4dba6e6e581c151f5966daa768078caca23b6183c0bd04e9b39b7",
+    "bytes": 1558333,
+    "pdb_url": "https://www.rcsb.org/structure/1IWP",
+    "archive_member_suffix": "data/structures/edb846b2f7b4dba6e6e581c151f5966daa768078caca23b6183c0bd04e9b39b7.cif"
+  },
+  "f5733604201eea5c3c3e78a159b3dfd208a70534511f63713bb40c2ba30abb5c.cif": {
+    "pdb_id": "1VGF",
+    "sha256": "f5733604201eea5c3c3e78a159b3dfd208a70534511f63713bb40c2ba30abb5c",
+    "bytes": 351793,
+    "pdb_url": "https://www.rcsb.org/structure/1VGF",
+    "archive_member_suffix": "data/structures/f5733604201eea5c3c3e78a159b3dfd208a70534511f63713bb40c2ba30abb5c.cif"
+  },
+  "cb247ca563ee08332a19fa204f6935920995848f21431b0d823464720ef77690.cif": {
+    "pdb_id": "1PP0",
+    "sha256": "cb247ca563ee08332a19fa204f6935920995848f21431b0d823464720ef77690",
+    "bytes": 743977,
+    "pdb_url": "https://www.rcsb.org/structure/1PP0",
+    "archive_member_suffix": "data/structures/cb247ca563ee08332a19fa204f6935920995848f21431b0d823464720ef77690.cif"
+  },
+  "f360e0688eec1fe38ac8d67ea11c233826e20e2f5865575eee37694aa874860c.cif": {
+    "pdb_id": "8JIW",
+    "sha256": "f360e0688eec1fe38ac8d67ea11c233826e20e2f5865575eee37694aa874860c",
+    "bytes": 8632703,
+    "pdb_url": "https://www.rcsb.org/structure/8JIW",
+    "archive_member_suffix": "data/structures/f360e0688eec1fe38ac8d67ea11c233826e20e2f5865575eee37694aa874860c.cif"
+  },
+  "6eafef73bb45dd1ea939dc0fe26a900465e80d44a60f61ff40e326c4d64c7b19.cif": {
+    "pdb_id": "8R6F",
+    "sha256": "6eafef73bb45dd1ea939dc0fe26a900465e80d44a60f61ff40e326c4d64c7b19",
+    "bytes": 5794091,
+    "pdb_url": "https://www.rcsb.org/structure/8R6F",
+    "archive_member_suffix": "data/structures/6eafef73bb45dd1ea939dc0fe26a900465e80d44a60f61ff40e326c4d64c7b19.cif"
+  },
+  "f9762f07ecae1df1f6f5f334b077a1b084e0f0f74d45b255ce723ab870155cdc.cif": {
+    "pdb_id": "1N9M",
+    "sha256": "f9762f07ecae1df1f6f5f334b077a1b084e0f0f74d45b255ce723ab870155cdc",
+    "bytes": 827939,
+    "pdb_url": "https://www.rcsb.org/structure/1N9M",
+    "archive_member_suffix": "data/structures/f9762f07ecae1df1f6f5f334b077a1b084e0f0f74d45b255ce723ab870155cdc.cif"
+  },
+  "94be0ce6f4a4f87496d78b05a2f514ea7182b691362b510b359fcbdea1f52d53.cif": {
+    "pdb_id": "1N9Y",
+    "sha256": "94be0ce6f4a4f87496d78b05a2f514ea7182b691362b510b359fcbdea1f52d53",
+    "bytes": 815111,
+    "pdb_url": "https://www.rcsb.org/structure/1N9Y",
+    "archive_member_suffix": "data/structures/94be0ce6f4a4f87496d78b05a2f514ea7182b691362b510b359fcbdea1f52d53.cif"
+  },
+  "8d48363666c91a8d63c2d238e5ebb50afd0166214157ef0479d3fda7b24726bf.cif": {
+    "pdb_id": "7E2M",
+    "sha256": "8d48363666c91a8d63c2d238e5ebb50afd0166214157ef0479d3fda7b24726bf",
+    "bytes": 1200847,
+    "pdb_url": "https://www.rcsb.org/structure/7E2M",
+    "archive_member_suffix": "data/structures/8d48363666c91a8d63c2d238e5ebb50afd0166214157ef0479d3fda7b24726bf.cif"
+  },
+  "bee73216942595e1a4c231e0245945c4ff229d23de8060ae158c178199955313.cif": {
+    "pdb_id": "7E2K",
+    "sha256": "bee73216942595e1a4c231e0245945c4ff229d23de8060ae158c178199955313",
+    "bytes": 254359,
+    "pdb_url": "https://www.rcsb.org/structure/7E2K",
+    "archive_member_suffix": "data/structures/bee73216942595e1a4c231e0245945c4ff229d23de8060ae158c178199955313.cif"
+  },
+  "da50f696c3b3d88cca4e56e6cb973b1cc052d5c0e0db10c9a68f5cadd2d9ca57.cif": {
+    "pdb_id": "1OUP",
+    "sha256": "da50f696c3b3d88cca4e56e6cb973b1cc052d5c0e0db10c9a68f5cadd2d9ca57",
+    "bytes": 541016,
+    "pdb_url": "https://www.rcsb.org/structure/1OUP",
+    "archive_member_suffix": "data/structures/da50f696c3b3d88cca4e56e6cb973b1cc052d5c0e0db10c9a68f5cadd2d9ca57.cif"
+  },
+  "5891867b8a10c3c5cfe30b021719a756fa4ba7c8d436717ae39a230198736b47.cif": {
+    "pdb_id": "2IVK",
+    "sha256": "5891867b8a10c3c5cfe30b021719a756fa4ba7c8d436717ae39a230198736b47",
+    "bytes": 989273,
+    "pdb_url": "https://www.rcsb.org/structure/2IVK",
+    "archive_member_suffix": "data/structures/5891867b8a10c3c5cfe30b021719a756fa4ba7c8d436717ae39a230198736b47.cif"
+  },
+  "9716a3af7f9dd00a2cd87a395fc3428ce5272ac8310f47a03b8c40506252734e.cif": {
+    "pdb_id": "6ANR",
+    "sha256": "9716a3af7f9dd00a2cd87a395fc3428ce5272ac8310f47a03b8c40506252734e",
+    "bytes": 211886,
+    "pdb_url": "https://www.rcsb.org/structure/6ANR",
+    "archive_member_suffix": "data/structures/9716a3af7f9dd00a2cd87a395fc3428ce5272ac8310f47a03b8c40506252734e.cif"
+  },
+  "318a895088ad9033fec72259e98eb736afa5518d045cd3bfb1540620ba1c7e63.cif": {
+    "pdb_id": "7MTT",
+    "sha256": "318a895088ad9033fec72259e98eb736afa5518d045cd3bfb1540620ba1c7e63",
+    "bytes": 220699,
+    "pdb_url": "https://www.rcsb.org/structure/7MTT",
+    "archive_member_suffix": "data/structures/318a895088ad9033fec72259e98eb736afa5518d045cd3bfb1540620ba1c7e63.cif"
+  },
+  "6adb2b549904650467ded049dd87ff13a1e77641570993eb3be7cb9dbfcd1ed6.cif": {
+    "pdb_id": "7ZMG",
+    "sha256": "6adb2b549904650467ded049dd87ff13a1e77641570993eb3be7cb9dbfcd1ed6",
+    "bytes": 8019737,
+    "pdb_url": "https://www.rcsb.org/structure/7ZMG",
+    "archive_member_suffix": "data/structures/6adb2b549904650467ded049dd87ff13a1e77641570993eb3be7cb9dbfcd1ed6.cif"
+  },
+  "e2699eab96ce8e9effec9bf373a709cd24ca80de7388771e69896f4c7a6a158c.cif": {
+    "pdb_id": "7ZM7",
+    "sha256": "e2699eab96ce8e9effec9bf373a709cd24ca80de7388771e69896f4c7a6a158c",
+    "bytes": 7794459,
+    "pdb_url": "https://www.rcsb.org/structure/7ZM7",
+    "archive_member_suffix": "data/structures/e2699eab96ce8e9effec9bf373a709cd24ca80de7388771e69896f4c7a6a158c.cif"
+  },
+  "9fa72b0b221ff96f482a41202b1b4409fe8c6422cbf452572da3c6acebbce307.cif": {
+    "pdb_id": "1IS2",
+    "sha256": "9fa72b0b221ff96f482a41202b1b4409fe8c6422cbf452572da3c6acebbce307",
+    "bytes": 1139346,
+    "pdb_url": "https://www.rcsb.org/structure/1IS2",
+    "archive_member_suffix": "data/structures/9fa72b0b221ff96f482a41202b1b4409fe8c6422cbf452572da3c6acebbce307.cif"
+  },
+  "a165110c43c2e35a7d138490ea227b9c13ee753429c97a0b3e95e6f7b827eb1c.cif": {
+    "pdb_id": "2DDH",
+    "sha256": "a165110c43c2e35a7d138490ea227b9c13ee753429c97a0b3e95e6f7b827eb1c",
+    "bytes": 608579,
+    "pdb_url": "https://www.rcsb.org/structure/2DDH",
+    "archive_member_suffix": "data/structures/a165110c43c2e35a7d138490ea227b9c13ee753429c97a0b3e95e6f7b827eb1c.cif"
+  },
+  "cd3de78c0913f9dd045d7126d6fb6600ef2ede2debca5b136c7c3fe9294d0306.cif": {
+    "pdb_id": "1X0A",
+    "sha256": "cd3de78c0913f9dd045d7126d6fb6600ef2ede2debca5b136c7c3fe9294d0306",
+    "bytes": 349927,
+    "pdb_url": "https://www.rcsb.org/structure/1X0A",
+    "archive_member_suffix": "data/structures/cd3de78c0913f9dd045d7126d6fb6600ef2ede2debca5b136c7c3fe9294d0306.cif"
+  },
+  "bd2830abdf3a809e241f56f5f5a75f2e9396f5e9a2c01b5352b29f05902c18b0.cif": {
+    "pdb_id": "1VBI",
+    "sha256": "bd2830abdf3a809e241f56f5f5a75f2e9396f5e9a2c01b5352b29f05902c18b0",
+    "bytes": 351842,
+    "pdb_url": "https://www.rcsb.org/structure/1VBI",
+    "archive_member_suffix": "data/structures/bd2830abdf3a809e241f56f5f5a75f2e9396f5e9a2c01b5352b29f05902c18b0.cif"
+  },
+  "e0a262cb4992ed89316c0ec712c9995e01a3b1259bfca73ff85b9cd972adb67d.cif": {
+    "pdb_id": "4LE3",
+    "sha256": "e0a262cb4992ed89316c0ec712c9995e01a3b1259bfca73ff85b9cd972adb67d",
+    "bytes": 938804,
+    "pdb_url": "https://www.rcsb.org/structure/4LE3",
+    "archive_member_suffix": "data/structures/e0a262cb4992ed89316c0ec712c9995e01a3b1259bfca73ff85b9cd972adb67d.cif"
+  },
+  "306f1fc52a91adf86d6813447650b8fd229e4c3ec4a71d3c91ae7fbecc4c1a8c.cif": {
+    "pdb_id": "4LE4",
+    "sha256": "306f1fc52a91adf86d6813447650b8fd229e4c3ec4a71d3c91ae7fbecc4c1a8c",
+    "bytes": 930521,
+    "pdb_url": "https://www.rcsb.org/structure/4LE4",
+    "archive_member_suffix": "data/structures/306f1fc52a91adf86d6813447650b8fd229e4c3ec4a71d3c91ae7fbecc4c1a8c.cif"
+  },
+  "6cc6e77c188e2ebc1b15e93e5f0762723ab8edac1f308dad4d6795460016fcc9.cif": {
+    "pdb_id": "3WKM",
+    "sha256": "6cc6e77c188e2ebc1b15e93e5f0762723ab8edac1f308dad4d6795460016fcc9",
+    "bytes": 1031361,
+    "pdb_url": "https://www.rcsb.org/structure/3WKM",
+    "archive_member_suffix": "data/structures/6cc6e77c188e2ebc1b15e93e5f0762723ab8edac1f308dad4d6795460016fcc9.cif"
+  },
+  "d12a3abc13407f15b051d65e3768a13b52489497422c4caface651fa07a0c1b7.cif": {
+    "pdb_id": "3WKL",
+    "sha256": "d12a3abc13407f15b051d65e3768a13b52489497422c4caface651fa07a0c1b7",
+    "bytes": 181830,
+    "pdb_url": "https://www.rcsb.org/structure/3WKL",
+    "archive_member_suffix": "data/structures/d12a3abc13407f15b051d65e3768a13b52489497422c4caface651fa07a0c1b7.cif"
+  },
+  "83bd88505bb73ddab1704292451e30188fb9ec731de605c24abd8779224a862e.cif": {
+    "pdb_id": "8KI5",
+    "sha256": "83bd88505bb73ddab1704292451e30188fb9ec731de605c24abd8779224a862e",
+    "bytes": 718306,
+    "pdb_url": "https://www.rcsb.org/structure/8KI5",
+    "archive_member_suffix": "data/structures/83bd88505bb73ddab1704292451e30188fb9ec731de605c24abd8779224a862e.cif"
+  },
+  "8dd9ca6a686069b0e08398fc72b717ef042657113fe38eccc218d1e6b429211d.cif": {
+    "pdb_id": "8KIH",
+    "sha256": "8dd9ca6a686069b0e08398fc72b717ef042657113fe38eccc218d1e6b429211d",
+    "bytes": 687207,
+    "pdb_url": "https://www.rcsb.org/structure/8KIH",
+    "archive_member_suffix": "data/structures/8dd9ca6a686069b0e08398fc72b717ef042657113fe38eccc218d1e6b429211d.cif"
+  },
+  "16ce8fe13f9d881bae55e7f4eb50bade3f9eaa82d76f95cc5cd8e4b6819e8b3c.cif": {
+    "pdb_id": "2ERJ",
+    "sha256": "16ce8fe13f9d881bae55e7f4eb50bade3f9eaa82d76f95cc5cd8e4b6819e8b3c",
+    "bytes": 1217059,
+    "pdb_url": "https://www.rcsb.org/structure/2ERJ",
+    "archive_member_suffix": "data/structures/16ce8fe13f9d881bae55e7f4eb50bade3f9eaa82d76f95cc5cd8e4b6819e8b3c.cif"
+  },
+  "487370ab1e3424e0c246e46ba0c3bd53f77e0060f489dbc62979f09771bdf626.cif": {
+    "pdb_id": "3INK",
+    "sha256": "487370ab1e3424e0c246e46ba0c3bd53f77e0060f489dbc62979f09771bdf626",
+    "bytes": 231972,
+    "pdb_url": "https://www.rcsb.org/structure/3INK",
+    "archive_member_suffix": "data/structures/487370ab1e3424e0c246e46ba0c3bd53f77e0060f489dbc62979f09771bdf626.cif"
+  },
+  "76853f9310dc42f049f31d8a6ca4a7f68cfd749f26e1782ce5a715e0e0b0a838.cif": {
+    "pdb_id": "4CS9",
+    "sha256": "76853f9310dc42f049f31d8a6ca4a7f68cfd749f26e1782ce5a715e0e0b0a838",
+    "bytes": 1125676,
+    "pdb_url": "https://www.rcsb.org/structure/4CS9",
+    "archive_member_suffix": "data/structures/76853f9310dc42f049f31d8a6ca4a7f68cfd749f26e1782ce5a715e0e0b0a838.cif"
+  },
+  "8b4a8b6dc80965f4c940315c558788a7d63b39f58fdd36cd2ceeedb56d40159e.cif": {
+    "pdb_id": "4CS8",
+    "sha256": "8b4a8b6dc80965f4c940315c558788a7d63b39f58fdd36cd2ceeedb56d40159e",
+    "bytes": 1063026,
+    "pdb_url": "https://www.rcsb.org/structure/4CS8",
+    "archive_member_suffix": "data/structures/8b4a8b6dc80965f4c940315c558788a7d63b39f58fdd36cd2ceeedb56d40159e.cif"
+  },
+  "4150b7bf673509c236ca64970816dc105f6b8c98e6768de48aa8b71f048c0fa9.cif": {
+    "pdb_id": "3C2X",
+    "sha256": "4150b7bf673509c236ca64970816dc105f6b8c98e6768de48aa8b71f048c0fa9",
+    "bytes": 678059,
+    "pdb_url": "https://www.rcsb.org/structure/3C2X",
+    "archive_member_suffix": "data/structures/4150b7bf673509c236ca64970816dc105f6b8c98e6768de48aa8b71f048c0fa9.cif"
+  },
+  "c26ffd1aa2413f038422da7ab279cf24ebedbf8f1e97ff6315068648d5a7cdb4.cif": {
+    "pdb_id": "3UIL",
+    "sha256": "c26ffd1aa2413f038422da7ab279cf24ebedbf8f1e97ff6315068648d5a7cdb4",
+    "bytes": 1108160,
+    "pdb_url": "https://www.rcsb.org/structure/3UIL",
+    "archive_member_suffix": "data/structures/c26ffd1aa2413f038422da7ab279cf24ebedbf8f1e97ff6315068648d5a7cdb4.cif"
+  },
+  "3867888bfececc6bc404edcbb639e532709dd94b87d0c9e61328c8ca92db38ce.cif": {
+    "pdb_id": "3E2L",
+    "sha256": "3867888bfececc6bc404edcbb639e532709dd94b87d0c9e61328c8ca92db38ce",
+    "bytes": 1281100,
+    "pdb_url": "https://www.rcsb.org/structure/3E2L",
+    "archive_member_suffix": "data/structures/3867888bfececc6bc404edcbb639e532709dd94b87d0c9e61328c8ca92db38ce.cif"
+  },
+  "b141fb02f4c84cae1d0e6cb5cbb16e4ae93ea80dc7d3caf7846d12cdb314d20b.cif": {
+    "pdb_id": "1JTG",
+    "sha256": "b141fb02f4c84cae1d0e6cb5cbb16e4ae93ea80dc7d3caf7846d12cdb314d20b",
+    "bytes": 747740,
+    "pdb_url": "https://www.rcsb.org/structure/1JTG",
+    "archive_member_suffix": "data/structures/b141fb02f4c84cae1d0e6cb5cbb16e4ae93ea80dc7d3caf7846d12cdb314d20b.cif"
+  },
+  "0dca9d34882dcea24fb0553ad7b6aea9b5f1e48f75274f2cd30f5b6ead4c1ba9.cif": {
+    "pdb_id": "6SNT",
+    "sha256": "0dca9d34882dcea24fb0553ad7b6aea9b5f1e48f75274f2cd30f5b6ead4c1ba9",
+    "bytes": 23189130,
+    "pdb_url": "https://www.rcsb.org/structure/6SNT",
+    "archive_member_suffix": "data/structures/0dca9d34882dcea24fb0553ad7b6aea9b5f1e48f75274f2cd30f5b6ead4c1ba9.cif"
+  },
+  "9702fbbb92435fbd903f024ba89bbfd3568fd004ceb00dd11427d165be56379c.cif": {
+    "pdb_id": "7U0H",
+    "sha256": "9702fbbb92435fbd903f024ba89bbfd3568fd004ceb00dd11427d165be56379c",
+    "bytes": 15641605,
+    "pdb_url": "https://www.rcsb.org/structure/7U0H",
+    "archive_member_suffix": "data/structures/9702fbbb92435fbd903f024ba89bbfd3568fd004ceb00dd11427d165be56379c.cif"
+  },
+  "f66b0a65bc74b54954718df82d9725e4097793b70418866f5f33af1725e8031a.cif": {
+    "pdb_id": "8EVP",
+    "sha256": "f66b0a65bc74b54954718df82d9725e4097793b70418866f5f33af1725e8031a",
+    "bytes": 25799970,
+    "pdb_url": "https://www.rcsb.org/structure/8EVP",
+    "archive_member_suffix": "data/structures/f66b0a65bc74b54954718df82d9725e4097793b70418866f5f33af1725e8031a.cif"
+  },
+  "c41900e27c4c52186230e63723719b80b52c3007d08ba94927edb8d6953e8edc.cif": {
+    "pdb_id": "8K82",
+    "sha256": "c41900e27c4c52186230e63723719b80b52c3007d08ba94927edb8d6953e8edc",
+    "bytes": 25742397,
+    "pdb_url": "https://www.rcsb.org/structure/8K82",
+    "archive_member_suffix": "data/structures/c41900e27c4c52186230e63723719b80b52c3007d08ba94927edb8d6953e8edc.cif"
+  },
+  "66b85e3fd52dd890f54ced1e0e73eedc6125a4387a0205c2bdc497769c1d0e97.cif": {
+    "pdb_id": "8EVQ",
+    "sha256": "66b85e3fd52dd890f54ced1e0e73eedc6125a4387a0205c2bdc497769c1d0e97",
+    "bytes": 26802604,
+    "pdb_url": "https://www.rcsb.org/structure/8EVQ",
+    "archive_member_suffix": "data/structures/66b85e3fd52dd890f54ced1e0e73eedc6125a4387a0205c2bdc497769c1d0e97.cif"
+  },
+  "79ec141d3f3343c81df048d66fa7f3318af366f06999cc0fa923b5e49268952c.cif": {
+    "pdb_id": "8EWC",
+    "sha256": "79ec141d3f3343c81df048d66fa7f3318af366f06999cc0fa923b5e49268952c",
+    "bytes": 25806620,
+    "pdb_url": "https://www.rcsb.org/structure/8EWC",
+    "archive_member_suffix": "data/structures/79ec141d3f3343c81df048d66fa7f3318af366f06999cc0fa923b5e49268952c.cif"
+  },
+  "2adef2bcfe862dc2b9f1a9d483edc11a1a362781b36aee8e386f4da97e0c696c.cif": {
+    "pdb_id": "9I2E",
+    "sha256": "2adef2bcfe862dc2b9f1a9d483edc11a1a362781b36aee8e386f4da97e0c696c",
+    "bytes": 26762036,
+    "pdb_url": "https://www.rcsb.org/structure/9I2E",
+    "archive_member_suffix": "data/structures/2adef2bcfe862dc2b9f1a9d483edc11a1a362781b36aee8e386f4da97e0c696c.cif"
+  },
+  "3e268e527a81a7337e0e2a2949866f40b8442ee87ef97ac0eea1613d5a4a3485.cif": {
+    "pdb_id": "8JDJ",
+    "sha256": "3e268e527a81a7337e0e2a2949866f40b8442ee87ef97ac0eea1613d5a4a3485",
+    "bytes": 26475145,
+    "pdb_url": "https://www.rcsb.org/structure/8JDJ",
+    "archive_member_suffix": "data/structures/3e268e527a81a7337e0e2a2949866f40b8442ee87ef97ac0eea1613d5a4a3485.cif"
+  },
+  "e7fb130f62dd729584f6548be91fb0a60ddd5480a07755c1a9375230ad0157a6.cif": {
+    "pdb_id": "9FBV",
+    "sha256": "e7fb130f62dd729584f6548be91fb0a60ddd5480a07755c1a9375230ad0157a6",
+    "bytes": 16265245,
+    "pdb_url": "https://www.rcsb.org/structure/9FBV",
+    "archive_member_suffix": "data/structures/e7fb130f62dd729584f6548be91fb0a60ddd5480a07755c1a9375230ad0157a6.cif"
+  },
+  "af972bfc877af0e6cb6d0bce5e0c621583d1276e93d19e06ad2f971b7c4ee0a6.cif": {
+    "pdb_id": "9Q87",
+    "sha256": "af972bfc877af0e6cb6d0bce5e0c621583d1276e93d19e06ad2f971b7c4ee0a6",
+    "bytes": 23876296,
+    "pdb_url": "https://www.rcsb.org/structure/9Q87",
+    "archive_member_suffix": "data/structures/af972bfc877af0e6cb6d0bce5e0c621583d1276e93d19e06ad2f971b7c4ee0a6.cif"
+  },
+  "d6454494dc641fb425327ec7eec70881f9ad0858d78906716d3c90b9024ecb02.cif": {
+    "pdb_id": "8UN0",
+    "sha256": "d6454494dc641fb425327ec7eec70881f9ad0858d78906716d3c90b9024ecb02",
+    "bytes": 2440326,
+    "pdb_url": "https://www.rcsb.org/structure/8UN0",
+    "archive_member_suffix": "data/structures/d6454494dc641fb425327ec7eec70881f9ad0858d78906716d3c90b9024ecb02.cif"
+  },
+  "05a1488d313d9926f556f495ad155e3ebf7859b2fa3014bc68ae55465acdb776.cif": {
+    "pdb_id": "3TBL",
+    "sha256": "05a1488d313d9926f556f495ad155e3ebf7859b2fa3014bc68ae55465acdb776",
+    "bytes": 1299779,
+    "pdb_url": "https://www.rcsb.org/structure/3TBL",
+    "archive_member_suffix": "data/structures/05a1488d313d9926f556f495ad155e3ebf7859b2fa3014bc68ae55465acdb776.cif"
+  },
+  "bf607d452d726927dd23ac0bdfb085991dba9781cdc76d9264226e22b1672555.cif": {
+    "pdb_id": "8G5Z",
+    "sha256": "bf607d452d726927dd23ac0bdfb085991dba9781cdc76d9264226e22b1672555",
+    "bytes": 26521934,
+    "pdb_url": "https://www.rcsb.org/structure/8G5Z",
+    "archive_member_suffix": "data/structures/bf607d452d726927dd23ac0bdfb085991dba9781cdc76d9264226e22b1672555.cif"
+  },
+  "8cd8b213d27ff211d0f3743cb0d7a3d50a60de0ecf9516c877b8f256576040da.cif": {
+    "pdb_id": "9P8H",
+    "sha256": "8cd8b213d27ff211d0f3743cb0d7a3d50a60de0ecf9516c877b8f256576040da",
+    "bytes": 25474983,
+    "pdb_url": "https://www.rcsb.org/structure/9P8H",
+    "archive_member_suffix": "data/structures/8cd8b213d27ff211d0f3743cb0d7a3d50a60de0ecf9516c877b8f256576040da.cif"
+  },
+  "ab89d369326641a5cce6651d293c6b906bcf00114908dbc837f0e13fa7982598.cif": {
+    "pdb_id": "7NWT",
+    "sha256": "ab89d369326641a5cce6651d293c6b906bcf00114908dbc837f0e13fa7982598",
+    "bytes": 19348098,
+    "pdb_url": "https://www.rcsb.org/structure/7NWT",
+    "archive_member_suffix": "data/structures/ab89d369326641a5cce6651d293c6b906bcf00114908dbc837f0e13fa7982598.cif"
+  },
+  "2ed380e9979d42918bf276f9b164736ae23da6df9adc80f5d9d85295c9f2dd35.cif": {
+    "pdb_id": "4U1V",
+    "sha256": "2ed380e9979d42918bf276f9b164736ae23da6df9adc80f5d9d85295c9f2dd35",
+    "bytes": 35420928,
+    "pdb_url": "https://www.rcsb.org/structure/4U1V",
+    "archive_member_suffix": "data/structures/2ed380e9979d42918bf276f9b164736ae23da6df9adc80f5d9d85295c9f2dd35.cif"
+  },
+  "d741710d5d676fa81fc9025c3213a5c034e608181a153f6063d41da9291f4ab8.cif": {
+    "pdb_id": "6V6F",
+    "sha256": "d741710d5d676fa81fc9025c3213a5c034e608181a153f6063d41da9291f4ab8",
+    "bytes": 971925,
+    "pdb_url": "https://www.rcsb.org/structure/6V6F",
+    "archive_member_suffix": "data/structures/d741710d5d676fa81fc9025c3213a5c034e608181a153f6063d41da9291f4ab8.cif"
+  },
+  "f4525c0c6899b5473f04f9e86672928690fdb1ab051c9f47fcba494785498d96.cif": {
+    "pdb_id": "6V65",
+    "sha256": "f4525c0c6899b5473f04f9e86672928690fdb1ab051c9f47fcba494785498d96",
+    "bytes": 963338,
+    "pdb_url": "https://www.rcsb.org/structure/6V65",
+    "archive_member_suffix": "data/structures/f4525c0c6899b5473f04f9e86672928690fdb1ab051c9f47fcba494785498d96.cif"
+  },
+  "31a385108fff194a266f684e883dfb2e9c6fc9ae2b4a05e70039768c889a1117.cif": {
+    "pdb_id": "7AE1",
+    "sha256": "31a385108fff194a266f684e883dfb2e9c6fc9ae2b4a05e70039768c889a1117",
+    "bytes": 4811943,
+    "pdb_url": "https://www.rcsb.org/structure/7AE1",
+    "archive_member_suffix": "data/structures/31a385108fff194a266f684e883dfb2e9c6fc9ae2b4a05e70039768c889a1117.cif"
+  },
+  "2678177154818d822e8911c1825cd6f5107b68e1bae93ab4181eb05f3b9bf03c.cif": {
+    "pdb_id": "7D58",
+    "sha256": "2678177154818d822e8911c1825cd6f5107b68e1bae93ab4181eb05f3b9bf03c",
+    "bytes": 4608935,
+    "pdb_url": "https://www.rcsb.org/structure/7D58",
+    "archive_member_suffix": "data/structures/2678177154818d822e8911c1825cd6f5107b68e1bae93ab4181eb05f3b9bf03c.cif"
+  },
+  "d24b7de7fa3af51ce2acde2cc81ad76d6b0b9f813e212b471b2ec654c7ff9f18.cif": {
+    "pdb_id": "9AX8",
+    "sha256": "d24b7de7fa3af51ce2acde2cc81ad76d6b0b9f813e212b471b2ec654c7ff9f18",
+    "bytes": 16588978,
+    "pdb_url": "https://www.rcsb.org/structure/9AX8",
+    "archive_member_suffix": "data/structures/d24b7de7fa3af51ce2acde2cc81ad76d6b0b9f813e212b471b2ec654c7ff9f18.cif"
+  },
+  "86e68d4dc9a8054c64e404f5d8fbff65697a229a61dc9a9193aebe1119075b0d.cif": {
+    "pdb_id": "4U27",
+    "sha256": "86e68d4dc9a8054c64e404f5d8fbff65697a229a61dc9a9193aebe1119075b0d",
+    "bytes": 35424209,
+    "pdb_url": "https://www.rcsb.org/structure/4U27",
+    "archive_member_suffix": "data/structures/86e68d4dc9a8054c64e404f5d8fbff65697a229a61dc9a9193aebe1119075b0d.cif"
+  },
+  "19556fb264fdab255d8470f99bd7df2d59bf2f776c2a71df66e81d446765d958.cif": {
+    "pdb_id": "8CF5",
+    "sha256": "19556fb264fdab255d8470f99bd7df2d59bf2f776c2a71df66e81d446765d958",
+    "bytes": 24650570,
+    "pdb_url": "https://www.rcsb.org/structure/8CF5",
+    "archive_member_suffix": "data/structures/19556fb264fdab255d8470f99bd7df2d59bf2f776c2a71df66e81d446765d958.cif"
+  },
+  "1b89576dab5b02afb2f56510ed13055481152371e7631b1c33d4f5dee916e7d8.cif": {
+    "pdb_id": "8EVT",
+    "sha256": "1b89576dab5b02afb2f56510ed13055481152371e7631b1c33d4f5dee916e7d8",
+    "bytes": 25447686,
+    "pdb_url": "https://www.rcsb.org/structure/8EVT",
+    "archive_member_suffix": "data/structures/1b89576dab5b02afb2f56510ed13055481152371e7631b1c33d4f5dee916e7d8.cif"
+  },
+  "00344a0bc305589a96aee79693103d8382f37d75599cd9d39637118e28b75c09.cif": {
+    "pdb_id": "7VHD",
+    "sha256": "00344a0bc305589a96aee79693103d8382f37d75599cd9d39637118e28b75c09",
+    "bytes": 671781,
+    "pdb_url": "https://www.rcsb.org/structure/7VHD",
+    "archive_member_suffix": "data/structures/00344a0bc305589a96aee79693103d8382f37d75599cd9d39637118e28b75c09.cif"
+  },
+  "1b438db520cc9288091e86a25dad3e53b9e57697165dc99f90f581fffbaf2d17.cif": {
+    "pdb_id": "2GA4",
+    "sha256": "1b438db520cc9288091e86a25dad3e53b9e57697165dc99f90f581fffbaf2d17",
+    "bytes": 632215,
+    "pdb_url": "https://www.rcsb.org/structure/2GA4",
+    "archive_member_suffix": "data/structures/1b438db520cc9288091e86a25dad3e53b9e57697165dc99f90f581fffbaf2d17.cif"
+  },
+  "155199d11e74bad7e5a46c31a6a23add56e7464c40d9c2018ce23c02598955e6.cif": {
+    "pdb_id": "8BYV",
+    "sha256": "155199d11e74bad7e5a46c31a6a23add56e7464c40d9c2018ce23c02598955e6",
+    "bytes": 6191661,
+    "pdb_url": "https://www.rcsb.org/structure/8BYV",
+    "archive_member_suffix": "data/structures/155199d11e74bad7e5a46c31a6a23add56e7464c40d9c2018ce23c02598955e6.cif"
+  },
+  "9f613c9b79691c414a7beba24f9073913db9523b2333a9637c65ab601e14b049.cif": {
+    "pdb_id": "9QEG",
+    "sha256": "9f613c9b79691c414a7beba24f9073913db9523b2333a9637c65ab601e14b049",
+    "bytes": 17177874,
+    "pdb_url": "https://www.rcsb.org/structure/9QEG",
+    "archive_member_suffix": "data/structures/9f613c9b79691c414a7beba24f9073913db9523b2333a9637c65ab601e14b049.cif"
+  },
+  "d39df1025d52fb7e31e3af1b00a7a1c26bbd994ed3165af7d5e8adad9b72f63a.cif": {
+    "pdb_id": "6RDG",
+    "sha256": "d39df1025d52fb7e31e3af1b00a7a1c26bbd994ed3165af7d5e8adad9b72f63a",
+    "bytes": 3730466,
+    "pdb_url": "https://www.rcsb.org/structure/6RDG",
+    "archive_member_suffix": "data/structures/d39df1025d52fb7e31e3af1b00a7a1c26bbd994ed3165af7d5e8adad9b72f63a.cif"
+  },
+  "3981ac902f8bb093342d83b465da2ab6d191cf237ab4a04e08184125bbbbe7af.cif": {
+    "pdb_id": "6RDB",
+    "sha256": "3981ac902f8bb093342d83b465da2ab6d191cf237ab4a04e08184125bbbbe7af",
+    "bytes": 3735831,
+    "pdb_url": "https://www.rcsb.org/structure/6RDB",
+    "archive_member_suffix": "data/structures/3981ac902f8bb093342d83b465da2ab6d191cf237ab4a04e08184125bbbbe7af.cif"
+  },
+  "7090ee46baf9c74ea53d7553535fddbca41594c04552f6946ca1838a9b38d5d2.cif": {
+    "pdb_id": "5YNF",
+    "sha256": "7090ee46baf9c74ea53d7553535fddbca41594c04552f6946ca1838a9b38d5d2",
+    "bytes": 721793,
+    "pdb_url": "https://www.rcsb.org/structure/5YNF",
+    "archive_member_suffix": "data/structures/7090ee46baf9c74ea53d7553535fddbca41594c04552f6946ca1838a9b38d5d2.cif"
+  },
+  "d192c4b512205157666042d5f725f9fecba82db4dc6d926dee674a661090374f.cif": {
+    "pdb_id": "9YCO",
+    "sha256": "d192c4b512205157666042d5f725f9fecba82db4dc6d926dee674a661090374f",
+    "bytes": 667996,
+    "pdb_url": "https://www.rcsb.org/structure/9YCO",
+    "archive_member_suffix": "data/structures/d192c4b512205157666042d5f725f9fecba82db4dc6d926dee674a661090374f.cif"
+  },
+  "886c29137af0d025c657b455838a7f478ede851d6c6a2e7584a40a7b0df82571.cif": {
+    "pdb_id": "7DZ7",
+    "sha256": "886c29137af0d025c657b455838a7f478ede851d6c6a2e7584a40a7b0df82571",
+    "bytes": 8017491,
+    "pdb_url": "https://www.rcsb.org/structure/7DZ7",
+    "archive_member_suffix": "data/structures/886c29137af0d025c657b455838a7f478ede851d6c6a2e7584a40a7b0df82571.cif"
+  },
+  "fd239555b059391bf442be652ffb4f3626f2f342f13249198153608e1c6db905.cif": {
+    "pdb_id": "7R3K",
+    "sha256": "fd239555b059391bf442be652ffb4f3626f2f342f13249198153608e1c6db905",
+    "bytes": 5671550,
+    "pdb_url": "https://www.rcsb.org/structure/7R3K",
+    "archive_member_suffix": "data/structures/fd239555b059391bf442be652ffb4f3626f2f342f13249198153608e1c6db905.cif"
+  },
+  "3a9100b53674753efc972325c7463a145332dfa94839729078e6a880a8655663.cif": {
+    "pdb_id": "7XK7",
+    "sha256": "3a9100b53674753efc972325c7463a145332dfa94839729078e6a880a8655663",
+    "bytes": 1690511,
+    "pdb_url": "https://www.rcsb.org/structure/7XK7",
+    "archive_member_suffix": "data/structures/3a9100b53674753efc972325c7463a145332dfa94839729078e6a880a8655663.cif"
+  },
+  "e0e988e22775017485ea060aab1d5e7e18a2cf217a80f9ce75a163ef28a0f6a3.cif": {
+    "pdb_id": "9U5G",
+    "sha256": "e0e988e22775017485ea060aab1d5e7e18a2cf217a80f9ce75a163ef28a0f6a3",
+    "bytes": 1635603,
+    "pdb_url": "https://www.rcsb.org/structure/9U5G",
+    "archive_member_suffix": "data/structures/e0e988e22775017485ea060aab1d5e7e18a2cf217a80f9ce75a163ef28a0f6a3.cif"
+  },
+  "6bf3bf03f150514e3bbed411104c4e3d379127c5833b12ce8585a35760c062ad.cif": {
+    "pdb_id": "7ASP",
+    "sha256": "6bf3bf03f150514e3bbed411104c4e3d379127c5833b12ce8585a35760c062ad",
+    "bytes": 14177636,
+    "pdb_url": "https://www.rcsb.org/structure/7ASP",
+    "archive_member_suffix": "data/structures/6bf3bf03f150514e3bbed411104c4e3d379127c5833b12ce8585a35760c062ad.cif"
+  },
+  "52d5cd5e6e97bd74d6e55e1248b291bc6bd05a0b20bb2bd6f64fc2487c27e850.cif": {
+    "pdb_id": "6HMA",
+    "sha256": "52d5cd5e6e97bd74d6e55e1248b291bc6bd05a0b20bb2bd6f64fc2487c27e850",
+    "bytes": 9949816,
+    "pdb_url": "https://www.rcsb.org/structure/6HMA",
+    "archive_member_suffix": "data/structures/52d5cd5e6e97bd74d6e55e1248b291bc6bd05a0b20bb2bd6f64fc2487c27e850.cif"
+  },
+  "fcd7108b2e37633462a88d6e3a51502d44c423f772dcac7644497ab17911951b.cif": {
+    "pdb_id": "7QVP",
+    "sha256": "fcd7108b2e37633462a88d6e3a51502d44c423f772dcac7644497ab17911951b",
+    "bytes": 47042520,
+    "pdb_url": "https://www.rcsb.org/structure/7QVP",
+    "archive_member_suffix": "data/structures/fcd7108b2e37633462a88d6e3a51502d44c423f772dcac7644497ab17911951b.cif"
+  },
+  "def5eddd9c49cffcfe062486fd4243984c90c28b9001abe49168664f6e98b5ee.cif": {
+    "pdb_id": "7WTU",
+    "sha256": "def5eddd9c49cffcfe062486fd4243984c90c28b9001abe49168664f6e98b5ee",
+    "bytes": 9997253,
+    "pdb_url": "https://www.rcsb.org/structure/7WTU",
+    "archive_member_suffix": "data/structures/def5eddd9c49cffcfe062486fd4243984c90c28b9001abe49168664f6e98b5ee.cif"
+  },
+  "7e7be73894e439fea4ab9c449644f7333ea31d30deb96a10e6a3dea0874aad3b.cif": {
+    "pdb_id": "2WGU",
+    "sha256": "7e7be73894e439fea4ab9c449644f7333ea31d30deb96a10e6a3dea0874aad3b",
+    "bytes": 566071,
+    "pdb_url": "https://www.rcsb.org/structure/2WGU",
+    "archive_member_suffix": "data/structures/7e7be73894e439fea4ab9c449644f7333ea31d30deb96a10e6a3dea0874aad3b.cif"
+  },
+  "ff16051e7764221ff5dd8c1939536704ccf64f947f8d783b7d39a9bc7987e714.cif": {
+    "pdb_id": "4XQB",
+    "sha256": "ff16051e7764221ff5dd8c1939536704ccf64f947f8d783b7d39a9bc7987e714",
+    "bytes": 988226,
+    "pdb_url": "https://www.rcsb.org/structure/4XQB",
+    "archive_member_suffix": "data/structures/ff16051e7764221ff5dd8c1939536704ccf64f947f8d783b7d39a9bc7987e714.cif"
+  },
+  "c6665e3702a2b73dcc6c79abcd62571f8b40f384603717f4658213c85ecfef88.cif": {
+    "pdb_id": "7M4V",
+    "sha256": "c6665e3702a2b73dcc6c79abcd62571f8b40f384603717f4658213c85ecfef88",
+    "bytes": 10087347,
+    "pdb_url": "https://www.rcsb.org/structure/7M4V",
+    "archive_member_suffix": "data/structures/c6665e3702a2b73dcc6c79abcd62571f8b40f384603717f4658213c85ecfef88.cif"
+  },
+  "0082e98312eb6d13c2c48cfa2565a05f9f66b61e21edaabc254d9e536c8202fd.cif": {
+    "pdb_id": "6V3D",
+    "sha256": "0082e98312eb6d13c2c48cfa2565a05f9f66b61e21edaabc254d9e536c8202fd",
+    "bytes": 11364308,
+    "pdb_url": "https://www.rcsb.org/structure/6V3D",
+    "archive_member_suffix": "data/structures/0082e98312eb6d13c2c48cfa2565a05f9f66b61e21edaabc254d9e536c8202fd.cif"
+  },
+  "a5be8c0a5919d7fd76b551716b4b2cd5311547a6b075c2dd9f6d803f77d60eb9.cif": {
+    "pdb_id": "9B2O",
+    "sha256": "a5be8c0a5919d7fd76b551716b4b2cd5311547a6b075c2dd9f6d803f77d60eb9",
+    "bytes": 834682,
+    "pdb_url": "https://www.rcsb.org/structure/9B2O",
+    "archive_member_suffix": "data/structures/a5be8c0a5919d7fd76b551716b4b2cd5311547a6b075c2dd9f6d803f77d60eb9.cif"
+  },
+  "8c10bd06ab4a9386b291bc1a6bb040fff5d3ac7afa0a871d95212058b342c44b.cif": {
+    "pdb_id": "6N9I",
+    "sha256": "8c10bd06ab4a9386b291bc1a6bb040fff5d3ac7afa0a871d95212058b342c44b",
+    "bytes": 1624310,
+    "pdb_url": "https://www.rcsb.org/structure/6N9I",
+    "archive_member_suffix": "data/structures/8c10bd06ab4a9386b291bc1a6bb040fff5d3ac7afa0a871d95212058b342c44b.cif"
+  },
+  "3c291b089da730ef0718d568381f37badd92f4893298c936b832230361fae19e.cif": {
+    "pdb_id": "8CCS",
+    "sha256": "3c291b089da730ef0718d568381f37badd92f4893298c936b832230361fae19e",
+    "bytes": 24051035,
+    "pdb_url": "https://www.rcsb.org/structure/8CCS",
+    "archive_member_suffix": "data/structures/3c291b089da730ef0718d568381f37badd92f4893298c936b832230361fae19e.cif"
+  },
+  "eb5837845ec1263bea7ffc71251e29aabdee217666d2f9d79dab456b648c0dba.cif": {
+    "pdb_id": "7OPD",
+    "sha256": "eb5837845ec1263bea7ffc71251e29aabdee217666d2f9d79dab456b648c0dba",
+    "bytes": 8276709,
+    "pdb_url": "https://www.rcsb.org/structure/7OPD",
+    "archive_member_suffix": "data/structures/eb5837845ec1263bea7ffc71251e29aabdee217666d2f9d79dab456b648c0dba.cif"
+  },
+  "0403fc967678fc4943343b1143d973c7cf59a272838088cae278e2d8909724a7.cif": {
+    "pdb_id": "8WAX",
+    "sha256": "0403fc967678fc4943343b1143d973c7cf59a272838088cae278e2d8909724a7",
+    "bytes": 4117753,
+    "pdb_url": "https://www.rcsb.org/structure/8WAX",
+    "archive_member_suffix": "data/structures/0403fc967678fc4943343b1143d973c7cf59a272838088cae278e2d8909724a7.cif"
+  },
+  "8de65a43c6097d27a22b6b2ffc87b29950b85bdfb23f1df065418bb0cca9eb40.cif": {
+    "pdb_id": "8A98",
+    "sha256": "8de65a43c6097d27a22b6b2ffc87b29950b85bdfb23f1df065418bb0cca9eb40",
+    "bytes": 23456239,
+    "pdb_url": "https://www.rcsb.org/structure/8A98",
+    "archive_member_suffix": "data/structures/8de65a43c6097d27a22b6b2ffc87b29950b85bdfb23f1df065418bb0cca9eb40.cif"
+  },
+  "e36a6fcbe27105528f8abd0f47871f68f9cddf69c11781393eff071cc772d9f6.cif": {
+    "pdb_id": "8OVJ",
+    "sha256": "e36a6fcbe27105528f8abd0f47871f68f9cddf69c11781393eff071cc772d9f6",
+    "bytes": 25585746,
+    "pdb_url": "https://www.rcsb.org/structure/8OVJ",
+    "archive_member_suffix": "data/structures/e36a6fcbe27105528f8abd0f47871f68f9cddf69c11781393eff071cc772d9f6.cif"
+  },
+  "0ecb2fb2c9399581afc50459e6ef3921ad736fbabfe673dcec936ecde5557647.cif": {
+    "pdb_id": "6PGK",
+    "sha256": "0ecb2fb2c9399581afc50459e6ef3921ad736fbabfe673dcec936ecde5557647",
+    "bytes": 8077693,
+    "pdb_url": "https://www.rcsb.org/structure/6PGK",
+    "archive_member_suffix": "data/structures/0ecb2fb2c9399581afc50459e6ef3921ad736fbabfe673dcec936ecde5557647.cif"
+  },
+  "17dc88e63e38eefa5b6295157b16ebc94850debb137d5a72a3733530ede85b6a.cif": {
+    "pdb_id": "7M78",
+    "sha256": "17dc88e63e38eefa5b6295157b16ebc94850debb137d5a72a3733530ede85b6a",
+    "bytes": 5972788,
+    "pdb_url": "https://www.rcsb.org/structure/7M78",
+    "archive_member_suffix": "data/structures/17dc88e63e38eefa5b6295157b16ebc94850debb137d5a72a3733530ede85b6a.cif"
+  },
+  "b18d30852f74c520d5e313daae8c498ef015ee3ac7ec9c49c62196ddcf18adea.cif": {
+    "pdb_id": "8C6J",
+    "sha256": "b18d30852f74c520d5e313daae8c498ef015ee3ac7ec9c49c62196ddcf18adea",
+    "bytes": 15648186,
+    "pdb_url": "https://www.rcsb.org/structure/8C6J",
+    "archive_member_suffix": "data/structures/b18d30852f74c520d5e313daae8c498ef015ee3ac7ec9c49c62196ddcf18adea.cif"
+  },
+  "1a4da0ff60d9ce821b5aa0369da8fc343af2e32faffc06efff317b7d354d0c19.cif": {
+    "pdb_id": "7ZNJ",
+    "sha256": "1a4da0ff60d9ce821b5aa0369da8fc343af2e32faffc06efff317b7d354d0c19",
+    "bytes": 3869674,
+    "pdb_url": "https://www.rcsb.org/structure/7ZNJ",
+    "archive_member_suffix": "data/structures/1a4da0ff60d9ce821b5aa0369da8fc343af2e32faffc06efff317b7d354d0c19.cif"
+  },
+  "2e0311561572b2b0da678d82d14b2111396f886e8fa1b24ad931b3eee0b473b8.cif": {
+    "pdb_id": "9HL9",
+    "sha256": "2e0311561572b2b0da678d82d14b2111396f886e8fa1b24ad931b3eee0b473b8",
+    "bytes": 26079831,
+    "pdb_url": "https://www.rcsb.org/structure/9HL9",
+    "archive_member_suffix": "data/structures/2e0311561572b2b0da678d82d14b2111396f886e8fa1b24ad931b3eee0b473b8.cif"
+  },
+  "f5fd18f6a45b98dcea7ef17cc6dc1d371e682d3623b5d91b58f6598e54b18786.cif": {
+    "pdb_id": "8QIE",
+    "sha256": "f5fd18f6a45b98dcea7ef17cc6dc1d371e682d3623b5d91b58f6598e54b18786",
+    "bytes": 24260650,
+    "pdb_url": "https://www.rcsb.org/structure/8QIE",
+    "archive_member_suffix": "data/structures/f5fd18f6a45b98dcea7ef17cc6dc1d371e682d3623b5d91b58f6598e54b18786.cif"
+  },
+  "1af55cc3ab21ed4c9ecfe4540d69d60f35933a30cec7bc6fc8f9e5cafbf5e201.cif": {
+    "pdb_id": "8W4W",
+    "sha256": "1af55cc3ab21ed4c9ecfe4540d69d60f35933a30cec7bc6fc8f9e5cafbf5e201",
+    "bytes": 738148,
+    "pdb_url": "https://www.rcsb.org/structure/8W4W",
+    "archive_member_suffix": "data/structures/1af55cc3ab21ed4c9ecfe4540d69d60f35933a30cec7bc6fc8f9e5cafbf5e201.cif"
+  },
+  "b7e99c795cb27caecfa69c563326adb7983ff63e31a89d451082c58b034ec294.cif": {
+    "pdb_id": "8W8V",
+    "sha256": "b7e99c795cb27caecfa69c563326adb7983ff63e31a89d451082c58b034ec294",
+    "bytes": 790123,
+    "pdb_url": "https://www.rcsb.org/structure/8W8V",
+    "archive_member_suffix": "data/structures/b7e99c795cb27caecfa69c563326adb7983ff63e31a89d451082c58b034ec294.cif"
+  },
+  "dcbea2d90ef478ea4723f90c6a6b9f6dbaa8b858e854e701d1b5589eae6382ee.cif": {
+    "pdb_id": "9K39",
+    "sha256": "dcbea2d90ef478ea4723f90c6a6b9f6dbaa8b858e854e701d1b5589eae6382ee",
+    "bytes": 5066534,
+    "pdb_url": "https://www.rcsb.org/structure/9K39",
+    "archive_member_suffix": "data/structures/dcbea2d90ef478ea4723f90c6a6b9f6dbaa8b858e854e701d1b5589eae6382ee.cif"
+  },
+  "9ca1518415a7fbde2826a9f84687db7ff9426c7d82891f10f7d0cdae5ad09887.cif": {
+    "pdb_id": "7VBB",
+    "sha256": "9ca1518415a7fbde2826a9f84687db7ff9426c7d82891f10f7d0cdae5ad09887",
+    "bytes": 3799999,
+    "pdb_url": "https://www.rcsb.org/structure/7VBB",
+    "archive_member_suffix": "data/structures/9ca1518415a7fbde2826a9f84687db7ff9426c7d82891f10f7d0cdae5ad09887.cif"
+  },
+  "eec7b783a0a6144b24574dc45fed5144ec2d1c16f81fe53fe652b76039a54e67.cif": {
+    "pdb_id": "6ZM7",
+    "sha256": "eec7b783a0a6144b24574dc45fed5144ec2d1c16f81fe53fe652b76039a54e67",
+    "bytes": 26108514,
+    "pdb_url": "https://www.rcsb.org/structure/6ZM7",
+    "archive_member_suffix": "data/structures/eec7b783a0a6144b24574dc45fed5144ec2d1c16f81fe53fe652b76039a54e67.cif"
+  },
+  "1d4668f0f8ecebd56e7c47516667d179a990c798f5d6e7f48f667fe8bd87ad1e.cif": {
+    "pdb_id": "8FL3",
+    "sha256": "1d4668f0f8ecebd56e7c47516667d179a990c798f5d6e7f48f667fe8bd87ad1e",
+    "bytes": 21925357,
+    "pdb_url": "https://www.rcsb.org/structure/8FL3",
+    "archive_member_suffix": "data/structures/1d4668f0f8ecebd56e7c47516667d179a990c798f5d6e7f48f667fe8bd87ad1e.cif"
+  },
+  "01748b5b24eecafe14973322edc561159b49bad67f26c8fdf08db43db3d012ac.cif": {
+    "pdb_id": "8INF",
+    "sha256": "01748b5b24eecafe14973322edc561159b49bad67f26c8fdf08db43db3d012ac",
+    "bytes": 19628528,
+    "pdb_url": "https://www.rcsb.org/structure/8INF",
+    "archive_member_suffix": "data/structures/01748b5b24eecafe14973322edc561159b49bad67f26c8fdf08db43db3d012ac.cif"
+  },
+  "114f01d031cb74cdf2fc081a46f6fdf350e6e287ddc459a5c53de7f8465dade5.cif": {
+    "pdb_id": "9O3W",
+    "sha256": "114f01d031cb74cdf2fc081a46f6fdf350e6e287ddc459a5c53de7f8465dade5",
+    "bytes": 28443791,
+    "pdb_url": "https://www.rcsb.org/structure/9O3W",
+    "archive_member_suffix": "data/structures/114f01d031cb74cdf2fc081a46f6fdf350e6e287ddc459a5c53de7f8465dade5.cif"
+  },
+  "787d2fbbd117b0d0fdd9ab218e1f31366887975756880095cc36217a722f363e.cif": {
+    "pdb_id": "9HHR",
+    "sha256": "787d2fbbd117b0d0fdd9ab218e1f31366887975756880095cc36217a722f363e",
+    "bytes": 2461456,
+    "pdb_url": "https://www.rcsb.org/structure/9HHR",
+    "archive_member_suffix": "data/structures/787d2fbbd117b0d0fdd9ab218e1f31366887975756880095cc36217a722f363e.cif"
+  },
+  "c735d9273b86a00576fe4bc4dbc3e9fb4eb082af71c655211820597389b453e7.cif": {
+    "pdb_id": "9I8Q",
+    "sha256": "c735d9273b86a00576fe4bc4dbc3e9fb4eb082af71c655211820597389b453e7",
+    "bytes": 1036669,
+    "pdb_url": "https://www.rcsb.org/structure/9I8Q",
+    "archive_member_suffix": "data/structures/c735d9273b86a00576fe4bc4dbc3e9fb4eb082af71c655211820597389b453e7.cif"
+  },
+  "011c8d3be8a209c7f0d091777d1e839eceb833675260974ce77cf450e7989a66.cif": {
+    "pdb_id": "4AU4",
+    "sha256": "011c8d3be8a209c7f0d091777d1e839eceb833675260974ce77cf450e7989a66",
+    "bytes": 3754405,
+    "pdb_url": "https://www.rcsb.org/structure/4AU4",
+    "archive_member_suffix": "data/structures/011c8d3be8a209c7f0d091777d1e839eceb833675260974ce77cf450e7989a66.cif"
+  },
+  "83f02c1530ffff4dedb09f28a99503e116b8f4a16c253cee6aa0791a4af7ee4f.cif": {
+    "pdb_id": "7BDU",
+    "sha256": "83f02c1530ffff4dedb09f28a99503e116b8f4a16c253cee6aa0791a4af7ee4f",
+    "bytes": 720892,
+    "pdb_url": "https://www.rcsb.org/structure/7BDU",
+    "archive_member_suffix": "data/structures/83f02c1530ffff4dedb09f28a99503e116b8f4a16c253cee6aa0791a4af7ee4f.cif"
+  },
+  "9194094458f1710fe791bf4269a5636c6fcb55576acfabfc329ec8a80c57c7d7.cif": {
+    "pdb_id": "8EUG",
+    "sha256": "9194094458f1710fe791bf4269a5636c6fcb55576acfabfc329ec8a80c57c7d7",
+    "bytes": 14059469,
+    "pdb_url": "https://www.rcsb.org/structure/8EUG",
+    "archive_member_suffix": "data/structures/9194094458f1710fe791bf4269a5636c6fcb55576acfabfc329ec8a80c57c7d7.cif"
+  },
+  "0160a2b957b6e69486c2b2a36404d75ecf92b5bf47095597b856539880fd994d.cif": {
+    "pdb_id": "9AXU",
+    "sha256": "0160a2b957b6e69486c2b2a36404d75ecf92b5bf47095597b856539880fd994d",
+    "bytes": 15303057,
+    "pdb_url": "https://www.rcsb.org/structure/9AXU",
+    "archive_member_suffix": "data/structures/0160a2b957b6e69486c2b2a36404d75ecf92b5bf47095597b856539880fd994d.cif"
+  },
+  "e8bb34d7dce324c5d558c3dcb5c7623cf6f24c0a321e21c04dda155d3dea8bc0.cif": {
+    "pdb_id": "9N5T",
+    "sha256": "e8bb34d7dce324c5d558c3dcb5c7623cf6f24c0a321e21c04dda155d3dea8bc0",
+    "bytes": 20063682,
+    "pdb_url": "https://www.rcsb.org/structure/9N5T",
+    "archive_member_suffix": "data/structures/e8bb34d7dce324c5d558c3dcb5c7623cf6f24c0a321e21c04dda155d3dea8bc0.cif"
+  },
+  "b28e861677664e37a134de07f86da1191f6b826e3ca8c34c9d32dfdd25815b56.cif": {
+    "pdb_id": "9B24",
+    "sha256": "b28e861677664e37a134de07f86da1191f6b826e3ca8c34c9d32dfdd25815b56",
+    "bytes": 17103755,
+    "pdb_url": "https://www.rcsb.org/structure/9B24",
+    "archive_member_suffix": "data/structures/b28e861677664e37a134de07f86da1191f6b826e3ca8c34c9d32dfdd25815b56.cif"
+  },
+  "027517db27729f38a111f4bf945a8583dffffcf3bf9f8c09f03a1d4f3ee9497b.cif": {
+    "pdb_id": "8Y38",
+    "sha256": "027517db27729f38a111f4bf945a8583dffffcf3bf9f8c09f03a1d4f3ee9497b",
+    "bytes": 16409831,
+    "pdb_url": "https://www.rcsb.org/structure/8Y38",
+    "archive_member_suffix": "data/structures/027517db27729f38a111f4bf945a8583dffffcf3bf9f8c09f03a1d4f3ee9497b.cif"
+  },
+  "396d652bd67f79fb3f6e6490780a395c756ae9ec7689112a40febaa6d2b8e945.cif": {
+    "pdb_id": "9GHG",
+    "sha256": "396d652bd67f79fb3f6e6490780a395c756ae9ec7689112a40febaa6d2b8e945",
+    "bytes": 17856687,
+    "pdb_url": "https://www.rcsb.org/structure/9GHG",
+    "archive_member_suffix": "data/structures/396d652bd67f79fb3f6e6490780a395c756ae9ec7689112a40febaa6d2b8e945.cif"
+  },
+  "b7c24f933912e93d5de99b7a2315fd7de34ff07a4a346ba929d8afb9140e230f.cif": {
+    "pdb_id": "9CN3",
+    "sha256": "b7c24f933912e93d5de99b7a2315fd7de34ff07a4a346ba929d8afb9140e230f",
+    "bytes": 12245206,
+    "pdb_url": "https://www.rcsb.org/structure/9CN3",
+    "archive_member_suffix": "data/structures/b7c24f933912e93d5de99b7a2315fd7de34ff07a4a346ba929d8afb9140e230f.cif"
+  },
+  "66ab3cb3282fc56315686e5b3e6400eaa00007a665f1278c1ad8a32d9a2afc6c.cif": {
+    "pdb_id": "9PRA",
+    "sha256": "66ab3cb3282fc56315686e5b3e6400eaa00007a665f1278c1ad8a32d9a2afc6c",
+    "bytes": 13461959,
+    "pdb_url": "https://www.rcsb.org/structure/9PRA",
+    "archive_member_suffix": "data/structures/66ab3cb3282fc56315686e5b3e6400eaa00007a665f1278c1ad8a32d9a2afc6c.cif"
+  },
+  "a3f9af33ec834b8423f7500364bba891a22294f24cc7c1bdd40e3d52299efcfe.cif": {
+    "pdb_id": "8V84",
+    "sha256": "a3f9af33ec834b8423f7500364bba891a22294f24cc7c1bdd40e3d52299efcfe",
+    "bytes": 15366303,
+    "pdb_url": "https://www.rcsb.org/structure/8V84",
+    "archive_member_suffix": "data/structures/a3f9af33ec834b8423f7500364bba891a22294f24cc7c1bdd40e3d52299efcfe.cif"
+  },
+  "10ea1351499d7b3490ef9a3d766e5a05dba17db31702e494df51c9b0181f2d3a.cif": {
+    "pdb_id": "8EUB",
+    "sha256": "10ea1351499d7b3490ef9a3d766e5a05dba17db31702e494df51c9b0181f2d3a",
+    "bytes": 26812823,
+    "pdb_url": "https://www.rcsb.org/structure/8EUB",
+    "archive_member_suffix": "data/structures/10ea1351499d7b3490ef9a3d766e5a05dba17db31702e494df51c9b0181f2d3a.cif"
+  },
+  "03864c1a5f025257386cce90271f3fdb33da5fb48cb695940ad20229c3ce4b20.cif": {
+    "pdb_id": "7ZJW",
+    "sha256": "03864c1a5f025257386cce90271f3fdb33da5fb48cb695940ad20229c3ce4b20",
+    "bytes": 27457003,
+    "pdb_url": "https://www.rcsb.org/structure/7ZJW",
+    "archive_member_suffix": "data/structures/03864c1a5f025257386cce90271f3fdb33da5fb48cb695940ad20229c3ce4b20.cif"
+  },
+  "2db525891ae9d88a2cb1fccfc55f5a0a93d678619a3ee1e680233cc3daa7d2c5.cif": {
+    "pdb_id": "7O7Z",
+    "sha256": "2db525891ae9d88a2cb1fccfc55f5a0a93d678619a3ee1e680233cc3daa7d2c5",
+    "bytes": 28656651,
+    "pdb_url": "https://www.rcsb.org/structure/7O7Z",
+    "archive_member_suffix": "data/structures/2db525891ae9d88a2cb1fccfc55f5a0a93d678619a3ee1e680233cc3daa7d2c5.cif"
+  },
+  "4721ac5246738ff3f0c1a047b351847eb7e04457f18e4c6d94880af54198fffa.cif": {
+    "pdb_id": "8C00",
+    "sha256": "4721ac5246738ff3f0c1a047b351847eb7e04457f18e4c6d94880af54198fffa",
+    "bytes": 6975803,
+    "pdb_url": "https://www.rcsb.org/structure/8C00",
+    "archive_member_suffix": "data/structures/4721ac5246738ff3f0c1a047b351847eb7e04457f18e4c6d94880af54198fffa.cif"
+  },
+  "a84b7866b80bcc27848c80f0198a3aed0dee77f8e2332b184d906ff9103e0986.cif": {
+    "pdb_id": "8T2Y",
+    "sha256": "a84b7866b80bcc27848c80f0198a3aed0dee77f8e2332b184d906ff9103e0986",
+    "bytes": 23392293,
+    "pdb_url": "https://www.rcsb.org/structure/8T2Y",
+    "archive_member_suffix": "data/structures/a84b7866b80bcc27848c80f0198a3aed0dee77f8e2332b184d906ff9103e0986.cif"
+  },
+  "e899c41a9e60d5619540997b570490920a5088a9bb524e99ec8cb4f500ee3df6.cif": {
+    "pdb_id": "7RQ8",
+    "sha256": "e899c41a9e60d5619540997b570490920a5088a9bb524e99ec8cb4f500ee3df6",
+    "bytes": 38073025,
+    "pdb_url": "https://www.rcsb.org/structure/7RQ8",
+    "archive_member_suffix": "data/structures/e899c41a9e60d5619540997b570490920a5088a9bb524e99ec8cb4f500ee3df6.cif"
+  },
+  "5e4101d904d720162f21dd30480d12be7fee5407e0fa9f92465fc2e337f6f8ba.cif": {
+    "pdb_id": "2VQE",
+    "sha256": "5e4101d904d720162f21dd30480d12be7fee5407e0fa9f92465fc2e337f6f8ba",
+    "bytes": 6172875,
+    "pdb_url": "https://www.rcsb.org/structure/2VQE",
+    "archive_member_suffix": "data/structures/5e4101d904d720162f21dd30480d12be7fee5407e0fa9f92465fc2e337f6f8ba.cif"
+  },
+  "ebbcf43d67e16555b9270d9946d8bbd8c052fae181951f5f8b98b70c8baf2a51.cif": {
+    "pdb_id": "9SRD",
+    "sha256": "ebbcf43d67e16555b9270d9946d8bbd8c052fae181951f5f8b98b70c8baf2a51",
+    "bytes": 19657276,
+    "pdb_url": "https://www.rcsb.org/structure/9SRD",
+    "archive_member_suffix": "data/structures/ebbcf43d67e16555b9270d9946d8bbd8c052fae181951f5f8b98b70c8baf2a51.cif"
+  },
+  "28c3aa40c49f1f61fc148115185b5aa21d910c32040fafd38e9f52936d4aaf47.cif": {
+    "pdb_id": "7ZHG",
+    "sha256": "28c3aa40c49f1f61fc148115185b5aa21d910c32040fafd38e9f52936d4aaf47",
+    "bytes": 7553151,
+    "pdb_url": "https://www.rcsb.org/structure/7ZHG",
+    "archive_member_suffix": "data/structures/28c3aa40c49f1f61fc148115185b5aa21d910c32040fafd38e9f52936d4aaf47.cif"
+  },
+  "e69d3e1c5fb0c635ce92410c55b237efc81582c89542b88072d52b818ddf6ef4.cif": {
+    "pdb_id": "2CTX",
+    "sha256": "e69d3e1c5fb0c635ce92410c55b237efc81582c89542b88072d52b818ddf6ef4",
+    "bytes": 102266,
+    "pdb_url": "https://www.rcsb.org/structure/2CTX",
+    "archive_member_suffix": "data/structures/e69d3e1c5fb0c635ce92410c55b237efc81582c89542b88072d52b818ddf6ef4.cif"
+  },
+  "1264e9391569216b59f8c7a4c0f436125006470a85ea27d5edd9172902ead2fa.cif": {
+    "pdb_id": "4AEA",
+    "sha256": "1264e9391569216b59f8c7a4c0f436125006470a85ea27d5edd9172902ead2fa",
+    "bytes": 244389,
+    "pdb_url": "https://www.rcsb.org/structure/4AEA",
+    "archive_member_suffix": "data/structures/1264e9391569216b59f8c7a4c0f436125006470a85ea27d5edd9172902ead2fa.cif"
+  },
+  "9dced419f24b71e7dd1292026c4f25dfa2b28c6a8b4fc2eea3862912fdf52756.cif": {
+    "pdb_id": "7OL0",
+    "sha256": "9dced419f24b71e7dd1292026c4f25dfa2b28c6a8b4fc2eea3862912fdf52756",
+    "bytes": 3820937,
+    "pdb_url": "https://www.rcsb.org/structure/7OL0",
+    "archive_member_suffix": "data/structures/9dced419f24b71e7dd1292026c4f25dfa2b28c6a8b4fc2eea3862912fdf52756.cif"
+  },
+  "f37b68517943684cbad6ff63823461b5e884f01a2f26818344a3c729b0f75ea1.cif": {
+    "pdb_id": "9EGX",
+    "sha256": "f37b68517943684cbad6ff63823461b5e884f01a2f26818344a3c729b0f75ea1",
+    "bytes": 8138037,
+    "pdb_url": "https://www.rcsb.org/structure/9EGX",
+    "archive_member_suffix": "data/structures/f37b68517943684cbad6ff63823461b5e884f01a2f26818344a3c729b0f75ea1.cif"
+  },
+  "87f8871bd4501293dc55dcebe4d5e533d4206bfd39daa7437c290a8cb60c269a.cif": {
+    "pdb_id": "7UVW",
+    "sha256": "87f8871bd4501293dc55dcebe4d5e533d4206bfd39daa7437c290a8cb60c269a",
+    "bytes": 16033036,
+    "pdb_url": "https://www.rcsb.org/structure/7UVW",
+    "archive_member_suffix": "data/structures/87f8871bd4501293dc55dcebe4d5e533d4206bfd39daa7437c290a8cb60c269a.cif"
+  },
+  "10c5ec2635a109e1dc500e8041ba1587f4dd4fb3d80f03522459e6cfde41edd5.cif": {
+    "pdb_id": "7M4Y",
+    "sha256": "10c5ec2635a109e1dc500e8041ba1587f4dd4fb3d80f03522459e6cfde41edd5",
+    "bytes": 16556596,
+    "pdb_url": "https://www.rcsb.org/structure/7M4Y",
+    "archive_member_suffix": "data/structures/10c5ec2635a109e1dc500e8041ba1587f4dd4fb3d80f03522459e6cfde41edd5.cif"
+  },
+  "577b890e4b7281ff4c5c2fbe0e27a0c51099d10538fe984dc4877b25074dd88d.cif": {
+    "pdb_id": "7AQC",
+    "sha256": "577b890e4b7281ff4c5c2fbe0e27a0c51099d10538fe984dc4877b25074dd88d",
+    "bytes": 10508357,
+    "pdb_url": "https://www.rcsb.org/structure/7AQC",
+    "archive_member_suffix": "data/structures/577b890e4b7281ff4c5c2fbe0e27a0c51099d10538fe984dc4877b25074dd88d.cif"
+  },
+  "935aa75305c2f6e8ee772a60837dead05379bd7250f571b73ff8fcb789d81b03.cif": {
+    "pdb_id": "8BUU",
+    "sha256": "935aa75305c2f6e8ee772a60837dead05379bd7250f571b73ff8fcb789d81b03",
+    "bytes": 17498234,
+    "pdb_url": "https://www.rcsb.org/structure/8BUU",
+    "archive_member_suffix": "data/structures/935aa75305c2f6e8ee772a60837dead05379bd7250f571b73ff8fcb789d81b03.cif"
+  },
+  "d7d82b23b15882dcb322c50c2e87c45e0a4a829c71cd5d5c58366965ba08fcd7.cif": {
+    "pdb_id": "8HH8",
+    "sha256": "d7d82b23b15882dcb322c50c2e87c45e0a4a829c71cd5d5c58366965ba08fcd7",
+    "bytes": 2551728,
+    "pdb_url": "https://www.rcsb.org/structure/8HH8",
+    "archive_member_suffix": "data/structures/d7d82b23b15882dcb322c50c2e87c45e0a4a829c71cd5d5c58366965ba08fcd7.cif"
+  },
+  "af8924050c54e1dc8ae4d0041ec6a12afb5b26ae06ff6bb36406c6518cdbd5d5.cif": {
+    "pdb_id": "8HH5",
+    "sha256": "af8924050c54e1dc8ae4d0041ec6a12afb5b26ae06ff6bb36406c6518cdbd5d5",
+    "bytes": 2555749,
+    "pdb_url": "https://www.rcsb.org/structure/8HH5",
+    "archive_member_suffix": "data/structures/af8924050c54e1dc8ae4d0041ec6a12afb5b26ae06ff6bb36406c6518cdbd5d5.cif"
+  },
+  "e33e7de681b7709c3811b13c7ea19b771d31ac205ebbf74a00b56293ac7e4e38.cif": {
+    "pdb_id": "8VPK",
+    "sha256": "e33e7de681b7709c3811b13c7ea19b771d31ac205ebbf74a00b56293ac7e4e38",
+    "bytes": 10885781,
+    "pdb_url": "https://www.rcsb.org/structure/8VPK",
+    "archive_member_suffix": "data/structures/e33e7de681b7709c3811b13c7ea19b771d31ac205ebbf74a00b56293ac7e4e38.cif"
+  },
+  "8a49427e39c5559ca3c0570b3750fbb9e40396bf4cb76ab547c8f232820f03cf.cif": {
+    "pdb_id": "8VKI",
+    "sha256": "8a49427e39c5559ca3c0570b3750fbb9e40396bf4cb76ab547c8f232820f03cf",
+    "bytes": 10890969,
+    "pdb_url": "https://www.rcsb.org/structure/8VKI",
+    "archive_member_suffix": "data/structures/8a49427e39c5559ca3c0570b3750fbb9e40396bf4cb76ab547c8f232820f03cf.cif"
+  },
+  "b2f230abbde142ada0170b361aa5d611c374f078fd9843f92a5d8a2f224859b1.cif": {
+    "pdb_id": "9GHD",
+    "sha256": "b2f230abbde142ada0170b361aa5d611c374f078fd9843f92a5d8a2f224859b1",
+    "bytes": 16550351,
+    "pdb_url": "https://www.rcsb.org/structure/9GHD",
+    "archive_member_suffix": "data/structures/b2f230abbde142ada0170b361aa5d611c374f078fd9843f92a5d8a2f224859b1.cif"
+  },
+  "9bb0c8deec15090b4f12c15634af8bc3bf7eb8a89aa0eb9aeaa5291bed9082c5.cif": {
+    "pdb_id": "9GHH",
+    "sha256": "9bb0c8deec15090b4f12c15634af8bc3bf7eb8a89aa0eb9aeaa5291bed9082c5",
+    "bytes": 16703698,
+    "pdb_url": "https://www.rcsb.org/structure/9GHH",
+    "archive_member_suffix": "data/structures/9bb0c8deec15090b4f12c15634af8bc3bf7eb8a89aa0eb9aeaa5291bed9082c5.cif"
+  },
+  "3778f366bbfa4c68f5d91e5c4bfdc833668723224892a0f200512958785940e5.cif": {
+    "pdb_id": "7VOR",
+    "sha256": "3778f366bbfa4c68f5d91e5c4bfdc833668723224892a0f200512958785940e5",
+    "bytes": 4727063,
+    "pdb_url": "https://www.rcsb.org/structure/7VOR",
+    "archive_member_suffix": "data/structures/3778f366bbfa4c68f5d91e5c4bfdc833668723224892a0f200512958785940e5.cif"
+  },
+  "3f1bcf76681572060b101d345a39eb9918f51e8547a947486716bfdf8fa61d8b.cif": {
+    "pdb_id": "7VOT",
+    "sha256": "3f1bcf76681572060b101d345a39eb9918f51e8547a947486716bfdf8fa61d8b",
+    "bytes": 4730679,
+    "pdb_url": "https://www.rcsb.org/structure/7VOT",
+    "archive_member_suffix": "data/structures/3f1bcf76681572060b101d345a39eb9918f51e8547a947486716bfdf8fa61d8b.cif"
+  },
+  "05c4c56dc88bfbd5d0e42f538fe72ba3d68dc99da3dffc913457192f86bc5551.cif": {
+    "pdb_id": "9FY3",
+    "sha256": "05c4c56dc88bfbd5d0e42f538fe72ba3d68dc99da3dffc913457192f86bc5551",
+    "bytes": 16083753,
+    "pdb_url": "https://www.rcsb.org/structure/9FY3",
+    "archive_member_suffix": "data/structures/05c4c56dc88bfbd5d0e42f538fe72ba3d68dc99da3dffc913457192f86bc5551.cif"
+  },
+  "d2ba6077b26d026376b7910b77cdae28d6dccb13e3e5b6c2334bd471aea09479.cif": {
+    "pdb_id": "7MT7",
+    "sha256": "d2ba6077b26d026376b7910b77cdae28d6dccb13e3e5b6c2334bd471aea09479",
+    "bytes": 17306386,
+    "pdb_url": "https://www.rcsb.org/structure/7MT7",
+    "archive_member_suffix": "data/structures/d2ba6077b26d026376b7910b77cdae28d6dccb13e3e5b6c2334bd471aea09479.cif"
+  },
+  "9a995f83b78fb0f863912454bdd0bdc95f666d2247ca7423e243a3db90e02a29.cif": {
+    "pdb_id": "7SFR",
+    "sha256": "9a995f83b78fb0f863912454bdd0bdc95f666d2247ca7423e243a3db90e02a29",
+    "bytes": 16697919,
+    "pdb_url": "https://www.rcsb.org/structure/7SFR",
+    "archive_member_suffix": "data/structures/9a995f83b78fb0f863912454bdd0bdc95f666d2247ca7423e243a3db90e02a29.cif"
+  },
+  "01615c50a4d53a93df545752f6481bd94e2f1484d8449c787ddaa3f4af7bc3a6.cif": {
+    "pdb_id": "6RUI",
+    "sha256": "01615c50a4d53a93df545752f6481bd94e2f1484d8449c787ddaa3f4af7bc3a6",
+    "bytes": 5748323,
+    "pdb_url": "https://www.rcsb.org/structure/6RUI",
+    "archive_member_suffix": "data/structures/01615c50a4d53a93df545752f6481bd94e2f1484d8449c787ddaa3f4af7bc3a6.cif"
+  },
+  "7f4f55e054b1ff695118867dde06499e6fe437967deb142ed0479d820a8a270f.cif": {
+    "pdb_id": "4C3I",
+    "sha256": "7f4f55e054b1ff695118867dde06499e6fe437967deb142ed0479d820a8a270f",
+    "bytes": 6810026,
+    "pdb_url": "https://www.rcsb.org/structure/4C3I",
+    "archive_member_suffix": "data/structures/7f4f55e054b1ff695118867dde06499e6fe437967deb142ed0479d820a8a270f.cif"
+  },
+  "9008430d53c5c817661938aad2d3f9089736da7ee62134fe5fbf2a49e95a0131.cif": {
+    "pdb_id": "8CDL",
+    "sha256": "9008430d53c5c817661938aad2d3f9089736da7ee62134fe5fbf2a49e95a0131",
+    "bytes": 23940777,
+    "pdb_url": "https://www.rcsb.org/structure/8CDL",
+    "archive_member_suffix": "data/structures/9008430d53c5c817661938aad2d3f9089736da7ee62134fe5fbf2a49e95a0131.cif"
+  },
+  "fb90862db396cb3a2560a049dcc7f5586a9c9d51457e41f6cf7d2b4737baa6e2.cif": {
+    "pdb_id": "8EWB",
+    "sha256": "fb90862db396cb3a2560a049dcc7f5586a9c9d51457e41f6cf7d2b4737baa6e2",
+    "bytes": 26690064,
+    "pdb_url": "https://www.rcsb.org/structure/8EWB",
+    "archive_member_suffix": "data/structures/fb90862db396cb3a2560a049dcc7f5586a9c9d51457e41f6cf7d2b4737baa6e2.cif"
+  },
+  "9f71c0468eddb14a3101806faac9f93a67dd59718a5b18dbecc7c5b4eabfc671.cif": {
+    "pdb_id": "6YHS",
+    "sha256": "9f71c0468eddb14a3101806faac9f93a67dd59718a5b18dbecc7c5b4eabfc671",
+    "bytes": 10385543,
+    "pdb_url": "https://www.rcsb.org/structure/6YHS",
+    "archive_member_suffix": "data/structures/9f71c0468eddb14a3101806faac9f93a67dd59718a5b18dbecc7c5b4eabfc671.cif"
+  },
+  "93e0b17a4c726e3947cafa794d229f62d2928f5a2ea9835164d2911c76f00371.cif": {
+    "pdb_id": "7RYH",
+    "sha256": "93e0b17a4c726e3947cafa794d229f62d2928f5a2ea9835164d2911c76f00371",
+    "bytes": 15596067,
+    "pdb_url": "https://www.rcsb.org/structure/7RYH",
+    "archive_member_suffix": "data/structures/93e0b17a4c726e3947cafa794d229f62d2928f5a2ea9835164d2911c76f00371.cif"
+  },
+  "dc526cf2cdb8097dbcb79df68e305335c485da14cf8da9f20ceaf3a63c6138e3.cif": {
+    "pdb_id": "8FC6",
+    "sha256": "dc526cf2cdb8097dbcb79df68e305335c485da14cf8da9f20ceaf3a63c6138e3",
+    "bytes": 38775036,
+    "pdb_url": "https://www.rcsb.org/structure/8FC6",
+    "archive_member_suffix": "data/structures/dc526cf2cdb8097dbcb79df68e305335c485da14cf8da9f20ceaf3a63c6138e3.cif"
+  },
+  "0ced9122d37f82a7a6ce23c6b32993123a63c292273f31eaaf26c3d0b4d85626.cif": {
+    "pdb_id": "6GSJ",
+    "sha256": "0ced9122d37f82a7a6ce23c6b32993123a63c292273f31eaaf26c3d0b4d85626",
+    "bytes": 37510657,
+    "pdb_url": "https://www.rcsb.org/structure/6GSJ",
+    "archive_member_suffix": "data/structures/0ced9122d37f82a7a6ce23c6b32993123a63c292273f31eaaf26c3d0b4d85626.cif"
+  },
+  "91afad20b8a3895ebd331dd8b409c368123d2f29c1a9347574bfbe48ba3d4a38.cif": {
+    "pdb_id": "7UVY",
+    "sha256": "91afad20b8a3895ebd331dd8b409c368123d2f29c1a9347574bfbe48ba3d4a38",
+    "bytes": 16126753,
+    "pdb_url": "https://www.rcsb.org/structure/7UVY",
+    "archive_member_suffix": "data/structures/91afad20b8a3895ebd331dd8b409c368123d2f29c1a9347574bfbe48ba3d4a38.cif"
+  },
+  "520227fdefc9863c9cebb1fbf0bdff17ecd9495caac9eefc6e47e957fb5c3e8c.cif": {
+    "pdb_id": "7M4U",
+    "sha256": "520227fdefc9863c9cebb1fbf0bdff17ecd9495caac9eefc6e47e957fb5c3e8c",
+    "bytes": 6067195,
+    "pdb_url": "https://www.rcsb.org/structure/7M4U",
+    "archive_member_suffix": "data/structures/520227fdefc9863c9cebb1fbf0bdff17ecd9495caac9eefc6e47e957fb5c3e8c.cif"
+  },
+  "9367a954fc4144c6303ffd183b3b56581c62ab14027655ff3f432fa1ac54fb26.cif": {
+    "pdb_id": "8P2G",
+    "sha256": "9367a954fc4144c6303ffd183b3b56581c62ab14027655ff3f432fa1ac54fb26",
+    "bytes": 19104304,
+    "pdb_url": "https://www.rcsb.org/structure/8P2G",
+    "archive_member_suffix": "data/structures/9367a954fc4144c6303ffd183b3b56581c62ab14027655ff3f432fa1ac54fb26.cif"
+  },
+  "56f838dc1f94199bcc14effdcbc2960f03a32efccd8cd2d96fb8a3a907a6829b.cif": {
+    "pdb_id": "8CVL",
+    "sha256": "56f838dc1f94199bcc14effdcbc2960f03a32efccd8cd2d96fb8a3a907a6829b",
+    "bytes": 38077201,
+    "pdb_url": "https://www.rcsb.org/structure/8CVL",
+    "archive_member_suffix": "data/structures/56f838dc1f94199bcc14effdcbc2960f03a32efccd8cd2d96fb8a3a907a6829b.cif"
+  },
+  "ddbaaa38625be3b60a9e2e6d42446cdc92217866c2b87a8a39962771a7d010fc.cif": {
+    "pdb_id": "4V51",
+    "sha256": "ddbaaa38625be3b60a9e2e6d42446cdc92217866c2b87a8a39962771a7d010fc",
+    "bytes": 35332081,
+    "pdb_url": "https://www.rcsb.org/structure/4V51",
+    "archive_member_suffix": "data/structures/ddbaaa38625be3b60a9e2e6d42446cdc92217866c2b87a8a39962771a7d010fc.cif"
+  },
+  "7662418ecbf40086348a0964d3fe8bdf32a72b522e8b4abf1bf2a479c830143e.cif": {
+    "pdb_id": "8EUY",
+    "sha256": "7662418ecbf40086348a0964d3fe8bdf32a72b522e8b4abf1bf2a479c830143e",
+    "bytes": 9631652,
+    "pdb_url": "https://www.rcsb.org/structure/8EUY",
+    "archive_member_suffix": "data/structures/7662418ecbf40086348a0964d3fe8bdf32a72b522e8b4abf1bf2a479c830143e.cif"
+  },
+  "55feece8dcf92f1476e8ffe76e655cd6ff8f3375a9173db182b6bff31fd47df3.cif": {
+    "pdb_id": "9AXV",
+    "sha256": "55feece8dcf92f1476e8ffe76e655cd6ff8f3375a9173db182b6bff31fd47df3",
+    "bytes": 24945865,
+    "pdb_url": "https://www.rcsb.org/structure/9AXV",
+    "archive_member_suffix": "data/structures/55feece8dcf92f1476e8ffe76e655cd6ff8f3375a9173db182b6bff31fd47df3.cif"
+  },
+  "d26ee7fa33a0bb247e0471fdf9140f41d81c0ab1b4935fa1f49bde3514086a73.cif": {
+    "pdb_id": "9P4I",
+    "sha256": "d26ee7fa33a0bb247e0471fdf9140f41d81c0ab1b4935fa1f49bde3514086a73",
+    "bytes": 9002427,
+    "pdb_url": "https://www.rcsb.org/structure/9P4I",
+    "archive_member_suffix": "data/structures/d26ee7fa33a0bb247e0471fdf9140f41d81c0ab1b4935fa1f49bde3514086a73.cif"
+  },
+  "292cf4dd2463e5d198245a7d6758b16616dee0f8e321a55db9f74f8c31857638.cif": {
+    "pdb_id": "6ZKV",
+    "sha256": "292cf4dd2463e5d198245a7d6758b16616dee0f8e321a55db9f74f8c31857638",
+    "bytes": 7226967,
+    "pdb_url": "https://www.rcsb.org/structure/6ZKV",
+    "archive_member_suffix": "data/structures/292cf4dd2463e5d198245a7d6758b16616dee0f8e321a55db9f74f8c31857638.cif"
+  },
+  "0dd5404a42581b91b6bcc499fc3a433a6e77e35c28ed4b1fc00e1beb3f5b353d.cif": {
+    "pdb_id": "6ZKA",
+    "sha256": "0dd5404a42581b91b6bcc499fc3a433a6e77e35c28ed4b1fc00e1beb3f5b353d",
+    "bytes": 4493125,
+    "pdb_url": "https://www.rcsb.org/structure/6ZKA",
+    "archive_member_suffix": "data/structures/0dd5404a42581b91b6bcc499fc3a433a6e77e35c28ed4b1fc00e1beb3f5b353d.cif"
+  },
+  "3c0efe241aa5783097278044a13c128d7137d50e33aefeb81a621765c3f710f3.cif": {
+    "pdb_id": "8RXH",
+    "sha256": "3c0efe241aa5783097278044a13c128d7137d50e33aefeb81a621765c3f710f3",
+    "bytes": 26088479,
+    "pdb_url": "https://www.rcsb.org/structure/8RXH",
+    "archive_member_suffix": "data/structures/3c0efe241aa5783097278044a13c128d7137d50e33aefeb81a621765c3f710f3.cif"
+  },
+  "424b9750485a3fea9a791e27691be5617216050f41ba76e0d9fa62f37c1460b3.cif": {
+    "pdb_id": "5AEU",
+    "sha256": "424b9750485a3fea9a791e27691be5617216050f41ba76e0d9fa62f37c1460b3",
+    "bytes": 2102199,
+    "pdb_url": "https://www.rcsb.org/structure/5AEU",
+    "archive_member_suffix": "data/structures/424b9750485a3fea9a791e27691be5617216050f41ba76e0d9fa62f37c1460b3.cif"
+  },
+  "7735d9e503295a932eca91a97c115ad0d67e045fc289fb237a9cfb81859fc739.cif": {
+    "pdb_id": "2YFL",
+    "sha256": "7735d9e503295a932eca91a97c115ad0d67e045fc289fb237a9cfb81859fc739",
+    "bytes": 5662809,
+    "pdb_url": "https://www.rcsb.org/structure/2YFL",
+    "archive_member_suffix": "data/structures/7735d9e503295a932eca91a97c115ad0d67e045fc289fb237a9cfb81859fc739.cif"
+  },
+  "1ad0550d901d036048284933cc6c9b043d68f1ff65e943c01789a572408409e0.cif": {
+    "pdb_id": "2FYU",
+    "sha256": "1ad0550d901d036048284933cc6c9b043d68f1ff65e943c01789a572408409e0",
+    "bytes": 1819397,
+    "pdb_url": "https://www.rcsb.org/structure/2FYU",
+    "archive_member_suffix": "data/structures/1ad0550d901d036048284933cc6c9b043d68f1ff65e943c01789a572408409e0.cif"
+  },
+  "0d28dbde709abdf72d0360a85ab977e3033efc1d208da3487a97ee7008d1db0c.cif": {
+    "pdb_id": "1PPJ",
+    "sha256": "0d28dbde709abdf72d0360a85ab977e3033efc1d208da3487a97ee7008d1db0c",
+    "bytes": 3819410,
+    "pdb_url": "https://www.rcsb.org/structure/1PPJ",
+    "archive_member_suffix": "data/structures/0d28dbde709abdf72d0360a85ab977e3033efc1d208da3487a97ee7008d1db0c.cif"
+  },
+  "9748852d3ec862a744b7da864534e2ee3b229c7cfdd922c5abfb3c6e08c3ebbc.cif": {
+    "pdb_id": "8G61",
+    "sha256": "9748852d3ec862a744b7da864534e2ee3b229c7cfdd922c5abfb3c6e08c3ebbc",
+    "bytes": 25721122,
+    "pdb_url": "https://www.rcsb.org/structure/8G61",
+    "archive_member_suffix": "data/structures/9748852d3ec862a744b7da864534e2ee3b229c7cfdd922c5abfb3c6e08c3ebbc.cif"
+  },
+  "96f0cc37650f57b377aa3d0bfe01a22794616da849e1b64449a237c1dea8ea45.cif": {
+    "pdb_id": "8FKW",
+    "sha256": "96f0cc37650f57b377aa3d0bfe01a22794616da849e1b64449a237c1dea8ea45",
+    "bytes": 16976608,
+    "pdb_url": "https://www.rcsb.org/structure/8FKW",
+    "archive_member_suffix": "data/structures/96f0cc37650f57b377aa3d0bfe01a22794616da849e1b64449a237c1dea8ea45.cif"
+  },
+  "f1fc64c25642983b2915ff68afe08a3614e6d7355105d9a8fc84c6f99fde9783.cif": {
+    "pdb_id": "6B9X",
+    "sha256": "f1fc64c25642983b2915ff68afe08a3614e6d7355105d9a8fc84c6f99fde9783",
+    "bytes": 471361,
+    "pdb_url": "https://www.rcsb.org/structure/6B9X",
+    "archive_member_suffix": "data/structures/f1fc64c25642983b2915ff68afe08a3614e6d7355105d9a8fc84c6f99fde9783.cif"
+  },
+  "2c84d0c25f76def6e198e610c012ed6b1c3007576ddb43961d2435b6fbd95ea8.cif": {
+    "pdb_id": "7UX2",
+    "sha256": "2c84d0c25f76def6e198e610c012ed6b1c3007576ddb43961d2435b6fbd95ea8",
+    "bytes": 6318848,
+    "pdb_url": "https://www.rcsb.org/structure/7UX2",
+    "archive_member_suffix": "data/structures/2c84d0c25f76def6e198e610c012ed6b1c3007576ddb43961d2435b6fbd95ea8.cif"
+  },
+  "e4b69501a4aa2826d2f84a8ff188cd91ef52487df6fe3472ae5f1cef3f15b393.cif": {
+    "pdb_id": "4KVQ",
+    "sha256": "e4b69501a4aa2826d2f84a8ff188cd91ef52487df6fe3472ae5f1cef3f15b393",
+    "bytes": 269826,
+    "pdb_url": "https://www.rcsb.org/structure/4KVQ",
+    "archive_member_suffix": "data/structures/e4b69501a4aa2826d2f84a8ff188cd91ef52487df6fe3472ae5f1cef3f15b393.cif"
+  },
+  "feb3fa76b2aac24157dec1adcfd186fd873d4a93cf84a42c42f80a4e38deda8d.cif": {
+    "pdb_id": "4PG1",
+    "sha256": "feb3fa76b2aac24157dec1adcfd186fd873d4a93cf84a42c42f80a4e38deda8d",
+    "bytes": 428855,
+    "pdb_url": "https://www.rcsb.org/structure/4PG1",
+    "archive_member_suffix": "data/structures/feb3fa76b2aac24157dec1adcfd186fd873d4a93cf84a42c42f80a4e38deda8d.cif"
+  },
+  "18bc0a80bed6a97220b6bfc30049764b5fd5f1d0b0f669ed2595fdcce508fe12.cif": {
+    "pdb_id": "6T0B",
+    "sha256": "18bc0a80bed6a97220b6bfc30049764b5fd5f1d0b0f669ed2595fdcce508fe12",
+    "bytes": 7363449,
+    "pdb_url": "https://www.rcsb.org/structure/6T0B",
+    "archive_member_suffix": "data/structures/18bc0a80bed6a97220b6bfc30049764b5fd5f1d0b0f669ed2595fdcce508fe12.cif"
+  },
+  "7d9c071c045ca0d5e2577328902f79e82de0105d41a9169c356b65ab996d9e64.cif": {
+    "pdb_id": "3CXH",
+    "sha256": "7d9c071c045ca0d5e2577328902f79e82de0105d41a9169c356b65ab996d9e64",
+    "bytes": 4056147,
+    "pdb_url": "https://www.rcsb.org/structure/3CXH",
+    "archive_member_suffix": "data/structures/7d9c071c045ca0d5e2577328902f79e82de0105d41a9169c356b65ab996d9e64.cif"
+  },
+  "20fc0786cd0e4817d037db57a05683567e11736e8e77786d1105d19a3d7bced6.cif": {
+    "pdb_id": "9G14",
+    "sha256": "20fc0786cd0e4817d037db57a05683567e11736e8e77786d1105d19a3d7bced6",
+    "bytes": 381120,
+    "pdb_url": "https://www.rcsb.org/structure/9G14",
+    "archive_member_suffix": "data/structures/20fc0786cd0e4817d037db57a05683567e11736e8e77786d1105d19a3d7bced6.cif"
+  },
+  "4bc36762d0d310a572418191aa81e47d61ac75c271e1e694c3a73f0693a75f87.cif": {
+    "pdb_id": "9G1T",
+    "sha256": "4bc36762d0d310a572418191aa81e47d61ac75c271e1e694c3a73f0693a75f87",
+    "bytes": 304233,
+    "pdb_url": "https://www.rcsb.org/structure/9G1T",
+    "archive_member_suffix": "data/structures/4bc36762d0d310a572418191aa81e47d61ac75c271e1e694c3a73f0693a75f87.cif"
+  },
+  "7b1d90fdbce9a4030d518a629ac6d174a965611eede429918338352c04aea7c9.cif": {
+    "pdb_id": "8PKA",
+    "sha256": "7b1d90fdbce9a4030d518a629ac6d174a965611eede429918338352c04aea7c9",
+    "bytes": 980147,
+    "pdb_url": "https://www.rcsb.org/structure/8PKA",
+    "archive_member_suffix": "data/structures/7b1d90fdbce9a4030d518a629ac6d174a965611eede429918338352c04aea7c9.cif"
+  },
+  "05fe7e21845f7da01dc24330ee54f20a7581af34362ca1aefdcc5134138f0040.cif": {
+    "pdb_id": "8RMG",
+    "sha256": "05fe7e21845f7da01dc24330ee54f20a7581af34362ca1aefdcc5134138f0040",
+    "bytes": 1300218,
+    "pdb_url": "https://www.rcsb.org/structure/8RMG",
+    "archive_member_suffix": "data/structures/05fe7e21845f7da01dc24330ee54f20a7581af34362ca1aefdcc5134138f0040.cif"
+  },
+  "ed85a4dc6de8aff12e7a5eee766a470ca2c49a4d210ee836a786d6ce398fd70f.cif": {
+    "pdb_id": "102M",
+    "sha256": "ed85a4dc6de8aff12e7a5eee766a470ca2c49a4d210ee836a786d6ce398fd70f",
+    "bytes": 203938,
+    "pdb_url": "https://www.rcsb.org/structure/102M",
+    "archive_member_suffix": "data/structures/ed85a4dc6de8aff12e7a5eee766a470ca2c49a4d210ee836a786d6ce398fd70f.cif"
+  },
+  "1d22c9182e267e573b4b133a6dc1c476f0fc43b441e48bdc7b50c33627466982.cif": {
+    "pdb_id": "8F9H",
+    "sha256": "1d22c9182e267e573b4b133a6dc1c476f0fc43b441e48bdc7b50c33627466982",
+    "bytes": 214263,
+    "pdb_url": "https://www.rcsb.org/structure/8F9H",
+    "archive_member_suffix": "data/structures/1d22c9182e267e573b4b133a6dc1c476f0fc43b441e48bdc7b50c33627466982.cif"
+  },
+  "52e97597c23db53c8e30e75d2dea7c1572c0aca62a29b9112d669065900c9577.cif": {
+    "pdb_id": "6J8M",
+    "sha256": "52e97597c23db53c8e30e75d2dea7c1572c0aca62a29b9112d669065900c9577",
+    "bytes": 6396122,
+    "pdb_url": "https://www.rcsb.org/structure/6J8M",
+    "archive_member_suffix": "data/structures/52e97597c23db53c8e30e75d2dea7c1572c0aca62a29b9112d669065900c9577.cif"
+  },
+  "e382ddd7c9c29bf6398ba35179bc18c50dd5cdd23ee16b56f3278baaf3c37881.cif": {
+    "pdb_id": "5W97",
+    "sha256": "e382ddd7c9c29bf6398ba35179bc18c50dd5cdd23ee16b56f3278baaf3c37881",
+    "bytes": 3426392,
+    "pdb_url": "https://www.rcsb.org/structure/5W97",
+    "archive_member_suffix": "data/structures/e382ddd7c9c29bf6398ba35179bc18c50dd5cdd23ee16b56f3278baaf3c37881.cif"
+  },
+  "c3a4442d079bebf1418e51effbd89d2de3e367f7ef8cb967c14260458c4a1ce6.cif": {
+    "pdb_id": "7Z84",
+    "sha256": "c3a4442d079bebf1418e51effbd89d2de3e367f7ef8cb967c14260458c4a1ce6",
+    "bytes": 4525661,
+    "pdb_url": "https://www.rcsb.org/structure/7Z84",
+    "archive_member_suffix": "data/structures/c3a4442d079bebf1418e51effbd89d2de3e367f7ef8cb967c14260458c4a1ce6.cif"
+  },
+  "de14ca64cdd6190dd0db399ee964e2b8a7bd7ac3b0bca8ebafa9fbc86bf916ed.cif": {
+    "pdb_id": "7Z80",
+    "sha256": "de14ca64cdd6190dd0db399ee964e2b8a7bd7ac3b0bca8ebafa9fbc86bf916ed",
+    "bytes": 4542617,
+    "pdb_url": "https://www.rcsb.org/structure/7Z80",
+    "archive_member_suffix": "data/structures/de14ca64cdd6190dd0db399ee964e2b8a7bd7ac3b0bca8ebafa9fbc86bf916ed.cif"
+  },
+  "fc13d0876940c6ddbd70cca96dfb2408b37d99e38c5f0c5c11df65921c586eb0.cif": {
+    "pdb_id": "6HPW",
+    "sha256": "fc13d0876940c6ddbd70cca96dfb2408b37d99e38c5f0c5c11df65921c586eb0",
+    "bytes": 305064,
+    "pdb_url": "https://www.rcsb.org/structure/6HPW",
+    "archive_member_suffix": "data/structures/fc13d0876940c6ddbd70cca96dfb2408b37d99e38c5f0c5c11df65921c586eb0.cif"
+  },
+  "3e462b20b0fc6c356146adec2db47592ecc5791c49acd44d922131d6349e68d6.cif": {
+    "pdb_id": "6HT0",
+    "sha256": "3e462b20b0fc6c356146adec2db47592ecc5791c49acd44d922131d6349e68d6",
+    "bytes": 312406,
+    "pdb_url": "https://www.rcsb.org/structure/6HT0",
+    "archive_member_suffix": "data/structures/3e462b20b0fc6c356146adec2db47592ecc5791c49acd44d922131d6349e68d6.cif"
+  },
+  "e5b4968c530d5fd490938c20496e8418a51331f420a7ac622747263ed13a4b0e.cif": {
+    "pdb_id": "3A9M",
+    "sha256": "e5b4968c530d5fd490938c20496e8418a51331f420a7ac622747263ed13a4b0e",
+    "bytes": 222454,
+    "pdb_url": "https://www.rcsb.org/structure/3A9M",
+    "archive_member_suffix": "data/structures/e5b4968c530d5fd490938c20496e8418a51331f420a7ac622747263ed13a4b0e.cif"
+  },
+  "1baaea9c6662d48f693363ad1c2987fc599e1754b3d63a52be8002e946a51443.cif": {
+    "pdb_id": "3A5G",
+    "sha256": "1baaea9c6662d48f693363ad1c2987fc599e1754b3d63a52be8002e946a51443",
+    "bytes": 210155,
+    "pdb_url": "https://www.rcsb.org/structure/3A5G",
+    "archive_member_suffix": "data/structures/1baaea9c6662d48f693363ad1c2987fc599e1754b3d63a52be8002e946a51443.cif"
+  },
+  "a3f5c0eb4e2cdb470df073b74cca38de58e7bcf9ad9936efaba1816b3fa34965.cif": {
+    "pdb_id": "7CET",
+    "sha256": "a3f5c0eb4e2cdb470df073b74cca38de58e7bcf9ad9936efaba1816b3fa34965",
+    "bytes": 595127,
+    "pdb_url": "https://www.rcsb.org/structure/7CET",
+    "archive_member_suffix": "data/structures/a3f5c0eb4e2cdb470df073b74cca38de58e7bcf9ad9936efaba1816b3fa34965.cif"
+  },
+  "3aeeda4cee3c458d238b892de382200bef85937f8580b48bd50d956de467d455.cif": {
+    "pdb_id": "6KG0",
+    "sha256": "3aeeda4cee3c458d238b892de382200bef85937f8580b48bd50d956de467d455",
+    "bytes": 593197,
+    "pdb_url": "https://www.rcsb.org/structure/6KG0",
+    "archive_member_suffix": "data/structures/3aeeda4cee3c458d238b892de382200bef85937f8580b48bd50d956de467d455.cif"
+  },
+  "15065f2a7a2850b9d424b5ed7e0a19f12e0d03e4c0163ccf75b2b5393513963c.cif": {
+    "pdb_id": "9JPP",
+    "sha256": "15065f2a7a2850b9d424b5ed7e0a19f12e0d03e4c0163ccf75b2b5393513963c",
+    "bytes": 17804064,
+    "pdb_url": "https://www.rcsb.org/structure/9JPP",
+    "archive_member_suffix": "data/structures/15065f2a7a2850b9d424b5ed7e0a19f12e0d03e4c0163ccf75b2b5393513963c.cif"
+  },
+  "0db60881102e793bdfe0e2bb631cbfb7ab9a7e6cebece3d97c0df0a2bca2b5a0.cif": {
+    "pdb_id": "7S1J",
+    "sha256": "0db60881102e793bdfe0e2bb631cbfb7ab9a7e6cebece3d97c0df0a2bca2b5a0",
+    "bytes": 26462128,
+    "pdb_url": "https://www.rcsb.org/structure/7S1J",
+    "archive_member_suffix": "data/structures/0db60881102e793bdfe0e2bb631cbfb7ab9a7e6cebece3d97c0df0a2bca2b5a0.cif"
+  },
+  "776fe016be55b228129f46ee62ca74656be0f9186c3aef3495c4acba43b0296f.cif": {
+    "pdb_id": "7Z7S",
+    "sha256": "776fe016be55b228129f46ee62ca74656be0f9186c3aef3495c4acba43b0296f",
+    "bytes": 4736505,
+    "pdb_url": "https://www.rcsb.org/structure/7Z7S",
+    "archive_member_suffix": "data/structures/776fe016be55b228129f46ee62ca74656be0f9186c3aef3495c4acba43b0296f.cif"
+  },
+  "5787e061b14665b49093bf378ae543e6d60575c9e14925226af71af1a5648dd0.cif": {
+    "pdb_id": "7ZCI",
+    "sha256": "5787e061b14665b49093bf378ae543e6d60575c9e14925226af71af1a5648dd0",
+    "bytes": 4444650,
+    "pdb_url": "https://www.rcsb.org/structure/7ZCI",
+    "archive_member_suffix": "data/structures/5787e061b14665b49093bf378ae543e6d60575c9e14925226af71af1a5648dd0.cif"
+  },
+  "007f2e04df89d3b333152f2f7608afe7516ff85b8fce542fba82ed535b71795a.cif": {
+    "pdb_id": "8JDF",
+    "sha256": "007f2e04df89d3b333152f2f7608afe7516ff85b8fce542fba82ed535b71795a",
+    "bytes": 460617,
+    "pdb_url": "https://www.rcsb.org/structure/8JDF",
+    "archive_member_suffix": "data/structures/007f2e04df89d3b333152f2f7608afe7516ff85b8fce542fba82ed535b71795a.cif"
+  },
+  "c1f2b680c31dcbee6d715ba6489a42fcf445250004cb185c75abf6ae25df301c.cif": {
+    "pdb_id": "8JDP",
+    "sha256": "c1f2b680c31dcbee6d715ba6489a42fcf445250004cb185c75abf6ae25df301c",
+    "bytes": 461136,
+    "pdb_url": "https://www.rcsb.org/structure/8JDP",
+    "archive_member_suffix": "data/structures/c1f2b680c31dcbee6d715ba6489a42fcf445250004cb185c75abf6ae25df301c.cif"
+  },
+  "703d770813476060fa503d98fb2f3cb027f97b1e2661c732f3d467840767247e.cif": {
+    "pdb_id": "2MGH",
+    "sha256": "703d770813476060fa503d98fb2f3cb027f97b1e2661c732f3d467840767247e",
+    "bytes": 201814,
+    "pdb_url": "https://www.rcsb.org/structure/2MGH",
+    "archive_member_suffix": "data/structures/703d770813476060fa503d98fb2f3cb027f97b1e2661c732f3d467840767247e.cif"
+  },
+  "57956cc0fd9a325760ba86b05c19770c0e5fb7c7364d536350e4b90543d7cdef.cif": {
+    "pdb_id": "5VZP",
+    "sha256": "57956cc0fd9a325760ba86b05c19770c0e5fb7c7364d536350e4b90543d7cdef",
+    "bytes": 233231,
+    "pdb_url": "https://www.rcsb.org/structure/5VZP",
+    "archive_member_suffix": "data/structures/57956cc0fd9a325760ba86b05c19770c0e5fb7c7364d536350e4b90543d7cdef.cif"
+  },
+  "03f680899f64616d43aa042ec14b94cbf5d04c8cc970cb660228adde2b198982.cif": {
+    "pdb_id": "1EKV",
+    "sha256": "03f680899f64616d43aa042ec14b94cbf5d04c8cc970cb660228adde2b198982",
+    "bytes": 647028,
+    "pdb_url": "https://www.rcsb.org/structure/1EKV",
+    "archive_member_suffix": "data/structures/03f680899f64616d43aa042ec14b94cbf5d04c8cc970cb660228adde2b198982.cif"
+  },
+  "ca7c42df56d7e16988a64d7410dbf98ef3bc5eddeb5a490c317a5cb406fe0603.cif": {
+    "pdb_id": "1KTA",
+    "sha256": "ca7c42df56d7e16988a64d7410dbf98ef3bc5eddeb5a490c317a5cb406fe0603",
+    "bytes": 651451,
+    "pdb_url": "https://www.rcsb.org/structure/1KTA",
+    "archive_member_suffix": "data/structures/ca7c42df56d7e16988a64d7410dbf98ef3bc5eddeb5a490c317a5cb406fe0603.cif"
+  },
+  "06ca1af0e97c1adf9c8ea821d0a69233abbe7238ab669d4731edba896f42bec6.cif": {
+    "pdb_id": "7OU5",
+    "sha256": "06ca1af0e97c1adf9c8ea821d0a69233abbe7238ab669d4731edba896f42bec6",
+    "bytes": 1061170,
+    "pdb_url": "https://www.rcsb.org/structure/7OU5",
+    "archive_member_suffix": "data/structures/06ca1af0e97c1adf9c8ea821d0a69233abbe7238ab669d4731edba896f42bec6.cif"
+  },
+  "8aa8b22c151fd45bce008c18b301a1bda482a46726145fff7d91a8a24fcd76b0.cif": {
+    "pdb_id": "5NKU",
+    "sha256": "8aa8b22c151fd45bce008c18b301a1bda482a46726145fff7d91a8a24fcd76b0",
+    "bytes": 1010495,
+    "pdb_url": "https://www.rcsb.org/structure/5NKU",
+    "archive_member_suffix": "data/structures/8aa8b22c151fd45bce008c18b301a1bda482a46726145fff7d91a8a24fcd76b0.cif"
+  },
+  "1b2b573561dc3e4084def008cddd41088f80ea6512c3dc4c80984fc26f392641.cif": {
+    "pdb_id": "7P0N",
+    "sha256": "1b2b573561dc3e4084def008cddd41088f80ea6512c3dc4c80984fc26f392641",
+    "bytes": 1502972,
+    "pdb_url": "https://www.rcsb.org/structure/7P0N",
+    "archive_member_suffix": "data/structures/1b2b573561dc3e4084def008cddd41088f80ea6512c3dc4c80984fc26f392641.cif"
+  },
+  "4f17d07db9a22a470271f5d247c490616d758c42c53a682ea189432f02d48e72.cif": {
+    "pdb_id": "7NGE",
+    "sha256": "4f17d07db9a22a470271f5d247c490616d758c42c53a682ea189432f02d48e72",
+    "bytes": 1535102,
+    "pdb_url": "https://www.rcsb.org/structure/7NGE",
+    "archive_member_suffix": "data/structures/4f17d07db9a22a470271f5d247c490616d758c42c53a682ea189432f02d48e72.cif"
+  },
+  "b070d0a422d27546fd518f045e2d51accfdf993a5862d66e256025fe9815af36.cif": {
+    "pdb_id": "5INL",
+    "sha256": "b070d0a422d27546fd518f045e2d51accfdf993a5862d66e256025fe9815af36",
+    "bytes": 1138281,
+    "pdb_url": "https://www.rcsb.org/structure/5INL",
+    "archive_member_suffix": "data/structures/b070d0a422d27546fd518f045e2d51accfdf993a5862d66e256025fe9815af36.cif"
+  },
+  "b53e5816f897a6b75ded76fd9e1f72ecfd951717f58cfca357bfd0eb3f0b4615.cif": {
+    "pdb_id": "5INM",
+    "sha256": "b53e5816f897a6b75ded76fd9e1f72ecfd951717f58cfca357bfd0eb3f0b4615",
+    "bytes": 1884788,
+    "pdb_url": "https://www.rcsb.org/structure/5INM",
+    "archive_member_suffix": "data/structures/b53e5816f897a6b75ded76fd9e1f72ecfd951717f58cfca357bfd0eb3f0b4615.cif"
+  },
+  "5b6bd4625e48266243d49e0e5d19f98a2f530bf18f9ece66dadb9cbc8f2268c6.cif": {
+    "pdb_id": "8WYT",
+    "sha256": "5b6bd4625e48266243d49e0e5d19f98a2f530bf18f9ece66dadb9cbc8f2268c6",
+    "bytes": 1048613,
+    "pdb_url": "https://www.rcsb.org/structure/8WYT",
+    "archive_member_suffix": "data/structures/5b6bd4625e48266243d49e0e5d19f98a2f530bf18f9ece66dadb9cbc8f2268c6.cif"
+  },
+  "fe76baf47f4689323dad001e6b1d14d3cbc6045635ca01b392759c41e8d2ff9b.cif": {
+    "pdb_id": "8HO5",
+    "sha256": "fe76baf47f4689323dad001e6b1d14d3cbc6045635ca01b392759c41e8d2ff9b",
+    "bytes": 1200706,
+    "pdb_url": "https://www.rcsb.org/structure/8HO5",
+    "archive_member_suffix": "data/structures/fe76baf47f4689323dad001e6b1d14d3cbc6045635ca01b392759c41e8d2ff9b.cif"
+  },
+  "e751716ea2828e33ec72ff28fffe97ce5365f80c20cf2f279cc039b19e97f20c.cif": {
+    "pdb_id": "1JNQ",
+    "sha256": "e751716ea2828e33ec72ff28fffe97ce5365f80c20cf2f279cc039b19e97f20c",
+    "bytes": 790758,
+    "pdb_url": "https://www.rcsb.org/structure/1JNQ",
+    "archive_member_suffix": "data/structures/e751716ea2828e33ec72ff28fffe97ce5365f80c20cf2f279cc039b19e97f20c.cif"
+  },
+  "19340f57ae7fed40554ca007e3f6d636a37ef6151060cded904b502fb876b3f5.cif": {
+    "pdb_id": "1RRL",
+    "sha256": "19340f57ae7fed40554ca007e3f6d636a37ef6151060cded904b502fb876b3f5",
+    "bytes": 1535741,
+    "pdb_url": "https://www.rcsb.org/structure/1RRL",
+    "archive_member_suffix": "data/structures/19340f57ae7fed40554ca007e3f6d636a37ef6151060cded904b502fb876b3f5.cif"
+  },
+  "07117882257e237299751cb1729cf94cc256d6cdad8c242832af323d1d6e78e8.cif": {
+    "pdb_id": "7O3U",
+    "sha256": "07117882257e237299751cb1729cf94cc256d6cdad8c242832af323d1d6e78e8",
+    "bytes": 374844,
+    "pdb_url": "https://www.rcsb.org/structure/7O3U",
+    "archive_member_suffix": "data/structures/07117882257e237299751cb1729cf94cc256d6cdad8c242832af323d1d6e78e8.cif"
+  },
+  "184f5dffda73b4dedd2cd0076e2e44668846a22c8630beca482abaf305c72dfe.cif": {
+    "pdb_id": "1QV0",
+    "sha256": "184f5dffda73b4dedd2cd0076e2e44668846a22c8630beca482abaf305c72dfe",
+    "bytes": 385000,
+    "pdb_url": "https://www.rcsb.org/structure/1QV0",
+    "archive_member_suffix": "data/structures/184f5dffda73b4dedd2cd0076e2e44668846a22c8630beca482abaf305c72dfe.cif"
+  },
+  "acd26f42f64ee427f7630ba558a8432182492a99309d8b13c50653b82ffb67cd.cif": {
+    "pdb_id": "8ENS",
+    "sha256": "acd26f42f64ee427f7630ba558a8432182492a99309d8b13c50653b82ffb67cd",
+    "bytes": 640448,
+    "pdb_url": "https://www.rcsb.org/structure/8ENS",
+    "archive_member_suffix": "data/structures/acd26f42f64ee427f7630ba558a8432182492a99309d8b13c50653b82ffb67cd.cif"
+  },
+  "558e124f9c06d8ae21f7d48583a990d9fc14e5546f151878eef4a863927d9b8a.cif": {
+    "pdb_id": "8ENW",
+    "sha256": "558e124f9c06d8ae21f7d48583a990d9fc14e5546f151878eef4a863927d9b8a",
+    "bytes": 1188641,
+    "pdb_url": "https://www.rcsb.org/structure/8ENW",
+    "archive_member_suffix": "data/structures/558e124f9c06d8ae21f7d48583a990d9fc14e5546f151878eef4a863927d9b8a.cif"
+  },
+  "dbe0749af744674c5e990b20d9d9f68f7738e876a82f852f7fc64e1448c68fd1.cif": {
+    "pdb_id": "4D6N",
+    "sha256": "dbe0749af744674c5e990b20d9d9f68f7738e876a82f852f7fc64e1448c68fd1",
+    "bytes": 949090,
+    "pdb_url": "https://www.rcsb.org/structure/4D6N",
+    "archive_member_suffix": "data/structures/dbe0749af744674c5e990b20d9d9f68f7738e876a82f852f7fc64e1448c68fd1.cif"
+  },
+  "ef144d3c52e1df79b2f5e0398350e6ca9e40fb7c9be442118119a7b3aee4fb54.cif": {
+    "pdb_id": "4UN7",
+    "sha256": "ef144d3c52e1df79b2f5e0398350e6ca9e40fb7c9be442118119a7b3aee4fb54",
+    "bytes": 919721,
+    "pdb_url": "https://www.rcsb.org/structure/4UN7",
+    "archive_member_suffix": "data/structures/ef144d3c52e1df79b2f5e0398350e6ca9e40fb7c9be442118119a7b3aee4fb54.cif"
+  },
+  "199ee54933c0b09426b88fc3d38925f3d0e0b61b5ed93fa7bca5780da71998d0.cif": {
+    "pdb_id": "3WR3",
+    "sha256": "199ee54933c0b09426b88fc3d38925f3d0e0b61b5ed93fa7bca5780da71998d0",
+    "bytes": 694607,
+    "pdb_url": "https://www.rcsb.org/structure/3WR3",
+    "archive_member_suffix": "data/structures/199ee54933c0b09426b88fc3d38925f3d0e0b61b5ed93fa7bca5780da71998d0.cif"
+  },
+  "a3a0f25e3015a98f4f9ab47f0c53ebd4283aa8456e4497c738e756827bce1507.cif": {
+    "pdb_id": "3WR9",
+    "sha256": "a3a0f25e3015a98f4f9ab47f0c53ebd4283aa8456e4497c738e756827bce1507",
+    "bytes": 720171,
+    "pdb_url": "https://www.rcsb.org/structure/3WR9",
+    "archive_member_suffix": "data/structures/a3a0f25e3015a98f4f9ab47f0c53ebd4283aa8456e4497c738e756827bce1507.cif"
+  },
+  "1dcb72ebb68c0c7624ed80adcffafed74161e0080d546867be179b3d06f5409c.cif": {
+    "pdb_id": "5W19",
+    "sha256": "1dcb72ebb68c0c7624ed80adcffafed74161e0080d546867be179b3d06f5409c",
+    "bytes": 3128543,
+    "pdb_url": "https://www.rcsb.org/structure/5W19",
+    "archive_member_suffix": "data/structures/1dcb72ebb68c0c7624ed80adcffafed74161e0080d546867be179b3d06f5409c.cif"
+  },
+  "1e8889d9878e41f7a5c7b26fbbe8a03144812e9bee9d72572dd3ed9657e92393.cif": {
+    "pdb_id": "8V2K",
+    "sha256": "1e8889d9878e41f7a5c7b26fbbe8a03144812e9bee9d72572dd3ed9657e92393",
+    "bytes": 3183895,
+    "pdb_url": "https://www.rcsb.org/structure/8V2K",
+    "archive_member_suffix": "data/structures/1e8889d9878e41f7a5c7b26fbbe8a03144812e9bee9d72572dd3ed9657e92393.cif"
+  },
+  "1d54e37d78f10465015ab2e76fa08cd14e901ae65031f5078963396ed14e963b.cif": {
+    "pdb_id": "6DIE",
+    "sha256": "1d54e37d78f10465015ab2e76fa08cd14e901ae65031f5078963396ed14e963b",
+    "bytes": 850948,
+    "pdb_url": "https://www.rcsb.org/structure/6DIE",
+    "archive_member_suffix": "data/structures/1d54e37d78f10465015ab2e76fa08cd14e901ae65031f5078963396ed14e963b.cif"
+  },
+  "c885aaead19db7a0e31820f9c77c3fb38536854978799f722441d3ce591c9ba4.cif": {
+    "pdb_id": "6DJI",
+    "sha256": "c885aaead19db7a0e31820f9c77c3fb38536854978799f722441d3ce591c9ba4",
+    "bytes": 886262,
+    "pdb_url": "https://www.rcsb.org/structure/6DJI",
+    "archive_member_suffix": "data/structures/c885aaead19db7a0e31820f9c77c3fb38536854978799f722441d3ce591c9ba4.cif"
+  },
+  "65db34bf1a22c31732aadc40b0dd219e44cf25726a74362b376678ed7d68ae6b.cif": {
+    "pdb_id": "1BNI",
+    "sha256": "65db34bf1a22c31732aadc40b0dd219e44cf25726a74362b376678ed7d68ae6b",
+    "bytes": 318656,
+    "pdb_url": "https://www.rcsb.org/structure/1BNI",
+    "archive_member_suffix": "data/structures/65db34bf1a22c31732aadc40b0dd219e44cf25726a74362b376678ed7d68ae6b.cif"
+  },
+  "174ac08e65ec1f9fcf46e0f0003323d1a82d52a5358443e86e240ef7a6eae6b1.cif": {
+    "pdb_id": "1YVS",
+    "sha256": "174ac08e65ec1f9fcf46e0f0003323d1a82d52a5358443e86e240ef7a6eae6b1",
+    "bytes": 143800,
+    "pdb_url": "https://www.rcsb.org/structure/1YVS",
+    "archive_member_suffix": "data/structures/174ac08e65ec1f9fcf46e0f0003323d1a82d52a5358443e86e240ef7a6eae6b1.cif"
+  },
+  "a3271153b73aa94106d9e44410dd5c289daa5447568fd2b310a402107e24752f.cif": {
+    "pdb_id": "5JEO",
+    "sha256": "a3271153b73aa94106d9e44410dd5c289daa5447568fd2b310a402107e24752f",
+    "bytes": 455342,
+    "pdb_url": "https://www.rcsb.org/structure/5JEO",
+    "archive_member_suffix": "data/structures/a3271153b73aa94106d9e44410dd5c289daa5447568fd2b310a402107e24752f.cif"
+  },
+  "403c677f7ce2d5538a26f96bd95dceb4c49c60b898c25892becd55c4de6f04bf.cif": {
+    "pdb_id": "5JER",
+    "sha256": "403c677f7ce2d5538a26f96bd95dceb4c49c60b898c25892becd55c4de6f04bf",
+    "bytes": 1447251,
+    "pdb_url": "https://www.rcsb.org/structure/5JER",
+    "archive_member_suffix": "data/structures/403c677f7ce2d5538a26f96bd95dceb4c49c60b898c25892becd55c4de6f04bf.cif"
+  },
+  "169c007fd611dfd7cf142112f6636a1a1b581c2d483f5a887278943854350baf.cif": {
+    "pdb_id": "5V3X",
+    "sha256": "169c007fd611dfd7cf142112f6636a1a1b581c2d483f5a887278943854350baf",
+    "bytes": 871678,
+    "pdb_url": "https://www.rcsb.org/structure/5V3X",
+    "archive_member_suffix": "data/structures/169c007fd611dfd7cf142112f6636a1a1b581c2d483f5a887278943854350baf.cif"
+  },
+  "b4a4abb7e6c384279154e4bd02a08bf9c9b218a835d949889e0ccaa500981782.cif": {
+    "pdb_id": "8TRY",
+    "sha256": "b4a4abb7e6c384279154e4bd02a08bf9c9b218a835d949889e0ccaa500981782",
+    "bytes": 900067,
+    "pdb_url": "https://www.rcsb.org/structure/8TRY",
+    "archive_member_suffix": "data/structures/b4a4abb7e6c384279154e4bd02a08bf9c9b218a835d949889e0ccaa500981782.cif"
+  },
+  "0804c1c9d7afc1c47e9e89e0e1d23f021ee5c759e3ca49f14de9750ebe646cd3.cif": {
+    "pdb_id": "2BVC",
+    "sha256": "0804c1c9d7afc1c47e9e89e0e1d23f021ee5c759e3ca49f14de9750ebe646cd3",
+    "bytes": 2556784,
+    "pdb_url": "https://www.rcsb.org/structure/2BVC",
+    "archive_member_suffix": "data/structures/0804c1c9d7afc1c47e9e89e0e1d23f021ee5c759e3ca49f14de9750ebe646cd3.cif"
+  },
+  "a19c6d23e28d50004cb14ff090e5be5948bd14a00b1f37aa32f543e768dd6674.cif": {
+    "pdb_id": "2WGS",
+    "sha256": "a19c6d23e28d50004cb14ff090e5be5948bd14a00b1f37aa32f543e768dd6674",
+    "bytes": 4642787,
+    "pdb_url": "https://www.rcsb.org/structure/2WGS",
+    "archive_member_suffix": "data/structures/a19c6d23e28d50004cb14ff090e5be5948bd14a00b1f37aa32f543e768dd6674.cif"
+  },
+  "f103eac9649946faf157a559ed3bb4fef277405cc9bd59eadfb905177c684107.cif": {
+    "pdb_id": "1TAS",
+    "sha256": "f103eac9649946faf157a559ed3bb4fef277405cc9bd59eadfb905177c684107",
+    "bytes": 674254,
+    "pdb_url": "https://www.rcsb.org/structure/1TAS",
+    "archive_member_suffix": "data/structures/f103eac9649946faf157a559ed3bb4fef277405cc9bd59eadfb905177c684107.cif"
+  },
+  "a9b6ecea54c8a423fa89de350e77d67b329a3e65519809fc3d99964c82644870.cif": {
+    "pdb_id": "1OXO",
+    "sha256": "a9b6ecea54c8a423fa89de350e77d67b329a3e65519809fc3d99964c82644870",
+    "bytes": 762873,
+    "pdb_url": "https://www.rcsb.org/structure/1OXO",
+    "archive_member_suffix": "data/structures/a9b6ecea54c8a423fa89de350e77d67b329a3e65519809fc3d99964c82644870.cif"
+  },
+  "725fe205c6757a9510d57daf1785db1ca1e044782769e79b140d77448f0fd9be.cif": {
+    "pdb_id": "3TVW",
+    "sha256": "725fe205c6757a9510d57daf1785db1ca1e044782769e79b140d77448f0fd9be",
+    "bytes": 3277965,
+    "pdb_url": "https://www.rcsb.org/structure/3TVW",
+    "archive_member_suffix": "data/structures/725fe205c6757a9510d57daf1785db1ca1e044782769e79b140d77448f0fd9be.cif"
+  },
+  "e39ff1e7af649ed0e2f6ffcdb7c08895294ce1852b2228623f3227a4d19448d2.cif": {
+    "pdb_id": "4WYO",
+    "sha256": "e39ff1e7af649ed0e2f6ffcdb7c08895294ce1852b2228623f3227a4d19448d2",
+    "bytes": 2319971,
+    "pdb_url": "https://www.rcsb.org/structure/4WYO",
+    "archive_member_suffix": "data/structures/e39ff1e7af649ed0e2f6ffcdb7c08895294ce1852b2228623f3227a4d19448d2.cif"
+  },
+  "72afb2646c853358163b1eb67e28b9bd380e945e73a41fa068309a4140c84184.cif": {
+    "pdb_id": "8YVF",
+    "sha256": "72afb2646c853358163b1eb67e28b9bd380e945e73a41fa068309a4140c84184",
+    "bytes": 4767934,
+    "pdb_url": "https://www.rcsb.org/structure/8YVF",
+    "archive_member_suffix": "data/structures/72afb2646c853358163b1eb67e28b9bd380e945e73a41fa068309a4140c84184.cif"
+  },
+  "9cf5a466effd59578bd16dcf0932b7b5c7bdd478a6bef1605b132dd80fc498d1.cif": {
+    "pdb_id": "8B12",
+    "sha256": "9cf5a466effd59578bd16dcf0932b7b5c7bdd478a6bef1605b132dd80fc498d1",
+    "bytes": 841212,
+    "pdb_url": "https://www.rcsb.org/structure/8B12",
+    "archive_member_suffix": "data/structures/9cf5a466effd59578bd16dcf0932b7b5c7bdd478a6bef1605b132dd80fc498d1.cif"
+  },
+  "2d238a8afad8d0588f3a0eb3a3f38b9f08faef1f6995333870d1ba453ee47e17.cif": {
+    "pdb_id": "3PD4",
+    "sha256": "2d238a8afad8d0588f3a0eb3a3f38b9f08faef1f6995333870d1ba453ee47e17",
+    "bytes": 307879,
+    "pdb_url": "https://www.rcsb.org/structure/3PD4",
+    "archive_member_suffix": "data/structures/2d238a8afad8d0588f3a0eb3a3f38b9f08faef1f6995333870d1ba453ee47e17.cif"
+  },
+  "f7b228b443d556182eafe0df1a06578734746e6f673acc04f86b5a42d29edffd.cif": {
+    "pdb_id": "3PD2",
+    "sha256": "f7b228b443d556182eafe0df1a06578734746e6f673acc04f86b5a42d29edffd",
+    "bytes": 314436,
+    "pdb_url": "https://www.rcsb.org/structure/3PD2",
+    "archive_member_suffix": "data/structures/f7b228b443d556182eafe0df1a06578734746e6f673acc04f86b5a42d29edffd.cif"
+  },
+  "7de76c8dca3994981e25582c096c6f419a118fc228d4b517dc16873b1a96d00d.cif": {
+    "pdb_id": "1BGY",
+    "sha256": "7de76c8dca3994981e25582c096c6f419a118fc228d4b517dc16873b1a96d00d",
+    "bytes": 3310200,
+    "pdb_url": "https://www.rcsb.org/structure/1BGY",
+    "archive_member_suffix": "data/structures/7de76c8dca3994981e25582c096c6f419a118fc228d4b517dc16873b1a96d00d.cif"
+  },
+  "a0607a8553a628cb124ce1934056e86d70b000eaeff20d12d089015e18b4c836.cif": {
+    "pdb_id": "1SQQ",
+    "sha256": "a0607a8553a628cb124ce1934056e86d70b000eaeff20d12d089015e18b4c836",
+    "bytes": 1837381,
+    "pdb_url": "https://www.rcsb.org/structure/1SQQ",
+    "archive_member_suffix": "data/structures/a0607a8553a628cb124ce1934056e86d70b000eaeff20d12d089015e18b4c836.cif"
+  },
+  "d8d9d137351ca7f817f0780d0dbda948a02f5bc05639c9f19ac44d1e4776e004.cif": {
+    "pdb_id": "9RRN",
+    "sha256": "d8d9d137351ca7f817f0780d0dbda948a02f5bc05639c9f19ac44d1e4776e004",
+    "bytes": 2501053,
+    "pdb_url": "https://www.rcsb.org/structure/9RRN",
+    "archive_member_suffix": "data/structures/d8d9d137351ca7f817f0780d0dbda948a02f5bc05639c9f19ac44d1e4776e004.cif"
+  },
+  "c2a15b3345416bef9accfd5d6cacc2c6e4f7f59dad2b5cbd9d453e94692a2d08.cif": {
+    "pdb_id": "9RRM",
+    "sha256": "c2a15b3345416bef9accfd5d6cacc2c6e4f7f59dad2b5cbd9d453e94692a2d08",
+    "bytes": 2543734,
+    "pdb_url": "https://www.rcsb.org/structure/9RRM",
+    "archive_member_suffix": "data/structures/c2a15b3345416bef9accfd5d6cacc2c6e4f7f59dad2b5cbd9d453e94692a2d08.cif"
+  },
+  "7a5c79e86273bf5a1bf872b794b5ba581872ca1e3895dd397932cf3f32fbc0d1.cif": {
+    "pdb_id": "7S8B",
+    "sha256": "7a5c79e86273bf5a1bf872b794b5ba581872ca1e3895dd397932cf3f32fbc0d1",
+    "bytes": 2246191,
+    "pdb_url": "https://www.rcsb.org/structure/7S8B",
+    "archive_member_suffix": "data/structures/7a5c79e86273bf5a1bf872b794b5ba581872ca1e3895dd397932cf3f32fbc0d1.cif"
+  },
+  "6c9d2d7200e1dbfbedc41ec6c2d29e05d55c7116544482e03d494c104aaf09aa.cif": {
+    "pdb_id": "7S8C",
+    "sha256": "6c9d2d7200e1dbfbedc41ec6c2d29e05d55c7116544482e03d494c104aaf09aa",
+    "bytes": 2175003,
+    "pdb_url": "https://www.rcsb.org/structure/7S8C",
+    "archive_member_suffix": "data/structures/6c9d2d7200e1dbfbedc41ec6c2d29e05d55c7116544482e03d494c104aaf09aa.cif"
+  },
+  "246c98a976ac0d3ee16747682943264febd6429dcd19844483f4a386966069ca.cif": {
+    "pdb_id": "3CD5",
+    "sha256": "246c98a976ac0d3ee16747682943264febd6429dcd19844483f4a386966069ca",
+    "bytes": 1360251,
+    "pdb_url": "https://www.rcsb.org/structure/3CD5",
+    "archive_member_suffix": "data/structures/246c98a976ac0d3ee16747682943264febd6429dcd19844483f4a386966069ca.cif"
+  },
+  "74303adf5fdeabf656ee607d23f417427a764e901dd0f9ae2ce49c7ea40a08f2.cif": {
+    "pdb_id": "2R4F",
+    "sha256": "74303adf5fdeabf656ee607d23f417427a764e901dd0f9ae2ce49c7ea40a08f2",
+    "bytes": 1415613,
+    "pdb_url": "https://www.rcsb.org/structure/2R4F",
+    "archive_member_suffix": "data/structures/74303adf5fdeabf656ee607d23f417427a764e901dd0f9ae2ce49c7ea40a08f2.cif"
+  },
+  "02d7191e888f0c1800025518a84d47387ada2d07f0e9ca3d5d08ade9eeee2605.cif": {
+    "pdb_id": "8A70",
+    "sha256": "02d7191e888f0c1800025518a84d47387ada2d07f0e9ca3d5d08ade9eeee2605",
+    "bytes": 1097709,
+    "pdb_url": "https://www.rcsb.org/structure/8A70",
+    "archive_member_suffix": "data/structures/02d7191e888f0c1800025518a84d47387ada2d07f0e9ca3d5d08ade9eeee2605.cif"
+  },
+  "90434f8757912df99f206380e5fa319416cfa276f07d304fc559be218e1ba7cb.cif": {
+    "pdb_id": "8A6Z",
+    "sha256": "90434f8757912df99f206380e5fa319416cfa276f07d304fc559be218e1ba7cb",
+    "bytes": 3368364,
+    "pdb_url": "https://www.rcsb.org/structure/8A6Z",
+    "archive_member_suffix": "data/structures/90434f8757912df99f206380e5fa319416cfa276f07d304fc559be218e1ba7cb.cif"
+  },
+  "1cd5c3753a09059b3f942c3e5567726f604e77529b57454d27308514cdcbec3d.cif": {
+    "pdb_id": "1RAO",
+    "sha256": "1cd5c3753a09059b3f942c3e5567726f604e77529b57454d27308514cdcbec3d",
+    "bytes": 365115,
+    "pdb_url": "https://www.rcsb.org/structure/1RAO",
+    "archive_member_suffix": "data/structures/1cd5c3753a09059b3f942c3e5567726f604e77529b57454d27308514cdcbec3d.cif"
+  },
+  "bcfca16d1d6e8640ce5be6441279e496c6836b62254642ae4649a7eed9b20c70.cif": {
+    "pdb_id": "1Q0N",
+    "sha256": "bcfca16d1d6e8640ce5be6441279e496c6836b62254642ae4649a7eed9b20c70",
+    "bytes": 412067,
+    "pdb_url": "https://www.rcsb.org/structure/1Q0N",
+    "archive_member_suffix": "data/structures/bcfca16d1d6e8640ce5be6441279e496c6836b62254642ae4649a7eed9b20c70.cif"
+  },
+  "0c63add49713dfab0d519a742767a4365587a51dadb066ed238515e998fb5620.cif": {
+    "pdb_id": "5WVC",
+    "sha256": "0c63add49713dfab0d519a742767a4365587a51dadb066ed238515e998fb5620",
+    "bytes": 955975,
+    "pdb_url": "https://www.rcsb.org/structure/5WVC",
+    "archive_member_suffix": "data/structures/0c63add49713dfab0d519a742767a4365587a51dadb066ed238515e998fb5620.cif"
+  },
+  "3342d000a6c93f704063cd643a87dff927b0912d185b71de96fdef48271d704e.cif": {
+    "pdb_id": "3YGS",
+    "sha256": "3342d000a6c93f704063cd643a87dff927b0912d185b71de96fdef48271d704e",
+    "bytes": 208530,
+    "pdb_url": "https://www.rcsb.org/structure/3YGS",
+    "archive_member_suffix": "data/structures/3342d000a6c93f704063cd643a87dff927b0912d185b71de96fdef48271d704e.cif"
+  },
+  "6d7cc52145ec0055c23e18a12d77272573c184f05c29bf126ecb8eb980d21028.cif": {
+    "pdb_id": "6KFP",
+    "sha256": "6d7cc52145ec0055c23e18a12d77272573c184f05c29bf126ecb8eb980d21028",
+    "bytes": 998587,
+    "pdb_url": "https://www.rcsb.org/structure/6KFP",
+    "archive_member_suffix": "data/structures/6d7cc52145ec0055c23e18a12d77272573c184f05c29bf126ecb8eb980d21028.cif"
+  },
+  "6fe85373937d8177fff19fb2a1d17b7d7efdd3825e231f249de6c5a952367598.cif": {
+    "pdb_id": "6P5B",
+    "sha256": "6fe85373937d8177fff19fb2a1d17b7d7efdd3825e231f249de6c5a952367598",
+    "bytes": 953097,
+    "pdb_url": "https://www.rcsb.org/structure/6P5B",
+    "archive_member_suffix": "data/structures/6fe85373937d8177fff19fb2a1d17b7d7efdd3825e231f249de6c5a952367598.cif"
+  },
+  "70f342b7051d2f98d286a543a910c0f7a102c6ede3693cca6320c73c52447661.cif": {
+    "pdb_id": "5NM1",
+    "sha256": "70f342b7051d2f98d286a543a910c0f7a102c6ede3693cca6320c73c52447661",
+    "bytes": 536213,
+    "pdb_url": "https://www.rcsb.org/structure/5NM1",
+    "archive_member_suffix": "data/structures/70f342b7051d2f98d286a543a910c0f7a102c6ede3693cca6320c73c52447661.cif"
+  },
+  "ea1fd90fe6b2be3f87ffcb020d37e61fc0b0d98237d33f7a21c78c3c981b72a9.cif": {
+    "pdb_id": "5NLZ",
+    "sha256": "ea1fd90fe6b2be3f87ffcb020d37e61fc0b0d98237d33f7a21c78c3c981b72a9",
+    "bytes": 739945,
+    "pdb_url": "https://www.rcsb.org/structure/5NLZ",
+    "archive_member_suffix": "data/structures/ea1fd90fe6b2be3f87ffcb020d37e61fc0b0d98237d33f7a21c78c3c981b72a9.cif"
+  },
+  "ae59780533720f6a2f03d807dab1fe20f7a32cb21174ed0c18a564e3be982035.cif": {
+    "pdb_id": "6ATR",
+    "sha256": "ae59780533720f6a2f03d807dab1fe20f7a32cb21174ed0c18a564e3be982035",
+    "bytes": 587792,
+    "pdb_url": "https://www.rcsb.org/structure/6ATR",
+    "archive_member_suffix": "data/structures/ae59780533720f6a2f03d807dab1fe20f7a32cb21174ed0c18a564e3be982035.cif"
+  },
+  "37c47a1868cf4568b27b2d0a236d17df1340b6876a15dd693dbf309647778af2.cif": {
+    "pdb_id": "6ATQ",
+    "sha256": "37c47a1868cf4568b27b2d0a236d17df1340b6876a15dd693dbf309647778af2",
+    "bytes": 476438,
+    "pdb_url": "https://www.rcsb.org/structure/6ATQ",
+    "archive_member_suffix": "data/structures/37c47a1868cf4568b27b2d0a236d17df1340b6876a15dd693dbf309647778af2.cif"
+  },
+  "9faca0eda7e9216857364e92004c72303ea3eee888cdeb27f63b6d5e4433acd8.cif": {
+    "pdb_id": "5BON",
+    "sha256": "9faca0eda7e9216857364e92004c72303ea3eee888cdeb27f63b6d5e4433acd8",
+    "bytes": 1261131,
+    "pdb_url": "https://www.rcsb.org/structure/5BON",
+    "archive_member_suffix": "data/structures/9faca0eda7e9216857364e92004c72303ea3eee888cdeb27f63b6d5e4433acd8.cif"
+  },
+  "dae2e9fa599293d757168328d3a905452ee22236265c3e90d8ca4ab863ef6c7a.cif": {
+    "pdb_id": "7R0D",
+    "sha256": "dae2e9fa599293d757168328d3a905452ee22236265c3e90d8ca4ab863ef6c7a",
+    "bytes": 359847,
+    "pdb_url": "https://www.rcsb.org/structure/7R0D",
+    "archive_member_suffix": "data/structures/dae2e9fa599293d757168328d3a905452ee22236265c3e90d8ca4ab863ef6c7a.cif"
+  },
+  "6cb29240ad85d6d0f021c2dfb7c6617b1cdd793a50bb3fe58775e84943e70cb3.cif": {
+    "pdb_id": "9JKI",
+    "sha256": "6cb29240ad85d6d0f021c2dfb7c6617b1cdd793a50bb3fe58775e84943e70cb3",
+    "bytes": 476129,
+    "pdb_url": "https://www.rcsb.org/structure/9JKI",
+    "archive_member_suffix": "data/structures/6cb29240ad85d6d0f021c2dfb7c6617b1cdd793a50bb3fe58775e84943e70cb3.cif"
+  },
+  "99509e47e1ff0e8acbe0ae928faf8111cd2d43a769a65304d9d955c6aa1cd410.cif": {
+    "pdb_id": "9JKK",
+    "sha256": "99509e47e1ff0e8acbe0ae928faf8111cd2d43a769a65304d9d955c6aa1cd410",
+    "bytes": 468848,
+    "pdb_url": "https://www.rcsb.org/structure/9JKK",
+    "archive_member_suffix": "data/structures/99509e47e1ff0e8acbe0ae928faf8111cd2d43a769a65304d9d955c6aa1cd410.cif"
+  },
+  "f41047a6de5d76f1d8ec160610118f15bfefeb63c97c84045780ce19da1d5c40.cif": {
+    "pdb_id": "4YLZ",
+    "sha256": "f41047a6de5d76f1d8ec160610118f15bfefeb63c97c84045780ce19da1d5c40",
+    "bytes": 532920,
+    "pdb_url": "https://www.rcsb.org/structure/4YLZ",
+    "archive_member_suffix": "data/structures/f41047a6de5d76f1d8ec160610118f15bfefeb63c97c84045780ce19da1d5c40.cif"
+  },
+  "158181b80cd383e522f809a876ba7eb03f9ec72e48110d33ccc54f81bd52efe6.cif": {
+    "pdb_id": "4YM0",
+    "sha256": "158181b80cd383e522f809a876ba7eb03f9ec72e48110d33ccc54f81bd52efe6",
+    "bytes": 520811,
+    "pdb_url": "https://www.rcsb.org/structure/4YM0",
+    "archive_member_suffix": "data/structures/158181b80cd383e522f809a876ba7eb03f9ec72e48110d33ccc54f81bd52efe6.cif"
+  },
+  "8f3198b8c860298ebd4ff5d5bf823e9327a9b82cf84f62325e97e4ff71f54ec6.cif": {
+    "pdb_id": "7LO2",
+    "sha256": "8f3198b8c860298ebd4ff5d5bf823e9327a9b82cf84f62325e97e4ff71f54ec6",
+    "bytes": 2556519,
+    "pdb_url": "https://www.rcsb.org/structure/7LO2",
+    "archive_member_suffix": "data/structures/8f3198b8c860298ebd4ff5d5bf823e9327a9b82cf84f62325e97e4ff71f54ec6.cif"
+  },
+  "6485b612349fa4fda2e3d7fe249349cb8ba48b6f80395f3778d2fe8c9580b213.cif": {
+    "pdb_id": "7LNN",
+    "sha256": "6485b612349fa4fda2e3d7fe249349cb8ba48b6f80395f3778d2fe8c9580b213",
+    "bytes": 1255260,
+    "pdb_url": "https://www.rcsb.org/structure/7LNN",
+    "archive_member_suffix": "data/structures/6485b612349fa4fda2e3d7fe249349cb8ba48b6f80395f3778d2fe8c9580b213.cif"
+  },
+  "1c7e98dd2695d61a3d47a2137364d0df3ea67e8790bfb50e9ba68074b449548b.cif": {
+    "pdb_id": "2F11",
+    "sha256": "1c7e98dd2695d61a3d47a2137364d0df3ea67e8790bfb50e9ba68074b449548b",
+    "bytes": 326760,
+    "pdb_url": "https://www.rcsb.org/structure/2F11",
+    "archive_member_suffix": "data/structures/1c7e98dd2695d61a3d47a2137364d0df3ea67e8790bfb50e9ba68074b449548b.cif"
+  },
+  "d40eeadda1094a79f04bb9b304e382c647e0be57247df2b4b76b5b54739ff48e.cif": {
+    "pdb_id": "2F13",
+    "sha256": "d40eeadda1094a79f04bb9b304e382c647e0be57247df2b4b76b5b54739ff48e",
+    "bytes": 345882,
+    "pdb_url": "https://www.rcsb.org/structure/2F13",
+    "archive_member_suffix": "data/structures/d40eeadda1094a79f04bb9b304e382c647e0be57247df2b4b76b5b54739ff48e.cif"
+  },
+  "a8b41e3c773aa2b60b8bf754cae7adfef9a8b5c7c3461335c93f63280c3eb3f9.cif": {
+    "pdb_id": "3KWF",
+    "sha256": "a8b41e3c773aa2b60b8bf754cae7adfef9a8b5c7c3461335c93f63280c3eb3f9",
+    "bytes": 1272626,
+    "pdb_url": "https://www.rcsb.org/structure/3KWF",
+    "archive_member_suffix": "data/structures/a8b41e3c773aa2b60b8bf754cae7adfef9a8b5c7c3461335c93f63280c3eb3f9.cif"
+  },
+  "981dfd5aff59d8d60ef2d1dc23361bf5f0a5139128b2cd86bba4b26b8525848b.cif": {
+    "pdb_id": "2OLE",
+    "sha256": "981dfd5aff59d8d60ef2d1dc23361bf5f0a5139128b2cd86bba4b26b8525848b",
+    "bytes": 1303842,
+    "pdb_url": "https://www.rcsb.org/structure/2OLE",
+    "archive_member_suffix": "data/structures/981dfd5aff59d8d60ef2d1dc23361bf5f0a5139128b2cd86bba4b26b8525848b.cif"
+  },
+  "f1187e6be083a78119b13a2c352ada472eef4ee3c312ca6947afe82422a0cefd.cif": {
+    "pdb_id": "6MQD",
+    "sha256": "f1187e6be083a78119b13a2c352ada472eef4ee3c312ca6947afe82422a0cefd",
+    "bytes": 477604,
+    "pdb_url": "https://www.rcsb.org/structure/6MQD",
+    "archive_member_suffix": "data/structures/f1187e6be083a78119b13a2c352ada472eef4ee3c312ca6947afe82422a0cefd.cif"
+  },
+  "285c10aabf9e58f92085da92458c152c42e186873416723fd8968e0ae3c6861d.cif": {
+    "pdb_id": "6B84",
+    "sha256": "285c10aabf9e58f92085da92458c152c42e186873416723fd8968e0ae3c6861d",
+    "bytes": 449572,
+    "pdb_url": "https://www.rcsb.org/structure/6B84",
+    "archive_member_suffix": "data/structures/285c10aabf9e58f92085da92458c152c42e186873416723fd8968e0ae3c6861d.cif"
+  },
+  "ced5c83a75a3d2b135da91f4334bb0b30b0c6d7ef97f01f0e1fca9436d115354.cif": {
+    "pdb_id": "6X1Y",
+    "sha256": "ced5c83a75a3d2b135da91f4334bb0b30b0c6d7ef97f01f0e1fca9436d115354",
+    "bytes": 1143843,
+    "pdb_url": "https://www.rcsb.org/structure/6X1Y",
+    "archive_member_suffix": "data/structures/ced5c83a75a3d2b135da91f4334bb0b30b0c6d7ef97f01f0e1fca9436d115354.cif"
+  },
+  "d816222f06a00a87fcc87e35040f67360776ef616467720e68fd5b43b16fce79.cif": {
+    "pdb_id": "6X1Z",
+    "sha256": "d816222f06a00a87fcc87e35040f67360776ef616467720e68fd5b43b16fce79",
+    "bytes": 1197529,
+    "pdb_url": "https://www.rcsb.org/structure/6X1Z",
+    "archive_member_suffix": "data/structures/d816222f06a00a87fcc87e35040f67360776ef616467720e68fd5b43b16fce79.cif"
+  },
+  "456e3a8885e401c1de593b9db09319d714c633d9fa580764dbee264f03c81e0d.cif": {
+    "pdb_id": "1YYW",
+    "sha256": "456e3a8885e401c1de593b9db09319d714c633d9fa580764dbee264f03c81e0d",
+    "bytes": 1012441,
+    "pdb_url": "https://www.rcsb.org/structure/1YYW",
+    "archive_member_suffix": "data/structures/456e3a8885e401c1de593b9db09319d714c633d9fa580764dbee264f03c81e0d.cif"
+  },
+  "803b820393f777533abff84f0a4b7b374fd8530d366d02b190141a79489e4ad4.cif": {
+    "pdb_id": "2NUF",
+    "sha256": "803b820393f777533abff84f0a4b7b374fd8530d366d02b190141a79489e4ad4",
+    "bytes": 592519,
+    "pdb_url": "https://www.rcsb.org/structure/2NUF",
+    "archive_member_suffix": "data/structures/803b820393f777533abff84f0a4b7b374fd8530d366d02b190141a79489e4ad4.cif"
+  },
+  "63e8ba7660a35ddcf0b4f378868a1d2d87cafb86c0801076e7d0b4315ba68810.cif": {
+    "pdb_id": "7VOE",
+    "sha256": "63e8ba7660a35ddcf0b4f378868a1d2d87cafb86c0801076e7d0b4315ba68810",
+    "bytes": 390862,
+    "pdb_url": "https://www.rcsb.org/structure/7VOE",
+    "archive_member_suffix": "data/structures/63e8ba7660a35ddcf0b4f378868a1d2d87cafb86c0801076e7d0b4315ba68810.cif"
+  },
+  "68e7078cc4a10d5b6f460a9533898808f4f42117ba014588558b585a7e5f7f9c.cif": {
+    "pdb_id": "8JT8",
+    "sha256": "68e7078cc4a10d5b6f460a9533898808f4f42117ba014588558b585a7e5f7f9c",
+    "bytes": 388895,
+    "pdb_url": "https://www.rcsb.org/structure/8JT8",
+    "archive_member_suffix": "data/structures/68e7078cc4a10d5b6f460a9533898808f4f42117ba014588558b585a7e5f7f9c.cif"
+  },
+  "a759c7f7eaeea8d01a1ebae0e408ee789e1e634543c5ecb665946c52bf8fd6c0.cif": {
+    "pdb_id": "9Q4Y",
+    "sha256": "a759c7f7eaeea8d01a1ebae0e408ee789e1e634543c5ecb665946c52bf8fd6c0",
+    "bytes": 2656016,
+    "pdb_url": "https://www.rcsb.org/structure/9Q4Y",
+    "archive_member_suffix": "data/structures/a759c7f7eaeea8d01a1ebae0e408ee789e1e634543c5ecb665946c52bf8fd6c0.cif"
+  },
+  "ea15eff50cb064674cf36d496a67e4871ea2fba9bdab7a9693a0eb75854c187d.cif": {
+    "pdb_id": "8FGO",
+    "sha256": "ea15eff50cb064674cf36d496a67e4871ea2fba9bdab7a9693a0eb75854c187d",
+    "bytes": 2708525,
+    "pdb_url": "https://www.rcsb.org/structure/8FGO",
+    "archive_member_suffix": "data/structures/ea15eff50cb064674cf36d496a67e4871ea2fba9bdab7a9693a0eb75854c187d.cif"
+  },
+  "7755fba8c80189919e57ff9ad044131bc0c282346c074114965a720e6924d23e.cif": {
+    "pdb_id": "7ZIH",
+    "sha256": "7755fba8c80189919e57ff9ad044131bc0c282346c074114965a720e6924d23e",
+    "bytes": 601989,
+    "pdb_url": "https://www.rcsb.org/structure/7ZIH",
+    "archive_member_suffix": "data/structures/7755fba8c80189919e57ff9ad044131bc0c282346c074114965a720e6924d23e.cif"
+  },
+  "7d5987ce46191df097af5841da751d42317fb05aa018c116c04a4dea2c01735e.cif": {
+    "pdb_id": "8CJN",
+    "sha256": "7d5987ce46191df097af5841da751d42317fb05aa018c116c04a4dea2c01735e",
+    "bytes": 380071,
+    "pdb_url": "https://www.rcsb.org/structure/8CJN",
+    "archive_member_suffix": "data/structures/7d5987ce46191df097af5841da751d42317fb05aa018c116c04a4dea2c01735e.cif"
+  },
+  "cdb35682f93941e86b437e4d605c4595f4a3fc8eb51b1119f16cd75fc6683bca.cif": {
+    "pdb_id": "6NQE",
+    "sha256": "cdb35682f93941e86b437e4d605c4595f4a3fc8eb51b1119f16cd75fc6683bca",
+    "bytes": 743085,
+    "pdb_url": "https://www.rcsb.org/structure/6NQE",
+    "archive_member_suffix": "data/structures/cdb35682f93941e86b437e4d605c4595f4a3fc8eb51b1119f16cd75fc6683bca.cif"
+  },
+  "062951bb7796eb23fdc356fc2dc2a35fc69f4a6f748ad6ef8cdebfa33b0cf0a2.cif": {
+    "pdb_id": "6NNT",
+    "sha256": "062951bb7796eb23fdc356fc2dc2a35fc69f4a6f748ad6ef8cdebfa33b0cf0a2",
+    "bytes": 843600,
+    "pdb_url": "https://www.rcsb.org/structure/6NNT",
+    "archive_member_suffix": "data/structures/062951bb7796eb23fdc356fc2dc2a35fc69f4a6f748ad6ef8cdebfa33b0cf0a2.cif"
+  },
+  "8fcf7f9faf63e7b03a84588d5f40ef348005e45698ec6c94b313a27eab9957c5.cif": {
+    "pdb_id": "6Q9U",
+    "sha256": "8fcf7f9faf63e7b03a84588d5f40ef348005e45698ec6c94b313a27eab9957c5",
+    "bytes": 146762,
+    "pdb_url": "https://www.rcsb.org/structure/6Q9U",
+    "archive_member_suffix": "data/structures/8fcf7f9faf63e7b03a84588d5f40ef348005e45698ec6c94b313a27eab9957c5.cif"
+  },
+  "464842caf2c815b79386a059ebe53c291ca9edb6eac8857e86df5980a93cb561.cif": {
+    "pdb_id": "6Q9S",
+    "sha256": "464842caf2c815b79386a059ebe53c291ca9edb6eac8857e86df5980a93cb561",
+    "bytes": 334394,
+    "pdb_url": "https://www.rcsb.org/structure/6Q9S",
+    "archive_member_suffix": "data/structures/464842caf2c815b79386a059ebe53c291ca9edb6eac8857e86df5980a93cb561.cif"
+  },
+  "efccc2f3f05f4a7098f5890207e770ba2264e8f7d66e6b7a935477adcc8ee6ad.cif": {
+    "pdb_id": "9CGW",
+    "sha256": "efccc2f3f05f4a7098f5890207e770ba2264e8f7d66e6b7a935477adcc8ee6ad",
+    "bytes": 939980,
+    "pdb_url": "https://www.rcsb.org/structure/9CGW",
+    "archive_member_suffix": "data/structures/efccc2f3f05f4a7098f5890207e770ba2264e8f7d66e6b7a935477adcc8ee6ad.cif"
+  },
+  "d13a04e092251ddda35b14b60cc60211034541f08b3bf01972d88cc7260c0813.cif": {
+    "pdb_id": "8T1T",
+    "sha256": "d13a04e092251ddda35b14b60cc60211034541f08b3bf01972d88cc7260c0813",
+    "bytes": 1169761,
+    "pdb_url": "https://www.rcsb.org/structure/8T1T",
+    "archive_member_suffix": "data/structures/d13a04e092251ddda35b14b60cc60211034541f08b3bf01972d88cc7260c0813.cif"
+  },
+  "be28d77498c9b70793cf2d979fecccb6f8c8c7781f3a93dd22b40c83689225de.cif": {
+    "pdb_id": "4ROL",
+    "sha256": "be28d77498c9b70793cf2d979fecccb6f8c8c7781f3a93dd22b40c83689225de",
+    "bytes": 624131,
+    "pdb_url": "https://www.rcsb.org/structure/4ROL",
+    "archive_member_suffix": "data/structures/be28d77498c9b70793cf2d979fecccb6f8c8c7781f3a93dd22b40c83689225de.cif"
+  },
+  "703669b036ada91bd21201e60bb96ef415f903fbe927662ae7a49815a871f6ce.cif": {
+    "pdb_id": "7JY1",
+    "sha256": "703669b036ada91bd21201e60bb96ef415f903fbe927662ae7a49815a871f6ce",
+    "bytes": 1024129,
+    "pdb_url": "https://www.rcsb.org/structure/7JY1",
+    "archive_member_suffix": "data/structures/703669b036ada91bd21201e60bb96ef415f903fbe927662ae7a49815a871f6ce.cif"
+  },
+  "64e29de85c12f5accdfb0a257a404ba6c889c0420952c88809ee55348309781f.cif": {
+    "pdb_id": "9H0T",
+    "sha256": "64e29de85c12f5accdfb0a257a404ba6c889c0420952c88809ee55348309781f",
+    "bytes": 341226,
+    "pdb_url": "https://www.rcsb.org/structure/9H0T",
+    "archive_member_suffix": "data/structures/64e29de85c12f5accdfb0a257a404ba6c889c0420952c88809ee55348309781f.cif"
+  },
+  "16f37b7def3caf32a83ffcec1fc74b1931efb296997bf1ee30cf786a707318d8.cif": {
+    "pdb_id": "6ZZW",
+    "sha256": "16f37b7def3caf32a83ffcec1fc74b1931efb296997bf1ee30cf786a707318d8",
+    "bytes": 404011,
+    "pdb_url": "https://www.rcsb.org/structure/6ZZW",
+    "archive_member_suffix": "data/structures/16f37b7def3caf32a83ffcec1fc74b1931efb296997bf1ee30cf786a707318d8.cif"
+  },
+  "ac7cec964b12cb06d0da7e3b1a38a62e911ca32d22979141d7f46e1377ce2fcd.cif": {
+    "pdb_id": "5JN9",
+    "sha256": "ac7cec964b12cb06d0da7e3b1a38a62e911ca32d22979141d7f46e1377ce2fcd",
+    "bytes": 1034565,
+    "pdb_url": "https://www.rcsb.org/structure/5JN9",
+    "archive_member_suffix": "data/structures/ac7cec964b12cb06d0da7e3b1a38a62e911ca32d22979141d7f46e1377ce2fcd.cif"
+  },
+  "7dd0510edce5f3e93d712aaa0a9aad6df9beaae6342aa73019de2c53d5677f3a.cif": {
+    "pdb_id": "3F7B",
+    "sha256": "7dd0510edce5f3e93d712aaa0a9aad6df9beaae6342aa73019de2c53d5677f3a",
+    "bytes": 499258,
+    "pdb_url": "https://www.rcsb.org/structure/3F7B",
+    "archive_member_suffix": "data/structures/7dd0510edce5f3e93d712aaa0a9aad6df9beaae6342aa73019de2c53d5677f3a.cif"
+  },
+  "7c1ef9b5b48f31d4b99841e285f3a1bbf5dd8ee48a57e49bab780bb8a7524cb7.cif": {
+    "pdb_id": "1MMM",
+    "sha256": "7c1ef9b5b48f31d4b99841e285f3a1bbf5dd8ee48a57e49bab780bb8a7524cb7",
+    "bytes": 399923,
+    "pdb_url": "https://www.rcsb.org/structure/1MMM",
+    "archive_member_suffix": "data/structures/7c1ef9b5b48f31d4b99841e285f3a1bbf5dd8ee48a57e49bab780bb8a7524cb7.cif"
+  },
+  "6f73960b218f85ff87247d18dd5e7d002337a203533aa328c85f7a5bf57b8f57.cif": {
+    "pdb_id": "3K9S",
+    "sha256": "6f73960b218f85ff87247d18dd5e7d002337a203533aa328c85f7a5bf57b8f57",
+    "bytes": 1357042,
+    "pdb_url": "https://www.rcsb.org/structure/3K9S",
+    "archive_member_suffix": "data/structures/6f73960b218f85ff87247d18dd5e7d002337a203533aa328c85f7a5bf57b8f57.cif"
+  },
+  "9c144cc012b7ccfa3520b06958be280c2e0c50d26d290044c142325174450237.cif": {
+    "pdb_id": "8I42",
+    "sha256": "9c144cc012b7ccfa3520b06958be280c2e0c50d26d290044c142325174450237",
+    "bytes": 1447812,
+    "pdb_url": "https://www.rcsb.org/structure/8I42",
+    "archive_member_suffix": "data/structures/9c144cc012b7ccfa3520b06958be280c2e0c50d26d290044c142325174450237.cif"
+  },
+  "cfa37f3b3c5ac976751316ae87f62c64a2e3ce4ca9219352f6a7bdf5d52ca4c8.cif": {
+    "pdb_id": "8I48",
+    "sha256": "cfa37f3b3c5ac976751316ae87f62c64a2e3ce4ca9219352f6a7bdf5d52ca4c8",
+    "bytes": 1485724,
+    "pdb_url": "https://www.rcsb.org/structure/8I48",
+    "archive_member_suffix": "data/structures/cfa37f3b3c5ac976751316ae87f62c64a2e3ce4ca9219352f6a7bdf5d52ca4c8.cif"
+  },
+  "e561c532a8febcf236cc1e21b44b55765eddd3ca2c24314e824be7886c6d640e.cif": {
+    "pdb_id": "3WEH",
+    "sha256": "e561c532a8febcf236cc1e21b44b55765eddd3ca2c24314e824be7886c6d640e",
+    "bytes": 630356,
+    "pdb_url": "https://www.rcsb.org/structure/3WEH",
+    "archive_member_suffix": "data/structures/e561c532a8febcf236cc1e21b44b55765eddd3ca2c24314e824be7886c6d640e.cif"
+  },
+  "63238f62ec9a788f51b1ef9c8e1e68180654563c58d3852dc69de41f12bf70ae.cif": {
+    "pdb_id": "3VJB",
+    "sha256": "63238f62ec9a788f51b1ef9c8e1e68180654563c58d3852dc69de41f12bf70ae",
+    "bytes": 3178783,
+    "pdb_url": "https://www.rcsb.org/structure/3VJB",
+    "archive_member_suffix": "data/structures/63238f62ec9a788f51b1ef9c8e1e68180654563c58d3852dc69de41f12bf70ae.cif"
+  },
+  "09b03fd86fbbd8195e9871996fcaf7e81fccee66197f63de34c0a3961bb179ad.cif": {
+    "pdb_id": "6PYY",
+    "sha256": "09b03fd86fbbd8195e9871996fcaf7e81fccee66197f63de34c0a3961bb179ad",
+    "bytes": 1297790,
+    "pdb_url": "https://www.rcsb.org/structure/6PYY",
+    "archive_member_suffix": "data/structures/09b03fd86fbbd8195e9871996fcaf7e81fccee66197f63de34c0a3961bb179ad.cif"
+  },
+  "a659dde85600116d5824ca2bd72cdd2333969d51474e23f8d7cf03816517e372.cif": {
+    "pdb_id": "9AT2",
+    "sha256": "a659dde85600116d5824ca2bd72cdd2333969d51474e23f8d7cf03816517e372",
+    "bytes": 2636676,
+    "pdb_url": "https://www.rcsb.org/structure/9AT2",
+    "archive_member_suffix": "data/structures/a659dde85600116d5824ca2bd72cdd2333969d51474e23f8d7cf03816517e372.cif"
+  },
+  "fe26d971bdc9570c2ef8cd9d72c2b1e315893ff62e9bd93c0d46e8e429464ed9.cif": {
+    "pdb_id": "7B8T",
+    "sha256": "fe26d971bdc9570c2ef8cd9d72c2b1e315893ff62e9bd93c0d46e8e429464ed9",
+    "bytes": 1733121,
+    "pdb_url": "https://www.rcsb.org/structure/7B8T",
+    "archive_member_suffix": "data/structures/fe26d971bdc9570c2ef8cd9d72c2b1e315893ff62e9bd93c0d46e8e429464ed9.cif"
+  },
+  "0d2043ba0e8c569d8cf3f921766dcfc608f36c03be573cd7e8b5acfe1c720065.cif": {
+    "pdb_id": "5ENO",
+    "sha256": "0d2043ba0e8c569d8cf3f921766dcfc608f36c03be573cd7e8b5acfe1c720065",
+    "bytes": 1860261,
+    "pdb_url": "https://www.rcsb.org/structure/5ENO",
+    "archive_member_suffix": "data/structures/0d2043ba0e8c569d8cf3f921766dcfc608f36c03be573cd7e8b5acfe1c720065.cif"
+  },
+  "b0ba8c2fdbdc7c438473d80846e108a886caa4ea4d1f73d06ccf624ce6244f6a.cif": {
+    "pdb_id": "1HDA",
+    "sha256": "b0ba8c2fdbdc7c438473d80846e108a886caa4ea4d1f73d06ccf624ce6244f6a",
+    "bytes": 502440,
+    "pdb_url": "https://www.rcsb.org/structure/1HDA",
+    "archive_member_suffix": "data/structures/b0ba8c2fdbdc7c438473d80846e108a886caa4ea4d1f73d06ccf624ce6244f6a.cif"
+  },
+  "8804ec08a9b62b4a582e723fa46d9f3ad3fb3bbcacd7210f036abefa31903a15.cif": {
+    "pdb_id": "3PIA",
+    "sha256": "8804ec08a9b62b4a582e723fa46d9f3ad3fb3bbcacd7210f036abefa31903a15",
+    "bytes": 541549,
+    "pdb_url": "https://www.rcsb.org/structure/3PIA",
+    "archive_member_suffix": "data/structures/8804ec08a9b62b4a582e723fa46d9f3ad3fb3bbcacd7210f036abefa31903a15.cif"
+  },
+  "9ef4e54b2ca0bc78e00de5c85ed438f28f9f189b964bc2297d4f946fa323ad3c.cif": {
+    "pdb_id": "1S5Z",
+    "sha256": "9ef4e54b2ca0bc78e00de5c85ed438f28f9f189b964bc2297d4f946fa323ad3c",
+    "bytes": 893152,
+    "pdb_url": "https://www.rcsb.org/structure/1S5Z",
+    "archive_member_suffix": "data/structures/9ef4e54b2ca0bc78e00de5c85ed438f28f9f189b964bc2297d4f946fa323ad3c.cif"
+  },
+  "76418de1a936c7f8347b9a760b81bf0ec0e249e3ee3470e82f46abd75a351ee3.cif": {
+    "pdb_id": "1B99",
+    "sha256": "76418de1a936c7f8347b9a760b81bf0ec0e249e3ee3470e82f46abd75a351ee3",
+    "bytes": 745355,
+    "pdb_url": "https://www.rcsb.org/structure/1B99",
+    "archive_member_suffix": "data/structures/76418de1a936c7f8347b9a760b81bf0ec0e249e3ee3470e82f46abd75a351ee3.cif"
+  },
+  "8b6318c13fac940fd2e6cf0777c41e3aa630c27c26f536737f132af731e16036.cif": {
+    "pdb_id": "7JQL",
+    "sha256": "8b6318c13fac940fd2e6cf0777c41e3aa630c27c26f536737f132af731e16036",
+    "bytes": 37081925,
+    "pdb_url": "https://www.rcsb.org/structure/7JQL",
+    "archive_member_suffix": "data/structures/8b6318c13fac940fd2e6cf0777c41e3aa630c27c26f536737f132af731e16036.cif"
+  },
+  "e9e549f7f1e8f59a0d297ba63f21246d12f69311f7dce864e70fba957204e1f6.cif": {
+    "pdb_id": "5E81",
+    "sha256": "e9e549f7f1e8f59a0d297ba63f21246d12f69311f7dce864e70fba957204e1f6",
+    "bytes": 38871838,
+    "pdb_url": "https://www.rcsb.org/structure/5E81",
+    "archive_member_suffix": "data/structures/e9e549f7f1e8f59a0d297ba63f21246d12f69311f7dce864e70fba957204e1f6.cif"
+  },
+  "761b5ee0a7f44fbde786f5460ad0b55fa245ba4011686fef49d0bfc1dbc74ce3.cif": {
+    "pdb_id": "1K1K",
+    "sha256": "761b5ee0a7f44fbde786f5460ad0b55fa245ba4011686fef49d0bfc1dbc74ce3",
+    "bytes": 294447,
+    "pdb_url": "https://www.rcsb.org/structure/1K1K",
+    "archive_member_suffix": "data/structures/761b5ee0a7f44fbde786f5460ad0b55fa245ba4011686fef49d0bfc1dbc74ce3.cif"
+  },
+  "d650b14eaeaf5a8af08fcb2ecdf3ac3215e57a8205683e18d884557a6547983b.cif": {
+    "pdb_id": "5HU6",
+    "sha256": "d650b14eaeaf5a8af08fcb2ecdf3ac3215e57a8205683e18d884557a6547983b",
+    "bytes": 1220634,
+    "pdb_url": "https://www.rcsb.org/structure/5HU6",
+    "archive_member_suffix": "data/structures/d650b14eaeaf5a8af08fcb2ecdf3ac3215e57a8205683e18d884557a6547983b.cif"
+  },
+  "53c6b6bd11eb0ebb2edb905d1a5873cd4f408ac90dce6cf9484ceb06e38a27e6.cif": {
+    "pdb_id": "3O0Q",
+    "sha256": "53c6b6bd11eb0ebb2edb905d1a5873cd4f408ac90dce6cf9484ceb06e38a27e6",
+    "bytes": 2096621,
+    "pdb_url": "https://www.rcsb.org/structure/3O0Q",
+    "archive_member_suffix": "data/structures/53c6b6bd11eb0ebb2edb905d1a5873cd4f408ac90dce6cf9484ceb06e38a27e6.cif"
+  },
+  "29dd93f0f1bd1403ee5145e9f6e35168dfcfd4b1215683c3398d492b206c5ece.cif": {
+    "pdb_id": "1XJJ",
+    "sha256": "29dd93f0f1bd1403ee5145e9f6e35168dfcfd4b1215683c3398d492b206c5ece",
+    "bytes": 1187083,
+    "pdb_url": "https://www.rcsb.org/structure/1XJJ",
+    "archive_member_suffix": "data/structures/29dd93f0f1bd1403ee5145e9f6e35168dfcfd4b1215683c3398d492b206c5ece.cif"
+  },
+  "58b2e04b847ee8b622aabcbcf8ef91b27d22f46bfc2f17c00e7c291c5917b3a0.cif": {
+    "pdb_id": "2YDD",
+    "sha256": "58b2e04b847ee8b622aabcbcf8ef91b27d22f46bfc2f17c00e7c291c5917b3a0",
+    "bytes": 376324,
+    "pdb_url": "https://www.rcsb.org/structure/2YDD",
+    "archive_member_suffix": "data/structures/58b2e04b847ee8b622aabcbcf8ef91b27d22f46bfc2f17c00e7c291c5917b3a0.cif"
+  },
+  "e02b7f126d6b06a500d6e8714869475a133215a4a0dfebe3d566660f58ec2eae.cif": {
+    "pdb_id": "2Y3X",
+    "sha256": "e02b7f126d6b06a500d6e8714869475a133215a4a0dfebe3d566660f58ec2eae",
+    "bytes": 1000659,
+    "pdb_url": "https://www.rcsb.org/structure/2Y3X",
+    "archive_member_suffix": "data/structures/e02b7f126d6b06a500d6e8714869475a133215a4a0dfebe3d566660f58ec2eae.cif"
+  },
+  "751949ae72e04c3650e265c7593a0b433c75060d5605e9e9dee808ab060ae7c9.cif": {
+    "pdb_id": "3W8H",
+    "sha256": "751949ae72e04c3650e265c7593a0b433c75060d5605e9e9dee808ab060ae7c9",
+    "bytes": 267790,
+    "pdb_url": "https://www.rcsb.org/structure/3W8H",
+    "archive_member_suffix": "data/structures/751949ae72e04c3650e265c7593a0b433c75060d5605e9e9dee808ab060ae7c9.cif"
+  },
+  "322eeef33a66b8a9f01c64e05261e5c8129c6a635381b8c3767c1d5e60466f46.cif": {
+    "pdb_id": "3AJM",
+    "sha256": "322eeef33a66b8a9f01c64e05261e5c8129c6a635381b8c3767c1d5e60466f46",
+    "bytes": 622832,
+    "pdb_url": "https://www.rcsb.org/structure/3AJM",
+    "archive_member_suffix": "data/structures/322eeef33a66b8a9f01c64e05261e5c8129c6a635381b8c3767c1d5e60466f46.cif"
+  },
+  "e588e51d124454b9672cfc7a1b0f6851ecfaffad55305a6c7f9588d39c23b1e3.cif": {
+    "pdb_id": "5UTE",
+    "sha256": "e588e51d124454b9672cfc7a1b0f6851ecfaffad55305a6c7f9588d39c23b1e3",
+    "bytes": 408564,
+    "pdb_url": "https://www.rcsb.org/structure/5UTE",
+    "archive_member_suffix": "data/structures/e588e51d124454b9672cfc7a1b0f6851ecfaffad55305a6c7f9588d39c23b1e3.cif"
+  },
+  "8cf8e3604c4d4c6dc4842eb681ee8440e5fdd2e01f2b5eb4e3aadb55f04e7cd4.cif": {
+    "pdb_id": "5UVP",
+    "sha256": "8cf8e3604c4d4c6dc4842eb681ee8440e5fdd2e01f2b5eb4e3aadb55f04e7cd4",
+    "bytes": 638257,
+    "pdb_url": "https://www.rcsb.org/structure/5UVP",
+    "archive_member_suffix": "data/structures/8cf8e3604c4d4c6dc4842eb681ee8440e5fdd2e01f2b5eb4e3aadb55f04e7cd4.cif"
+  },
+  "7118749f1ced16369d3ecda51f97709fc81a2bd61c7e912ab3f4dabe5bf73c41.cif": {
+    "pdb_id": "3L1H",
+    "sha256": "7118749f1ced16369d3ecda51f97709fc81a2bd61c7e912ab3f4dabe5bf73c41",
+    "bytes": 271141,
+    "pdb_url": "https://www.rcsb.org/structure/3L1H",
+    "archive_member_suffix": "data/structures/7118749f1ced16369d3ecda51f97709fc81a2bd61c7e912ab3f4dabe5bf73c41.cif"
+  },
+  "d4952150b0e631975c4d1ab46bef7ef3001873ea2393502d6a02550d7c5c3e84.cif": {
+    "pdb_id": "3H1B",
+    "sha256": "d4952150b0e631975c4d1ab46bef7ef3001873ea2393502d6a02550d7c5c3e84",
+    "bytes": 278860,
+    "pdb_url": "https://www.rcsb.org/structure/3H1B",
+    "archive_member_suffix": "data/structures/d4952150b0e631975c4d1ab46bef7ef3001873ea2393502d6a02550d7c5c3e84.cif"
+  },
+  "d3199c4225d90b64694f5e881b6f1802d19e0cbe4d7c6bd33fb175505734afcc.cif": {
+    "pdb_id": "4P8K",
+    "sha256": "d3199c4225d90b64694f5e881b6f1802d19e0cbe4d7c6bd33fb175505734afcc",
+    "bytes": 775225,
+    "pdb_url": "https://www.rcsb.org/structure/4P8K",
+    "archive_member_suffix": "data/structures/d3199c4225d90b64694f5e881b6f1802d19e0cbe4d7c6bd33fb175505734afcc.cif"
+  },
+  "8499ad7cc531cbd73bc6fef73e47cfa0c6d00ac626767b8a9ad6122e01c8337d.cif": {
+    "pdb_id": "4P8Y",
+    "sha256": "8499ad7cc531cbd73bc6fef73e47cfa0c6d00ac626767b8a9ad6122e01c8337d",
+    "bytes": 792656,
+    "pdb_url": "https://www.rcsb.org/structure/4P8Y",
+    "archive_member_suffix": "data/structures/8499ad7cc531cbd73bc6fef73e47cfa0c6d00ac626767b8a9ad6122e01c8337d.cif"
+  },
+  "50f0c940fbf9feb09a7b12b8c24c6ffada7e88bdc91285ef45c14e1ac7ca2a01.cif": {
+    "pdb_id": "8PED",
+    "sha256": "50f0c940fbf9feb09a7b12b8c24c6ffada7e88bdc91285ef45c14e1ac7ca2a01",
+    "bytes": 733796,
+    "pdb_url": "https://www.rcsb.org/structure/8PED",
+    "archive_member_suffix": "data/structures/50f0c940fbf9feb09a7b12b8c24c6ffada7e88bdc91285ef45c14e1ac7ca2a01.cif"
+  },
+  "e91a8ed15dae5b208c02f60dbc0b4fcfd082e3de656583bf42993e12c1c46310.cif": {
+    "pdb_id": "8BZK",
+    "sha256": "e91a8ed15dae5b208c02f60dbc0b4fcfd082e3de656583bf42993e12c1c46310",
+    "bytes": 641816,
+    "pdb_url": "https://www.rcsb.org/structure/8BZK",
+    "archive_member_suffix": "data/structures/e91a8ed15dae5b208c02f60dbc0b4fcfd082e3de656583bf42993e12c1c46310.cif"
+  },
+  "adb08dccd36fbf7c297bf80f87b8e3eda3c2c0c870a2aecf4e1217e65f87fcc3.cif": {
+    "pdb_id": "7Z0W",
+    "sha256": "adb08dccd36fbf7c297bf80f87b8e3eda3c2c0c870a2aecf4e1217e65f87fcc3",
+    "bytes": 3210356,
+    "pdb_url": "https://www.rcsb.org/structure/7Z0W",
+    "archive_member_suffix": "data/structures/adb08dccd36fbf7c297bf80f87b8e3eda3c2c0c870a2aecf4e1217e65f87fcc3.cif"
+  },
+  "e922338fbada9ea135195213ec54d77f794970b890c08172043e6eaa973120a0.cif": {
+    "pdb_id": "7NB9",
+    "sha256": "e922338fbada9ea135195213ec54d77f794970b890c08172043e6eaa973120a0",
+    "bytes": 537743,
+    "pdb_url": "https://www.rcsb.org/structure/7NB9",
+    "archive_member_suffix": "data/structures/e922338fbada9ea135195213ec54d77f794970b890c08172043e6eaa973120a0.cif"
+  },
+  "407056b06f872b60fdbc501786e2d5576c0ab642467bdd7ddb41c69bd816017e.cif": {
+    "pdb_id": "5ERS",
+    "sha256": "407056b06f872b60fdbc501786e2d5576c0ab642467bdd7ddb41c69bd816017e",
+    "bytes": 1101121,
+    "pdb_url": "https://www.rcsb.org/structure/5ERS",
+    "archive_member_suffix": "data/structures/407056b06f872b60fdbc501786e2d5576c0ab642467bdd7ddb41c69bd816017e.cif"
+  },
+  "c5b606d946844815d2784cdb9462f5a84b3481c3f1264d3ce71c1c1fc6e9e953.cif": {
+    "pdb_id": "2FU3",
+    "sha256": "c5b606d946844815d2784cdb9462f5a84b3481c3f1264d3ce71c1c1fc6e9e953",
+    "bytes": 664854,
+    "pdb_url": "https://www.rcsb.org/structure/2FU3",
+    "archive_member_suffix": "data/structures/c5b606d946844815d2784cdb9462f5a84b3481c3f1264d3ce71c1c1fc6e9e953.cif"
+  },
+  "2e396b83233575cbf8c01641a5687ab1db35c7be1a937f86c17f446e63ddd3bc.cif": {
+    "pdb_id": "5TJ8",
+    "sha256": "2e396b83233575cbf8c01641a5687ab1db35c7be1a937f86c17f446e63ddd3bc",
+    "bytes": 419347,
+    "pdb_url": "https://www.rcsb.org/structure/5TJ8",
+    "archive_member_suffix": "data/structures/2e396b83233575cbf8c01641a5687ab1db35c7be1a937f86c17f446e63ddd3bc.cif"
+  },
+  "b79dfd7a966250e38cb435b5977a8205ca638abd0693439e6f408c9a83db2c42.cif": {
+    "pdb_id": "9EQH",
+    "sha256": "b79dfd7a966250e38cb435b5977a8205ca638abd0693439e6f408c9a83db2c42",
+    "bytes": 789945,
+    "pdb_url": "https://www.rcsb.org/structure/9EQH",
+    "archive_member_suffix": "data/structures/b79dfd7a966250e38cb435b5977a8205ca638abd0693439e6f408c9a83db2c42.cif"
+  },
+  "ebe3493106f0d2bd3a6bb2d2c4c5e6b9b959e1915447238775744ea1d3b3b65f.cif": {
+    "pdb_id": "8PRI",
+    "sha256": "ebe3493106f0d2bd3a6bb2d2c4c5e6b9b959e1915447238775744ea1d3b3b65f",
+    "bytes": 123216,
+    "pdb_url": "https://www.rcsb.org/structure/8PRI",
+    "archive_member_suffix": "data/structures/ebe3493106f0d2bd3a6bb2d2c4c5e6b9b959e1915447238775744ea1d3b3b65f.cif"
+  },
+  "6f9f846354c117603589c1d5c663c439c864d2c5392b513f6d1aeabe8cf603ab.cif": {
+    "pdb_id": "8PRP",
+    "sha256": "6f9f846354c117603589c1d5c663c439c864d2c5392b513f6d1aeabe8cf603ab",
+    "bytes": 125535,
+    "pdb_url": "https://www.rcsb.org/structure/8PRP",
+    "archive_member_suffix": "data/structures/6f9f846354c117603589c1d5c663c439c864d2c5392b513f6d1aeabe8cf603ab.cif"
+  },
+  "1cc77f0cdf2b123a2cca4f1393274cbb4b0c9fcfff6cdaaa4c36fb324cb40de8.cif": {
+    "pdb_id": "1VEA",
+    "sha256": "1cc77f0cdf2b123a2cca4f1393274cbb4b0c9fcfff6cdaaa4c36fb324cb40de8",
+    "bytes": 280616,
+    "pdb_url": "https://www.rcsb.org/structure/1VEA",
+    "archive_member_suffix": "data/structures/1cc77f0cdf2b123a2cca4f1393274cbb4b0c9fcfff6cdaaa4c36fb324cb40de8.cif"
+  },
+  "02688898d95c5257ac0f323312eeec1546fcf8832595d2ec52247f16dc9da2c3.cif": {
+    "pdb_id": "4H4L",
+    "sha256": "02688898d95c5257ac0f323312eeec1546fcf8832595d2ec52247f16dc9da2c3",
+    "bytes": 1437311,
+    "pdb_url": "https://www.rcsb.org/structure/4H4L",
+    "archive_member_suffix": "data/structures/02688898d95c5257ac0f323312eeec1546fcf8832595d2ec52247f16dc9da2c3.cif"
+  },
+  "dd711a36101705744034dbc45f81e683f06c6e91f4a0d7a8e6e8d5adfe081963.cif": {
+    "pdb_id": "1KDM",
+    "sha256": "dd711a36101705744034dbc45f81e683f06c6e91f4a0d7a8e6e8d5adfe081963",
+    "bytes": 208639,
+    "pdb_url": "https://www.rcsb.org/structure/1KDM",
+    "archive_member_suffix": "data/structures/dd711a36101705744034dbc45f81e683f06c6e91f4a0d7a8e6e8d5adfe081963.cif"
+  },
+  "300a63a3102efe04b44b75a462dcffd592712e0dc404b2537e937612094b7521.cif": {
+    "pdb_id": "1KDK",
+    "sha256": "300a63a3102efe04b44b75a462dcffd592712e0dc404b2537e937612094b7521",
+    "bytes": 202532,
+    "pdb_url": "https://www.rcsb.org/structure/1KDK",
+    "archive_member_suffix": "data/structures/300a63a3102efe04b44b75a462dcffd592712e0dc404b2537e937612094b7521.cif"
+  },
+  "a109be7cfcf08b666ecf2b0111729f00fd6335b35f3caf4b359b8b3fcf8975a8.cif": {
+    "pdb_id": "9RV5",
+    "sha256": "a109be7cfcf08b666ecf2b0111729f00fd6335b35f3caf4b359b8b3fcf8975a8",
+    "bytes": 411028,
+    "pdb_url": "https://www.rcsb.org/structure/9RV5",
+    "archive_member_suffix": "data/structures/a109be7cfcf08b666ecf2b0111729f00fd6335b35f3caf4b359b8b3fcf8975a8.cif"
+  },
+  "8b8d4c1729ed5bb60c00c1044f54df9636b144e2ea5d2051e9c8c1958561e6ac.cif": {
+    "pdb_id": "6DN6",
+    "sha256": "8b8d4c1729ed5bb60c00c1044f54df9636b144e2ea5d2051e9c8c1958561e6ac",
+    "bytes": 388155,
+    "pdb_url": "https://www.rcsb.org/structure/6DN6",
+    "archive_member_suffix": "data/structures/8b8d4c1729ed5bb60c00c1044f54df9636b144e2ea5d2051e9c8c1958561e6ac.cif"
+  },
+  "08b6e5084c335a9b84a4b6d5dff91da4471b83d33706ad8e22ff2df3f2b80fdc.cif": {
+    "pdb_id": "1POD",
+    "sha256": "08b6e5084c335a9b84a4b6d5dff91da4471b83d33706ad8e22ff2df3f2b80fdc",
+    "bytes": 167645,
+    "pdb_url": "https://www.rcsb.org/structure/1POD",
+    "archive_member_suffix": "data/structures/08b6e5084c335a9b84a4b6d5dff91da4471b83d33706ad8e22ff2df3f2b80fdc.cif"
+  },
+  "a920b1f7f1ae1028bd19471fbed68cc22c2a7537eaa75428f61e3e4b56dfe71c.cif": {
+    "pdb_id": "1J1A",
+    "sha256": "a920b1f7f1ae1028bd19471fbed68cc22c2a7537eaa75428f61e3e4b56dfe71c",
+    "bytes": 288393,
+    "pdb_url": "https://www.rcsb.org/structure/1J1A",
+    "archive_member_suffix": "data/structures/a920b1f7f1ae1028bd19471fbed68cc22c2a7537eaa75428f61e3e4b56dfe71c.cif"
+  },
+  "5a7238d92ce5bce7f58aabaa09696e720ca5699596cbe04740f6077e3a6ac08f.cif": {
+    "pdb_id": "4AD6",
+    "sha256": "5a7238d92ce5bce7f58aabaa09696e720ca5699596cbe04740f6077e3a6ac08f",
+    "bytes": 333829,
+    "pdb_url": "https://www.rcsb.org/structure/4AD6",
+    "archive_member_suffix": "data/structures/5a7238d92ce5bce7f58aabaa09696e720ca5699596cbe04740f6077e3a6ac08f.cif"
+  },
+  "4bced4bdedacfe432282bd0d5287094361648ba710b4b9eff6a0c94e05616f78.cif": {
+    "pdb_id": "4CRJ",
+    "sha256": "4bced4bdedacfe432282bd0d5287094361648ba710b4b9eff6a0c94e05616f78",
+    "bytes": 223556,
+    "pdb_url": "https://www.rcsb.org/structure/4CRJ",
+    "archive_member_suffix": "data/structures/4bced4bdedacfe432282bd0d5287094361648ba710b4b9eff6a0c94e05616f78.cif"
+  },
+  "45f73ad2194a368c851920045ec5d434c559d135dc241da36413fcd282eb898a.cif": {
+    "pdb_id": "8TRJ",
+    "sha256": "45f73ad2194a368c851920045ec5d434c559d135dc241da36413fcd282eb898a",
+    "bytes": 2872573,
+    "pdb_url": "https://www.rcsb.org/structure/8TRJ",
+    "archive_member_suffix": "data/structures/45f73ad2194a368c851920045ec5d434c559d135dc241da36413fcd282eb898a.cif"
+  },
+  "b09bcba5db6a660f48b8e6b824a86b11f8f969e5128cac03cace5a8d74b3539d.cif": {
+    "pdb_id": "8TR5",
+    "sha256": "b09bcba5db6a660f48b8e6b824a86b11f8f969e5128cac03cace5a8d74b3539d",
+    "bytes": 2868250,
+    "pdb_url": "https://www.rcsb.org/structure/8TR5",
+    "archive_member_suffix": "data/structures/b09bcba5db6a660f48b8e6b824a86b11f8f969e5128cac03cace5a8d74b3539d.cif"
+  },
+  "fb4d0c29f80bc76aa04e860f0fe11f00d44d27c1f78bd4b3d23663ff762cfde1.cif": {
+    "pdb_id": "8I63",
+    "sha256": "fb4d0c29f80bc76aa04e860f0fe11f00d44d27c1f78bd4b3d23663ff762cfde1",
+    "bytes": 253877,
+    "pdb_url": "https://www.rcsb.org/structure/8I63",
+    "archive_member_suffix": "data/structures/fb4d0c29f80bc76aa04e860f0fe11f00d44d27c1f78bd4b3d23663ff762cfde1.cif"
+  },
+  "b70d8be174273e12f1b11d0646f36ea970eada81da1f15c8ab82c1687e8184b1.cif": {
+    "pdb_id": "8I6B",
+    "sha256": "b70d8be174273e12f1b11d0646f36ea970eada81da1f15c8ab82c1687e8184b1",
+    "bytes": 285486,
+    "pdb_url": "https://www.rcsb.org/structure/8I6B",
+    "archive_member_suffix": "data/structures/b70d8be174273e12f1b11d0646f36ea970eada81da1f15c8ab82c1687e8184b1.cif"
+  },
+  "38bd0f1e93b8e8cb84df404bafc92d7ce9069addffad9655c89529648a796917.cif": {
+    "pdb_id": "5M8Z",
+    "sha256": "38bd0f1e93b8e8cb84df404bafc92d7ce9069addffad9655c89529648a796917",
+    "bytes": 1509026,
+    "pdb_url": "https://www.rcsb.org/structure/5M8Z",
+    "archive_member_suffix": "data/structures/38bd0f1e93b8e8cb84df404bafc92d7ce9069addffad9655c89529648a796917.cif"
+  },
+  "a3cdc02e0ac55fa8264989838229c410dab16fca72d85e43be7a795fdd8d1dd0.cif": {
+    "pdb_id": "5MA1",
+    "sha256": "a3cdc02e0ac55fa8264989838229c410dab16fca72d85e43be7a795fdd8d1dd0",
+    "bytes": 1364228,
+    "pdb_url": "https://www.rcsb.org/structure/5MA1",
+    "archive_member_suffix": "data/structures/a3cdc02e0ac55fa8264989838229c410dab16fca72d85e43be7a795fdd8d1dd0.cif"
+  },
+  "2c7834acc7b6e36b6425defd70adf6ea44a89c01f915b97b02c83d4ea8cb1c27.cif": {
+    "pdb_id": "4NCE",
+    "sha256": "2c7834acc7b6e36b6425defd70adf6ea44a89c01f915b97b02c83d4ea8cb1c27",
+    "bytes": 323130,
+    "pdb_url": "https://www.rcsb.org/structure/4NCE",
+    "archive_member_suffix": "data/structures/2c7834acc7b6e36b6425defd70adf6ea44a89c01f915b97b02c83d4ea8cb1c27.cif"
+  },
+  "69b1cb21ac19763057217d23951169327f00bd544ef07e8abe8da10b5b4a45e3.cif": {
+    "pdb_id": "4P1U",
+    "sha256": "69b1cb21ac19763057217d23951169327f00bd544ef07e8abe8da10b5b4a45e3",
+    "bytes": 303355,
+    "pdb_url": "https://www.rcsb.org/structure/4P1U",
+    "archive_member_suffix": "data/structures/69b1cb21ac19763057217d23951169327f00bd544ef07e8abe8da10b5b4a45e3.cif"
+  },
+  "034a244eec9deb9940ee16b67e00b137599995e26e7f87081ee3a5137aa64852.cif": {
+    "pdb_id": "1SQP",
+    "sha256": "034a244eec9deb9940ee16b67e00b137599995e26e7f87081ee3a5137aa64852",
+    "bytes": 1882162,
+    "pdb_url": "https://www.rcsb.org/structure/1SQP",
+    "archive_member_suffix": "data/structures/034a244eec9deb9940ee16b67e00b137599995e26e7f87081ee3a5137aa64852.cif"
+  },
+  "4b0161e9159546ac21fe0b73212727305d66b57a5a60a61a9f1a0e0d64e40a38.cif": {
+    "pdb_id": "1L0N",
+    "sha256": "4b0161e9159546ac21fe0b73212727305d66b57a5a60a61a9f1a0e0d64e40a38",
+    "bytes": 1745569,
+    "pdb_url": "https://www.rcsb.org/structure/1L0N",
+    "archive_member_suffix": "data/structures/4b0161e9159546ac21fe0b73212727305d66b57a5a60a61a9f1a0e0d64e40a38.cif"
+  },
+  "c5114ae81bf5ce448a3fb86c128e070cfc08f504855d4bb1e8c1002741b13d26.cif": {
+    "pdb_id": "3VVS",
+    "sha256": "c5114ae81bf5ce448a3fb86c128e070cfc08f504855d4bb1e8c1002741b13d26",
+    "bytes": 708698,
+    "pdb_url": "https://www.rcsb.org/structure/3VVS",
+    "archive_member_suffix": "data/structures/c5114ae81bf5ce448a3fb86c128e070cfc08f504855d4bb1e8c1002741b13d26.cif"
+  },
+  "7f054b0a03eae60ee7606a9e0c745692f8ce593d1344fee02c707c146bfbe51a.cif": {
+    "pdb_id": "3VVO",
+    "sha256": "7f054b0a03eae60ee7606a9e0c745692f8ce593d1344fee02c707c146bfbe51a",
+    "bytes": 682033,
+    "pdb_url": "https://www.rcsb.org/structure/3VVO",
+    "archive_member_suffix": "data/structures/7f054b0a03eae60ee7606a9e0c745692f8ce593d1344fee02c707c146bfbe51a.cif"
+  },
+  "2b0501b1f3fec2d030f18f9655fd7a602d797a1904b505ec488135091f8a5b72.cif": {
+    "pdb_id": "9BLI",
+    "sha256": "2b0501b1f3fec2d030f18f9655fd7a602d797a1904b505ec488135091f8a5b72",
+    "bytes": 1428635,
+    "pdb_url": "https://www.rcsb.org/structure/9BLI",
+    "archive_member_suffix": "data/structures/2b0501b1f3fec2d030f18f9655fd7a602d797a1904b505ec488135091f8a5b72.cif"
+  },
+  "47ee37326ca24cf008b30676fc9ee80bf26c7ab25a90255001b4722cf96513b5.cif": {
+    "pdb_id": "7DS2",
+    "sha256": "47ee37326ca24cf008b30676fc9ee80bf26c7ab25a90255001b4722cf96513b5",
+    "bytes": 596774,
+    "pdb_url": "https://www.rcsb.org/structure/7DS2",
+    "archive_member_suffix": "data/structures/47ee37326ca24cf008b30676fc9ee80bf26c7ab25a90255001b4722cf96513b5.cif"
+  },
+  "b63266735467e6c4134cad531fe1a4ce66888c007b27c6b19fcdbb62e0fca928.cif": {
+    "pdb_id": "3RBF",
+    "sha256": "b63266735467e6c4134cad531fe1a4ce66888c007b27c6b19fcdbb62e0fca928",
+    "bytes": 1327270,
+    "pdb_url": "https://www.rcsb.org/structure/3RBF",
+    "archive_member_suffix": "data/structures/b63266735467e6c4134cad531fe1a4ce66888c007b27c6b19fcdbb62e0fca928.cif"
+  },
+  "4ae009a6fb48b240af75c59a1c567df236e80e454d92a46565588d5ad1220f62.cif": {
+    "pdb_id": "9GNS",
+    "sha256": "4ae009a6fb48b240af75c59a1c567df236e80e454d92a46565588d5ad1220f62",
+    "bytes": 864070,
+    "pdb_url": "https://www.rcsb.org/structure/9GNS",
+    "archive_member_suffix": "data/structures/4ae009a6fb48b240af75c59a1c567df236e80e454d92a46565588d5ad1220f62.cif"
+  },
+  "9015ebcd066f8819e67033545691bcd8434432bb1db3296d663fe8f7bd33dd06.cif": {
+    "pdb_id": "6VK5",
+    "sha256": "9015ebcd066f8819e67033545691bcd8434432bb1db3296d663fe8f7bd33dd06",
+    "bytes": 4492437,
+    "pdb_url": "https://www.rcsb.org/structure/6VK5",
+    "archive_member_suffix": "data/structures/9015ebcd066f8819e67033545691bcd8434432bb1db3296d663fe8f7bd33dd06.cif"
+  },
+  "beee0d73f2355e3b0c51dc33f34900f673fe2d1770cb18d31324e2da1020847b.cif": {
+    "pdb_id": "6VK7",
+    "sha256": "beee0d73f2355e3b0c51dc33f34900f673fe2d1770cb18d31324e2da1020847b",
+    "bytes": 1922399,
+    "pdb_url": "https://www.rcsb.org/structure/6VK7",
+    "archive_member_suffix": "data/structures/beee0d73f2355e3b0c51dc33f34900f673fe2d1770cb18d31324e2da1020847b.cif"
+  },
+  "d8878532bb64e5e3ba83e74654a18c6719b7bf8a5360c45d8b71d5b399d418be.cif": {
+    "pdb_id": "6BC8",
+    "sha256": "d8878532bb64e5e3ba83e74654a18c6719b7bf8a5360c45d8b71d5b399d418be",
+    "bytes": 273121,
+    "pdb_url": "https://www.rcsb.org/structure/6BC8",
+    "archive_member_suffix": "data/structures/d8878532bb64e5e3ba83e74654a18c6719b7bf8a5360c45d8b71d5b399d418be.cif"
+  },
+  "b69d76ccd765ed9cd67bf82c64a956050e335ab23335fae877f29a83b43f1f0a.cif": {
+    "pdb_id": "3VU7",
+    "sha256": "b69d76ccd765ed9cd67bf82c64a956050e335ab23335fae877f29a83b43f1f0a",
+    "bytes": 523101,
+    "pdb_url": "https://www.rcsb.org/structure/3VU7",
+    "archive_member_suffix": "data/structures/b69d76ccd765ed9cd67bf82c64a956050e335ab23335fae877f29a83b43f1f0a.cif"
+  },
+  "9c3082a79376c1149bbe54d0619307887f174effdc7e1816a27cc2a18e689319.cif": {
+    "pdb_id": "4HR4",
+    "sha256": "9c3082a79376c1149bbe54d0619307887f174effdc7e1816a27cc2a18e689319",
+    "bytes": 526710,
+    "pdb_url": "https://www.rcsb.org/structure/4HR4",
+    "archive_member_suffix": "data/structures/9c3082a79376c1149bbe54d0619307887f174effdc7e1816a27cc2a18e689319.cif"
+  },
+  "10692b78293e9a0f7aec03710e5efe74427d8b747c56f84cf98291d30ca770d9.cif": {
+    "pdb_id": "4HR5",
+    "sha256": "10692b78293e9a0f7aec03710e5efe74427d8b747c56f84cf98291d30ca770d9",
+    "bytes": 476833,
+    "pdb_url": "https://www.rcsb.org/structure/4HR5",
+    "archive_member_suffix": "data/structures/10692b78293e9a0f7aec03710e5efe74427d8b747c56f84cf98291d30ca770d9.cif"
+  },
+  "2a0c4c0bf86e942fef9fd6df4abba595aa0a1e19c06460d6fea4d44502cd5455.cif": {
+    "pdb_id": "8HX4",
+    "sha256": "2a0c4c0bf86e942fef9fd6df4abba595aa0a1e19c06460d6fea4d44502cd5455",
+    "bytes": 403558,
+    "pdb_url": "https://www.rcsb.org/structure/8HX4",
+    "archive_member_suffix": "data/structures/2a0c4c0bf86e942fef9fd6df4abba595aa0a1e19c06460d6fea4d44502cd5455.cif"
+  },
+  "c9bc4001ef6b3d1f9855bb18791de525f03b19eb295b8688c278fbc6cafabec1.cif": {
+    "pdb_id": "7X8I",
+    "sha256": "c9bc4001ef6b3d1f9855bb18791de525f03b19eb295b8688c278fbc6cafabec1",
+    "bytes": 381070,
+    "pdb_url": "https://www.rcsb.org/structure/7X8I",
+    "archive_member_suffix": "data/structures/c9bc4001ef6b3d1f9855bb18791de525f03b19eb295b8688c278fbc6cafabec1.cif"
+  },
+  "82a5a11664e0dce3f0f4af50afca8520fd007cf600f01ceca1163fdfa9459c29.cif": {
+    "pdb_id": "3W4U",
+    "sha256": "82a5a11664e0dce3f0f4af50afca8520fd007cf600f01ceca1163fdfa9459c29",
+    "bytes": 925339,
+    "pdb_url": "https://www.rcsb.org/structure/3W4U",
+    "archive_member_suffix": "data/structures/82a5a11664e0dce3f0f4af50afca8520fd007cf600f01ceca1163fdfa9459c29.cif"
+  },
+  "a1a72a399e1f5ee61fb3ac7473b756192a3d47ed2b5dc09ab2f9cfdf23775009.cif": {
+    "pdb_id": "5E83",
+    "sha256": "a1a72a399e1f5ee61fb3ac7473b756192a3d47ed2b5dc09ab2f9cfdf23775009",
+    "bytes": 994232,
+    "pdb_url": "https://www.rcsb.org/structure/5E83",
+    "archive_member_suffix": "data/structures/a1a72a399e1f5ee61fb3ac7473b756192a3d47ed2b5dc09ab2f9cfdf23775009.cif"
+  },
+  "aa0e2c88690f2638e3c087b721f819245d7d0a6e0cbfa436b601b85a70367d28.cif": {
+    "pdb_id": "3RKO",
+    "sha256": "aa0e2c88690f2638e3c087b721f819245d7d0a6e0cbfa436b601b85a70367d28",
+    "bytes": 5657199,
+    "pdb_url": "https://www.rcsb.org/structure/3RKO",
+    "archive_member_suffix": "data/structures/aa0e2c88690f2638e3c087b721f819245d7d0a6e0cbfa436b601b85a70367d28.cif"
+  },
+  "6b46f6ad98e91363b6311af5825b52c6950bed53636e3b6f1fac47db71025880.cif": {
+    "pdb_id": "9F2R",
+    "sha256": "6b46f6ad98e91363b6311af5825b52c6950bed53636e3b6f1fac47db71025880",
+    "bytes": 2245712,
+    "pdb_url": "https://www.rcsb.org/structure/9F2R",
+    "archive_member_suffix": "data/structures/6b46f6ad98e91363b6311af5825b52c6950bed53636e3b6f1fac47db71025880.cif"
+  },
+  "734a3aa8a0c84a371d83b1867ca2e870a701336e1f7d38aa2d082d7718c3c4d8.cif": {
+    "pdb_id": "6EVK",
+    "sha256": "734a3aa8a0c84a371d83b1867ca2e870a701336e1f7d38aa2d082d7718c3c4d8",
+    "bytes": 2018934,
+    "pdb_url": "https://www.rcsb.org/structure/6EVK",
+    "archive_member_suffix": "data/structures/734a3aa8a0c84a371d83b1867ca2e870a701336e1f7d38aa2d082d7718c3c4d8.cif"
+  },
+  "3768464e0da3a1eea7cd10d7fe42ef55abae3f7f729d8be66c31ad554826bc02.cif": {
+    "pdb_id": "1A95",
+    "sha256": "3768464e0da3a1eea7cd10d7fe42ef55abae3f7f729d8be66c31ad554826bc02",
+    "bytes": 525652,
+    "pdb_url": "https://www.rcsb.org/structure/1A95",
+    "archive_member_suffix": "data/structures/3768464e0da3a1eea7cd10d7fe42ef55abae3f7f729d8be66c31ad554826bc02.cif"
+  },
+  "587fbcc4848b778db7439ff368c79621efb735a3dd40237c6746afff038188b9.cif": {
+    "pdb_id": "1NUL",
+    "sha256": "587fbcc4848b778db7439ff368c79621efb735a3dd40237c6746afff038188b9",
+    "bytes": 297965,
+    "pdb_url": "https://www.rcsb.org/structure/1NUL",
+    "archive_member_suffix": "data/structures/587fbcc4848b778db7439ff368c79621efb735a3dd40237c6746afff038188b9.cif"
+  }
+}

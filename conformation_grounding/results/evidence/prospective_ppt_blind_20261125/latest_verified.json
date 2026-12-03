@@ -1,0 +1,1546 @@
+{
+  "verified_at": "2026-11-26T09:30:35.295715+08:00",
+  "source_archive": "review/prospective_ppt_blind_20261125/received/prospective_strict_transfer_results_20261126_002039.zip",
+  "archive_sha256": "bc8a41f77e3df4636de69a5a6e52cb1cb6d01f1eff940bbcb47502772657006f",
+  "archive_integrity": {
+    "zip_crc_passed": true,
+    "local_sha256_verified": true,
+    "remote_archive_sha256_verified": true,
+    "remote_collector_receipt": {
+      "path": "C:\\Users\\22573\\Documents\\proteinbenchmark_results_20261125\\review\\prospective_ppt_blind_20261125\\collector_20598737.out",
+      "sha256": "c67795d47ed3eb37a16c2e80a02f73e9f4406611fde1b4a2d4cd2fc2c3e7129f",
+      "remote_archive_name": "prospective_strict_transfer_results_20261126_002039.zip",
+      "remote_archive_bytes": 83920,
+      "remote_archive_sha256": "bc8a41f77e3df4636de69a5a6e52cb1cb6d01f1eff940bbcb47502772657006f",
+      "array_task_accounting": [
+        {
+          "job_id": "20598390_0",
+          "state": "COMPLETED",
+          "exit_code": "0:0",
+          "elapsed": "04:11:01"
+        },
+        {
+          "job_id": "20598390_1",
+          "state": "COMPLETED",
+          "exit_code": "0:0",
+          "elapsed": "03:01:36"
+        },
+        {
+          "job_id": "20598390_2",
+          "state": "COMPLETED",
+          "exit_code": "0:0",
+          "elapsed": "02:49:45"
+        },
+        {
+          "job_id": "20598390_3",
+          "state": "COMPLETED",
+          "exit_code": "0:0",
+          "elapsed": "03:01:39"
+        }
+      ]
+    },
+    "response_protocol_hashes_verified": true,
+    "protocol_in_archive": true,
+    "submission_in_archive": true
+  },
+  "job": "20598390",
+  "generation_job_ids": [
+    "20598390",
+    "20598440",
+    "20598444",
+    "20598445"
+  ],
+  "verified_greedy": 78,
+  "expected_greedy": 78,
+  "verified_sampled": 6,
+  "expected_sampled": 6,
+  "complete": true,
+  "generation_complete": true,
+  "missing": [],
+  "task_completions": [
+    {
+      "job": "20598440",
+      "task": 0,
+      "protocol_sha256": "1f93be25fc72ebde08c0c374a0fb6344c9d044bbe0c658a11f6c748b3e5690c0"
+    },
+    {
+      "job": "20598444",
+      "task": 1,
+      "protocol_sha256": "1f93be25fc72ebde08c0c374a0fb6344c9d044bbe0c658a11f6c748b3e5690c0"
+    },
+    {
+      "job": "20598445",
+      "task": 2,
+      "protocol_sha256": "1f93be25fc72ebde08c0c374a0fb6344c9d044bbe0c658a11f6c748b3e5690c0"
+    },
+    {
+      "job": "20598390",
+      "task": 3,
+      "protocol_sha256": "1f93be25fc72ebde08c0c374a0fb6344c9d044bbe0c658a11f6c748b3e5690c0"
+    }
+  ],
+  "scientific_units": {
+    "new_heldout_families": 1,
+    "physical_pairs": 1,
+    "experimental_sources": 1
+  },
+  "population_interval": null,
+  "scope": "Prospective single new-family strict-pocket E6 transfer, frozen before model responses. Same-crystal experimental-conformation stratum; one family, one pair and one experimental source. No population interval or independent biological-replicate claim.",
+  "totals": {
+    "input_tokens": 2906311.0,
+    "output_tokens": 7290.0,
+    "elapsed_seconds": 43850.274422683986
+  },
+  "by_run": {
+    "base": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "base_sample_17": {
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "base_sample_27": {
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "base_sample_7": {
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_17": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_27": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_7": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_plus_evidence_17": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 0,
+        "label": 1,
+        "schema": 0
+      }
+    },
+    "paired_plus_evidence_27": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 0,
+        "label": 1,
+        "schema": 0
+      }
+    },
+    "paired_plus_evidence_7": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 0,
+        "label": 1,
+        "schema": 0
+      }
+    },
+    "paired_plus_invariance_17": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_plus_invariance_27": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "paired_plus_invariance_7": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "single_state_17": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "single_state_27": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    },
+    "single_state_7": {
+      "full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "swapped_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "se3_full_atoms": {
+        "n": 1,
+        "complete": 0,
+        "label": 0,
+        "schema": 0
+      },
+      "sequence": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      },
+      "missing_B_facts": {
+        "n": 1,
+        "complete": 1,
+        "label": 1,
+        "schema": 1
+      }
+    }
+  },
+  "training_arm_effects": {
+    "full_atoms": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    },
+    "facts": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    },
+    "swapped_facts": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    },
+    "se3_full_atoms": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "27": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          },
+          "7": {
+            "base": 0,
+            "trained": 0,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    },
+    "sequence": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    },
+    "missing_B_facts": {
+      "paired": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "paired_plus_evidence": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 0,
+            "change": -1
+          },
+          "27": {
+            "base": 1,
+            "trained": 0,
+            "change": -1
+          },
+          "7": {
+            "base": 1,
+            "trained": 0,
+            "change": -1
+          }
+        },
+        "three_seed_accuracy": 0,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": -1
+      },
+      "paired_plus_invariance": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      },
+      "single_state": {
+        "complete_seeds": [
+          7,
+          17,
+          27
+        ],
+        "per_seed": {
+          "17": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "27": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          },
+          "7": {
+            "base": 1,
+            "trained": 1,
+            "change": 0
+          }
+        },
+        "three_seed_accuracy": 1,
+        "between_seed_SD": 0.0,
+        "paired_accuracy_change": 0
+      }
+    }
+  },
+  "stochastic_repetitions": {
+    "e8461d6c0c86ca124938c41c": {
+      "condition": "facts",
+      "answers": [
+        "A",
+        "A",
+        "A"
+      ],
+      "three_valid_same_label": true,
+      "all_three_complete": true
+    },
+    "84565b75be0d3f867488933f": {
+      "condition": "sequence",
+      "answers": [
+        "insufficient_evidence",
+        "insufficient_evidence",
+        "insufficient_evidence"
+      ],
+      "three_valid_same_label": true,
+      "all_three_complete": true
+    }
+  },
+  "by_condition": {
+    "full_atoms": {
+      "n": 13,
+      "json_valid": 13,
+      "schema_valid": 0,
+      "label_correct": 0,
+      "apertures_correct": 0,
+      "volumes_correct": 0,
+      "reachable_counts_correct": 0,
+      "complete_answer_correct": 0,
+      "at_token_limit": 0
+    },
+    "facts": {
+      "n": 16,
+      "json_valid": 16,
+      "schema_valid": 16,
+      "label_correct": 16,
+      "apertures_correct": 16,
+      "volumes_correct": 16,
+      "reachable_counts_correct": 16,
+      "complete_answer_correct": 16,
+      "at_token_limit": 0
+    },
+    "swapped_facts": {
+      "n": 13,
+      "json_valid": 13,
+      "schema_valid": 13,
+      "label_correct": 13,
+      "apertures_correct": 13,
+      "volumes_correct": 13,
+      "reachable_counts_correct": 13,
+      "complete_answer_correct": 13,
+      "at_token_limit": 0
+    },
+    "se3_full_atoms": {
+      "n": 13,
+      "json_valid": 13,
+      "schema_valid": 0,
+      "label_correct": 0,
+      "apertures_correct": 0,
+      "volumes_correct": 0,
+      "reachable_counts_correct": 0,
+      "complete_answer_correct": 0,
+      "at_token_limit": 0
+    },
+    "sequence": {
+      "n": 16,
+      "json_valid": 16,
+      "schema_valid": 16,
+      "label_correct": 16,
+      "apertures_correct": 16,
+      "volumes_correct": 16,
+      "reachable_counts_correct": 16,
+      "complete_answer_correct": 16,
+      "at_token_limit": 0
+    },
+    "missing_B_facts": {
+      "n": 13,
+      "json_valid": 13,
+      "schema_valid": 10,
+      "label_correct": 13,
+      "apertures_correct": 13,
+      "volumes_correct": 13,
+      "reachable_counts_correct": 10,
+      "complete_answer_correct": 10,
+      "at_token_limit": 0
+    }
+  },
+  "control_pairs": [
+    {
+      "run": "base",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "base",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_17",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_17",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_27",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_27",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_7",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_7",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_evidence_17",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_evidence_17",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_evidence_27",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_evidence_27",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_evidence_7",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_evidence_7",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_invariance_17",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_invariance_17",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_invariance_27",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_invariance_27",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "paired_plus_invariance_7",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "paired_plus_invariance_7",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "single_state_17",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "single_state_17",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "single_state_27",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "single_state_27",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    },
+    {
+      "run": "single_state_7",
+      "control": "SE3",
+      "label_equivariant": true,
+      "both_complete_correct": false
+    },
+    {
+      "run": "single_state_7",
+      "control": "AB_swap",
+      "label_equivariant": true,
+      "both_complete_correct": true
+    }
+  ],
+  "frozen_scorer_sha256": "2f4d28eb2406aa597438c8cc0f182d659874e653e69ee41efe2bd4720317aca6",
+  "receiver_sha256": "99f1b4521c15d1a22d6dcd002b420cb06adf872c2b601c0bd38af37f6f7d2b4a",
+  "scored_rows": "review/prospective_ppt_blind_20261125/scored/prospective_strict_transfer_results_20261126_002039/rows.jsonl",
+  "rows_sha256": "c3ffd828ab6f051600e9896b9da7c391f389da952d47f01daf4e381fdeee6763"
+}

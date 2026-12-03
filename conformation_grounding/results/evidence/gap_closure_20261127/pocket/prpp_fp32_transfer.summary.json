@@ -1,0 +1,347 @@
+{
+  "complete": true,
+  "archive_sha256": "c97b3e2b8e1c03f6029ce93a34bbae0d0a928c9b3823ac692c38ccd5e7ad0d04",
+  "job": "20614894",
+  "tasks": [
+    {
+      "job": "20621205",
+      "task": 0,
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    },
+    {
+      "job": "20614897",
+      "task": 1,
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    },
+    {
+      "job": "20618488",
+      "task": 2,
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    },
+    {
+      "job": "20619696",
+      "task": 3,
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    }
+  ],
+  "resumed": [
+    {
+      "arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=32",
+        "--mem=96G",
+        "--time=09:00:00",
+        "--array=3%3",
+        "--job-name=pb_strict27_prpp",
+        "--chdir=/public/home/hpc8205250602/prpp_transfer_20261127",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/slurm-%A_%a.log",
+        "--wrap",
+        "/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py run"
+      ],
+      "collector": "20619697",
+      "collector_arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=1",
+        "--mem=2G",
+        "--time=00:10:00",
+        "--job-name=collect_prpp28_resume",
+        "--dependency=afterany:20614894:20618488:20619696",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/collector-%j.log",
+        "--wrap=/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py collect"
+      ],
+      "job": "20619696",
+      "missing_by_task": {
+        "3": 1
+      },
+      "original": "20614894",
+      "previous": "20614894",
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    },
+    {
+      "arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=32",
+        "--mem=96G",
+        "--time=06:00:00",
+        "--array=0,2%3",
+        "--job-name=pb_strict27_prpp",
+        "--chdir=/public/home/hpc8205250602/prpp_transfer_20261127",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/slurm-%A_%a.log",
+        "--wrap",
+        "/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py run"
+      ],
+      "collector": "20618489",
+      "collector_arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=1",
+        "--mem=2G",
+        "--time=00:10:00",
+        "--job-name=collect_prpp28_resume",
+        "--dependency=afterany:20614894:20618488",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/collector-%j.log",
+        "--wrap=/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py collect"
+      ],
+      "job": "20618488",
+      "missing_by_task": {
+        "0": 7,
+        "2": 1
+      },
+      "original": "20614894",
+      "previous": "20614894",
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    },
+    {
+      "arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=32",
+        "--mem=96G",
+        "--time=12:00:00",
+        "--array=0%3",
+        "--job-name=pb_strict27_prpp",
+        "--chdir=/public/home/hpc8205250602/prpp_transfer_20261127",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/slurm-%A_%a.log",
+        "--wrap",
+        "/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py run"
+      ],
+      "collector": "20621206",
+      "collector_arguments": [
+        "sbatch",
+        "--parsable",
+        "--account=free",
+        "--partition=freecpuQ",
+        "--qos=normal",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=1",
+        "--mem=2G",
+        "--time=00:10:00",
+        "--job-name=collect_prpp28_resume",
+        "--dependency=afterany:20614894:20618488:20621205:20619696",
+        "--output=/public/home/hpc8205250602/prpp_transfer_20261127/collector-%j.log",
+        "--wrap=/public/home/hpc8205250602/proteinvlm_smoke/.venv/bin/python -B /public/home/hpc8205250602/prpp_transfer_20261127/runner.py collect"
+      ],
+      "job": "20621205",
+      "missing_by_task": {
+        "0": 2
+      },
+      "original": "20614894",
+      "previous": "20618488",
+      "protocol_sha256": "2d2f0524796f27c33f22c0f47b8f31392d7efadaf494b0bacf36fb6d8156124b"
+    }
+  ],
+  "greedy": 78,
+  "sampled": 6,
+  "input_lengths": {
+    "53788ad5175dfa54b135b49e": 184845,
+    "9aeb5da2b36571e712363a04": 3530,
+    "15e25550608fea1ee688f35d": 3530,
+    "5a1bdcd4930037827007b465": 183019,
+    "ec713ece99eddc8df86bb1d9": 1308,
+    "93bc37c752fd8367c3301d4d": 707
+  },
+  "heldout_families": 1,
+  "metrics": {
+    "base": {
+      "full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 1
+      },
+      "facts": {
+        "label": 1,
+        "complete": 1,
+        "n": 1
+      },
+      "swapped_facts": {
+        "label": 1,
+        "complete": 1,
+        "n": 1
+      },
+      "se3_full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 1
+      },
+      "sequence": {
+        "label": 1,
+        "complete": 1,
+        "n": 1
+      },
+      "missing_B_facts": {
+        "label": 1,
+        "complete": 1,
+        "n": 1
+      }
+    },
+    "single_state": {
+      "full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "swapped_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "se3_full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "sequence": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "missing_B_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      }
+    },
+    "paired": {
+      "full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "swapped_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "se3_full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "sequence": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "missing_B_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      }
+    },
+    "paired_plus_invariance": {
+      "full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "swapped_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "se3_full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "sequence": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "missing_B_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      }
+    },
+    "paired_plus_evidence": {
+      "full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "swapped_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "se3_full_atoms": {
+        "label": 0,
+        "complete": 0,
+        "n": 3
+      },
+      "sequence": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "missing_B_facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      }
+    },
+    "sampled_base": {
+      "facts": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      },
+      "sequence": {
+        "label": 3,
+        "complete": 3,
+        "n": 3
+      }
+    }
+  }
+}

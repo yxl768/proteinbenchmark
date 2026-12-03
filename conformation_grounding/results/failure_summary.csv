@@ -1,0 +1,628 @@
+﻿dataset,model,condition,failure_type,count
+atlas,Qwen3.5-9B CPU FP32,coordinates,complete,13
+atlas,Qwen3.5-9B CPU FP32,coordinates,wrong_label_or_inappropriate_refusal,37
+atlas,Qwen3.5-9B CPU FP32,distances,complete,45
+atlas,Qwen3.5-9B CPU FP32,distances,wrong_label_or_inappropriate_refusal,5
+atlas,Qwen3.5-9B CPU FP32,sequence,complete,50
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,wrong_label_or_inappropriate_refusal,6
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,wrong_or_missing_evidence,6
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,wrong_label_or_inappropriate_refusal,6
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,complete,6
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,blank_final_text,1
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,complete,5
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,wrong_label_or_inappropriate_refusal,6
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:coordinates,invalid_schema,1
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:coordinates,wrong_label_or_inappropriate_refusal,12
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:coordinates,wrong_or_missing_evidence,3
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:facts,complete,1
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:facts,invalid_schema,3
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:facts,wrong_label_or_inappropriate_refusal,12
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:missing_B,wrong_label_or_inappropriate_refusal,16
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:se3,wrong_label_or_inappropriate_refusal,14
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:se3,wrong_or_missing_evidence,2
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:sequence,complete,16
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:swapped,wrong_label_or_inappropriate_refusal,13
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:swapped,wrong_or_missing_evidence,3
+composition,Qwen3.5-9B CPU FP32,contact_ranking:coordinates,wrong_label_or_inappropriate_refusal,7
+composition,Qwen3.5-9B CPU FP32,contact_ranking:coordinates,wrong_or_missing_evidence,9
+composition,Qwen3.5-9B CPU FP32,contact_ranking:facts,complete,12
+composition,Qwen3.5-9B CPU FP32,contact_ranking:facts,wrong_label_or_inappropriate_refusal,4
+composition,Qwen3.5-9B CPU FP32,contact_ranking:missing_B,invalid_schema,16
+composition,Qwen3.5-9B CPU FP32,contact_ranking:se3,wrong_label_or_inappropriate_refusal,11
+composition,Qwen3.5-9B CPU FP32,contact_ranking:se3,wrong_or_missing_evidence,5
+composition,Qwen3.5-9B CPU FP32,contact_ranking:sequence,invalid_schema,16
+composition,Qwen3.5-9B CPU FP32,contact_ranking:swapped,wrong_label_or_inappropriate_refusal,13
+composition,Qwen3.5-9B CPU FP32,contact_ranking:swapped,wrong_or_missing_evidence,3
+composition,Qwen3.5-9B CPU FP32,interface_BSA:missing_B_surface_facts,wrong_or_missing_evidence,2
+composition,Qwen3.5-9B CPU FP32,interface_BSA:missing_all_surface_facts,complete,2
+composition,Qwen3.5-9B CPU FP32,interface_BSA:same_A_surface_facts,wrong_or_missing_evidence,2
+composition,Qwen3.5-9B CPU FP32,interface_BSA:surface_facts,wrong_label_or_inappropriate_refusal,1
+composition,Qwen3.5-9B CPU FP32,interface_BSA:surface_facts,wrong_or_missing_evidence,1
+composition,Qwen3.5-9B CPU FP32,interface_BSA:swapped_surface_facts,wrong_or_missing_evidence,2
+composition,Qwen3.5-9B CPU FP32,interface_angle:coordinates,invalid_schema,5
+composition,Qwen3.5-9B CPU FP32,interface_angle:coordinates,wrong_label_or_inappropriate_refusal,3
+composition,Qwen3.5-9B CPU FP32,interface_angle:facts,complete,7
+composition,Qwen3.5-9B CPU FP32,interface_angle:facts,invalid_schema,1
+composition,Qwen3.5-9B CPU FP32,interface_angle:missing_B,invalid_schema,7
+composition,Qwen3.5-9B CPU FP32,interface_angle:missing_B,wrong_label_or_inappropriate_refusal,1
+composition,Qwen3.5-9B CPU FP32,interface_angle:se3,invalid_schema,6
+composition,Qwen3.5-9B CPU FP32,interface_angle:se3,wrong_label_or_inappropriate_refusal,2
+composition,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete,8
+composition,Qwen3.5-9B CPU FP32,interface_angle:swapped,invalid_schema,6
+composition,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_label_or_inappropriate_refusal,1
+composition,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_or_missing_evidence,1
+composition,Qwen3.5-9B CPU FP32,interface_count:coordinates,complete,2
+composition,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_label_or_inappropriate_refusal,5
+composition,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_or_missing_evidence,1
+composition,Qwen3.5-9B CPU FP32,interface_count:facts,wrong_label_or_inappropriate_refusal,2
+composition,Qwen3.5-9B CPU FP32,interface_count:facts,wrong_or_missing_evidence,6
+composition,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete,2
+composition,Qwen3.5-9B CPU FP32,interface_count:missing_B,wrong_label_or_inappropriate_refusal,4
+composition,Qwen3.5-9B CPU FP32,interface_count:missing_B,wrong_or_missing_evidence,2
+composition,Qwen3.5-9B CPU FP32,interface_count:se3,complete,1
+composition,Qwen3.5-9B CPU FP32,interface_count:se3,wrong_label_or_inappropriate_refusal,7
+composition,Qwen3.5-9B CPU FP32,interface_count:sequence,complete,4
+composition,Qwen3.5-9B CPU FP32,interface_count:sequence,wrong_label_or_inappropriate_refusal,4
+composition,Qwen3.5-9B CPU FP32,interface_count:swapped,complete,3
+composition,Qwen3.5-9B CPU FP32,interface_count:swapped,wrong_label_or_inappropriate_refusal,5
+contact,GPT-OSS-20B MXFP4,coordinates,blank_final_text,263
+contact,GPT-OSS-20B MXFP4,coordinates,complete,2855
+contact,GPT-OSS-20B MXFP4,coordinates,invalid_schema,346
+contact,GPT-OSS-20B MXFP4,coordinates,wrong_label_or_inappropriate_refusal,43
+contact,GPT-OSS-20B MXFP4,coordinates,wrong_or_missing_evidence,505
+contact,Qwen3.5-27B BF16,coordinates,complete,679
+contact,Qwen3.5-27B BF16,coordinates,invalid_schema,40
+contact,Qwen3.5-27B BF16,coordinates,wrong_label_or_inappropriate_refusal,1784
+contact,Qwen3.5-27B BF16,coordinates,wrong_or_missing_evidence,1509
+contact,Qwen3.5-9B BF16,coordinates,complete,171
+contact,Qwen3.5-9B BF16,coordinates,wrong_label_or_inappropriate_refusal,2015
+contact,Qwen3.5-9B BF16,coordinates,wrong_or_missing_evidence,1826
+contact_tools,27B autonomous tools,coordinates,complete,109
+contact_tools,27B autonomous tools,coordinates,wrong_label_or_inappropriate_refusal,6
+contact_tools,27B autonomous tools,coordinates,wrong_or_missing_evidence,13
+contact_tools,27B direct,coordinates,complete,29
+contact_tools,27B direct,coordinates,wrong_label_or_inappropriate_refusal,50
+contact_tools,27B direct,coordinates,wrong_or_missing_evidence,49
+contact_tools,27B fixed tools,coordinates,complete,128
+distance,Fold2Reason GPU BF16,agent,complete,1
+distance,Fold2Reason GPU BF16,agent,invalid_schema,1
+distance,Fold2Reason GPU BF16,agent,wrong_label_or_inappropriate_refusal,33
+distance,Fold2Reason GPU BF16,agent,wrong_or_missing_evidence,51
+distance,Fold2Reason GPU BF16,facts,complete,64
+distance,Fold2Reason GPU BF16,facts,wrong_label_or_inappropriate_refusal,15
+distance,Fold2Reason GPU BF16,facts,wrong_or_missing_evidence,7
+distance,Fold2Reason GPU BF16,fixed_tools,complete,63
+distance,Fold2Reason GPU BF16,fixed_tools,wrong_label_or_inappropriate_refusal,15
+distance,Fold2Reason GPU BF16,fixed_tools,wrong_or_missing_evidence,8
+distance,Fold2Reason GPU BF16,missing,invalid_schema,57
+distance,Fold2Reason GPU BF16,paired,complete,5
+distance,Fold2Reason GPU BF16,paired,invalid_schema,5
+distance,Fold2Reason GPU BF16,paired,wrong_label_or_inappropriate_refusal,32
+distance,Fold2Reason GPU BF16,paired,wrong_or_missing_evidence,44
+distance,Fold2Reason GPU BF16,se3,complete,1
+distance,Fold2Reason GPU BF16,se3,invalid_schema,2
+distance,Fold2Reason GPU BF16,se3,wrong_label_or_inappropriate_refusal,14
+distance,Fold2Reason GPU BF16,se3,wrong_or_missing_evidence,40
+distance,Fold2Reason GPU BF16,swapped,complete,5
+distance,Fold2Reason GPU BF16,swapped,invalid_schema,2
+distance,Fold2Reason GPU BF16,swapped,wrong_label_or_inappropriate_refusal,14
+distance,Fold2Reason GPU BF16,swapped,wrong_or_missing_evidence,36
+distance,Llama3-8B GPU FP16,agent,invalid_schema,86
+distance,Llama3-8B GPU FP16,facts,invalid_schema,86
+distance,Llama3-8B GPU FP16,fixed_tools,invalid_schema,86
+distance,Llama3-8B GPU FP16,missing,invalid_schema,57
+distance,Llama3-8B GPU FP16,paired,invalid_schema,86
+distance,Llama3-8B GPU FP16,se3,invalid_schema,57
+distance,Llama3-8B GPU FP16,swapped,invalid_schema,57
+distance,Qwen3.5-27B CPU FP32,agent,complete,76
+distance,Qwen3.5-27B CPU FP32,agent,invalid_schema,4
+distance,Qwen3.5-27B CPU FP32,agent,wrong_label_or_inappropriate_refusal,4
+distance,Qwen3.5-27B CPU FP32,agent,wrong_or_missing_evidence,2
+distance,Qwen3.5-27B CPU FP32,facts,complete,86
+distance,Qwen3.5-27B CPU FP32,fixed_tools,complete,86
+distance,Qwen3.5-27B CPU FP32,missing,complete,10
+distance,Qwen3.5-27B CPU FP32,missing,wrong_or_missing_evidence,47
+distance,Qwen3.5-27B CPU FP32,paired,complete,1
+distance,Qwen3.5-27B CPU FP32,paired,invalid_schema,77
+distance,Qwen3.5-27B CPU FP32,paired,wrong_label_or_inappropriate_refusal,5
+distance,Qwen3.5-27B CPU FP32,paired,wrong_or_missing_evidence,3
+distance,Qwen3.5-27B CPU FP32,se3,invalid_schema,52
+distance,Qwen3.5-27B CPU FP32,se3,wrong_label_or_inappropriate_refusal,1
+distance,Qwen3.5-27B CPU FP32,se3,wrong_or_missing_evidence,4
+distance,Qwen3.5-27B CPU FP32,swapped,complete,1
+distance,Qwen3.5-27B CPU FP32,swapped,invalid_schema,49
+distance,Qwen3.5-27B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,5
+distance,Qwen3.5-27B CPU FP32,swapped,wrong_or_missing_evidence,2
+distance,Qwen3.5-9B GPU BF16,agent,complete,1
+distance,Qwen3.5-9B GPU BF16,agent,invalid_schema,4
+distance,Qwen3.5-9B GPU BF16,agent,wrong_label_or_inappropriate_refusal,43
+distance,Qwen3.5-9B GPU BF16,agent,wrong_or_missing_evidence,38
+distance,Qwen3.5-9B GPU BF16,facts,complete,71
+distance,Qwen3.5-9B GPU BF16,facts,invalid_schema,6
+distance,Qwen3.5-9B GPU BF16,facts,wrong_label_or_inappropriate_refusal,9
+distance,Qwen3.5-9B GPU BF16,fixed_tools,complete,24
+distance,Qwen3.5-9B GPU BF16,fixed_tools,invalid_schema,57
+distance,Qwen3.5-9B GPU BF16,fixed_tools,wrong_label_or_inappropriate_refusal,5
+distance,Qwen3.5-9B GPU BF16,missing,invalid_schema,57
+distance,Qwen3.5-9B GPU BF16,paired,invalid_schema,17
+distance,Qwen3.5-9B GPU BF16,paired,wrong_label_or_inappropriate_refusal,31
+distance,Qwen3.5-9B GPU BF16,paired,wrong_or_missing_evidence,38
+distance,Qwen3.5-9B GPU BF16,se3,invalid_schema,13
+distance,Qwen3.5-9B GPU BF16,se3,wrong_label_or_inappropriate_refusal,16
+distance,Qwen3.5-9B GPU BF16,se3,wrong_or_missing_evidence,28
+distance,Qwen3.5-9B GPU BF16,swapped,invalid_schema,10
+distance,Qwen3.5-9B GPU BF16,swapped,wrong_label_or_inappropriate_refusal,16
+distance,Qwen3.5-9B GPU BF16,swapped,wrong_or_missing_evidence,31
+fullchain,Qwen3.5-9B FP16,full_chain,complete,9
+fullchain,Qwen3.5-9B FP16,full_chain,wrong_label_or_inappropriate_refusal,52
+fullchain,Qwen3.5-9B FP16,full_chain,wrong_or_missing_evidence,67
+fullchain,Qwen3.5-9B FP16,local,complete,3
+fullchain,Qwen3.5-9B FP16,local,wrong_label_or_inappropriate_refusal,60
+fullchain,Qwen3.5-9B FP16,local,wrong_or_missing_evidence,65
+functional,Fold2Reason CPU FP32,agent,complete,1
+functional,Fold2Reason CPU FP32,agent,wrong_label_or_inappropriate_refusal,7
+functional,Fold2Reason CPU FP32,agent,wrong_or_missing_evidence,6
+functional,Fold2Reason CPU FP32,facts,complete,7
+functional,Fold2Reason CPU FP32,facts,wrong_label_or_inappropriate_refusal,6
+functional,Fold2Reason CPU FP32,facts,wrong_or_missing_evidence,1
+functional,Fold2Reason CPU FP32,fixed_tools,complete,8
+functional,Fold2Reason CPU FP32,fixed_tools,wrong_label_or_inappropriate_refusal,6
+functional,Fold2Reason CPU FP32,missing,invalid_schema,10
+functional,Fold2Reason CPU FP32,paired,wrong_label_or_inappropriate_refusal,11
+functional,Fold2Reason CPU FP32,paired,wrong_or_missing_evidence,3
+functional,Fold2Reason CPU FP32,se3,wrong_label_or_inappropriate_refusal,8
+functional,Fold2Reason CPU FP32,se3,wrong_or_missing_evidence,2
+functional,Fold2Reason CPU FP32,swapped,wrong_label_or_inappropriate_refusal,8
+functional,Fold2Reason CPU FP32,swapped,wrong_or_missing_evidence,2
+functional,Llama3-8B CPU FP32,agent,invalid_schema,14
+functional,Llama3-8B CPU FP32,facts,invalid_schema,14
+functional,Llama3-8B CPU FP32,fixed_tools,invalid_schema,14
+functional,Llama3-8B CPU FP32,missing,invalid_schema,10
+functional,Llama3-8B CPU FP32,paired,invalid_schema,14
+functional,Llama3-8B CPU FP32,se3,invalid_schema,10
+functional,Llama3-8B CPU FP32,swapped,invalid_schema,10
+functional,Qwen3.5-27B CPU FP32,agent,complete,7
+functional,Qwen3.5-27B CPU FP32,agent,invalid_schema,7
+functional,Qwen3.5-27B CPU FP32,facts,complete,14
+functional,Qwen3.5-27B CPU FP32,fixed_tools,complete,14
+functional,Qwen3.5-27B CPU FP32,missing,wrong_or_missing_evidence,10
+functional,Qwen3.5-27B CPU FP32,paired,invalid_schema,4
+functional,Qwen3.5-27B CPU FP32,paired,wrong_label_or_inappropriate_refusal,2
+functional,Qwen3.5-27B CPU FP32,paired,wrong_or_missing_evidence,8
+functional,Qwen3.5-27B CPU FP32,se3,invalid_schema,4
+functional,Qwen3.5-27B CPU FP32,se3,wrong_label_or_inappropriate_refusal,3
+functional,Qwen3.5-27B CPU FP32,se3,wrong_or_missing_evidence,3
+functional,Qwen3.5-27B CPU FP32,swapped,invalid_schema,4
+functional,Qwen3.5-27B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,1
+functional,Qwen3.5-27B CPU FP32,swapped,wrong_or_missing_evidence,5
+functional,Qwen3.5-9B CPU FP32,agent,wrong_label_or_inappropriate_refusal,8
+functional,Qwen3.5-9B CPU FP32,agent,wrong_or_missing_evidence,6
+functional,Qwen3.5-9B CPU FP32,facts,complete,4
+functional,Qwen3.5-9B CPU FP32,facts,invalid_schema,6
+functional,Qwen3.5-9B CPU FP32,facts,wrong_label_or_inappropriate_refusal,4
+functional,Qwen3.5-9B CPU FP32,fixed_tools,invalid_schema,12
+functional,Qwen3.5-9B CPU FP32,fixed_tools,wrong_label_or_inappropriate_refusal,2
+functional,Qwen3.5-9B CPU FP32,missing,invalid_schema,10
+functional,Qwen3.5-9B CPU FP32,paired,invalid_schema,8
+functional,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,4
+functional,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,2
+functional,Qwen3.5-9B CPU FP32,se3,invalid_schema,6
+functional,Qwen3.5-9B CPU FP32,se3,wrong_label_or_inappropriate_refusal,4
+functional,Qwen3.5-9B CPU FP32,swapped,invalid_schema,4
+functional,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,5
+functional,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,1
+gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,blank_final_text,14
+gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,complete,7
+gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,invalid_schema,14
+gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,wrong_or_missing_evidence,27
+gpt_distance_controls,GPT-OSS-20B MXFP4,paired,blank_final_text,11
+gpt_distance_controls,GPT-OSS-20B MXFP4,paired,complete,6
+gpt_distance_controls,GPT-OSS-20B MXFP4,paired,invalid_schema,31
+gpt_distance_controls,GPT-OSS-20B MXFP4,paired,wrong_or_missing_evidence,14
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,blank_final_text,13
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,complete,3
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,invalid_schema,29
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_label_or_inappropriate_refusal,2
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_or_missing_evidence,15
+gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,complete,45
+gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,invalid_schema,17
+pocket_ppt,base,facts,complete,1
+pocket_ppt,base,full_atoms,invalid_schema,1
+pocket_ppt,base,missing_B_facts,complete,1
+pocket_ppt,base,se3_full_atoms,invalid_schema,1
+pocket_ppt,base,sequence,complete,1
+pocket_ppt,base,swapped_facts,complete,1
+pocket_ppt,base_sample_17,facts,complete,1
+pocket_ppt,base_sample_17,sequence,complete,1
+pocket_ppt,base_sample_27,facts,complete,1
+pocket_ppt,base_sample_27,sequence,complete,1
+pocket_ppt,base_sample_7,facts,complete,1
+pocket_ppt,base_sample_7,sequence,complete,1
+pocket_ppt,paired_17,facts,complete,1
+pocket_ppt,paired_17,full_atoms,invalid_schema,1
+pocket_ppt,paired_17,missing_B_facts,complete,1
+pocket_ppt,paired_17,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_17,sequence,complete,1
+pocket_ppt,paired_17,swapped_facts,complete,1
+pocket_ppt,paired_27,facts,complete,1
+pocket_ppt,paired_27,full_atoms,invalid_schema,1
+pocket_ppt,paired_27,missing_B_facts,complete,1
+pocket_ppt,paired_27,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_27,sequence,complete,1
+pocket_ppt,paired_27,swapped_facts,complete,1
+pocket_ppt,paired_7,facts,complete,1
+pocket_ppt,paired_7,full_atoms,invalid_schema,1
+pocket_ppt,paired_7,missing_B_facts,complete,1
+pocket_ppt,paired_7,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_7,sequence,complete,1
+pocket_ppt,paired_7,swapped_facts,complete,1
+pocket_ppt,paired_plus_evidence_17,facts,complete,1
+pocket_ppt,paired_plus_evidence_17,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_17,missing_B_facts,invalid_schema,1
+pocket_ppt,paired_plus_evidence_17,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_17,sequence,complete,1
+pocket_ppt,paired_plus_evidence_17,swapped_facts,complete,1
+pocket_ppt,paired_plus_evidence_27,facts,complete,1
+pocket_ppt,paired_plus_evidence_27,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_27,missing_B_facts,invalid_schema,1
+pocket_ppt,paired_plus_evidence_27,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_27,sequence,complete,1
+pocket_ppt,paired_plus_evidence_27,swapped_facts,complete,1
+pocket_ppt,paired_plus_evidence_7,facts,complete,1
+pocket_ppt,paired_plus_evidence_7,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_7,missing_B_facts,invalid_schema,1
+pocket_ppt,paired_plus_evidence_7,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_evidence_7,sequence,complete,1
+pocket_ppt,paired_plus_evidence_7,swapped_facts,complete,1
+pocket_ppt,paired_plus_invariance_17,facts,complete,1
+pocket_ppt,paired_plus_invariance_17,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_17,missing_B_facts,complete,1
+pocket_ppt,paired_plus_invariance_17,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_17,sequence,complete,1
+pocket_ppt,paired_plus_invariance_17,swapped_facts,complete,1
+pocket_ppt,paired_plus_invariance_27,facts,complete,1
+pocket_ppt,paired_plus_invariance_27,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_27,missing_B_facts,complete,1
+pocket_ppt,paired_plus_invariance_27,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_27,sequence,complete,1
+pocket_ppt,paired_plus_invariance_27,swapped_facts,complete,1
+pocket_ppt,paired_plus_invariance_7,facts,complete,1
+pocket_ppt,paired_plus_invariance_7,full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_7,missing_B_facts,complete,1
+pocket_ppt,paired_plus_invariance_7,se3_full_atoms,invalid_schema,1
+pocket_ppt,paired_plus_invariance_7,sequence,complete,1
+pocket_ppt,paired_plus_invariance_7,swapped_facts,complete,1
+pocket_ppt,single_state_17,facts,complete,1
+pocket_ppt,single_state_17,full_atoms,invalid_schema,1
+pocket_ppt,single_state_17,missing_B_facts,complete,1
+pocket_ppt,single_state_17,se3_full_atoms,invalid_schema,1
+pocket_ppt,single_state_17,sequence,complete,1
+pocket_ppt,single_state_17,swapped_facts,complete,1
+pocket_ppt,single_state_27,facts,complete,1
+pocket_ppt,single_state_27,full_atoms,invalid_schema,1
+pocket_ppt,single_state_27,missing_B_facts,complete,1
+pocket_ppt,single_state_27,se3_full_atoms,invalid_schema,1
+pocket_ppt,single_state_27,sequence,complete,1
+pocket_ppt,single_state_27,swapped_facts,complete,1
+pocket_ppt,single_state_7,facts,complete,1
+pocket_ppt,single_state_7,full_atoms,invalid_schema,1
+pocket_ppt,single_state_7,missing_B_facts,complete,1
+pocket_ppt,single_state_7,se3_full_atoms,invalid_schema,1
+pocket_ppt,single_state_7,sequence,complete,1
+pocket_ppt,single_state_7,swapped_facts,complete,1
+pocket_prpp,base,facts,complete,1
+pocket_prpp,base,full_atoms,invalid_schema,1
+pocket_prpp,base,missing_B_facts,complete,1
+pocket_prpp,base,se3_full_atoms,invalid_schema,1
+pocket_prpp,base,sequence,complete,1
+pocket_prpp,base,swapped_facts,complete,1
+pocket_prpp,base_sample_17,facts,complete,1
+pocket_prpp,base_sample_17,sequence,complete,1
+pocket_prpp,base_sample_27,facts,complete,1
+pocket_prpp,base_sample_27,sequence,complete,1
+pocket_prpp,base_sample_7,facts,complete,1
+pocket_prpp,base_sample_7,sequence,complete,1
+pocket_prpp,paired_17,facts,complete,1
+pocket_prpp,paired_17,full_atoms,invalid_schema,1
+pocket_prpp,paired_17,missing_B_facts,complete,1
+pocket_prpp,paired_17,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_17,sequence,complete,1
+pocket_prpp,paired_17,swapped_facts,complete,1
+pocket_prpp,paired_27,facts,complete,1
+pocket_prpp,paired_27,full_atoms,invalid_schema,1
+pocket_prpp,paired_27,missing_B_facts,complete,1
+pocket_prpp,paired_27,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_27,sequence,complete,1
+pocket_prpp,paired_27,swapped_facts,complete,1
+pocket_prpp,paired_7,facts,complete,1
+pocket_prpp,paired_7,full_atoms,invalid_schema,1
+pocket_prpp,paired_7,missing_B_facts,complete,1
+pocket_prpp,paired_7,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_7,sequence,complete,1
+pocket_prpp,paired_7,swapped_facts,complete,1
+pocket_prpp,paired_plus_evidence_17,facts,complete,1
+pocket_prpp,paired_plus_evidence_17,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_17,missing_B_facts,complete,1
+pocket_prpp,paired_plus_evidence_17,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_17,sequence,complete,1
+pocket_prpp,paired_plus_evidence_17,swapped_facts,complete,1
+pocket_prpp,paired_plus_evidence_27,facts,complete,1
+pocket_prpp,paired_plus_evidence_27,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_27,missing_B_facts,complete,1
+pocket_prpp,paired_plus_evidence_27,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_27,sequence,complete,1
+pocket_prpp,paired_plus_evidence_27,swapped_facts,complete,1
+pocket_prpp,paired_plus_evidence_7,facts,complete,1
+pocket_prpp,paired_plus_evidence_7,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_7,missing_B_facts,complete,1
+pocket_prpp,paired_plus_evidence_7,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_evidence_7,sequence,complete,1
+pocket_prpp,paired_plus_evidence_7,swapped_facts,complete,1
+pocket_prpp,paired_plus_invariance_17,facts,complete,1
+pocket_prpp,paired_plus_invariance_17,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_17,missing_B_facts,complete,1
+pocket_prpp,paired_plus_invariance_17,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_17,sequence,complete,1
+pocket_prpp,paired_plus_invariance_17,swapped_facts,complete,1
+pocket_prpp,paired_plus_invariance_27,facts,complete,1
+pocket_prpp,paired_plus_invariance_27,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_27,missing_B_facts,complete,1
+pocket_prpp,paired_plus_invariance_27,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_27,sequence,complete,1
+pocket_prpp,paired_plus_invariance_27,swapped_facts,complete,1
+pocket_prpp,paired_plus_invariance_7,facts,complete,1
+pocket_prpp,paired_plus_invariance_7,full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_7,missing_B_facts,complete,1
+pocket_prpp,paired_plus_invariance_7,se3_full_atoms,invalid_schema,1
+pocket_prpp,paired_plus_invariance_7,sequence,complete,1
+pocket_prpp,paired_plus_invariance_7,swapped_facts,complete,1
+pocket_prpp,single_state_17,facts,complete,1
+pocket_prpp,single_state_17,full_atoms,invalid_schema,1
+pocket_prpp,single_state_17,missing_B_facts,complete,1
+pocket_prpp,single_state_17,se3_full_atoms,invalid_schema,1
+pocket_prpp,single_state_17,sequence,complete,1
+pocket_prpp,single_state_17,swapped_facts,complete,1
+pocket_prpp,single_state_27,facts,complete,1
+pocket_prpp,single_state_27,full_atoms,invalid_schema,1
+pocket_prpp,single_state_27,missing_B_facts,complete,1
+pocket_prpp,single_state_27,se3_full_atoms,invalid_schema,1
+pocket_prpp,single_state_27,sequence,complete,1
+pocket_prpp,single_state_27,swapped_facts,complete,1
+pocket_prpp,single_state_7,facts,complete,1
+pocket_prpp,single_state_7,full_atoms,invalid_schema,1
+pocket_prpp,single_state_7,missing_B_facts,complete,1
+pocket_prpp,single_state_7,se3_full_atoms,invalid_schema,1
+pocket_prpp,single_state_7,sequence,complete,1
+pocket_prpp,single_state_7,swapped_facts,complete,1
+training,base,paired,complete,2
+training,base,paired,wrong_label_or_inappropriate_refusal,43
+training,base,paired,wrong_or_missing_evidence,19
+training,base,renumber,complete,1
+training,base,renumber,wrong_label_or_inappropriate_refusal,13
+training,base,renumber,wrong_or_missing_evidence,2
+training,base,se3,complete,1
+training,base,se3,wrong_label_or_inappropriate_refusal,12
+training,base,se3,wrong_or_missing_evidence,3
+training,base,single_A,complete,11
+training,base,single_A,invalid_schema,25
+training,base,single_A,wrong_label_or_inappropriate_refusal,17
+training,base,single_A,wrong_or_missing_evidence,11
+training,base,single_B,complete,7
+training,base,single_B,invalid_schema,21
+training,base,single_B,wrong_label_or_inappropriate_refusal,22
+training,base,single_B,wrong_or_missing_evidence,14
+training,paired/seed_17,paired,complete,2
+training,paired/seed_17,paired,invalid_schema,2
+training,paired/seed_17,paired,wrong_label_or_inappropriate_refusal,40
+training,paired/seed_17,paired,wrong_or_missing_evidence,20
+training,paired/seed_17,renumber,complete,1
+training,paired/seed_17,renumber,invalid_schema,1
+training,paired/seed_17,renumber,wrong_label_or_inappropriate_refusal,11
+training,paired/seed_17,renumber,wrong_or_missing_evidence,3
+training,paired/seed_17,se3,complete,1
+training,paired/seed_17,se3,wrong_label_or_inappropriate_refusal,11
+training,paired/seed_17,se3,wrong_or_missing_evidence,4
+training,paired/seed_17,single_A,complete,9
+training,paired/seed_17,single_A,invalid_schema,32
+training,paired/seed_17,single_A,wrong_label_or_inappropriate_refusal,15
+training,paired/seed_17,single_A,wrong_or_missing_evidence,8
+training,paired/seed_17,single_B,complete,7
+training,paired/seed_17,single_B,invalid_schema,32
+training,paired/seed_17,single_B,wrong_label_or_inappropriate_refusal,16
+training,paired/seed_17,single_B,wrong_or_missing_evidence,9
+training,paired/seed_27,paired,complete,1
+training,paired/seed_27,paired,invalid_schema,4
+training,paired/seed_27,paired,wrong_label_or_inappropriate_refusal,44
+training,paired/seed_27,paired,wrong_or_missing_evidence,15
+training,paired/seed_27,renumber,invalid_schema,1
+training,paired/seed_27,renumber,wrong_label_or_inappropriate_refusal,12
+training,paired/seed_27,renumber,wrong_or_missing_evidence,3
+training,paired/seed_27,se3,wrong_label_or_inappropriate_refusal,11
+training,paired/seed_27,se3,wrong_or_missing_evidence,5
+training,paired/seed_27,single_A,complete,4
+training,paired/seed_27,single_A,invalid_schema,43
+training,paired/seed_27,single_A,wrong_label_or_inappropriate_refusal,13
+training,paired/seed_27,single_A,wrong_or_missing_evidence,4
+training,paired/seed_27,single_B,complete,3
+training,paired/seed_27,single_B,invalid_schema,47
+training,paired/seed_27,single_B,wrong_label_or_inappropriate_refusal,12
+training,paired/seed_27,single_B,wrong_or_missing_evidence,2
+training,paired/seed_7,paired,complete,1
+training,paired/seed_7,paired,invalid_schema,1
+training,paired/seed_7,paired,wrong_label_or_inappropriate_refusal,43
+training,paired/seed_7,paired,wrong_or_missing_evidence,19
+training,paired/seed_7,renumber,complete,1
+training,paired/seed_7,renumber,wrong_label_or_inappropriate_refusal,12
+training,paired/seed_7,renumber,wrong_or_missing_evidence,3
+training,paired/seed_7,se3,complete,1
+training,paired/seed_7,se3,wrong_label_or_inappropriate_refusal,11
+training,paired/seed_7,se3,wrong_or_missing_evidence,4
+training,paired/seed_7,single_A,complete,9
+training,paired/seed_7,single_A,invalid_schema,32
+training,paired/seed_7,single_A,wrong_label_or_inappropriate_refusal,15
+training,paired/seed_7,single_A,wrong_or_missing_evidence,8
+training,paired/seed_7,single_B,complete,7
+training,paired/seed_7,single_B,invalid_schema,29
+training,paired/seed_7,single_B,wrong_label_or_inappropriate_refusal,17
+training,paired/seed_7,single_B,wrong_or_missing_evidence,11
+training,paired_plus_evidence/seed_17,paired,complete,2
+training,paired_plus_evidence/seed_17,paired,invalid_schema,4
+training,paired_plus_evidence/seed_17,paired,wrong_label_or_inappropriate_refusal,41
+training,paired_plus_evidence/seed_17,paired,wrong_or_missing_evidence,17
+training,paired_plus_evidence/seed_17,renumber,complete,1
+training,paired_plus_evidence/seed_17,renumber,invalid_schema,1
+training,paired_plus_evidence/seed_17,renumber,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_evidence/seed_17,renumber,wrong_or_missing_evidence,3
+training,paired_plus_evidence/seed_17,se3,complete,1
+training,paired_plus_evidence/seed_17,se3,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_evidence/seed_17,se3,wrong_or_missing_evidence,4
+training,paired_plus_evidence/seed_17,single_A,complete,7
+training,paired_plus_evidence/seed_17,single_A,invalid_schema,37
+training,paired_plus_evidence/seed_17,single_A,wrong_label_or_inappropriate_refusal,13
+training,paired_plus_evidence/seed_17,single_A,wrong_or_missing_evidence,7
+training,paired_plus_evidence/seed_17,single_B,complete,5
+training,paired_plus_evidence/seed_17,single_B,invalid_schema,35
+training,paired_plus_evidence/seed_17,single_B,wrong_label_or_inappropriate_refusal,16
+training,paired_plus_evidence/seed_17,single_B,wrong_or_missing_evidence,8
+training,paired_plus_evidence/seed_27,paired,complete,2
+training,paired_plus_evidence/seed_27,paired,invalid_schema,5
+training,paired_plus_evidence/seed_27,paired,wrong_label_or_inappropriate_refusal,43
+training,paired_plus_evidence/seed_27,paired,wrong_or_missing_evidence,14
+training,paired_plus_evidence/seed_27,renumber,invalid_schema,2
+training,paired_plus_evidence/seed_27,renumber,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_evidence/seed_27,renumber,wrong_or_missing_evidence,2
+training,paired_plus_evidence/seed_27,se3,complete,1
+training,paired_plus_evidence/seed_27,se3,invalid_schema,1
+training,paired_plus_evidence/seed_27,se3,wrong_label_or_inappropriate_refusal,10
+training,paired_plus_evidence/seed_27,se3,wrong_or_missing_evidence,4
+training,paired_plus_evidence/seed_27,single_A,complete,2
+training,paired_plus_evidence/seed_27,single_A,invalid_schema,60
+training,paired_plus_evidence/seed_27,single_A,wrong_label_or_inappropriate_refusal,2
+training,paired_plus_evidence/seed_27,single_B,invalid_schema,62
+training,paired_plus_evidence/seed_27,single_B,wrong_label_or_inappropriate_refusal,2
+training,paired_plus_evidence/seed_7,paired,complete,1
+training,paired_plus_evidence/seed_7,paired,invalid_schema,6
+training,paired_plus_evidence/seed_7,paired,wrong_label_or_inappropriate_refusal,44
+training,paired_plus_evidence/seed_7,paired,wrong_or_missing_evidence,13
+training,paired_plus_evidence/seed_7,renumber,complete,1
+training,paired_plus_evidence/seed_7,renumber,invalid_schema,1
+training,paired_plus_evidence/seed_7,renumber,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_evidence/seed_7,renumber,wrong_or_missing_evidence,2
+training,paired_plus_evidence/seed_7,se3,complete,1
+training,paired_plus_evidence/seed_7,se3,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_evidence/seed_7,se3,wrong_or_missing_evidence,4
+training,paired_plus_evidence/seed_7,single_A,complete,4
+training,paired_plus_evidence/seed_7,single_A,invalid_schema,43
+training,paired_plus_evidence/seed_7,single_A,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_evidence/seed_7,single_A,wrong_or_missing_evidence,6
+training,paired_plus_evidence/seed_7,single_B,complete,2
+training,paired_plus_evidence/seed_7,single_B,invalid_schema,47
+training,paired_plus_evidence/seed_7,single_B,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_evidence/seed_7,single_B,wrong_or_missing_evidence,3
+training,paired_plus_invariance/seed_17,paired,complete,2
+training,paired_plus_invariance/seed_17,paired,invalid_schema,2
+training,paired_plus_invariance/seed_17,paired,wrong_label_or_inappropriate_refusal,40
+training,paired_plus_invariance/seed_17,paired,wrong_or_missing_evidence,20
+training,paired_plus_invariance/seed_17,renumber,complete,1
+training,paired_plus_invariance/seed_17,renumber,invalid_schema,1
+training,paired_plus_invariance/seed_17,renumber,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_invariance/seed_17,renumber,wrong_or_missing_evidence,3
+training,paired_plus_invariance/seed_17,se3,complete,1
+training,paired_plus_invariance/seed_17,se3,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_invariance/seed_17,se3,wrong_or_missing_evidence,4
+training,paired_plus_invariance/seed_17,single_A,complete,2
+training,paired_plus_invariance/seed_17,single_A,invalid_schema,49
+training,paired_plus_invariance/seed_17,single_A,wrong_label_or_inappropriate_refusal,8
+training,paired_plus_invariance/seed_17,single_A,wrong_or_missing_evidence,5
+training,paired_plus_invariance/seed_17,single_B,complete,2
+training,paired_plus_invariance/seed_17,single_B,invalid_schema,48
+training,paired_plus_invariance/seed_17,single_B,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_invariance/seed_17,single_B,wrong_or_missing_evidence,2
+training,paired_plus_invariance/seed_27,paired,complete,1
+training,paired_plus_invariance/seed_27,paired,invalid_schema,4
+training,paired_plus_invariance/seed_27,paired,wrong_label_or_inappropriate_refusal,43
+training,paired_plus_invariance/seed_27,paired,wrong_or_missing_evidence,16
+training,paired_plus_invariance/seed_27,renumber,invalid_schema,1
+training,paired_plus_invariance/seed_27,renumber,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_invariance/seed_27,renumber,wrong_or_missing_evidence,3
+training,paired_plus_invariance/seed_27,se3,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_invariance/seed_27,se3,wrong_or_missing_evidence,5
+training,paired_plus_invariance/seed_27,single_A,complete,4
+training,paired_plus_invariance/seed_27,single_A,invalid_schema,44
+training,paired_plus_invariance/seed_27,single_A,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_invariance/seed_27,single_A,wrong_or_missing_evidence,4
+training,paired_plus_invariance/seed_27,single_B,complete,3
+training,paired_plus_invariance/seed_27,single_B,invalid_schema,47
+training,paired_plus_invariance/seed_27,single_B,wrong_label_or_inappropriate_refusal,12
+training,paired_plus_invariance/seed_27,single_B,wrong_or_missing_evidence,2
+training,paired_plus_invariance/seed_7,paired,complete,1
+training,paired_plus_invariance/seed_7,paired,invalid_schema,2
+training,paired_plus_invariance/seed_7,paired,wrong_label_or_inappropriate_refusal,44
+training,paired_plus_invariance/seed_7,paired,wrong_or_missing_evidence,17
+training,paired_plus_invariance/seed_7,renumber,invalid_schema,1
+training,paired_plus_invariance/seed_7,renumber,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_invariance/seed_7,renumber,wrong_or_missing_evidence,4
+training,paired_plus_invariance/seed_7,se3,complete,1
+training,paired_plus_invariance/seed_7,se3,wrong_label_or_inappropriate_refusal,11
+training,paired_plus_invariance/seed_7,se3,wrong_or_missing_evidence,4
+training,paired_plus_invariance/seed_7,single_A,complete,7
+training,paired_plus_invariance/seed_7,single_A,invalid_schema,36
+training,paired_plus_invariance/seed_7,single_A,wrong_label_or_inappropriate_refusal,13
+training,paired_plus_invariance/seed_7,single_A,wrong_or_missing_evidence,8
+training,paired_plus_invariance/seed_7,single_B,complete,6
+training,paired_plus_invariance/seed_7,single_B,invalid_schema,35
+training,paired_plus_invariance/seed_7,single_B,wrong_label_or_inappropriate_refusal,16
+training,paired_plus_invariance/seed_7,single_B,wrong_or_missing_evidence,7
+training,single_state/seed_17,paired,wrong_label_or_inappropriate_refusal,46
+training,single_state/seed_17,paired,wrong_or_missing_evidence,18
+training,single_state/seed_17,renumber,complete,1
+training,single_state/seed_17,renumber,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_17,renumber,wrong_or_missing_evidence,3
+training,single_state/seed_17,se3,complete,1
+training,single_state/seed_17,se3,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_17,se3,wrong_or_missing_evidence,3
+training,single_state/seed_17,single_A,complete,9
+training,single_state/seed_17,single_A,invalid_schema,31
+training,single_state/seed_17,single_A,wrong_label_or_inappropriate_refusal,13
+training,single_state/seed_17,single_A,wrong_or_missing_evidence,11
+training,single_state/seed_17,single_B,complete,7
+training,single_state/seed_17,single_B,invalid_schema,28
+training,single_state/seed_17,single_B,wrong_label_or_inappropriate_refusal,13
+training,single_state/seed_17,single_B,wrong_or_missing_evidence,16
+training,single_state/seed_27,paired,complete,2
+training,single_state/seed_27,paired,invalid_schema,2
+training,single_state/seed_27,paired,wrong_label_or_inappropriate_refusal,44
+training,single_state/seed_27,paired,wrong_or_missing_evidence,16
+training,single_state/seed_27,renumber,complete,1
+training,single_state/seed_27,renumber,invalid_schema,1
+training,single_state/seed_27,renumber,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_27,renumber,wrong_or_missing_evidence,2
+training,single_state/seed_27,se3,complete,1
+training,single_state/seed_27,se3,wrong_label_or_inappropriate_refusal,10
+training,single_state/seed_27,se3,wrong_or_missing_evidence,5
+training,single_state/seed_27,single_A,complete,9
+training,single_state/seed_27,single_A,invalid_schema,32
+training,single_state/seed_27,single_A,wrong_label_or_inappropriate_refusal,15
+training,single_state/seed_27,single_A,wrong_or_missing_evidence,8
+training,single_state/seed_27,single_B,complete,7
+training,single_state/seed_27,single_B,invalid_schema,30
+training,single_state/seed_27,single_B,wrong_label_or_inappropriate_refusal,15
+training,single_state/seed_27,single_B,wrong_or_missing_evidence,12
+training,single_state/seed_7,paired,complete,2
+training,single_state/seed_7,paired,invalid_schema,2
+training,single_state/seed_7,paired,wrong_label_or_inappropriate_refusal,45
+training,single_state/seed_7,paired,wrong_or_missing_evidence,15
+training,single_state/seed_7,renumber,complete,1
+training,single_state/seed_7,renumber,invalid_schema,1
+training,single_state/seed_7,renumber,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_7,renumber,wrong_or_missing_evidence,2
+training,single_state/seed_7,se3,wrong_label_or_inappropriate_refusal,10
+training,single_state/seed_7,se3,wrong_or_missing_evidence,6
+training,single_state/seed_7,single_A,complete,7
+training,single_state/seed_7,single_A,invalid_schema,38
+training,single_state/seed_7,single_A,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_7,single_A,wrong_or_missing_evidence,7
+training,single_state/seed_7,single_B,complete,5
+training,single_state/seed_7,single_B,invalid_schema,43
+training,single_state/seed_7,single_B,wrong_label_or_inappropriate_refusal,12
+training,single_state/seed_7,single_B,wrong_or_missing_evidence,4

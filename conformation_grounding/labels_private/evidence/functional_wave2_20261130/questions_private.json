@@ -1,0 +1,170 @@
+[
+  {
+    "question_id": "FG03550c576ad51ecba9",
+    "pair_id": "3L62_3L63",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "P450cam_C334A",
+    "sequence": "TTETIQSNANLAPLPPHVPEHLVFDFDMYNPSNLSAGVQEAWAVLQESNVPDLVWTRCNGGHWIATRGQLIREAYEDYRHFSSECPFIPREAGEAYDFIPTSMDPPEQRQFRALANQVVGMPVVDKLENRIQELACSLIESLRPQGQCNFTEDYAEPFPIRIFMLLAGLPEEDIPHLKYLTDQMTRPDGSMTFAEAKEALYDYLIPIIEQRRQKPGTDAISIVANGQVNGRPITSDEAKRMCGLLLVGGLDTVVNFLSFSMEFLAKSPEHRQELIERPERIPAACEELLRRFSLVADGRILTSDYEFHGVQLKKGDQILLPQMLSGLDERENAAPMHVDFSRQKVSHTTFGHGSHLCLGQHLARREIIVTLKEWLTRIPDFSIAPGAQIQHKSGIVSGVQALPLVWDPATTKAV",
+    "positions": [
+      [
+        48
+      ],
+      [
+        190
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "48": [
+          -16.4135,
+          -13.535,
+          7.6515
+        ],
+        "190": [
+          16.4135,
+          13.535,
+          -7.6515
+        ]
+      },
+      "B": {
+        "48": [
+          -10.2265,
+          15.3145,
+          3.829
+        ],
+        "190": [
+          10.2265,
+          -15.3145,
+          -3.829
+        ]
+      }
+    },
+    "distances": {
+      "A": 45.21701712851037,
+      "B": 37.61789220570446
+    },
+    "delta": -7.599124922805913,
+    "change": "decreased",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/3L62.cif",
+        "sha256": "a1f09cde3c726ccf547d3f50c8f280f2da1b2d99b9552e8c91771f286f6cd697",
+        "pdb_id": "3L62",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/3L63.cif",
+        "sha256": "f18276c692a252ea1da354066fd7a4747b23dc77b55e9f276bdc078cb3063762",
+        "pdb_id": "3L63",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "03550c576ad51ecba95963eb9593fd63c6590c0c1061270b6bf2c417a2ae3b6f",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3420169/",
+      "evidence": "Primary DEER study Fig. 1 and Methods choose S48 and S190 on opposing sides of the substrate-access channel; discussion distinguishes backbone CA from spin-label distance. Unlabeled C334A crystal structures from https://pmc.ncbi.nlm.nih.gov/articles/PMC2860182/ are compared here. No spin-label distances are treated as CA labels.",
+      "author_positions": [
+        [
+          48
+        ],
+        [
+          190
+        ]
+      ]
+    },
+    "origin": "prospective_second_wave_literature",
+    "common_CA_coverage": 0.8840579710144928,
+    "global_CA_rmsd": 1.6898235965904451,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/46b8fca0fc9ded15fa76",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  },
+  {
+    "question_id": "FG781e7cfaf90fdf73ff",
+    "pair_id": "3L61_3L62",
+    "task": "gate",
+    "subtask": "literature_site_distance",
+    "family_name": "P450cam_C334A",
+    "sequence": "TTETIQSNANLAPLPPHVPEHLVFDFDMYNPSNLSAGVQEAWAVLQESNVPDLVWTRCNGGHWIATRGQLIREAYEDYRHFSSECPFIPREAGEAYDFIPTSMDPPEQRQFRALANQVVGMPVVDKLENRIQELACSLIESLRPQGQCNFTEDYAEPFPIRIFMLLAGLPEEDIPHLKYLTDQMTRPDGSMTFAEAKEALYDYLIPIIEQRRQKPGTDAISIVANGQVNGRPITSDEAKRMCGLLLVGGLDTVVNFLSFSMEFLAKSPEHRQELIERPERIPAACEELLRRFSLVADGRILTSDYEFHGVQLKKGDQILLPQMLSGLDERENAAPMHVDFSRQKVSHTTFGHGSHLCLGQHLARREIIVTLKEWLTRIPDFSIAPGAQIQHKSGIVSGVQALPLVWDPATTKAV",
+    "positions": [
+      [
+        48
+      ],
+      [
+        190
+      ]
+    ],
+    "atoms": {
+      "A": {
+        "48": [
+          16.406,
+          -13.6785,
+          -7.686
+        ],
+        "190": [
+          -16.406,
+          13.6785,
+          7.686
+        ]
+      },
+      "B": {
+        "48": [
+          -16.4135,
+          -13.535,
+          7.6515
+        ],
+        "190": [
+          16.4135,
+          13.535,
+          -7.6515
+        ]
+      }
+    },
+    "distances": {
+      "A": 45.401885170111605,
+      "B": 45.21701712851037
+    },
+    "delta": -0.18486804160123427,
+    "change": "stable",
+    "source_states": {
+      "A": {
+        "path": "resources/remaining_tasks_20261110/pockets/3L61.cif",
+        "sha256": "445b939bfb363efeb502e34324a4a6db32358b6663b80096f630a3a9e8e31a93",
+        "pdb_id": "3L61",
+        "author_chain": "A",
+        "label_chain": "A"
+      },
+      "B": {
+        "path": "resources/remaining_tasks_20261110/pockets/3L62.cif",
+        "sha256": "a1f09cde3c726ccf547d3f50c8f280f2da1b2d99b9552e8c91771f286f6cd697",
+        "pdb_id": "3L62",
+        "author_chain": "A",
+        "label_chain": "A"
+      }
+    },
+    "source_candidate_id": "781e7cfaf90fdf73ffb296b5413bb5cf66596db49d262d9208a218472c72e9ee",
+    "literature": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3420169/",
+      "evidence": "Primary DEER study Fig. 1 and Methods choose S48 and S190 on opposing sides of the substrate-access channel; discussion distinguishes backbone CA from spin-label distance. Unlabeled C334A crystal structures from https://pmc.ncbi.nlm.nih.gov/articles/PMC2860182/ are compared here. No spin-label distances are treated as CA labels.",
+      "author_positions": [
+        [
+          48
+        ],
+        [
+          190
+        ]
+      ]
+    },
+    "origin": "prospective_second_wave_literature",
+    "common_CA_coverage": 0.8719806763285024,
+    "global_CA_rmsd": 0.2629811867750971,
+    "not_a_strict_opening_label": true,
+    "group": "functional_family/46b8fca0fc9ded15fa76",
+    "family_exposure": [],
+    "cohort": "external_functional_diagnostic"
+  }
+]

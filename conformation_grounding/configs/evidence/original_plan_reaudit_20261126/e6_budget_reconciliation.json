@@ -1,0 +1,261 @@
+{
+  "passed": true,
+  "protocol_sha256": "ec33bbd4f912ea0ac3e4d5f61b2d8afd0137f058f59cf48c1ab8bad534ba58ec",
+  "archive_sha256": "dd2a106e2b5ee9b8877e142e471b814c9091df74f00f3a8e3cbd00e492276557",
+  "completed_runs": 12,
+  "completed_generations": 2912,
+  "updates": 768,
+  "shared_schedules": true,
+  "shared_seed_initializations": true,
+  "equal_supervised_tokens": false,
+  "equal_FLOPs_established": false,
+  "training_logs": [
+    {
+      "arm": "single_state",
+      "seed": 17,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 58211,
+      "supervised_token_positions": 902,
+      "optimizer_update_wall_seconds": 770.3311387340073,
+      "initial_adapter_sha256": "ecb3b4986444cd0600ff234a0445e7579134100ad0f23fa5093d0cfebd0099fe",
+      "log_sha256": "fec26453bcb0be9973fba0bafade22c88c8f6d27dd12f55ef62970478efd82ea",
+      "archive_member": "e6_development100_20261120/units/a0s17/results/single_state/seed_17/training.json"
+    },
+    {
+      "arm": "single_state",
+      "seed": 27,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 58156,
+      "supervised_token_positions": 881,
+      "optimizer_update_wall_seconds": 905.8484076823806,
+      "initial_adapter_sha256": "85e12fc05b6285070135e67efecb84e7b694f137b6fe2e0baa14048a680b251a",
+      "log_sha256": "ada9a1eee8eaac4c86171999f9147a14e74e13b48327d820fe90b7db216aa3d3",
+      "archive_member": "e6_development100_20261120/units/a0s27/results/single_state/seed_27/training.json"
+    },
+    {
+      "arm": "single_state",
+      "seed": 7,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 58268,
+      "supervised_token_positions": 898,
+      "optimizer_update_wall_seconds": 1000.0048244799254,
+      "initial_adapter_sha256": "b8daf069be3cd99beae6caa1e22d3bf26bc98dac2bc87e81df369fe0d8c36dca",
+      "log_sha256": "cd75d181a56ed90f8c68d2413e790213276933789eb2c4ac0bbdba75a7f7a4b0",
+      "archive_member": "e6_development100_20261120/units/a0s7/results/single_state/seed_7/training.json"
+    },
+    {
+      "arm": "paired",
+      "seed": 17,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59335,
+      "supervised_token_positions": 1386,
+      "optimizer_update_wall_seconds": 725.9570478049573,
+      "initial_adapter_sha256": "ecb3b4986444cd0600ff234a0445e7579134100ad0f23fa5093d0cfebd0099fe",
+      "log_sha256": "469a23e73839b92b7887a123d9ca9c67ab18d617078cd2393f5022754c0297ca",
+      "archive_member": "e6_development100_20261120/units/a1s17/results/paired/seed_17/training.json"
+    },
+    {
+      "arm": "paired",
+      "seed": 27,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59281,
+      "supervised_token_positions": 1366,
+      "optimizer_update_wall_seconds": 622.8973999019945,
+      "initial_adapter_sha256": "85e12fc05b6285070135e67efecb84e7b694f137b6fe2e0baa14048a680b251a",
+      "log_sha256": "f0f71f20e3c6876de9b12185388fa896083acf75f7fb85ab75c516301b55a9c9",
+      "archive_member": "e6_development100_20261120/units/a1s27/results/paired/seed_27/training.json"
+    },
+    {
+      "arm": "paired",
+      "seed": 7,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59394,
+      "supervised_token_positions": 1384,
+      "optimizer_update_wall_seconds": 677.2859938048059,
+      "initial_adapter_sha256": "b8daf069be3cd99beae6caa1e22d3bf26bc98dac2bc87e81df369fe0d8c36dca",
+      "log_sha256": "32ad9ca21eeb5de799e2d1ae543f87c2cdac7c70263fbac2faba0f97c64ea026",
+      "archive_member": "e6_development100_20261120/units/a1s7/results/paired/seed_7/training.json"
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "seed": 17,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 119162,
+      "supervised_token_positions": 2772,
+      "optimizer_update_wall_seconds": 1446.7590300000738,
+      "initial_adapter_sha256": "ecb3b4986444cd0600ff234a0445e7579134100ad0f23fa5093d0cfebd0099fe",
+      "log_sha256": "6250430e2c23829b63f8b8ff2f6c79bfcd68e047fdadf78a3df5761fb293444b",
+      "archive_member": "e6_development100_20261120/units/a2s17/results/paired_plus_invariance/seed_17/training.json"
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "seed": 27,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 119155,
+      "supervised_token_positions": 2732,
+      "optimizer_update_wall_seconds": 1654.7440601611743,
+      "initial_adapter_sha256": "85e12fc05b6285070135e67efecb84e7b694f137b6fe2e0baa14048a680b251a",
+      "log_sha256": "cdfdde6e4d7115dbdd84f19e72d9fcf50d52351cf4a3e22d391f2eeae3234b94",
+      "archive_member": "e6_development100_20261120/units/a2s27/results/paired_plus_invariance/seed_27/training.json"
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "seed": 7,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 256,
+      "processed_input_and_teacher_forced_tokens": 119343,
+      "supervised_token_positions": 2768,
+      "optimizer_update_wall_seconds": 1439.667601830908,
+      "initial_adapter_sha256": "b8daf069be3cd99beae6caa1e22d3bf26bc98dac2bc87e81df369fe0d8c36dca",
+      "log_sha256": "1d44538a3e5214e6609387c4288182254069277ccba4ef1799acd84580aef1ec",
+      "archive_member": "e6_development100_20261120/units/a2s7/results/paired_plus_invariance/seed_7/training.json"
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "seed": 17,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59335,
+      "supervised_token_positions": 8195,
+      "optimizer_update_wall_seconds": 725.5014547613682,
+      "initial_adapter_sha256": "ecb3b4986444cd0600ff234a0445e7579134100ad0f23fa5093d0cfebd0099fe",
+      "log_sha256": "a0a069a93f9b0c63ac6a9e6233800849c5b0ac9fabece9fe1bb7999211d80e6f",
+      "archive_member": "e6_development100_20261120/units/a3s17/results/paired_plus_evidence/seed_17/training.json"
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "seed": 27,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59281,
+      "supervised_token_positions": 8150,
+      "optimizer_update_wall_seconds": 774.8460484064417,
+      "initial_adapter_sha256": "85e12fc05b6285070135e67efecb84e7b694f137b6fe2e0baa14048a680b251a",
+      "log_sha256": "4815d5648e3680f3d5bf066484f7aa0a639179ad7a0603a8678745297c9a75f6",
+      "archive_member": "e6_development100_20261120/units/a3s27/results/paired_plus_evidence/seed_27/training.json"
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "seed": 7,
+      "updates": 64,
+      "unique_questions": 128,
+      "forward_examples": 128,
+      "processed_input_and_teacher_forced_tokens": 59394,
+      "supervised_token_positions": 8195,
+      "optimizer_update_wall_seconds": 737.4278848334216,
+      "initial_adapter_sha256": "b8daf069be3cd99beae6caa1e22d3bf26bc98dac2bc87e81df369fe0d8c36dca",
+      "log_sha256": "fb47ff2ad2ef403885d2e1c4099e8f8ab99316c21543e417928c4905ba05080d",
+      "archive_member": "e6_development100_20261120/units/a3s7/results/paired_plus_evidence/seed_7/training.json"
+    }
+  ],
+  "arms": {
+    "single_state": {
+      "forward_examples": {
+        "mean": 256,
+        "minimum": 256,
+        "maximum": 256
+      },
+      "processed_input_and_teacher_forced_tokens": {
+        "mean": 58211.666666666664,
+        "minimum": 58156,
+        "maximum": 58268
+      },
+      "supervised_token_positions": {
+        "mean": 893.6666666666666,
+        "minimum": 881,
+        "maximum": 902
+      },
+      "optimizer_update_wall_seconds": {
+        "mean": 892.0614569654377,
+        "minimum": 770.3311387340073,
+        "maximum": 1000.0048244799254
+      }
+    },
+    "paired": {
+      "forward_examples": {
+        "mean": 128,
+        "minimum": 128,
+        "maximum": 128
+      },
+      "processed_input_and_teacher_forced_tokens": {
+        "mean": 59336.666666666664,
+        "minimum": 59281,
+        "maximum": 59394
+      },
+      "supervised_token_positions": {
+        "mean": 1378.6666666666667,
+        "minimum": 1366,
+        "maximum": 1386
+      },
+      "optimizer_update_wall_seconds": {
+        "mean": 675.3801471705859,
+        "minimum": 622.8973999019945,
+        "maximum": 725.9570478049573
+      }
+    },
+    "paired_plus_invariance": {
+      "forward_examples": {
+        "mean": 256,
+        "minimum": 256,
+        "maximum": 256
+      },
+      "processed_input_and_teacher_forced_tokens": {
+        "mean": 119220,
+        "minimum": 119155,
+        "maximum": 119343
+      },
+      "supervised_token_positions": {
+        "mean": 2757.3333333333335,
+        "minimum": 2732,
+        "maximum": 2772
+      },
+      "optimizer_update_wall_seconds": {
+        "mean": 1513.7235639973853,
+        "minimum": 1439.667601830908,
+        "maximum": 1654.7440601611743
+      }
+    },
+    "paired_plus_evidence": {
+      "forward_examples": {
+        "mean": 128,
+        "minimum": 128,
+        "maximum": 128
+      },
+      "processed_input_and_teacher_forced_tokens": {
+        "mean": 59336.666666666664,
+        "minimum": 59281,
+        "maximum": 59394
+      },
+      "supervised_token_positions": {
+        "mean": 8180,
+        "minimum": 8150,
+        "maximum": 8195
+      },
+      "optimizer_update_wall_seconds": {
+        "mean": 745.9251293337438,
+        "minimum": 725.5014547613682,
+        "maximum": 774.8460484064417
+      }
+    }
+  },
+  "limitation": "These are matched-question and matched-update ablations; no strict equal-supervision-token or equal-FLOPs causal claim. Wall-time excludes loading, inference and any failed predecessor jobs."
+}

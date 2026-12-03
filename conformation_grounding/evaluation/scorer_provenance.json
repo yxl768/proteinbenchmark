@@ -1,0 +1,118 @@
+[
+  {
+    "source": "conformation_grounding/evaluate.py",
+    "source_sha256": "d81fb9489e86e676d9b908724093cd83158249572d7f9fb6f4b00d2b2e7ed33d",
+    "definitions": [
+      "numeric",
+      "evidence_ok",
+      "score"
+    ],
+    "extracted_sha256": "28e540751eb25cfcc01cf80b113075175a2b3c1312a1b485b255c70e88eddf83",
+    "module": "code/frozen/contact.py"
+  },
+  {
+    "source": "conformation_grounding/run.py",
+    "source_sha256": "19ae7ed3f8e341f3345b48e7ba149b54ab8b9449aa29c4e86bbb59b8fca0b7aa",
+    "definitions": [
+      "extract_json"
+    ],
+    "extracted_sha256": "3ba3e77dd6e963419b89d5a41a0a03594570bc908f057d9791c8848fed682c2e",
+    "module": "code/frozen/parse.py"
+  },
+  {
+    "source": "experiments/gap_closure_20261127/strong_panel.py",
+    "source_sha256": "b918ddc598b1680d5726ae649ab40651665fc635730b8a01f32217f1e482af5a",
+    "definitions": [
+      "keyed",
+      "pair_rows",
+      "metric"
+    ],
+    "extracted_sha256": "c02d78d169122be1b4b11907055879ced16a2e4928f4522eb8f31f253e86c0f1",
+    "module": "code/frozen/pairs.py"
+  },
+  {
+    "source": "evaluation/score_distance_panel_20261129.py",
+    "source_sha256": "f97b0fbd8d9487b3d6f04090fd90c0e31b81624aa82e0fd1605cdff1f79b0edb",
+    "definitions": [
+      "METRICS",
+      "assessed",
+      "interval",
+      "wilson",
+      "summarize",
+      "consistency"
+    ],
+    "extracted_sha256": "b37d65b2ca74e7fe1692a6bd1d90d283036a76b3e280fde903fb4ce64f6b8361",
+    "module": "code/frozen/distance_metrics.py"
+  },
+  {
+    "source": "evaluation/supplementary_metrics_20261113.py",
+    "source_sha256": "9449fca31859b9032a80bb5d8bf08242cf3a4f11c4e75e07e59e58ab5c32a611",
+    "definitions": [
+      "METRICS",
+      "strict_object",
+      "finite",
+      "near",
+      "atom_pair",
+      "describe",
+      "difference",
+      "single_pairs",
+      "summarize"
+    ],
+    "extracted_sha256": "f537aae8e839846c42eab6d35d7e9c5e1cd2c5958ff444635b76f3b0272744a2",
+    "module": "code/frozen/metrics.py"
+  },
+  {
+    "source": "cluster/e6_train_20261111.py",
+    "source_sha256": "e383614e9618035680341a8e72dc9550d8b5274f73b1cbce484fd560983ef54d",
+    "definitions": [
+      "move_input"
+    ],
+    "extracted_sha256": "096a32b7c44b71eec8753793f8846a410f865a23e772d28e85eb7feab3540ff6",
+    "module": "code/frozen/motion.py"
+  },
+  {
+    "source": "evaluation/score_e6_20261113.py",
+    "source_sha256": "fe7d28fa77dfdbe54b0de776bdfde6b799695898e472b4bd934dcc4afb75358e",
+    "definitions": [
+      "score_row"
+    ],
+    "extracted_sha256": "401a09a03269c6029dea58fb473428caee324052d1037bb3bc3f3d63e457bdae",
+    "module": "code/frozen/e6.py"
+  },
+  {
+    "source": "evaluation/score_pocket_qa_20261114.py",
+    "source_sha256": "2f4d28eb2406aa597438c8cc0f182d659874e653e69ee41efe2bd4720317aca6",
+    "definitions": [
+      "score"
+    ],
+    "extracted_sha256": "db09bd3590eca08598e1b2fc4038d21dcd8c572e82c99e6cc1318737b24af2af",
+    "module": "code/frozen/pocket.py"
+  },
+  {
+    "source": "review/missing_experiments_20261126/score_bsa26.py",
+    "source_sha256": "9cf66d4c707a43b87819397fa258e11ea1850d49fa4028f9bfed79c9b78a73e1",
+    "definitions": [
+      "FIELDS",
+      "KEYS",
+      "strict_object",
+      "finite",
+      "grade"
+    ],
+    "extracted_sha256": "c660727542121a8eaab90e90618c61001539351adce883fc52e48222f1d1e6fd",
+    "module": "code/frozen/bsa.py"
+  },
+  {
+    "source": "evaluation/compositional_audit_20261114.py",
+    "source_sha256": "d7c90bc543815538283b7fb584ff2578062b4bdebdd7679da0d153a31f2f7ec3",
+    "definitions": [
+      "distance",
+      "angle",
+      "scalar_sign",
+      "reconstruct",
+      "equivalent",
+      "assess"
+    ],
+    "extracted_sha256": "c0a4e2c4198b64b04649e6fe192d5a3528e76ab7018d2d3fbec2db024bbc370c",
+    "module": "code/frozen/composition.py"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "manifest": {
+    "status": "assembly_in_progress"
+  },
+  "geometry": {
+    "counts": {
+      "contact_distances": 4012,
+      "distance_state_distances": 629,
+      "functional_state_distances": 106,
+      "gpt_distance_controls_state_distances": 372
+    },
+    "max_distance_error": 7.105427357601002e-15,
+    "train_test_group_overlap": 0
+  },
+  "answers": {
+    "contact": {
+      "answer_records": 12036,
+      "models": 3,
+      "raw_scores_recomputed": true
+    },
+    "distance": {
+      "answer_records": 2060,
+      "models": 4,
+      "raw_scores_recomputed": true
+    },
+    "functional": {
+      "answer_records": 344,
+      "models": 4,
+      "raw_scores_recomputed": true
+    },
+    "gpt_distance_controls": {
+      "answer_records": 248,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "fullchain": {
+      "answer_records": 256,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "training": {
+      "answer_records": 2912,
+      "models": 13,
+      "raw_scores_recomputed": true
+    },
+    "bsa_six_groups": {
+      "answer_records": 36,
+      "models": 1,
+      "raw_scores_recomputed": true
+    }
+  },
+  "answer_records": 17892,
+  "probes": {
+    "heads": 28,
+    "states_per_head": 4012,
+    "predictions_exact": true
+  },
+  "training_verified": true,
+  "python": "3.13.5",
+  "numpy": "2.5.3",
+  "raw_structures": {
+    "files": 438,
+    "pairs": 223,
+    "state_labels": 4012,
+    "parsers": [
+      "Gemmi",
+      "Bio.PDB.MMCIF2Dict"
+    ],
+    "parser_coordinate_max_error": 0.0,
+    "label_distance_max_error": 7.105427357601002e-15,
+    "full_chemical_sequences_equal": true
+  }
+}

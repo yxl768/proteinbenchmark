@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-20",
+  "scope": "Expanded E6 contact diagnostic, matched against the original 64 questions from 32 groups.",
+  "arms": [
+    "single_state",
+    "paired",
+    "paired_plus_invariance",
+    "paired_plus_evidence"
+  ],
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "optimizer_updates": 64,
+  "independent_pairs_per_update": 2,
+  "training_questions": 942,
+  "training_groups": 17,
+  "validation_questions": 82,
+  "validation_groups": 4,
+  "selection": "Original 606 development rows and their group roles retained. New 418 questions encoded with the same frozen ESM3 weights. See input_protocol for original/new family assignments. Validation excluded from optimization. Inputs in question-ID order, before sampling.",
+  "training": "Last four language layers, rank8 alpha16 LoRA on q_proj/v_proj/in_proj_qkv/in_proj_z; original Qwen3.5-9B and ESM3 encoder frozen. FP32 base and adapters. AdamW lr0.0001 weight_decay0.01, clip norm1, no scheduler. Reset base-equivalent zero B and same seeded A for every arm. No published Fold2Reason weights.",
+  "loss": "Mean categorical answer-token CE. Single arm: average four state losses from the same two pairs; other arms: average two paired losses, including answer_A/answer_B/change. Invariance: average original/transformed categorical CE plus 0.1 symmetric KL at categorical target-token positions. Evidence: categorical CE plus 0.25 mean CE over numeric distances and atom-reference token spans. All teacher-forced categorical fields precede evidence fields, preventing evidence-to-answer leakage.",
+  "invariance": "Fixed proper 90-degree z rotation, translation [11,-7,3] angstrom and bijective chain/residue renaming (chain7, position+503). Original ESM3 codes retained; this tests decoder invariance to equivalent explicit inputs, not a claim that the encoder was re-run on every augmentation.",
+  "matching": "Same 128 unique question pairs per seed, update count, initialization, optimizer and 128-token generation cap. Single/paired supervision naturally differs in token count and additional losses; actual supervised tokens, forward calls and timings are recorded rather than asserted identical.",
+  "evaluation": {
+    "questions": 64,
+    "conservative_groups": 32,
+    "conditions": [
+      "single_A",
+      "single_B",
+      "paired"
+    ],
+    "invariance_conditions": [
+      "se3",
+      "renumber"
+    ],
+    "invariance_questions": 16,
+    "invariance_groups": 8,
+    "requests": 224,
+    "source": "Existing frozen 27B diagnostic IDs, all 128 states supported by the locked ESM3 cache; no new blind-test claim.",
+    "decoding": "FP32 CPU, greedy, max_new_tokens128, batch8, no truncation, same prompts for base and all trained arms."
+  },
+  "execution": "Each arm and seed runs once in a private Slurm freecpuQ directory, no shared mutable checkpoints. One fresh common base under single_state/seed7. Same 64 updates, FP32 CPU, 128 unique training questions per run, same 224 heldout prompts as the original.",
+  "profile_evidence": {
+    "job": "20524668",
+    "state": "COMPLETED",
+    "elapsed_seconds": 516,
+    "optimizer_steps": 2,
+    "step_seconds": [
+      17.706351945998904,
+      7.147653204003291
+    ],
+    "gpu_seconds": 0
+  },
+  "source_questions": 1024,
+  "source_pairs": 100,
+  "source_groups": 21,
+  "original_runner_sha256": "e383614e9618035680341a8e72dc9550d8b5274f73b1cbce484fd560983ef54d",
+  "operational_runner_sha256": "82985451c578381e10711281784c6d6bf490c20f8023da11e7b79972305cb48e",
+  "schedules_sha256": "98e8629599a999dbe45f93e5804366d841a1c8b692dae91392443e05e806f434",
+  "new_questions_sampled_per_seed": {
+    "7": 53,
+    "17": 59,
+    "27": 61
+  },
+  "input_protocol_sha256": "97f4ac238448ad0d2ff1f2c2fa6c14a809fa4b17b60c956e72e700f7e20b41d2"
+}

@@ -1,0 +1,32 @@
+{
+  "all_primary_and_neighbor_checks": {
+    "aperture": true,
+    "directions_all": true,
+    "local_atoms": true,
+    "primary_volume": true
+  },
+  "aperture": {
+    "R": 10.412619518641794,
+    "T": 9.271288320400785
+  },
+  "chemistry": {
+    "R": {
+      "disulfide_topology": [],
+      "quarantine_reasons": []
+    },
+    "T": {
+      "disulfide_topology": [],
+      "quarantine_reasons": []
+    }
+  },
+  "full_grid_comparisons": 24,
+  "measurements_equal": true,
+  "passed": true,
+  "raw_CIF_sha256": "ca796d2b72141d1ec7bff29df8bf840108701802b8837b752c6f8417eef3a9cc",
+  "source_sha256": "5aa56222dd9815c1dab916fe4182cb393a721ef2dc4bbb17d2bb1c153d494873",
+  "thresholds": {
+    "(40, 0.15)": true,
+    "(50, 0.2)": true,
+    "(60, 0.25)": true
+  }
+}

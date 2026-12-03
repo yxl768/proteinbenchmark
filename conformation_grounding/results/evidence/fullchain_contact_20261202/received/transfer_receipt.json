@@ -1,0 +1,23 @@
+{
+  "array_job": "20646904",
+  "array_status": "COMPLETED",
+  "completed_shards": 4,
+  "expected_responses": 256,
+  "completed_responses": 256,
+  "responses_per_shard": [64, 64, 64, 64],
+  "remote_archive": "/public/home/hpc8205250602/fullchain_contact_20261202/responses.zip",
+  "remote_completed_at": "2026-12-02T23:29:21.748002+08:00",
+  "remote_sha256": "685596465a28b62479b1733584731cbc94955ea48af5f935341381eaaf8930f7",
+  "local_sha256": "685596465a28b62479b1733584731cbc94955ea48af5f935341381eaaf8930f7",
+  "local_bytes": 139330,
+  "local_crc_verified": true,
+  "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+  "source": "C:/Users/22573/Downloads/未确认 365941.crdownload",
+  "transport": "A complete local copy of the sidebar download was independently verified against the CSU SHA-256 before scoring.",
+  "sacct": [
+    "20646904_0|COMPLETED|2026-12-02T21:28:21|2026-12-02T21:40:32|0:0",
+    "20646904_1|COMPLETED|2026-12-02T22:19:41|2026-12-02T22:26:31|0:0",
+    "20646904_2|COMPLETED|2026-12-02T23:11:46|2026-12-02T23:27:41|0:0",
+    "20646904_3|COMPLETED|2026-12-02T23:22:43|2026-12-02T23:29:22|0:0"
+  ]
+}

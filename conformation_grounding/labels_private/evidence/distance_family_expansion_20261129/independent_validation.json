@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "questions": 86,
+  "parsers": [
+    "Gemmi",
+    "Bio.PDB.MMCIF2Dict"
+  ],
+  "distance_methods": [
+    "NumPy means and norm",
+    "Python math.fsum means and scalar squared sum"
+  ],
+  "max_raw_error": 3.2862601528904634e-14,
+  "max_rounding_error": 2.208460350061614e-05,
+  "human_review_completed": false
+}

@@ -1,0 +1,22 @@
+{
+  "design_sha256": "d94d557cb896d353e28c60b424797f6e880a6cb28862e78ced93d183393e603a",
+  "selected_questions_sha256": "b747dc0452cbc0b93c4018a95311f201b082091178ae722a2b02b097c0e75cc6",
+  "target_commitment_sha256": "277864b22bbfd7dd2d88940b178417f3788ad05b542bb39a5ed0daa5dc82d6f8",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "model": "Qwen3.5-9B",
+  "dtype": "float32",
+  "do_sample": false,
+  "max_new_tokens": 8,
+  "requests": 150,
+  "proteins": 50,
+  "conditions": [
+    "coordinates",
+    "distances",
+    "sequence"
+  ],
+  "files": {
+    "runner.py": "3c8c4ef706afe49c93ad250236dfc10bfbb35b98da2f9215e5bceca92b1ec73f",
+    "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+    "requests.jsonl": "02419888574d52b7e04d2dd2a0a316d1d74894f1c82e0ffe055bf2b36617b622"
+  }
+}

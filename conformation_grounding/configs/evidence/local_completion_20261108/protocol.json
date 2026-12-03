@@ -1,0 +1,18 @@
+{
+  "scope": "Post hoc follow-up on the frozen 2026-10-26 paper-core split. Local CPU only.",
+  "native_probe": {
+    "train": "Screen all 57 main-development pairs. In BOTH states each retained sequence position must have a unique, finite, fully occupied model-1 N, CA, C and O of the expected standard amino acid with no alternate identifier. Use maximal common contiguous spans of at least 48 residues. Split spans over 512 into 512-residue windows at stride 256 with a final end-anchored window. Use the first qualifying window containing both query endpoints. Use every qualifying question once.",
+    "test": "All questions of the frozen native-eligible heldout cohort, with the exact whole-chain PDB bytes supplied to the QA backend. Verify the digest of a fresh export from mmCIF.",
+    "encoding": "Nine frozen Prot2Chat ProteinMPNN modules on CPU FP32. Reset Python/NumPy/PyTorch seeds to 20261008 per structure. No query, labels or targets enter the encoder. Fixed random normal matrix (1152 x 32, seed 20261108, scaled by sqrt(1152)); project each residue, concatenate absolute difference and elementwise product for the two requested residues.",
+    "comparisons": "Train only on admitted development questions. Endpoint linear; endpoint MLP32 seeds 7,17,27 plus majority vote; whole-segment mean and standard deviation linear; within-development-block shuffled target linear; amino-acid/relative-position linear; wrong residue addresses served to the unchanged endpoint linear head (both endpoints cyclically shifted half a span, with one extra shift if this would reproduce the unordered pair). Exact C-alpha distance as a tool control.",
+    "fit": "Reuse group/pair/state-balanced weights, development-only mean and standard deviation, full-batch logistic loss, 400 steps, lr 0.1, L2 0.0001, zero linear initialization. No tuning. Each seed and ensemble reported.",
+    "score": "Both-state correctness, all/changed/stable, micro and question-within-pair then pair-within-full-pool-conservative-block then equal-block macro. 5000 paired block bootstrap draws, seed 20261106. Exploratory contrasts: endpoint linear minus wrong address and minus pooled. No interval with fewer than two blocks."
+  },
+  "geometry": "Frozen geometry backend on the full heldout set, all 11 input conditions; the reference protocol specifies abstention for sequence-only and missing atom requests.",
+  "temporal": {
+    "source": "Earliest public Structure model revision date recorded in the raw mmCIF. Date when both states were public is the later of their first dates. Unknown dates retained as unknown. Report separately if both structures first appeared since 2020-01-01.",
+    "bands": ["through 2014", "2015-2019", "2020 onwards", "unknown"],
+    "readouts": ["9B frozen coordinate QA", "ESM3 frozen endpoint linear", "DPLM2 tokenizer frozen endpoint linear", "DPLM2 multimodal frozen endpoint linear"],
+    "score": "All 2006 frozen questions, original unsupported rows count as failure. Fixed scores, no refitting. Report pair/block denominators, micro, macro and 95% block bootstrap within each stratum. Date is a descriptive stratum, not a known pretraining cutoff."
+  }
+}

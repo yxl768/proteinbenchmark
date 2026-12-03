@@ -1,0 +1,114 @@
+[
+  {
+    "arm": "single_state",
+    "metric": "labels_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 53,
+    "macro": 0.2760416666666667,
+    "ci95": [
+      0.18229166666666666,
+      0.38020833333333337
+    ]
+  },
+  {
+    "arm": "single_state",
+    "metric": "complete_answer_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 4,
+    "macro": 0.020833333333333332,
+    "ci95": [
+      0.0,
+      0.05208333333333333
+    ]
+  },
+  {
+    "arm": "paired",
+    "metric": "labels_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 58,
+    "macro": 0.30208333333333337,
+    "ci95": [
+      0.19270833333333331,
+      0.421875
+    ]
+  },
+  {
+    "arm": "paired",
+    "metric": "complete_answer_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 4,
+    "macro": 0.020833333333333332,
+    "ci95": [
+      0.0,
+      0.057291666666666664
+    ]
+  },
+  {
+    "arm": "paired_plus_invariance",
+    "metric": "labels_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 57,
+    "macro": 0.296875,
+    "ci95": [
+      0.18229166666666669,
+      0.4166666666666667
+    ]
+  },
+  {
+    "arm": "paired_plus_invariance",
+    "metric": "complete_answer_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 4,
+    "macro": 0.020833333333333332,
+    "ci95": [
+      0.0,
+      0.057291666666666664
+    ]
+  },
+  {
+    "arm": "paired_plus_evidence",
+    "metric": "labels_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 49,
+    "macro": 0.2552083333333333,
+    "ci95": [
+      0.15104166666666666,
+      0.36979166666666663
+    ]
+  },
+  {
+    "arm": "paired_plus_evidence",
+    "metric": "complete_answer_correct",
+    "n": 192,
+    "questions": 64,
+    "seeds": 3,
+    "groups": 32,
+    "correct": 5,
+    "macro": 0.026041666666666664,
+    "ci95": [
+      0.0,
+      0.0625
+    ]
+  }
+]

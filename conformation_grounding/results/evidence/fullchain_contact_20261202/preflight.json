@@ -1,0 +1,71 @@
+{
+  "questions": 64,
+  "groups": 32,
+  "requests": 256,
+  "requests_by_scope": {
+    "local": 128,
+    "full_chain": 128
+  },
+  "coordinate_rows": {
+    "local": {
+      "min": 6,
+      "median": 10.0,
+      "max": 10
+    },
+    "full_chain": {
+      "min": 79,
+      "median": 208.0,
+      "max": 849
+    }
+  },
+  "packet_sha256": "8bdaf42785f9bcd94eb6820a28be79905903237bb24ead217da3d267cb23d220",
+  "packet_manifest_sha256": "e0ea43dbf084f263398eab07d290c2b7944513ca852a9f31434f1e4625f06f6c",
+  "targets_sha256": "a24f8419b14b4c2dcc46c7f9d1d528a89afac1920f778fc46828e548696c2889",
+  "source_sha256": {
+    "review/scale_extension_20261129/strong/qwen35_27b_bf16_archived_anchor.pair_scores.jsonl": "713c92f9efc2cfa18ec139a0b55b9a0edf0546989d3a7d434a9fca2830872702",
+    "experiments/scale_extension_20261129/strong_requests.jsonl": "8e7149a7e2321067f62098c9650a91cff65df1addfec6e5e6693b36b3552a90f",
+    "review/scale_extension_20261129/strong/targets_private.jsonl": "971109641c416be9a673c6c0cf88fc1d4eae93223c9152fcbecb066e8f24bc4e",
+    "datasets/expanded_v2/data_manifest/pilot_manifest.jsonl": "689dee99172bae4bc65d5855938eb478fa6c94832d8329cbd201e09fbd611e4d",
+    "datasets/expanded_v2/structures/normalized/pair_0038.json": "a087606a73c62a8b779a9e0fe41e6127b351c465cc2708f42c35de1fbd39b517",
+    "datasets/expanded_v2/structures/normalized/pair_0061.json": "bcd1b7fec7057d7e55b12492bf6b347e637c0475462e25680a70e14810929542",
+    "datasets/expanded_v2/structures/normalized/pair_0111.json": "715e283309fe996e9940c0a26bb3fb77feb43ef6b5c5f277ae52bdf85112bf3d",
+    "datasets/rcsb_release_20261025/data_manifest/pilot_manifest.jsonl": "aaf8faf2dc402709e4074d580da0ac6d98c2c73ed806aab3c6f1b39414369f5b",
+    "datasets/rcsb_release_20261025/structures/normalized/r4_pair_0006.json": "07a97c11627b1c56e819f87ace55481356aae5f9fc9718d38e666d087caf8f18",
+    "datasets/rcsb_release_20261025/structures/normalized/r4_pair_0014.json": "95bcecbccd7cafd7de6cd559599052bd1966880c9a35959219580c73490cf48a",
+    "datasets/rcsb_release_20261025/structures/normalized/r4_pair_0019.json": "405cb05ed469b729eb8152d98e4e97be90c804c15b603c2bad83bdbf96e01da6",
+    "datasets/rcsb_release_20261025/structures/normalized/r4_pair_0024.json": "139ca08a22e3cafe59c728c0d1cf01510d2360584a8a56cc96235f7fd79fd0bb",
+    "datasets/rcsb_release_r6_20261026/data_manifest/pilot_manifest.jsonl": "2050330393b277195064136fd98ad9afa2bc19fe998e867a46337f53441380b9",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0003.json": "109774501dafd73072f1f3b7f03973794438f2ca0060e8af10278d62b0e02c7a",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0017.json": "3ba3cb25432dc419bf519726b8b9a1122dbdaba623981957ae89765bc846164e",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0034.json": "8d12f96f365189dcd7dd482d9912b059fc9965d307514dc3137f1be3e4983cf9",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0037.json": "e6e88d56ab09965550f58c7f0de83caf3626e3a34c05d7238c50b3f9a7a0e2ab",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0038.json": "df0ec91d92eccb59f78f8ead7ae94c331ea30f6405f75f61e0a22b6dc53ea9dd",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0040.json": "ca235e290ea13e9fb39b6998d15a670378e556e10ac41fc1dca68db4d977a5ae",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0044.json": "a5e4eb2a09b3f6973461ca02b252a470adf50ffd7de4829ddb159931b5ed2b85",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0057.json": "a5c843ade855b22fcafa34de4f2a866f2d4570fa235e6dd294ef1dc38e2d3cad",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0059.json": "36dcff0a170b129675a4f8647c1e2e7f87afbf8db5a7adac0a4529e5c294f802",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0067.json": "1d793c69e6812891c9c7477cfd16cf4ab9cb9974aad5dea7287372ea45edc0b7",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0073.json": "962472c1d70254d601694035585699a727f55cbdcac4bca8b75abf4b1587a925",
+    "datasets/rcsb_release_r6_20261026/structures/normalized/r6_pair_0075.json": "38e41ca00f2035d0fa45536ce213954608d5f6348e651dbae4f2d6d5e8c0b78b",
+    "datasets/rcsb_release_v3_20261025/data_manifest/pilot_manifest.jsonl": "face6a05edcf94b3b31b86a6d8339ce9053fb546be91914c6983e6c76b14d620",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0008.json": "8937510cad78f916056015400fecad8715391421abd02ee9628ab55694570c9b",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0015.json": "d80c7182fcf774da8a921a36532d98d5ba18809894224964143f43d9c08c2a35",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0042.json": "cefe7d0e44ec089258cdef3e3e8d5d248992aba2dad151cbb08ef5ff3d7ad423",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0046.json": "1edc6bb4b9a6039cb9a8a489fd10d218515d2344cf4a2493cccb91c6aa664b7e",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0081.json": "637a94bdf2392eda4864d2a44018f808a81a3a68d11cbafeee0951fae304b330",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0099.json": "dd85725ed15e8e8ee65ad008ea3e9c1163b6aa288e9e716ea19b0379d43ef659",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0113.json": "64a09d2d53bb9d0f4ef85777adef08858aa978b4baa314af52d3f43bfb33761f",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0119.json": "f99cf4582682c0016f270b675f447f97a4fb018509de345d7cd5724047f1d810",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0123.json": "2862083eab1d8adaa5af059b199e44ac1924e9cc39895620d9e3370c91499407",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0130.json": "4fa46f2698cf219bb72add7457f047c29a215bda21fb562d4ea397f70d207ed2",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0263.json": "2f102e72323662efbd3c1fa218f5822f64bff7a5604e1493f9189c814e57f48a",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0268.json": "3e59f3662ee8880ed17b8e3435fc6206adbf4b542c5269a66438caf2b46193c1",
+    "datasets/rcsb_release_v3_20261025/structures/normalized/r5_pair_0282.json": "72bd4d45fd1b17ab12d117eb6993c7606b4c46f395530de2e07c7e8c1a8c40b8"
+  },
+  "shard_prompt_chars": [
+    437297,
+    436866,
+    414143,
+    415816
+  ]
+}

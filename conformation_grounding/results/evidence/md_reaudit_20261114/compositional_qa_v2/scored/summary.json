@@ -1,0 +1,2059 @@
+{
+  "complete": true,
+  "scheduled": 298,
+  "actual_responses": 298,
+  "requests_sha256": "348443ff4fdabd1b125110bd754aaf41d9d545ed24b1159c7bc1ea3f9782b429",
+  "scorer_sha256": "d7c90bc543815538283b7fb584ff2578062b4bdebdd7679da0d153a31f2f7ec3",
+  "results": [
+    {
+      "task": "contact_conjunction",
+      "condition": "coordinates",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 15,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.9375,
+          "group_macro": 0.9375,
+          "ci95": [
+            0.8125,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 3,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.1875,
+          "group_macro": 0.1875,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_conjunction",
+      "condition": "facts",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 13,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.8125,
+          "group_macro": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 1,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0625,
+          "group_macro": 0.0625,
+          "ci95": [
+            0.0,
+            0.1875
+          ]
+        },
+        "evidence_correct": {
+          "success": 13,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.8125,
+          "group_macro": 0.8125,
+          "ci95": [
+            0.625,
+            1.0
+          ]
+        },
+        "complete_correct": {
+          "success": 1,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0625,
+          "group_macro": 0.0625,
+          "ci95": [
+            0.0,
+            0.1875
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_conjunction",
+      "condition": "missing_B",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_conjunction",
+      "condition": "se3",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 2,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": [
+            0.0,
+            0.3125
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_conjunction",
+      "condition": "sequence",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "evidence_correct": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "complete_correct": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_conjunction",
+      "condition": "swapped",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 3,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.1875,
+          "group_macro": 0.1875,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "coordinates",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 9,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.5625,
+          "group_macro": 0.5625,
+          "ci95": [
+            0.3125,
+            0.8125
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "facts",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 12,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.75,
+          "group_macro": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ]
+        },
+        "evidence_correct": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "complete_correct": {
+          "success": 12,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.75,
+          "group_macro": 0.75,
+          "ci95": [
+            0.5625,
+            0.9375
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "missing_B",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "se3",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 5,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.3125,
+          "group_macro": 0.3125,
+          "ci95": [
+            0.125,
+            0.5625
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "sequence",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "contact_ranking",
+      "condition": "swapped",
+      "metrics": {
+        "json_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "schema_valid": {
+          "success": 16,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "labels_correct": {
+          "success": 3,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.1875,
+          "group_macro": 0.1875,
+          "ci95": [
+            0.0,
+            0.375
+          ]
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 16,
+          "groups": 16,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "task": "interface_BSA",
+      "condition": "missing_B_surface_facts",
+      "metrics": {
+        "json_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_BSA",
+      "condition": "missing_all_surface_facts",
+      "metrics": {
+        "json_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_BSA",
+      "condition": "same_A_surface_facts",
+      "metrics": {
+        "json_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_BSA",
+      "condition": "surface_facts",
+      "metrics": {
+        "json_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 1,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.5,
+          "group_macro": 0.5,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_BSA",
+      "condition": "swapped_surface_facts",
+      "metrics": {
+        "json_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 2,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 2,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "coordinates",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 3,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.375,
+          "group_macro": 0.375,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "facts",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 7,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.875,
+          "group_macro": 0.875,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 7,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.875,
+          "group_macro": 0.875,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 7,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.875,
+          "group_macro": 0.875,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 7,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.875,
+          "group_macro": 0.875,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "missing_B",
+      "metrics": {
+        "json_valid": {
+          "success": 6,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.75,
+          "group_macro": 0.75,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 1,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "se3",
+      "metrics": {
+        "json_valid": {
+          "success": 7,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.875,
+          "group_macro": 0.875,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "sequence",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_angle",
+      "condition": "swapped",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 1,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "coordinates",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 3,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.375,
+          "group_macro": 0.375,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "facts",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 6,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.75,
+          "group_macro": 0.75,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "missing_B",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 4,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.5,
+          "group_macro": 0.5,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 2,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.25,
+          "group_macro": 0.25,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "se3",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 1,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 1,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 1,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.125,
+          "group_macro": 0.125,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "sequence",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 4,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.5,
+          "group_macro": 0.5,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 4,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.5,
+          "group_macro": 0.5,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 4,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.5,
+          "group_macro": 0.5,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "task": "interface_count",
+      "condition": "swapped",
+      "metrics": {
+        "json_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "schema_valid": {
+          "success": 8,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 1.0,
+          "group_macro": 1.0,
+          "ci95": null
+        },
+        "labels_correct": {
+          "success": 3,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.375,
+          "group_macro": 0.375,
+          "ci95": null
+        },
+        "evidence_correct": {
+          "success": 3,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.375,
+          "group_macro": 0.375,
+          "ci95": null
+        },
+        "complete_correct": {
+          "success": 3,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.375,
+          "group_macro": 0.375,
+          "ci95": null
+        },
+        "missing": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        },
+        "at_token_limit": {
+          "success": 0,
+          "denominator": 8,
+          "groups": 2,
+          "micro": 0.0,
+          "group_macro": 0.0,
+          "ci95": null
+        }
+      }
+    }
+  ]
+}

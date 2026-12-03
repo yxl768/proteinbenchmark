@@ -1,0 +1,13 @@
+{
+  "native_state_labels_checked": 888,
+  "real_structure_feature_shards": 176,
+  "native_state_predictions_recomputed": 2336,
+  "ensemble_state_votes": 292,
+  "full_pool_readouts_checked": 4,
+  "original_decoded_endpoint_observations": 584,
+  "primary_sources": {
+    "native_output": "e19ae66fe9a76f1b07e003fc52398ad473f83b4548e75fe8412855569f1631dd",
+    "reconstruction_lock": "92f2866a0552ad8e51b05f4f7c10b6831d4024b26a5afb8a655129403a939b8b",
+    "qa": "70e3aea722175b0854951fa4c140194ae7509e6a4bebc8b3792bae92c02cee93"
+  }
+}

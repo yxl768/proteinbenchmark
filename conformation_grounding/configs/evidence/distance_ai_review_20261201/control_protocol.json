@@ -1,0 +1,45 @@
+{
+  "analysis": "Post hoc same-question controls. Fixed archived representative IDs; no choice based on model answers.",
+  "review_sha256": "8bd3c36f9a0556a71df16dba55365ad87b4eb3ac0f3dda51a6f1322ad4bb5447",
+  "review_policy_sha256": "aaf3a492819f19fbf8211b933fb7786b1a1169e1c8b77680a7095e26426f25d1",
+  "source_requests_sha256": {
+    "functional_panel_expansion_20261129": "34f43946e498ff9123e55695dfa7f6897c2afd0961dfb73f8e11a90285531868",
+    "functional_wave2_20261130": "50dfee785c2271c8ef1bc69dd364d84bc3dbeb13c8911bc8c34169dfd4a281c2",
+    "functional_wave3_20261130": "e46fa8d385e881823982026f2fcef14e021d0e49327949750cb252050288bc36",
+    "functional_wave45_20261201": "be58cba0305ad8cb5a35d824813c116b47f43ecf5d7e16aabf29e9426a59b44b",
+    "distance_family_expansion_20261129": "2e5dadebfb1587d5284dd8b71dda638cffdef63beda0c6bd97ede3a6fd45e803"
+  },
+  "requests_sha256": "155f348505ff53bcaa932b5007be63c7b7d8edbe25e4618b70b4cd743ff8d5d2",
+  "targets_sha256": "a8d5ce9fe00327df6972b273b06a45be5ec05856687b1644578da7d860f14d71",
+  "builder_sha256": "95e77cad73176775e7efc48874e9d1cf653b60f3fc852e437b83fb5f65007856",
+  "scorer_sha256": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+  "questions": 62,
+  "requests": 248,
+  "questions_by_panel": {
+    "functional": 14,
+    "distance_representative": 48
+  },
+  "conditions": [
+    "paired",
+    "sequence_only",
+    "identical_A",
+    "renumbered"
+  ],
+  "archived_context_exclusions": {
+    "ACe45f541565c29e4d": "Archive-only coordinate review. The historical contrast includes a different deposited protein-partner context in one state, so it is outside the comparable-context sample selected for the new controls."
+  },
+  "local_model": {
+    "alias": "gpt_oss_20b",
+    "backend": "SYCL b12757",
+    "precision": "native MXFP4",
+    "model_scope": "same model on all paired and control inputs",
+    "context_per_slot": 8192,
+    "parallel": 4,
+    "max_new": 1024,
+    "temperature": 0,
+    "seed": 20261127,
+    "reasoning_effort": "low"
+  },
+  "population_limits": "Retain historical versus new family status and functional E6 overlap. A/A is a synthetic control. Sequence-only requires justified abstention, so its complete correctness measures a different target.",
+  "scoring": "Frozen strict JSON, original 0.5 A output tolerance, exact query witness sets. Keep every generation failure in denominator."
+}

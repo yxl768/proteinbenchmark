@@ -1,0 +1,43 @@
+{
+  "before_model_execution": true,
+  "conditions": [
+    "full_atoms",
+    "swapped_atoms",
+    "se3_atoms",
+    "surface_facts",
+    "sequence_only",
+    "missing_B"
+  ],
+  "cases": 6,
+  "new_conservative_groups": 6,
+  "old_conservative_groups": 3,
+  "requests": 36,
+  "requests_sha256": "3950a14b6cc969bffa0e958767b6f295e38a42180ed209dcb8f7d7a89c179d0a",
+  "targets_sha256": "fada6ee30f859b00b369eabba065e08b69d7d10b844703f4972237a234e1c63a",
+  "selected": [
+    "cached_1UVC_1UVB",
+    "cached_1CBI_1CBR",
+    "cached_3VI7_2CVD",
+    "cached_1MKV_2BPP",
+    "cached_4B1F_2JFY",
+    "cached_4DBV_3DBV"
+  ],
+  "native_maximum_tokens": {
+    "cached_1UVC_1UVB": 24362,
+    "cached_1CBI_1CBR": 43212,
+    "cached_3VI7_2CVD": 62402,
+    "cached_1MKV_2BPP": 62687,
+    "cached_4B1F_2JFY": 75604,
+    "cached_4DBV_3DBV": 98873
+  },
+  "selection_sha256": "55b834d450bf2c3a23d8d7de2b713424e499e45c1ddd43b76bc5c021ad29b221",
+  "geometry_sha256": "b37397b56ddf49d3ed6b9a963bc4d89520ba11affe002b2a37a7f588ad98cc24",
+  "family_audit_sha256": "ae5ec2799d62f51d061b67c64f09e4d13ef587d2178b082a5463111b68ccdbd0",
+  "original_scorer_sha256": "9cf66d4c707a43b87819397fa258e11ea1850d49fa4028f9bfed79c9b78a73e1",
+  "implementation_sha256": "8589ceddb8a27798e26596462eca31de83f9003cfea137ebd364b0369e8610bc",
+  "local_runner_sha256": "8a12f363ea533d88f0709831f3b933ed7e1ed8220c798c4fdbeb6b6fc4f55abe",
+  "grouping": "One case per connected component of any shared complete sequence, Pfam, CATH superfamily or ECOD H; previous BSA components excluded.",
+  "scope": "Resource-bounded, prompt-size-selected exploratory BSA panel; not training-family-isolated prospective pocket testing.",
+  "geometry": "Original all-heavy-atom isolated-chain-pair BSA_total, no coordinate truncation or filling. Retain 240/960/3840 sampling, SE(3), independent-implementation, and tied-interface checks.",
+  "failures": "Blank, malformed, incorrect and unsupported outputs remain in the denominator; no response-based retries."
+}
