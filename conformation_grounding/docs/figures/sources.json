@@ -1,0 +1,10 @@
+{
+  "contact_results": [
+    "results/evidence/scale_extension_20261129/strong/*.summary.json",
+    "results/evidence/scale_extension_20261129/strong/raw_replay_and_cost.json"
+  ],
+  "distance_and_training": [
+    "results/results.json",
+    "results/training_results.json"
+  ]
+}

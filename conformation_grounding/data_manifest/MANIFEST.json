@@ -430,12 +430,12 @@
       "sha256": "8d9f3fbc41d5287829ad60374858477df67b3b7a00c4f81577cde56f02ff3f95"
     },
     "docs/figures/contact_results.png": {
-      "bytes": 107268,
-      "sha256": "63e3390cfc3f0c021264a55afe80e2153317de210563bc5c8ab88f1d7b858867"
+      "bytes": 112718,
+      "sha256": "a84f413ded5de3fa995547657ce9edf3c5ba0266828efbb27b8350fe0ca3d5e9"
     },
     "docs/figures/distance_and_training.png": {
-      "bytes": 120522,
-      "sha256": "49bb0e447261db62e482d018034e61d9f2de955f3169a12efc45d4d020369c20"
+      "bytes": 120853,
+      "sha256": "024ce748857f8146215b174dfbb1fad8418d460209c716eb87318725e9d49793"
     },
     "docs/MANUSCRIPT.md": {
       "bytes": 17655,
@@ -526,8 +526,8 @@
       "sha256": "db09bd3590eca08598e1b2fc4038d21dcd8c572e82c99e6cc1318737b24af2af"
     },
     "evaluation/make_figures.py": {
-      "bytes": 5953,
-      "sha256": "48c5020cca0f96cb35097e5b7a1b5ae629e67c18c85cab2b4f5ceb3007157f69"
+      "bytes": 6591,
+      "sha256": "12828c0b6b9ac55a215f9b2d2fbe1aa9b28efcc862b2be04d0befa85b6c95bc7"
     },
     "evaluation/reproduce.py": {
       "bytes": 21478,
@@ -1212,6 +1212,18 @@
     "structures/restore_raw.py": {
       "bytes": 2098,
       "sha256": "f3afa32e2a8f5db4e21c939bfaf644f48722a96b8b51099f818c4edafac980e4"
+    },
+    "docs/figures/contact_results.svg": {
+      "bytes": 26778,
+      "sha256": "b5b542be3b8e0908bd016f9bd4b983512462a0c427080f66ed50617d6b0bea0e"
+    },
+    "docs/figures/distance_and_training.svg": {
+      "bytes": 23004,
+      "sha256": "f4fbb3752789cd6bb3102ef3e2d7c245fb4db55d85d0b980a3835a593370cb47"
+    },
+    "docs/figures/sources.json": {
+      "bytes": 280,
+      "sha256": "db1a9d9dc4bea3acff4f91a86a49095c1f7725eb4444d60d75eec3abb15c4b35"
     }
   }
 }
