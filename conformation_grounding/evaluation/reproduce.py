@@ -77,11 +77,16 @@ def joined_rows(item):
         key = row['label_key']
         if key in targets:
             raise ValueError(f"Duplicate evaluator label: {key}")
-        targets[key] = row['request']
+        targets[key] = row
     result = []
     for response in rows(BASE/item['response_path']):
-        key = response.pop('label_key')
-        result.append(dict(request=targets[key], **response))
+        label = targets[response.pop('label_key')]
+        record = dict(request=label['request'], **response)
+        if 'target' in label:
+            record['target'] = label['target']
+        if 'expected_scores' in label:
+            record['expected_score'] = label['expected_scores'][response['model']]
+        result.append(record)
     return result
 
 

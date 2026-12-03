@@ -16,4 +16,6 @@
 | [results](conformation_grounding/results) | 18,892 条响应、工具轨迹、逐行失败表及汇总 |
 | [docs](conformation_grounding/docs) | 研究文稿、数据卡、模型接入说明与复现步骤 |
 
-从 [复现说明](conformation_grounding/docs/REPRODUCE.md)、[数据卡](conformation_grounding/docs/DATA_CARD.md) 或 [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md) 开始。仓库含冻结评测真值，模型运行环境只挂载指定题面及所需输入。
+阅读 [导师汇报](conformation_grounding/docs/PROGRESS_REPORT.md)，或从 [复现说明](conformation_grounding/docs/REPRODUCE.md)、[数据卡](conformation_grounding/docs/DATA_CARD.md) 或 [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md) 开始。仓库含冻结评测真值，模型运行环境只挂载指定题面及所需输入。
+
+[原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03)保存 438 份 mmCIF。交付树中的标准化坐标、双向映射及评测文件由[校验清单](conformation_grounding/data_manifest/MANIFEST.json)覆盖。

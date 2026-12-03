@@ -20,7 +20,7 @@ python structures/restore_raw.py ../proteinbenchmark_contact_mmcif_20261203.zip 
 python evaluation/reproduce.py --raw-structures ../raw_contact --output ../reproduced_full
 ~~~
 
-Gemmi 和 Biopython 分别解析 438 份沉积 mmCIF，核对 223 对结构的完整化学序列，重算 4,012 个状态的 Cα 距离与接触标记。标准化接触坐标文件保存模型题面使用的 Cα 位点。链与查询残基的双向索引保存在 mapping。距离、门控和组合任务还使用各自冻结的题面坐标复核。前瞻口袋与 BSA 的独立核对记录见 labels_private/evidence。
+Gemmi 和 Biopython 分别解析 438 份沉积 mmCIF，核对 223 对结构的完整化学序列，重算 4,012 个状态的 Cα 距离与接触标记。[标准化接触坐标](../structures/contact_normalized_ca.jsonl)保存模型题面使用的 Cα 位点。[正向映射](../mapping/contact_states.json)和[原始编号反查](../mapping/contact_reverse_lookup.jsonl)连接原始链与查询残基。距离、门控和组合任务还使用各自冻结的题面坐标复核。另见[BSA 标准化原子](../structures/bsa_normalized_atoms.jsonl)和[独立核对记录](../labels_private/evidence)。
 
 ## 重绘
 

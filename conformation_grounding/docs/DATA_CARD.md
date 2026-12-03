@@ -6,7 +6,9 @@
 
 主接触集包含223个完整序列组、223对构象、132个保守组和2,006道题。438份不重复的原始mmCIF以内容SHA-256登记，可从冻结归档按校验和提取；[结构索引](../mapping/contact_states.json)连接构象对、来源、两态文件、链、实体和查询残基映射。来源包括PDB直接筛选、ProMiSE与CryptoBench候选。化学序列按完整`entity_poly_seq`核对，坐标与序列编号分别保存。
 
-主接触同源组与数据依赖组在开发／留出之间无交集。划分标识见[split_members.json](../splits/contact_members.json)。功能14题中的9题／8组作为与本地E6训练分离的外部诊断，其余5题／2组保留独立分层。家族标识代表冻结的操作性分组。
+主接触同源组与数据依赖组在开发／留出之间无交集。见[接触开发／留出划分](../splits/contact_members.json)及[E6 训练／验证／冻结测试划分](../splits/e6_train_dev_test.jsonl)。功能14题中的9题／8组作为与本地E6训练分离的外部诊断，其余5题／2组保留独立分层。家族标识代表冻结的操作性分组。
+
+接触面板的[准入与排除日志](../data_manifest/selection/paper_core_v2_20261026/admission_index.jsonl)按问题 ID 关联[几何判定](../labels_private/admission_geometry.jsonl)。[入选题号](../data_manifest/contact/selected_question_ids.jsonl)标记主接触集的 2,006 道题。
 
 ## 输入和评分
 
@@ -17,7 +19,7 @@
 | 原子界面BSA | 单链SASA之和减复合体SASA | 已知面积及差值各50 Å² | 构象对／保守组 |
 | 严格口袋 | 固定入口距离、区域空间及通达终点 | 入口0.1 Å；空间max(1 Å³, 2%)；终点计数精确 | 前瞻家族案例 |
 
-模型可见题面与评测器侧目标分别保存在原始证据及标准化数据记录中。原始答案不作格式修复；可解析性与几何正确性分别计分。`data/*/records.jsonl`是复算记录，含评测答案；重跑模型时只读取冻结的公开题面。
+模型运行时只读取对应条件的[冻结题面](../questions)。评分器将[逐次原始响应](../results/responses)与[评测真值](../labels_private)关联。原始答案保留原文，可解析性与几何正确性分别计分。
 
 ## 模型路线
 
@@ -41,4 +43,4 @@
 
 ## 来源署名
 
-PDB结构保留条目身份和内容指纹；CryptoBench数据与代码的MIT通知保存在`evidence/review/publication_candidate_20261025/release_audit/`。原始来源文献见主稿参考文献。提交包不捆绑基础模型权重或Python运行环境。
+PDB结构保留条目身份和内容指纹；CryptoBench 提供 [数据 MIT 通知](reference/publication_candidate_20261025/release_audit/CryptoBench_DATA_LICENSE_MIT.txt)和[代码 MIT 通知](reference/publication_candidate_20261025/release_audit/CryptoBench_CODE_LICENSE_MIT.txt)。原始来源文献见主稿参考文献。提交包不捆绑基础模型权重或Python运行环境。
