@@ -226,6 +226,32 @@ gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_label_or_inappropriate_
 gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_or_missing_evidence,15
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,complete,45
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,invalid_schema,17
+native_interface_choice,EvoLlama CPU FP32,native_AB,invalid_schema,54
+native_interface_choice,EvoLlama CPU FP32,sequence,invalid_schema,54
+native_interface_choice,EvoLlama CPU FP32,swapped,invalid_schema,54
+native_interface_choice,EvoLlama CPU FP32,text_facts,complete,12
+native_interface_choice,EvoLlama CPU FP32,text_facts,invalid_schema,15
+native_interface_choice,EvoLlama CPU FP32,text_facts,wrong_label_or_inappropriate_refusal,27
+native_interface_json,EvoLlama CPU FP32,anonymous,invalid_schema,27
+native_interface_json,EvoLlama CPU FP32,facts,invalid_schema,27
+native_interface_json,EvoLlama CPU FP32,identical_A,invalid_schema,9
+native_interface_json,EvoLlama CPU FP32,missing,invalid_schema,9
+native_interface_json,EvoLlama CPU FP32,paired,invalid_schema,27
+native_interface_json,EvoLlama CPU FP32,renumber,invalid_schema,27
+native_interface_json,EvoLlama CPU FP32,se3,invalid_schema,9
+native_interface_json,EvoLlama CPU FP32,sequence,invalid_schema,27
+native_interface_json,EvoLlama CPU FP32,single_A,invalid_schema,9
+native_interface_json,EvoLlama CPU FP32,single_B,invalid_schema,9
+native_interface_json,EvoLlama CPU FP32,swapped,invalid_schema,27
+native_regional_count,EvoLlama CPU FP32,anonymous,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,facts,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,missing_B,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,paired,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,renumber,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,same_A,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,se3,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,sequence,invalid_schema,3
+native_regional_count,EvoLlama CPU FP32,swapped,invalid_schema,3
 pocket_ppt,base,facts,complete,1
 pocket_ppt,base,full_atoms,invalid_schema,1
 pocket_ppt,base,missing_B_facts,complete,1

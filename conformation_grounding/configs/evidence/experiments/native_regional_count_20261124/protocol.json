@@ -1,0 +1,28 @@
+{
+  "prior": "9e933fe14c4486b547de8bad47b61f21ba4d6bda5d38067c6fc3eac41efedd4f",
+  "witnesses": "c0c9781fc55ac41e5a301c5b67b218e50d5bb3e45344fafd02ffcb137f7e26cb",
+  "code": "d4f37d5aa157b398419907a9f215a7290edaf33b37686a865a390415a3ba205b",
+  "groups": 1,
+  "questions": 3,
+  "requests": 27,
+  "conditions": [
+    "paired",
+    "swapped",
+    "same_A",
+    "se3",
+    "renumber",
+    "anonymous",
+    "sequence",
+    "missing_B",
+    "facts"
+  ],
+  "positions": 201,
+  "max_new_tokens": 256,
+  "scoring": "Exact JSON with the original five keys. Direction, numeric evidence and whole answer separately. Keep malformed output in the denominator. Score each condition separately.",
+  "official_source": {
+    "src/model/protein_mpnn_utils.py": "c45170a3d2bc12c2fc5454138242d8158b57d967ec6399b9c0e394496daefdaa",
+    "src/model/structure_encoder.py": "6ca99a7338e2ad3d447e2942842b9d86884c0f2d1234be654a826f435d8328fa",
+    "src/model/core.py": "a4f02df6a26a66692b6d5bc1e0ffe4bf2c6923bf251b36d1fb42e234adf10c07",
+    "src/model/projection.py": "22d67ecbd835919bfe7f3e665fa5aa07d6582d8381d200b05ccba7183131bbdf"
+  }
+}

@@ -53,8 +53,26 @@ def main():
             part=[r for r in results if r['dataset']==dataset and r['condition']==cond and r['metric']=='complete_answer_correct']
             assert (sum(r['correct'] for r in part),sum(r['n'] for r in part))==(count,n),(dataset,cond)
             checks.append(dict(dataset=dataset,condition=cond,correct=count,n=n))
+    native_model='EvoLlama CPU FP32'
+    for subset,n in [('all',27),('IDH3',9),('甘氨酸脱羧酶',9),('支链酮酸脱氢酶',9)]:
+        check('native_interface_json',native_model,'paired','schema_valid',0,n,subset)
+        check('native_interface_json',native_model,'paired','complete_answer_correct',0,n,subset)
+    for condition,greedy,restricted in [('native_AB',0,13),('swapped',0,11),('sequence',0,14),('text_facts',12,16)]:
+        check('native_interface_choice',native_model,condition,'greedy_correct',greedy,54)
+        check('native_interface_choice',native_model,condition,'restricted_correct',restricted,54)
+    for system,restricted in [('IDH3',5),('甘氨酸脱羧酶',3),('支链酮酸脱氢酶',5)]:
+        check('native_interface_choice',native_model,'native_AB','restricted_correct',restricted,18,system)
+    for condition in ['paired','swapped','same_A','se3','renumber','anonymous','sequence','missing_B','facts']:
+        check('native_regional_count',native_model,condition,'schema_valid',0,3)
+        check('native_regional_count',native_model,condition,'complete_correct',0,3)
+    native=json.loads((folder/'native_results.json').read_text(encoding='utf-8'))
+    assert (native['responses'],native['history_responses'],native['regional_responses'])==(450,423,27)
+    for system,record in native['systems'].items():
+        assert (record['questions'],record['menu_presentations'])==(9,18)
+        assert (record['changed_native_and_swap_correct'],record['changed_same_answer_after_swap'])==(0,6)
+        checks.append(dict(dataset='native_interface_choice',system=system,metric='changed_native_and_swap_correct',correct=0,n=6))
     failure=list(csv.DictReader((folder/'failure_records.csv').open(encoding='utf-8-sig',newline='')))
-    assert len(failure)==18892
+    assert len(failure)==19342
     for model,counts in [('Qwen3.5-9B BF16',[0,0,2015,1826,171]),('Qwen3.5-27B BF16',[0,40,1784,1509,679]),('GPT-OSS-20B MXFP4',[263,346,43,505,2855])]:
         c=Counter(r['failure_type'] for r in failure if r['dataset']=='contact' and r['model']==model)
         assert sum(c.values())==4012

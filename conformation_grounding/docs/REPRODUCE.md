@@ -11,9 +11,11 @@ python evaluation/reproduce.py --output ../reproduced
 python evaluation/verify_claims.py --results ../reproduced --output ../reproduced/claims_verification.json
 ~~~
 
-程序按文件SHA-256核对交付内容，再从18,892条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料中的85项计数、分母和比例，输出到所指定的目录。
+程序按文件SHA-256核对交付内容，再从19,342条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料中的125项计数、分母和比例，输出到所指定的目录。
 
 接触与距离实验重新按分组bootstrap计算置信区间。探针和训练实验重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果。结果表中的n记录该项分母，groups记录分组数。
+
+原生多链的450条回答随主入口重新评分。程序复算207条自由问答、216条选择题及27条区域计数，核对存档逐题分数，并从相同题目和选项顺序重建双态交换对照。输出的native_results.json保存各体系的读出与交换结果。
 
 ## 从原始结构独立复算
 

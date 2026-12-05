@@ -1,0 +1,137 @@
+{
+  "complete": true,
+  "archive": "native_regional_count_verified_20261125.zip",
+  "archive_sha256": "a60ccd7b12a6913b6f595df4a10a4f3e56a1d2970c0a25c74faac013d9030440",
+  "bytes": 26362,
+  "jobs": {
+    "0": "20594547",
+    "1": "20594649",
+    "2": "20594651"
+  },
+  "responses": 27,
+  "questions": 3,
+  "independent_native_partner_systems": 1,
+  "by_condition": {
+    "paired": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "swapped": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "same_A": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "se3": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "renumber": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "anonymous": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "sequence": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "missing_B": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    },
+    "facts": {
+      "n": 3,
+      "strict_json_parse": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "evidence_correct": 0,
+      "complete_correct": 0
+    }
+  },
+  "scored_sha256": "f71497a126cdab56fcc5339b15e4b547b8c996673f3dd20a9dd263f3d7d7e959",
+  "input_audits": {
+    "0": {
+      "job": "20594547",
+      "native_full_positions": 201,
+      "control_errors": {
+        "swapped": 0.0,
+        "same_A": 0.0,
+        "renumber": 0.0,
+        "anonymous": 0.0,
+        "se3": 1.7881393432617188e-06
+      },
+      "minimum_cross_chain_edges": 689
+    },
+    "1": {
+      "job": "20594649",
+      "native_full_positions": 201,
+      "control_errors": {
+        "swapped": 0.0,
+        "same_A": 0.0,
+        "renumber": 0.0,
+        "anonymous": 0.0,
+        "se3": 1.7881393432617188e-06
+      },
+      "minimum_cross_chain_edges": 689
+    },
+    "2": {
+      "job": "20594651",
+      "native_full_positions": 201,
+      "control_errors": {
+        "swapped": 0.0,
+        "same_A": 0.0,
+        "renumber": 0.0,
+        "anonymous": 0.0,
+        "se3": 1.7881393432617188e-06
+      },
+      "minimum_cross_chain_edges": 689
+    }
+  },
+  "correct_all_conditions": 0,
+  "primary": {
+    "n": 3,
+    "strict_json_parse": 0,
+    "schema_valid": 0,
+    "labels_correct": 0,
+    "evidence_correct": 0,
+    "complete_correct": 0
+  },
+  "score_protocol_sha256": "cb590960887d59138df3b7c6a9357759af46fd8a4453cc90773a0806c4ab27d8"
+}

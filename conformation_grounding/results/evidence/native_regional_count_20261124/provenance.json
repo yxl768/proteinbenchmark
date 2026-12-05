@@ -1,0 +1,213 @@
+{
+  "eligible": true,
+  "primary": [
+    "1NSG",
+    "3FAP"
+  ],
+  "system": "native_P42345_P62942",
+  "complete_full_assembly": true,
+  "comparable_biological_assembly": "1:1 in both deposits",
+  "native_family_disjoint": true,
+  "alignment_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reference_database_sha256": "a7676f3edaa93055eb657f3e491ec65994c9f8b8ba034652eda62e8ce29c24ca",
+  "previous_native_sequences": 16,
+  "domain_coverage": {
+    "1NSG": {
+      "B": {
+        "CATH": [
+          "1.20.120.150"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF08771"
+        ]
+      },
+      "A": {
+        "CATH": [
+          "3.10.50.40"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF00254"
+        ]
+      }
+    },
+    "2FAP": {
+      "B": {
+        "CATH": [
+          "1.20.120.150"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF08771"
+        ]
+      },
+      "A": {
+        "CATH": [
+          "3.10.50.40"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF00254"
+        ]
+      }
+    },
+    "3FAP": {
+      "B": {
+        "CATH": [
+          "1.20.120.150"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF08771"
+        ]
+      },
+      "A": {
+        "CATH": [
+          "3.10.50.40"
+        ],
+        "coverage": 1.0,
+        "Pfam": [
+          "PF00254"
+        ]
+      }
+    }
+  },
+  "chemistry": {
+    "1NSG": {
+      "B": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      },
+      "A": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      }
+    },
+    "2FAP": {
+      "B": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      },
+      "A": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      }
+    },
+    "3FAP": {
+      "B": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      },
+      "A": {
+        "quarantine_reasons": [],
+        "disulfide_topology": []
+      }
+    }
+  },
+  "structures": {
+    "1NSG": {
+      "coordinate_sha256": "8a6993a5f5140d673b27fe16f3eec88196767c6f9a69308ee311d75dcdc053a7",
+      "annotation_sha256": "9921f92f9f7690cb7074cdf3b7888ac1d9c146c2e724b713fc066f2926a48071",
+      "reported_resolution": 2.2,
+      "collection_date": "1997-03-01",
+      "positions_by_chain": {
+        "B": 94,
+        "A": 107
+      }
+    },
+    "2FAP": {
+      "coordinate_sha256": "a0498a930aa4f792a227b30ff7ebd796d6b0c8b18cc8fcea006cd0fc3953881b",
+      "annotation_sha256": "d68fd1599f7089305637340394febfad961f4c6dfa1269be3087c71922b423e4",
+      "reported_resolution": 2.2,
+      "collection_date": "1996-07-29",
+      "positions_by_chain": {
+        "B": 94,
+        "A": 107
+      }
+    },
+    "3FAP": {
+      "coordinate_sha256": "86b77a265b871c45cd744eee52701d64b46cb02732bb30ce16637296fcd27858",
+      "annotation_sha256": "9c5298f66d3bf956f67d15a915025f8e40b421329b3c78d4c575bd0cf66536f6",
+      "reported_resolution": 1.85,
+      "collection_date": "1999-02",
+      "positions_by_chain": {
+        "B": 94,
+        "A": 107
+      }
+    }
+  },
+  "diffraction": {
+    "1NSG_3FAP": {
+      "decision": "distinct",
+      "common_hkl": 12673,
+      "shared_fraction": 0.9938048933500627,
+      "pearson_amplitude": 0.704179033056916,
+      "unit_cells": [
+        [
+          46.3,
+          52.4,
+          102.0,
+          90.0,
+          90.0,
+          90.0
+        ],
+        [
+          43.4,
+          51.72,
+          101.56,
+          90.0,
+          90.0,
+          90.0
+        ]
+      ],
+      "max_relative_cell_change": 0.06682027649769583,
+      "max_angle_change": 0.0,
+      "structure_factor_sha256": [
+        "3a02d375dcb6b592fe02cb3fae2fc3069b98f86590c2a72b126f8c8cda49998e",
+        "8ff68f4d21fdbbf5a908ee12d5d2bab626b91458ec9162f424297135908a5f15"
+      ]
+    },
+    "2FAP_3FAP": {
+      "decision": "distinct",
+      "common_hkl": 12673,
+      "shared_fraction": 0.9938048933500627,
+      "pearson_amplitude": 0.704179033056916,
+      "unit_cells": [
+        [
+          44.63,
+          52.14,
+          102.53,
+          90.0,
+          90.0,
+          90.0
+        ],
+        [
+          43.4,
+          51.72,
+          101.56,
+          90.0,
+          90.0,
+          90.0
+        ]
+      ],
+      "max_relative_cell_change": 0.028341013824884884,
+      "max_angle_change": 0.0,
+      "structure_factor_sha256": [
+        "bc6d4b5863f47999bc1b51c80c2d09167e05950b1e642c333df7ad75e5762aa9",
+        "8ff68f4d21fdbbf5a908ee12d5d2bab626b91458ec9162f424297135908a5f15"
+      ]
+    }
+  },
+  "alternative_A_reflections_numerically_identical": true,
+  "independent_native_families": 1,
+  "wider_benchmark_overlap": {
+    "Pfam": [
+      "PF00254"
+    ],
+    "CATH": [
+      "3.10.50.40"
+    ]
+  },
+  "endpoint": "Regional cross-chain contact count, 8 A, every source distance at least 0.25 A from threshold. No 7/9 A individual gained/lost contact."
+}

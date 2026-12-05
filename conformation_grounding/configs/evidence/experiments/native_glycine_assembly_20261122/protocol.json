@@ -1,0 +1,44 @@
+{
+  "builder": "67c5c5e5002e79db0c1e668e816ac1642db5c913c5930ba62c3f640dab107a9c",
+  "provenance": "131b298e5d1a82b3a8008000dc7db6460fbe01123cdc00e622b3babca78f08d7",
+  "coordinate_support": "b4323c625e2c9278fc8d906976eca691b8cadec9f518cc141e408ceaa683a873",
+  "sources": "4b5a5786dedc9b2542c19b95d3f73292ed93b9dadf6d3f33a189a9a93b27cd8e",
+  "scorer": "001041fb5bc7af3fea9301b826c5d8dfd498a2b56814148cb3c9456d79afd78e",
+  "official_source": {
+    "src/model/protein_mpnn_utils.py": "c45170a3d2bc12c2fc5454138242d8158b57d967ec6399b9c0e394496daefdaa",
+    "src/model/structure_encoder.py": "6ca99a7338e2ad3d447e2942842b9d86884c0f2d1234be654a826f435d8328fa",
+    "src/model/core.py": "a4f02df6a26a66692b6d5bc1e0ffe4bf2c6923bf251b36d1fb42e234adf10c07",
+    "src/model/projection.py": "22d67ecbd835919bfe7f3e665fa5aa07d6582d8381d200b05ccba7183131bbdf"
+  },
+  "model": "2bccb36f1bb6ad4f370b78cabfaa88f094e976db0eb3917f835208aade0533b1",
+  "questions": 9,
+  "json": 54,
+  "choice": 72,
+  "free_conditions": [
+    "paired",
+    "swapped",
+    "sequence",
+    "facts",
+    "renumber",
+    "anonymous"
+  ],
+  "choice_conditions": [
+    "native_AB",
+    "swapped",
+    "sequence",
+    "text_facts"
+  ],
+  "positions": 1824,
+  "common": 1816,
+  "per_shard": {
+    "0": 42,
+    "1": 42,
+    "2": 42
+  },
+  "geometry": "70a9b98581926d6a538553d31aa5840a5fa05844bc856fc67f6a645ba56e5322",
+  "mask_bits_sha256": "87bd12a35f6eaf6afc787bb403c3930610d21364bac76d255321f2c12a469677",
+  "requests": "dc0d70c74bf6fe5a6eae79728c4e5da514aec42178c88ff18f2ac235d2af929c",
+  "gold": "b4ec1d0056867ef35d5e17637a9677c70fded04fcceb316402eb6ec0de052811",
+  "selection_used_model_answers": false,
+  "registration": "Supplementary four-chain native inference. Both full assemblies use the same full sequences and a common across-all-copies mask. No substituted coordinates. Compare unrestricted JSON and free single-letter accuracy against separately reported conditional five-choice scores. Cohort chosen by independent primary publication following the unchanged shared-HKL screen."
+}

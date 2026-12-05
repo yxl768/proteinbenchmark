@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "raw_native_answers_verified": 450,
+  "native_prompts_verified": 450,
+  "native_input_structures_verified": 28,
+  "original_archives": 4,
+  "byte_identical_output_tables": [
+    "results.json",
+    "results.csv",
+    "failure_records.csv",
+    "failure_summary.csv",
+    "probe_results.csv",
+    "training_results.json",
+    "native_results.json"
+  ],
+  "document_links_verified": {
+    "docs\\final_submission_20261203": 42,
+    "proteinbenchmark\\conformation_grounding": 97
+  },
+  "published_checks": 125,
+  "answer_records": 19342
+}

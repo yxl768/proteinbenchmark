@@ -1,0 +1,44 @@
+{
+  "full_positions": 1824,
+  "observed": 1816,
+  "missing": 8,
+  "copies": 4,
+  "roles": {
+    "X": {
+      "length": 438,
+      "all_copies_in_both": 437,
+      "observed_by_copy": [
+        437,
+        437,
+        437,
+        437
+      ],
+      "masked_positions": [
+        438
+      ]
+    },
+    "Y": {
+      "length": 474,
+      "all_copies_in_both": 471,
+      "observed_by_copy": [
+        471,
+        471,
+        473,
+        473
+      ],
+      "masked_positions": [
+        1,
+        473,
+        474
+      ]
+    }
+  },
+  "ordered_raw_coordinates": [
+    "0d3a1a434ea075df55be3fd975563345a1e502814df945e6a1c806fc6d58b155",
+    "64d1c5475a90f649a2eba8edce325abb4eaa90980c3dba9c70b8db31c051466f"
+  ],
+  "full_observed_two_chain_parser_regression": "156f87aaa655fa6c021961c46e0d79e98962d311e2fec28556e7042b8a1875f4",
+  "previous_parser": "77e09c8125d73f5180984c989e986a841ca2000add90f76bb8d7e5a71a0cfb9f",
+  "four_chain_parser": "80c994a1424b76b1fab53d7684ddf8816dd5258a853bd8564745bc90736d4e7d",
+  "same_two_chain_result": true
+}

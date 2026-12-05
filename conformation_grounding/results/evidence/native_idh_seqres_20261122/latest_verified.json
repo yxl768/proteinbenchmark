@@ -1,0 +1,181 @@
+{
+  "complete": true,
+  "questions": 9,
+  "free": 99,
+  "choices": 72,
+  "physical_pairs": 1,
+  "full_sequence_rows": 693,
+  "observed_backbone_rows": 655,
+  "symmetric_masked_rows": 38,
+  "fully_observed_assembly": false,
+  "shard_jobs": {
+    "0": "20581249",
+    "1": "20581250",
+    "2": "20581251"
+  },
+  "json_by_condition": {
+    "anonymous": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "facts": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "identical_A": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "missing": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "paired": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "renumber": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "se3": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "sequence": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "single_A": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "single_B": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "swapped": {
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "change_correct": 0,
+      "complete_answer_correct": 0
+    }
+  },
+  "choice_by_condition": {
+    "native_AB": {
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_mass": 0.0040021173668446115
+    },
+    "sequence": {
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_mass": 0.0033669595334466893
+    },
+    "swapped": {
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_mass": 0.003991491409164062
+    },
+    "text_facts": {
+      "greedy": 6,
+      "restricted": 7,
+      "both_greedy": 2,
+      "both_restricted": 2,
+      "mean_mass": 0.6755032165258261
+    }
+  },
+  "unchanged_native_swapped_sequence": 18,
+  "native_blocks_free": 81,
+  "native_blocks_choice": 36,
+  "source_archive": "review/native_idh_seqres_20261122/received/native_idh_seqres_results_20261122_final.zip",
+  "archive_sha256": "e5c721195951a1bdc9eb4008ab20a873fdb2b3715c5cd6f3387dad7ad1c9cd69",
+  "free_scores_sha256": "26344a24b48dcc5ffa25bf1444246f30f2361b4cb0e266e32602259886803c77",
+  "choice_scores_sha256": "63a89804c938da5d84ff6d892060e7d842827439e4c16e8392e49b7a9730773a",
+  "slurm_records": {
+    "20581249": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "partition": "freecpuQ",
+      "elapsed_seconds": 2123,
+      "allocated_cpus": 24
+    },
+    "20581250": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "partition": "freecpuQ",
+      "elapsed_seconds": 2185,
+      "allocated_cpus": 24
+    },
+    "20581251": {
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "partition": "freecpuQ",
+      "elapsed_seconds": 2124,
+      "allocated_cpus": 24
+    }
+  },
+  "allocated_cpu_core_hours": 42.88,
+  "matched_with_contiguous_regions_sha256": "0373968d8503279a02a5b0dd10451e26676d2c78b844b6a80e9d40ae1d4ddd0a",
+  "native_category_unchanged_after_extending_input": 18,
+  "max_invariance_error": 2.384185791015625e-06
+}

@@ -29,6 +29,8 @@ from frozen.bsa import grade
 from frozen.pocket import score as score_pocket
 from frozen.composition import assess as assess_composition, reconstruct, equivalent
 from frozen.metrics import strict_object
+from frozen.native_contact import score_row as score_native_contact
+from frozen.native_choice import score_choice
 
 
 def load(path):return json.loads(Path(path).read_text(encoding='utf-8-sig'))
@@ -198,6 +200,13 @@ def replay_answers(registry):
                 s=assessed(t['target'],a);valid=s['schema_valid'];label=s['change_correct'];evidence=s['evidence_correct'];complete=s['complete_correct']
             elif r['scorer']=='e6':
                 s=score_row(t,r['target'],a);valid=s['schema_valid'];label=s['labels_correct'];evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
+            elif r['scorer']=='native_contact':
+                s=score_native_contact(t,r['target'],a)
+                s['at_token_limit']=a['output_tokens']==t['max_new_tokens']
+                valid=s['schema_valid'];label=s['labels_correct'];evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
+            elif r['scorer']=='native_choice':
+                s=score_choice(t,r['target'],a)
+                valid=s['greedy_valid'];label=s['greedy_correct'];evidence=True;complete=label
             elif r['scorer']=='bsa':
                 s=grade(raw,t['target']);valid=s['schema_valid'];label=s['answer_correct'];evidence=all(s['numeric_correct'].values());complete=s['complete_correct']
             elif r['scorer']=='pocket':
@@ -216,7 +225,9 @@ def replay_answers(registry):
             expected=r.get('expected_score')
             if expected is not None:
                 for k,v in s.items():
-                    if k in expected:assert expected[k]==v,(name,r['model'],t['request_id'],k)
+                    if k in expected:
+                        matches=math.isclose(expected[k],v,rel_tol=1e-12,abs_tol=1e-12) if k=='option_mass' else expected[k]==v
+                        assert matches,(name,r['model'],t['request_id'],k)
             row=dict(r,score=s,response=a)
             recomputed.append(row)
             condition=t.get('scope',t['condition']) if name=='fullchain' else t['condition']
@@ -225,8 +236,8 @@ def replay_answers(registry):
             failures.append(dict(dataset=name,model=r['model'],condition=condition,request_id=t['request_id'],
                 question_id=t['question_id'],group=t.get('group',t.get('block_id','')),
                 failure_type=fail_type(raw,valid,label,evidence,complete),
-                schema_valid=int(valid),label_correct=int(label),evidence_required=int(name!='atlas'),
-                evidence_correct=int(evidence) if name!='atlas' else None,complete_correct=int(complete),
+                schema_valid=int(valid),label_correct=int(label),evidence_required=int(r['scorer'] not in ('atlas','native_choice')),
+                evidence_correct=int(evidence) if r['scorer'] not in ('atlas','native_choice') else None,complete_correct=int(complete),
                 tool_calls=len(a['tool_trace']) if 'tool_trace' in a else None,
                 output_tokens=a.get('output_tokens',(a.get('usage') or {}).get('completion_tokens'))))
         all_scores[name]=recomputed
@@ -261,12 +272,21 @@ def replay_answers(registry):
             else:
                 if name=='training':fields=('labels_correct','complete_answer_correct')
                 elif name.startswith('pocket_'):fields=('label_correct','complete_answer_correct')
-                elif name=='composition':fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
+                elif name in ('composition','native_regional_count'):fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
+                elif name=='native_interface_json':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
+                elif name=='native_interface_choice':fields=('greedy_valid','greedy_correct','restricted_correct')
                 elif name=='atlas':fields=('free_valid','free_correct')
                 else:fields=('answer_correct','complete_correct')
-                for field in fields:
-                    correct=sum(bool(r['score'][field]) for r in selected)
-                    tables.append(dict(dataset=name,model=model,condition=condition,subset='all',metric=field,unit='request',n=len(selected),correct=correct,micro=correct/len(selected)))
+                subsets=[('all',selected)]
+                if name.startswith('native_'):
+                    subsets.extend((system,[r for r in selected if r['request']['system']==system])
+                                   for system in sorted({r['request']['system'] for r in selected}))
+                for subset,part in subsets:
+                    for field in fields:
+                        measured=[r for r in part if r['score'][field] is not None]
+                        if not measured:continue
+                        correct=sum(bool(r['score'][field]) for r in measured)
+                        tables.append(dict(dataset=name,model=model,condition=condition,subset=subset,metric=field,unit='request',n=len(measured),correct=correct,micro=correct/len(measured)))
         verifications[name]=dict(answer_records=len(rs),models=len(item['models']),raw_scores_recomputed=True)
         print('REPLAY',name,len(rs),flush=True)
     return tables,failures,verifications,all_scores
@@ -309,6 +329,48 @@ def verify_training(all_scores):
     return result
 
 
+def native_control_summary(all_scores):
+    matched=defaultdict(dict)
+    for row in all_scores['native_interface_choice']:
+        request=row['request']
+        key=(request['system'],request['question_id'],request['permutation'])
+        condition=request['condition']
+        assert condition not in matched[key],(key,condition)
+        matched[key][condition]=row
+    systems=defaultdict(list)
+    reverse={'gained':'lost','lost':'gained','retained':'retained','absent':'absent'}
+    for (system,question,menu),conditions in matched.items():
+        assert set(conditions)=={'native_AB','swapped','sequence','text_facts'}
+        native=conditions['native_AB']
+        assert all(row['request']['options']==native['request']['options'] for row in conditions.values())
+        assert all(conditions[c]['request']['sequence_sha256']==native['request']['sequence_sha256'] for c in ('swapped','sequence'))
+        truth=native['target']['expected']
+        assert conditions['swapped']['target']['expected']==reverse[truth]
+        systems[system].append(dict(
+            question=question,menu=menu,truth=truth,
+            native_correct=native['score']['restricted_correct'],
+            facts_correct=conditions['text_facts']['score']['restricted_correct'],
+            sequence_abstained=conditions['sequence']['score']['restricted_correct'],
+            swapped_correct=conditions['swapped']['score']['restricted_correct'],
+            same_after_swap=native['score']['restricted_category']==conditions['swapped']['score']['restricted_category']))
+    summary={}
+    for system,records in sorted(systems.items()):
+        changed=[r for r in records if r['truth'] in ('gained','lost')]
+        assert len(records)==18 and len(changed)==6
+        summary[system]=dict(
+            questions=len({r['question'] for r in records}),menu_presentations=len(records),
+            native_correct=sum(r['native_correct'] for r in records),
+            facts_correct=sum(r['facts_correct'] for r in records),
+            sequence_correct_abstentions=sum(r['sequence_abstained'] for r in records),
+            changed_native_and_swap_correct=sum(r['native_correct'] and r['swapped_correct'] for r in changed),
+            changed_same_answer_after_swap=sum(r['same_after_swap'] for r in changed))
+    native_ids=('native_interface_json','native_interface_choice','native_regional_count')
+    counts={name:len(all_scores[name]) for name in native_ids}
+    assert counts==dict(native_interface_json=207,native_interface_choice=216,native_regional_count=27)
+    return dict(responses=sum(counts.values()),history_responses=423,regional_responses=27,
+                systems=summary,answer_counts=counts,total_presentations=len(matched))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',default='reproduced');parser.add_argument('--verify-only',action='store_true');parser.add_argument('--raw-structures',type=Path,metavar='CIF_DIRECTORY');args=parser.parse_args()
     integrity=verify_manifest()
@@ -323,13 +385,14 @@ def main():
     geometry=check_geometry(registry)
     tables,failures,verified,scores=replay_answers(registry)
     probes,probe_table=replay_probes();training=verify_training(scores)
+    native=native_control_summary(scores);save(output/'native_results.json',native)
     write_csv(output/'results.csv',tables);save(output/'results.json',tables)
     write_csv(output/'failure_records.csv',failures)
     fs=Counter((r['dataset'],r['model'],r['condition'],r['failure_type']) for r in failures)
     write_csv(output/'failure_summary.csv',[dict(dataset=a,model=b,condition=c,failure_type=d,count=n) for (a,b,c,d),n in sorted(fs.items())])
     write_csv(output/'probe_results.csv',probe_table);save(output/'training_results.json',training)
     report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),probes=probes,
-                training_verified=True,python=sys.version.split()[0],numpy=np.__version__)
+                training_verified=True,native_verified=True,python=sys.version.split()[0],numpy=np.__version__)
     if args.raw_structures:report['raw_structures']=replay_raw_structures(args.raw_structures)
     save(output/'verification.json',report)
     print(json.dumps(report,ensure_ascii=False,indent=2))

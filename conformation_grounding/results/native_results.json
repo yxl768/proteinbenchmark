@@ -1,0 +1,40 @@
+{
+  "responses": 450,
+  "history_responses": 423,
+  "regional_responses": 27,
+  "systems": {
+    "IDH3": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 5,
+      "facts_correct": 7,
+      "sequence_correct_abstentions": 5,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6
+    },
+    "支链酮酸脱氢酶": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 5,
+      "facts_correct": 2,
+      "sequence_correct_abstentions": 5,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6
+    },
+    "甘氨酸脱羧酶": {
+      "questions": 9,
+      "menu_presentations": 18,
+      "native_correct": 3,
+      "facts_correct": 7,
+      "sequence_correct_abstentions": 4,
+      "changed_native_and_swap_correct": 0,
+      "changed_same_answer_after_swap": 6
+    }
+  },
+  "answer_counts": {
+    "native_interface_json": 207,
+    "native_interface_choice": 216,
+    "native_regional_count": 27
+  },
+  "total_presentations": 54
+}

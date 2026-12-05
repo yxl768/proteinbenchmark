@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-15",
+  "variant": "Official projection-tuned EvoLlama ProteinMPNN+ESM2 with frozen Llama3-8B-Instruct",
+  "github_revision": "d76ecb4ec1fd20f2977c9c0921021d20febcaf79",
+  "evolllama_revision": "59f5ea3eddc4a011ef1f650ef49762a3e9ce711d",
+  "meta_llama_revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+  "mirror_revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c",
+  "all_four_llama_shards_identical_lfs_sha256": true,
+  "files": [
+    {
+      "path": "llm/config.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/config.json",
+      "sha256": "61f3de03a16ca8046b05dc777bce72717022bc8522152eee61a69072272ef54b",
+      "bytes": 654,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "llm/generation_config.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/generation_config.json",
+      "sha256": "d1af74d8ba49428ab2faa65f7948165cc6bf52b740e57e840f8af772587c894c",
+      "bytes": 187,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "llm/tokenizer.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/tokenizer.json",
+      "sha256": "e134af98b985517b4f068e3755ae90d4e9cd2d45d328325dc503f1c6b2d06cc7",
+      "bytes": 9085698,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "llm/tokenizer_config.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/tokenizer_config.json",
+      "sha256": "da0e3a7cce6e4d787e85eb1c24d548420e0d7fe2c7a214e192795c46e40d75bb",
+      "bytes": 50977,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "llm/special_tokens_map.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/special_tokens_map.json",
+      "sha256": "462d91939dbc37178aa5a3eae7068d1990ccc92e09f288cc71f42cdf139d69cc",
+      "bytes": 73,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "llm/model.safetensors.index.json",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/model.safetensors.index.json",
+      "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "bytes": 23950,
+      "repo": "NousResearch/Meta-Llama-3-8B-Instruct",
+      "revision": "53346005fb0ef11d3b6a83b12c895cca40156b6c"
+    },
+    {
+      "path": "esm2/config.json",
+      "url": "https://huggingface.co/facebook/esm2_t33_650M_UR50D/resolve/08e4846e537177426273712802403f7ba8261b6c/config.json",
+      "sha256": "539095c22efc52a09d6147074ba4ca119f76a890df5901213b2b55f7d2f96b2b",
+      "bytes": 724,
+      "repo": "facebook/esm2_t33_650M_UR50D",
+      "revision": "08e4846e537177426273712802403f7ba8261b6c"
+    },
+    {
+      "path": "esm2/tokenizer_config.json",
+      "url": "https://huggingface.co/facebook/esm2_t33_650M_UR50D/resolve/08e4846e537177426273712802403f7ba8261b6c/tokenizer_config.json",
+      "sha256": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+      "bytes": 95,
+      "repo": "facebook/esm2_t33_650M_UR50D",
+      "revision": "08e4846e537177426273712802403f7ba8261b6c"
+    },
+    {
+      "path": "esm2/special_tokens_map.json",
+      "url": "https://huggingface.co/facebook/esm2_t33_650M_UR50D/resolve/08e4846e537177426273712802403f7ba8261b6c/special_tokens_map.json",
+      "sha256": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+      "bytes": 125,
+      "repo": "facebook/esm2_t33_650M_UR50D",
+      "revision": "08e4846e537177426273712802403f7ba8261b6c"
+    },
+    {
+      "path": "esm2/vocab.txt",
+      "url": "https://huggingface.co/facebook/esm2_t33_650M_UR50D/resolve/08e4846e537177426273712802403f7ba8261b6c/vocab.txt",
+      "sha256": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03",
+      "bytes": 93,
+      "repo": "facebook/esm2_t33_650M_UR50D",
+      "revision": "08e4846e537177426273712802403f7ba8261b6c"
+    },
+    {
+      "path": "llm/model-00001-of-00004.safetensors",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/model-00001-of-00004.safetensors",
+      "sha256": "d8cf9c4d0dd972e1a2131bfe656235ee98221679711a3beef6d46dadf0f20b5c",
+      "bytes": 4976698672
+    },
+    {
+      "path": "llm/model-00002-of-00004.safetensors",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/model-00002-of-00004.safetensors",
+      "sha256": "8d4782b4a69ef03845159ce1a15e272aadaaf134dc138d68f616098e8531729c",
+      "bytes": 4999802720
+    },
+    {
+      "path": "llm/model-00003-of-00004.safetensors",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/model-00003-of-00004.safetensors",
+      "sha256": "3acdd690e65c24f42a24581b8467af98bd3ca357444580f8012aacd2bd607921",
+      "bytes": 4915916176
+    },
+    {
+      "path": "llm/model-00004-of-00004.safetensors",
+      "url": "https://huggingface.co/NousResearch/Meta-Llama-3-8B-Instruct/resolve/53346005fb0ef11d3b6a83b12c895cca40156b6c/model-00004-of-00004.safetensors",
+      "sha256": "67e9ad31c8c32abf3a55ee7fc7217b3ecb35fd3c74d98a5bd233e0e4d6964f46",
+      "bytes": 1168138808
+    },
+    {
+      "path": "esm2/model.safetensors",
+      "url": "https://huggingface.co/facebook/esm2_t33_650M_UR50D/resolve/08e4846e537177426273712802403f7ba8261b6c/model.safetensors",
+      "sha256": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0",
+      "bytes": 2609506392
+    },
+    {
+      "path": "projection_weights.bin",
+      "url": "https://huggingface.co/nwliu/EvoLlama/resolve/59f5ea3eddc4a011ef1f650ef49762a3e9ce711d/projection_tuning/protein_mpnn_esm2_650m/projection_weights.bin",
+      "sha256": "1008de741cd83b433b2d85694bfc20e5d4f265fad0bace6178aa4643aa4743fa",
+      "bytes": 157355396
+    },
+    {
+      "path": "proteinmpnn.pt",
+      "url": "https://raw.githubusercontent.com/dauparas/ProteinMPNN/8907e6671bfbfc92303b5f79c4b5e6ce47cdef57/vanilla_model_weights/v_48_020.pt",
+      "bytes": 6681301,
+      "sha256": "c9cb4a671d79604111231f8dbfc7c590e06f1197453b7a6854ac6661a642f5bd"
+    }
+  ]
+}

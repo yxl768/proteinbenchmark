@@ -1,0 +1,44 @@
+{
+  "builder": "a662db4b0228ec7c38ef0f75809cdd9c0e74e45787a24bb1f84570a75e42bf8e",
+  "provenance": "12c890582b9d01de65dd6fd435c5e613ecfecb02ea898bb1170737ee1dd8b38d",
+  "coordinate_support": "b579834d3127ff036c8e67989b3cf14f5d9102185b63dd2ca95efe605dc99170",
+  "sources": "4b5a5786dedc9b2542c19b95d3f73292ed93b9dadf6d3f33a189a9a93b27cd8e",
+  "scorer": "001041fb5bc7af3fea9301b826c5d8dfd498a2b56814148cb3c9456d79afd78e",
+  "official_source": {
+    "src/model/protein_mpnn_utils.py": "c45170a3d2bc12c2fc5454138242d8158b57d967ec6399b9c0e394496daefdaa",
+    "src/model/structure_encoder.py": "6ca99a7338e2ad3d447e2942842b9d86884c0f2d1234be654a826f435d8328fa",
+    "src/model/core.py": "a4f02df6a26a66692b6d5bc1e0ffe4bf2c6923bf251b36d1fb42e234adf10c07",
+    "src/model/projection.py": "22d67ecbd835919bfe7f3e665fa5aa07d6582d8381d200b05ccba7183131bbdf"
+  },
+  "model": "2bccb36f1bb6ad4f370b78cabfaa88f094e976db0eb3917f835208aade0533b1",
+  "questions": 9,
+  "json": 54,
+  "choice": 72,
+  "free_conditions": [
+    "paired",
+    "swapped",
+    "sequence",
+    "facts",
+    "renumber",
+    "anonymous"
+  ],
+  "choice_conditions": [
+    "native_AB",
+    "swapped",
+    "sequence",
+    "text_facts"
+  ],
+  "positions": 1382,
+  "common": 1368,
+  "per_shard": {
+    "0": 42,
+    "1": 42,
+    "2": 42
+  },
+  "geometry": "aa727277808522f8160bfdb61caf884cd487e5df589c33d3fc2b5d627fca0a47",
+  "mask_bits_sha256": "9680060b549c79d8857ccc8bc56e032ab8d835213131daa795d8b449258b5204",
+  "requests": "e6dd27bf0ff69027db8ad94f1733103c5a638bf2f6446740624487221acc5e97",
+  "gold": "50165f8168241199667bdc94fd5450523f3be8e76b8a0cc62f812ec4011742c1",
+  "selection_used_model_answers": false,
+  "registration": "Supplementary four-chain native inference. Both full assemblies use the same full sequences and a common across-all-copies mask. No substituted coordinates. Compare unrestricted JSON and free single-letter accuracy against separately reported conditional five-choice scores. Cohort chosen by distinct deposited beamline acquisitions in the same crystal form following the unchanged shared-HKL screen."
+}

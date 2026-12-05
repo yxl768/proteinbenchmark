@@ -1,0 +1,328 @@
+{
+  "archive_sha256": "a60ccd7b12a6913b6f595df4a10a4f3e56a1d2970c0a25c74faac013d9030440",
+  "archive_bytes": 26362,
+  "collector": "20594656",
+  "remote_collected_local_time": "2026-11-25 01:20:24 Asia/Shanghai",
+  "sources": {
+    "0": {
+      "directory": "pb_regional_retry_20261124/native_regional_count_20261124",
+      "job": "20594547"
+    },
+    "1": {
+      "directory": "pb_regional_retry_20261124/native_regional_count_20261124",
+      "job": "20594649"
+    },
+    "2": {
+      "directory": "pb_regional_retry_20261124/native_regional_count_20261124",
+      "job": "20594651"
+    }
+  },
+  "score_table_sha256": "f71497a126cdab56fcc5339b15e4b547b8c996673f3dd20a9dd263f3d7d7e959",
+  "returned": 27,
+  "distinct_raw_responses": 7,
+  "token_cap": 256,
+  "minimum_generated_tokens": 12,
+  "maximum_generated_tokens": 256,
+  "at_token_cap": 6,
+  "start_with_opening_brace": 0,
+  "contain_a_brace": 1,
+  "rows": [
+    {
+      "request_id": "15ab661c2d2ae9b5e83c0ebd",
+      "condition": "facts",
+      "job": "20594547",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "7bb772b2126a8f7df5c99127b4a7af626caecd5aeeacea560126a567ae102061",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "I'd be happy to help you with that!\n\nBased on the provided distance measurements, I calculated the counts of CA pairs between chain A residu"
+    },
+    {
+      "request_id": "7884acbe2fd0af414b9be951",
+      "condition": "sequence",
+      "job": "20594547",
+      "n_tokens": 21,
+      "at_token_cap": false,
+      "raw_text_sha256": "928bae69fe61f81a957a054ff730ae3600c2f8623f75685215317a2d377e61b7",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The full name of the sequence is 1-94. The sequence is 94 residues long."
+    },
+    {
+      "request_id": "8f57cea2e54a25d61671d935",
+      "condition": "se3",
+      "job": "20594547",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "a5f3fee9593e068a4939d8ef",
+      "condition": "renumber",
+      "job": "20594547",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "d84b9ee52eb725422eefc73a",
+      "condition": "paired",
+      "job": "20594547",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "dc0aa0327230b97a538fd014",
+      "condition": "swapped",
+      "job": "20594547",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "de30b6e8ea23e9f0bd69a68c",
+      "condition": "anonymous",
+      "job": "20594547",
+      "n_tokens": 16,
+      "at_token_cap": false,
+      "raw_text_sha256": "788f0711341d4461e9ced8f374f09e3b63f4d3ac38e316e63db42a5896aa7a93",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein L (L) Belongs to the protein L family."
+    },
+    {
+      "request_id": "f48afde83646fa66b2986976",
+      "condition": "same_A",
+      "job": "20594547",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "f5f1f0014ead43b8ef308f0d",
+      "condition": "missing_B",
+      "job": "20594547",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "0a785d700690c11b8b6153398e2b034a38b4cccd699edad02a68d75256d2252b",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The starting structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. T"
+    },
+    {
+      "request_id": "050424c7f2e29e42ced72512",
+      "condition": "anonymous",
+      "job": "20594649",
+      "n_tokens": 16,
+      "at_token_cap": false,
+      "raw_text_sha256": "788f0711341d4461e9ced8f374f09e3b63f4d3ac38e316e63db42a5896aa7a93",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein L (L) Belongs to the protein L family."
+    },
+    {
+      "request_id": "12a84c361ccdfb29845c6d21",
+      "condition": "renumber",
+      "job": "20594649",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "1402a86867c462741452c922",
+      "condition": "paired",
+      "job": "20594649",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "185c780f282a201aa93a8449",
+      "condition": "facts",
+      "job": "20594649",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "10d193cc5113065ce1fca62aa60fa3c5e44445924f18224b2cf88246e0998c44",
+      "starts_object": false,
+      "has_braces": true,
+      "head": "I'd be happy to help you with that!\n\nBased on the provided data, I calculated the number of physical CA pairs between chain A residues 76,77"
+    },
+    {
+      "request_id": "91f1ceee8d1ac2044871fd46",
+      "condition": "se3",
+      "job": "20594649",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "a7b48d1449e66d7bb9ec41de",
+      "condition": "missing_B",
+      "job": "20594649",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "0a785d700690c11b8b6153398e2b034a38b4cccd699edad02a68d75256d2252b",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The starting structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. T"
+    },
+    {
+      "request_id": "b363d30946841f32b2122315",
+      "condition": "swapped",
+      "job": "20594649",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "e85f649f6b60e6e64dfb02c8",
+      "condition": "same_A",
+      "job": "20594649",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "f0e9bf5dea37d263af9e8830",
+      "condition": "sequence",
+      "job": "20594649",
+      "n_tokens": 21,
+      "at_token_cap": false,
+      "raw_text_sha256": "928bae69fe61f81a957a054ff730ae3600c2f8623f75685215317a2d377e61b7",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The full name of the sequence is 1-94. The sequence is 94 residues long."
+    },
+    {
+      "request_id": "0cc1de468bbc43a8f7301d4a",
+      "condition": "paired",
+      "job": "20594651",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "19befeabe6462d79df9ae0d5",
+      "condition": "anonymous",
+      "job": "20594651",
+      "n_tokens": 16,
+      "at_token_cap": false,
+      "raw_text_sha256": "788f0711341d4461e9ced8f374f09e3b63f4d3ac38e316e63db42a5896aa7a93",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein L (L) Belongs to the protein L family."
+    },
+    {
+      "request_id": "1cf60f0fef5e201dc781d93c",
+      "condition": "se3",
+      "job": "20594651",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "463770d07a3f5316db3bee87",
+      "condition": "swapped",
+      "job": "20594651",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "54852cd066aae7003dc79db0",
+      "condition": "missing_B",
+      "job": "20594651",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "0a785d700690c11b8b6153398e2b034a38b4cccd699edad02a68d75256d2252b",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The starting structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. The structure is a dimer. T"
+    },
+    {
+      "request_id": "6261b4088670678471e005dc",
+      "condition": "same_A",
+      "job": "20594651",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "6c3a2e80b961723719e3cc1f",
+      "condition": "facts",
+      "job": "20594651",
+      "n_tokens": 256,
+      "at_token_cap": true,
+      "raw_text_sha256": "8ee252fddc788d8df896c8702710292118422476976e8bb36a97bb4892b320bf",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "I'd be happy to help you with that!\n\nBased on the provided distance measurements, I'll calculate the counts of CA pairs with distances below"
+    },
+    {
+      "request_id": "b1dead1e11168bf2d03139c9",
+      "condition": "renumber",
+      "job": "20594651",
+      "n_tokens": 12,
+      "at_token_cap": false,
+      "raw_text_sha256": "e47926f2600cefed5af1926be53d485f99017bdd990f6bdf9b14be17b55a08a9",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The protein Protein kinase C (PKC) alpha."
+    },
+    {
+      "request_id": "fc55ccd09d636cd4e22a44b2",
+      "condition": "sequence",
+      "job": "20594651",
+      "n_tokens": 21,
+      "at_token_cap": false,
+      "raw_text_sha256": "928bae69fe61f81a957a054ff730ae3600c2f8623f75685215317a2d377e61b7",
+      "starts_object": false,
+      "has_braces": false,
+      "head": "The full name of the sequence is 1-94. The sequence is 94 residues long."
+    }
+  ]
+}

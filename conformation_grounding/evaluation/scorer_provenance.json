@@ -114,5 +114,33 @@
     ],
     "extracted_sha256": "c0a4e2c4198b64b04649e6fe192d5a3528e76ab7018d2d3fbec2db024bbc370c",
     "module": "code/frozen/composition.py"
+  },
+  {
+    "source": "evaluation/score_remaining_qa_20261113.py",
+    "source_sha256": "001041fb5bc7af3fea9301b826c5d8dfd498a2b56814148cb3c9456d79afd78e",
+    "definitions": [
+      "witness_ok",
+      "score_row"
+    ],
+    "extracted_sha256": "ac4d15ed0c9467b99d7fc0737ae33c47c8d3080f49490ee239bf1e03e3f195cb",
+    "module": "code/frozen/native_contact.py"
+  },
+  {
+    "source": "evaluation/native_idh_choice_20261122.py",
+    "source_sha256": "392b31409230d364374aaf675ce949df5a218929d6f6dca6ce2182336a76251a",
+    "definitions": [
+      "logsum"
+    ],
+    "extracted_sha256": "2256b87f7220f7f555f65ebfd3e9d32f0b93ad7036a3698ea722b95a4c42acb5",
+    "module": "code/frozen/native_logsum.py"
+  },
+  {
+    "source": "evaluation/native_interface_metrics_20261205.py",
+    "source_sha256": "54d6ba311d2f2f57e073c28b998b0884ece471f176712289084431b383619e82",
+    "definitions": [
+      "score_choice"
+    ],
+    "extracted_sha256": "06e9d8c56a624a8b56cacef2a1342b817269a34ea36e9fc037c8706999611ab6",
+    "module": "code/frozen/native_choice.py"
   }
 ]

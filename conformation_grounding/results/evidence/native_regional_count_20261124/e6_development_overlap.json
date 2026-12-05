@@ -1,0 +1,57 @@
+{
+  "panel": [
+    "1NSG",
+    "3FAP"
+  ],
+  "native_partners": 2,
+  "query_annotation_coverage": {
+    "Pfam": 4,
+    "CATH": 4,
+    "ECOD_H": 4
+  },
+  "query_chains": 4,
+  "splits": {
+    "train": {
+      "pairs": 92,
+      "chains": 165,
+      "overlap": false,
+      "shared": {
+        "PDB": [],
+        "sequence": [],
+        "Pfam": [],
+        "CATH": [],
+        "ECOD_H": [],
+        "MMseqs2": []
+      },
+      "matching_chains": {
+        "Pfam": [],
+        "CATH": [],
+        "ECOD_H": [],
+        "sequence": []
+      }
+    },
+    "validation": {
+      "pairs": 8,
+      "chains": 13,
+      "overlap": false,
+      "shared": {
+        "PDB": [],
+        "sequence": [],
+        "Pfam": [],
+        "CATH": [],
+        "ECOD_H": [],
+        "MMseqs2": []
+      },
+      "matching_chains": {
+        "Pfam": [],
+        "CATH": [],
+        "ECOD_H": [],
+        "sequence": []
+      }
+    }
+  },
+  "mmseqs_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "database_sha256": "27b8ea25dbf8ae842c2497a5396cbc733e8ea96aa776a9b7c3f53a297b8bdc1b",
+  "reference_audit": "c8ac3b0bae31cd0e754008a485ba432602459efb227202a660c21e12112f77f1",
+  "implementation_sha256": "0f562d4d23273fbecf0d24fd1dc472085e942716ff2754f0ecc19d78716548c7"
+}

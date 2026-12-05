@@ -1,10 +1,12 @@
 {
   "passed": true,
-  "source_files": 684,
-  "links_checked": 38,
+  "source_files": 762,
+  "links_checked": 97,
   "document_format": "Markdown",
-  "answer_records": 18892,
+  "answer_records": 19342,
   "probe_heads": 28,
   "raw_structure_files": 438,
-  "checks": "All source bytes, Markdown document links and published counts verified."
+  "checks": "All source bytes, Markdown document links and published counts verified.",
+  "published_checks": 125,
+  "native_answers": 450
 }

@@ -1,0 +1,35 @@
+{
+  "questions": 9,
+  "free": 99,
+  "options": 72,
+  "per_shard": {
+    "0": 57,
+    "1": 57,
+    "2": 57
+  },
+  "full_rows": 693,
+  "common_rows": 655,
+  "mask_sha256": "9bab8f7db1b1383a7855840071137216b70a21189cbd0023fbd64b6a8e4c78f9",
+  "parser_control": "d24bae78a363e74ecd2b30480385d0e5ddd63b47085a9de2504febb8b6d421cc",
+  "mask_bits_sha256": "010bb3526a750dc425af57f1214fbc6250906494c10b6b12555cdaf423d225fa",
+  "official_source_sha256": {
+    "src/model/protein_mpnn_utils.py": "c45170a3d2bc12c2fc5454138242d8158b57d967ec6399b9c0e394496daefdaa",
+    "src/model/structure_encoder.py": "6ca99a7338e2ad3d447e2942842b9d86884c0f2d1234be654a826f435d8328fa",
+    "src/model/core.py": "a4f02df6a26a66692b6d5bc1e0ffe4bf2c6923bf251b36d1fb42e234adf10c07",
+    "src/model/projection.py": "22d67ecbd835919bfe7f3e665fa5aa07d6582d8381d200b05ccba7183131bbdf"
+  },
+  "reference_geometry_sha256": "dc859989554f6a451e9e10223fa7578ad453fe803d6348127dc1da71e24eb28e",
+  "requests_sha256": "28e39c79f5a43155c1ae0534647a9c4158fdb9a61830113696dc0f511a79d939",
+  "choices_sha256": "3be9d2939fe53db92871f1423606a4f99e0b50873c82876a95be52f3dbfb4412",
+  "free_labels": "219c594236cf77e4745c7dd5b5cecd3167d8d0e6197a02c31fcd9d102cb01a54",
+  "choice_labels": "e1cd6755e96b644903f977d2df0c27c52035837cef234e0e03202a88cbc03387",
+  "model_manifest_sha256": "2bccb36f1bb6ad4f370b78cabfaa88f094e976db0eb3917f835208aade0533b1",
+  "eligibility": "0cbfb17ad1d3dbcb26ab90b3fd0905cae26ca7e2d3eb618d9b4350068885817e",
+  "transform_sha256": "e0802c9fa96de28430d78812fe0136517e9250a8e4862b2d298e6214ee4863db",
+  "choice_template_sha256": "c773a90efab982deb44753f31c768a7a274026ea1457439d6442434cf3e793fd",
+  "free_scorer": "001041fb5bc7af3fea9301b826c5d8dfd498a2b56814148cb3c9456d79afd78e",
+  "max_free_tokens": 256,
+  "max_choice_tokens": 1,
+  "device": "cpu",
+  "dtype": "float32"
+}

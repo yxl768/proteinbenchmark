@@ -324,5 +324,120 @@
     },
     "labels_path": "labels_private/atlas.jsonl",
     "response_path": "results/responses/atlas.jsonl"
+  },
+  {
+    "questions": 27,
+    "groups": 3,
+    "systems": 3,
+    "unit": "request",
+    "main": false,
+    "input_support": [
+      {
+        "system": "IDH3",
+        "sequence_positions": 693,
+        "observed_positions": 655
+      },
+      {
+        "system": "甘氨酸脱羧酶",
+        "sequence_positions": 1824,
+        "observed_positions": 1816
+      },
+      {
+        "system": "支链酮酸脱氢酶",
+        "sequence_positions": 1382,
+        "observed_positions": 1368
+      }
+    ],
+    "option_orders": null,
+    "id": "native_interface_json",
+    "rows": 207,
+    "models": {
+      "EvoLlama CPU FP32": 207
+    },
+    "conditions": {
+      "anonymous": 27,
+      "missing": 9,
+      "swapped": 27,
+      "sequence": 27,
+      "identical_A": 9,
+      "renumber": 27,
+      "se3": 9,
+      "single_A": 9,
+      "single_B": 9,
+      "facts": 27,
+      "paired": 27
+    },
+    "labels_path": "labels_private/native_interface_json.jsonl",
+    "response_path": "results/responses/native_interface_json.jsonl"
+  },
+  {
+    "questions": 27,
+    "groups": 3,
+    "systems": 3,
+    "unit": "request",
+    "main": false,
+    "input_support": [
+      {
+        "system": "IDH3",
+        "sequence_positions": 693,
+        "observed_positions": 655
+      },
+      {
+        "system": "甘氨酸脱羧酶",
+        "sequence_positions": 1824,
+        "observed_positions": 1816
+      },
+      {
+        "system": "支链酮酸脱氢酶",
+        "sequence_positions": 1382,
+        "observed_positions": 1368
+      }
+    ],
+    "option_orders": 2,
+    "id": "native_interface_choice",
+    "rows": 216,
+    "models": {
+      "EvoLlama CPU FP32": 216
+    },
+    "conditions": {
+      "swapped": 54,
+      "native_AB": 54,
+      "sequence": 54,
+      "text_facts": 54
+    },
+    "labels_path": "labels_private/native_interface_choice.jsonl",
+    "response_path": "results/responses/native_interface_choice.jsonl"
+  },
+  {
+    "questions": 3,
+    "groups": 1,
+    "systems": 1,
+    "unit": "request",
+    "main": false,
+    "input_support": [
+      {
+        "system": "FKBP12–FRB",
+        "sequence_positions": 201,
+        "observed_positions": 201
+      }
+    ],
+    "id": "native_regional_count",
+    "rows": 27,
+    "models": {
+      "EvoLlama CPU FP32": 27
+    },
+    "conditions": {
+      "facts": 3,
+      "sequence": 3,
+      "se3": 3,
+      "renumber": 3,
+      "paired": 3,
+      "swapped": 3,
+      "anonymous": 3,
+      "same_A": 3,
+      "missing_B": 3
+    },
+    "labels_path": "labels_private/native_regional_count.jsonl",
+    "response_path": "results/responses/native_regional_count.jsonl"
   }
 ]

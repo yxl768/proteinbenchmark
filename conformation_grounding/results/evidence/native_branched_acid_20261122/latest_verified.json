@@ -1,0 +1,143 @@
+{
+  "complete": true,
+  "requests": 126,
+  "questions": 9,
+  "systems": 1,
+  "full_positions": 1382,
+  "observed_positions": 1368,
+  "four_chains": true,
+  "free": 54,
+  "choices": 72,
+  "json_by_condition": {
+    "paired": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "swapped": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "sequence": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "facts": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "renumber": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "anonymous": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    }
+  },
+  "choice_by_condition": {
+    "native_AB": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.007531289669987015
+    },
+    "swapped": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.0075750470905249995
+    },
+    "sequence": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 5,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.006707309263020188
+    },
+    "text_facts": {
+      "n": 18,
+      "greedy": 1,
+      "restricted": 2,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.6415542540042708
+    }
+  },
+  "jobs": {
+    "0": "20581308",
+    "1": "20581313",
+    "2": "20581314"
+  },
+  "slurm": {
+    "20581308": {
+      "seconds": 2260,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    },
+    "20581313": {
+      "seconds": 2174,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    },
+    "20581314": {
+      "seconds": 2236,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    }
+  },
+  "max_invariance_error": 0.0,
+  "min_cross_partner_edges": 6664,
+  "fixed_order_native_swap_sequence_same": 3,
+  "allocated_cpu_core_hours": 44.46666666666667,
+  "source_archive": "review/native_branched_acid_20261122/received/native_branched_results_20261122_050822.zip",
+  "archive_sha256": "edd54af0123e9e84feaf5e76edf72e01892fc2c8d6994e055381b7d2e993bdd3",
+  "scores": {
+    "free_scores.jsonl": "05340052d65d51bd93f7e59351988d8e5f7f6ecfbbf6410c3fb77875d0ee3660",
+    "choice_scores.jsonl": "55a616b1914f9e8ba57bc6f63ca89dbfbbba37755801bda5d762fdca3cc4c5f2"
+  },
+  "provenance": "12c890582b9d01de65dd6fd435c5e613ecfecb02ea898bb1170737ee1dd8b38d"
+}

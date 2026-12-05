@@ -1,0 +1,9 @@
+{
+  "private_targets": "9c5e33876f383d10ac1006246c5aae0aaf80aa6aa113491dec11801ad314cf13",
+  "requests": "3b6502800695b75a1d858b0bcbd12ff29354c18fd8c291810c0ed3268471c0aa",
+  "inherited_strict_scoring": "d7c90bc543815538283b7fb584ff2578062b4bdebdd7679da0d153a31f2f7ec3",
+  "model_protocol": "f20a491ebd1a4e5a7bc0d952163ed5e6c7f18561833dd9b222cd56abd6cb2cbc",
+  "code": "610b21fb89194be13ddf23261bd2a3ad4761e815f6cae05594e8439a4baaa782",
+  "primary_condition": "paired",
+  "denominators": "All raw responses in each original condition. Unparseable and schema-invalid responses are incorrect. Same one native partner system, no family-population interval."
+}

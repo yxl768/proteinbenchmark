@@ -1,0 +1,143 @@
+{
+  "complete": true,
+  "requests": 126,
+  "questions": 9,
+  "systems": 1,
+  "full_positions": 1824,
+  "observed_positions": 1816,
+  "four_chains": true,
+  "free": 54,
+  "choices": 72,
+  "json_by_condition": {
+    "paired": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "swapped": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "sequence": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "facts": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "renumber": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    },
+    "anonymous": {
+      "n": 9,
+      "json_valid": 0,
+      "schema_valid": 0,
+      "labels_correct": 0,
+      "change_correct": 0,
+      "distances_correct": 0,
+      "witnesses_correct": 0,
+      "complete_answer_correct": 0
+    }
+  },
+  "choice_by_condition": {
+    "native_AB": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 3,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.03921533072188542
+    },
+    "swapped": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 1,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.03947915579075258
+    },
+    "sequence": {
+      "n": 18,
+      "greedy": 0,
+      "restricted": 4,
+      "both_greedy": 0,
+      "both_restricted": 0,
+      "mean_option_mass": 0.015512607269308159
+    },
+    "text_facts": {
+      "n": 18,
+      "greedy": 5,
+      "restricted": 7,
+      "both_greedy": 0,
+      "both_restricted": 1,
+      "mean_option_mass": 0.6119249474192752
+    }
+  },
+  "jobs": {
+    "0": "20581303",
+    "1": "20581304",
+    "2": "20581305"
+  },
+  "slurm": {
+    "20581303": {
+      "seconds": 2846,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    },
+    "20581304": {
+      "seconds": 2957,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    },
+    "20581305": {
+      "seconds": 2747,
+      "cores": 24,
+      "state": "COMPLETED",
+      "exit": "0:0"
+    }
+  },
+  "max_invariance_error": 0.0,
+  "min_cross_partner_edges": 17631,
+  "fixed_order_native_swap_sequence_same": 18,
+  "allocated_cpu_core_hours": 57.0,
+  "source_archive": "review/native_glycine_assembly_20261122/received/native_glycine_results_20261122_042806.zip",
+  "archive_sha256": "559c1ad2d98c9037697c7b0462de52b2ab87654ff976f99905847e0610af0c9c",
+  "scores": {
+    "free_scores.jsonl": "fa8f8295b6f37c37190d57442e40225683e40a785482f5d739a0c099763ab49a",
+    "choice_scores.jsonl": "47be18afb69571520f2ad8fd37faf0485c4696812571e9180b04a059d19b94db"
+  },
+  "provenance": "131b298e5d1a82b3a8008000dc7db6460fbe01123cdc00e622b3babca78f08d7"
+}

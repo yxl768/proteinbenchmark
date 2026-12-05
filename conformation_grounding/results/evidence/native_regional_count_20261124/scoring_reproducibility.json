@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "unchanged_original_module": "evaluation.score_native_regional_20261124",
+  "original_module_sha256": "610b21fb89194be13ddf23261bd2a3ad4761e815f6cae05594e8439a4baaa782",
+  "frozen_function_replay": "evaluation/replay_frozen_scores.py",
+  "two_output_trees_match": true,
+  "identical_sha256": {
+    "scored_responses.jsonl": "f71497a126cdab56fcc5339b15e4b547b8c996673f3dd20a9dd263f3d7d7e959",
+    "scored_summary.json": "8b6716871157c5883947dd4af0a151f54ab4a80c1c8b7aa610a7149bff23339e",
+    "score_protocol.json": "cb590960887d59138df3b7c6a9357759af46fd8a4453cc90773a0806c4ab27d8",
+    "native_regional_count_verified_20261125.zip": "a60ccd7b12a6913b6f595df4a10a4f3e56a1d2970c0a25c74faac013d9030440"
+  },
+  "official_tokenizer_sha256": "e134af98b985517b4f068e3755ae90d4e9cd2d45d328325dc503f1c6b2d06cc7"
+}

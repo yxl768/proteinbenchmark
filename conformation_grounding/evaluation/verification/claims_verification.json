@@ -1,7 +1,7 @@
 {
   "success": true,
-  "published_checks": 85,
-  "failure_records": 18892,
+  "published_checks": 125,
+  "failure_records": 19342,
   "checks": [
     {
       "dataset": "contact",
@@ -852,6 +852,397 @@
       "condition": "swapped_facts",
       "correct": 13,
       "n": 13
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 27,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 27,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "IDH3",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "IDH3",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 13,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 11,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 14,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "text_facts",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 12,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "text_facts",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 16,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "IDH3",
+      "correct": 5,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 3,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 5,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "same_A",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "same_A",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "renumber",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "renumber",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "anonymous",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "anonymous",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "missing_B",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "missing_B",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "IDH3",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "支链酮酸脱氢酶",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "甘氨酸脱羧酶",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
     }
   ]
 }
