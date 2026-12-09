@@ -62,6 +62,10 @@
       "bytes": 7241,
       "sha256": "b3871019435d5b8feb17c353b5d5c10e284eda901eb85611c82427d214eb16f5"
     },
+    "baselines/packets/independent_families_20261209.zip": {
+      "bytes": 72276,
+      "sha256": "1805c4cec5ecee8414f82da0dd0b71dcc8d0458c2058375ea19ec3f5ebd97a5b"
+    },
     "baselines/packets/prospective_ppt_blind_20261125.zip": {
       "bytes": 123117,
       "sha256": "d17316fa61a4d00fd1ded2e4eff64d01d830d2e414f4b7f42a2fc83001abce7a"
@@ -470,6 +474,14 @@
       "bytes": 62621,
       "sha256": "d4a1d6066f091c95c8084113bda908b7c1771985a1056b6d0b87ca42ffdaa557"
     },
+    "configs/independent_families_20261209/precision_targets.json": {
+      "bytes": 1612,
+      "sha256": "e483066f8b76e18163796c5056126c68c8428e56c88488417797c733fada3f72"
+    },
+    "configs/independent_families_20261209/sample_size.json": {
+      "bytes": 20126,
+      "sha256": "bdbc7eb94f50afcf9c8a240ad10eb18177ba5de5a8910dc77bac131df151327b"
+    },
     "configs/inference_packets.json": {
       "bytes": 2844,
       "sha256": "44c513e3bf4a56e5328c248f634a0a8518d0a114201914efa466e799fda0ead1"
@@ -594,6 +606,10 @@
       "bytes": 350,
       "sha256": "455593c32cf263b500a05e21f04c7c70c397425aa1317f695ab7de791431c47e"
     },
+    "docs/INDEPENDENT_FAMILIES.md": {
+      "bytes": 3018,
+      "sha256": "ea9856cfa1c39577b7214c801262a592cbde1273a362a93bab5c1bdad309c229"
+    },
     "docs/MANUSCRIPT.md": {
       "bytes": 19134,
       "sha256": "7c1e01304dfd2b2b60a62abe0b5bbdd1b092da4a2cf290027231adba65ee5e4d"
@@ -633,6 +649,10 @@
     "docs/SUPPLEMENT.md": {
       "bytes": 24753,
       "sha256": "a6957947be1f209c3caed9590ad11df2a376a24cf9dd2f49814c584694064963"
+    },
+    "evaluation/design_family_extension.py": {
+      "bytes": 6473,
+      "sha256": "c62d479a08862cda8c4807bd9206979e7af358ad3d3e0cc77eb7ce90f3d07575"
     },
     "evaluation/extended_metrics.py": {
       "bytes": 14042,

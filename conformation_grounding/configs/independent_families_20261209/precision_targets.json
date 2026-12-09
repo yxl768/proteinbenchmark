@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "confidence": 0.95,
+  "primary_full_width": 0.2,
+  "class_specific_full_width": 0.3,
+  "paired_difference_full_width": 0.3,
+  "pilot": "Existing published independent families, excluded from confirmation.",
+  "independent_unit": "Conservative family component; all pairs, directions, models and seeds remain inside the component.",
+  "primary": "One preselected question per family, strict complete correctness on coordinates.",
+  "secondary": "Family mean over available increased/decreased/stable pairs, facts, fixed tools, agent, transformations and E6 adapters.",
+  "selection": "Freeze nominated sources and reporter residues before geometry. For each family and direction use the lowest SHA256-ranked eligible unordered pair. Select the primary direction by a fixed family hash; never by model output.",
+  "stopping": "Freeze sample size before confirmation responses; report shortfall against the fixed target. No outcome-based stopping.",
+  "rate_planning": "Wilson pilot interval; retain a [0,1] envelope for fewer than 12 independent pilot families or boundary outcomes. Maximize Wilson width over the envelope.",
+  "contrast_planning": "Paired family score differences in [-1,1]. Variance bounded by the upper Wilson limit of pilot nonzero-difference probability; use worst-case 1 with fewer than 12 pilot families. Normal approximation for planning; report family bootstrap intervals and observed widths.",
+  "sources": [
+    "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2119.pdf"
+  ]
+}
