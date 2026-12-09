@@ -3,8 +3,8 @@
   "date": "2026-12-09",
   "files": {
     "baselines/family_extension_dispatch.py": {
-      "bytes": 3094,
-      "sha256": "d01878edba87ac3222d918bc0758207afab0865ef55a543c243f7008cb10413b"
+      "bytes": 3595,
+      "sha256": "fd67a1853febfed4f20506b39918cdcfd563a3848fe7cafc21fc3c6f0cfc2f07"
     },
     "baselines/packets/atlas_contact_qa_20261121.zip": {
       "bytes": 24887,
@@ -69,6 +69,10 @@
     "baselines/packets/independent_families_20261209.zip": {
       "bytes": 72276,
       "sha256": "1805c4cec5ecee8414f82da0dd0b71dcc8d0458c2058375ea19ec3f5ebd97a5b"
+    },
+    "baselines/packets/independent_functional_t4_20261209.zip": {
+      "bytes": 63796,
+      "sha256": "f40fc2cbbdec3005f9e4398a0da14d70223bb470767ae793e22eb422a215bd90"
     },
     "baselines/packets/independent_interface_composition_20261209.zip": {
       "bytes": 18397,
@@ -486,6 +490,10 @@
       "bytes": 2175,
       "sha256": "620b68072304df6bc6a1748a57914c01a96aa9d2fcdb34652da8c6322dde013d"
     },
+    "configs/independent_families_20261209/confirmation_register.json": {
+      "bytes": 750,
+      "sha256": "4e76a864cd3cb9306e6626317e8285b1bb65663f709c340526c72defe206dc3d"
+    },
     "configs/independent_families_20261209/precision_targets.json": {
       "bytes": 1612,
       "sha256": "e483066f8b76e18163796c5056126c68c8428e56c88488417797c733fada3f72"
@@ -521,6 +529,14 @@
     "data_manifest/exact_sequence_groups.jsonl": {
       "bytes": 96024,
       "sha256": "e27018e38c7b7c741e54234d0ecf1c47c08babeb5d12f927ce175128cbb5e394"
+    },
+    "data_manifest/family_extension_20261209.json": {
+      "bytes": 6287,
+      "sha256": "b5091072c63f5abb379ac201e28824fc3f6ac1a06d8c9b3aecf256e69500af3a"
+    },
+    "data_manifest/family_extension_evidence_20261209.zip": {
+      "bytes": 11318143,
+      "sha256": "f77c9c83a508e45eb84568a186372f502feb71a3f67a15ab475aeb3c4774b7e4"
     },
     "data_manifest/history/release_gate_20261025.json": {
       "bytes": 5986,
@@ -571,8 +587,8 @@
       "sha256": "377f143dcf822103208575796026967cf3b8bf4f973c26a2ae3aaf8b02ee181c"
     },
     "docs/DATA_CARD.md": {
-      "bytes": 5688,
-      "sha256": "31319d8db987fed783c0a29fed0ebeab39f21dbfc9077aca7ed86f668148601a"
+      "bytes": 6051,
+      "sha256": "baf70aafcd7ed0f36537cc2f667a5dc61c7d534ed3c70e24a9c8f6202808b77c"
     },
     "docs/figures/contact_results.png": {
       "bytes": 112718,
@@ -619,20 +635,20 @@
       "sha256": "455593c32cf263b500a05e21f04c7c70c397425aa1317f695ab7de791431c47e"
     },
     "docs/INDEPENDENT_FAMILIES.md": {
-      "bytes": 3930,
-      "sha256": "15abb8dc7df9011eca5d84f716c316ddbe93d1b428672fd621a39b3adffa7bca"
+      "bytes": 5258,
+      "sha256": "2deaa28e0a7b2e96ba4c8622cfbab6f0f12ec4f1b80b7bcb5219de48058fab79"
     },
     "docs/MANUSCRIPT.md": {
-      "bytes": 19134,
-      "sha256": "7c1e01304dfd2b2b60a62abe0b5bbdd1b092da4a2cf290027231adba65ee5e4d"
+      "bytes": 19614,
+      "sha256": "0565262e96d32c30e480e34a67e94a7cfc3d6b427fd74dda51433214bcce5c90"
     },
     "docs/MODEL_ADAPTERS.md": {
       "bytes": 4689,
       "sha256": "34658a8cb3633e0e9f7c523b3d2cc0d2e1b0229af4ef240b025206b12607460d"
     },
     "docs/PROGRESS_REPORT.md": {
-      "bytes": 8656,
-      "sha256": "0d3c3457457852829366fe0c15c367bdd2fb5c6303448d79c7c88b6beb3b5b60"
+      "bytes": 9206,
+      "sha256": "e14e23191d7bf5bd82b64b046cb92cd6b48ccfbd9914f8a6efbada7fc01310e3"
     },
     "docs/reference/contact_paper_20261109/TOOL_RESULTS.md": {
       "bytes": 5357,
@@ -655,8 +671,8 @@
       "sha256": "e337320e36460e75cf049ba05ec9ab85dd10e293063874336241b364787f3e2d"
     },
     "docs/REPRODUCE.md": {
-      "bytes": 4015,
-      "sha256": "809a5d6a6eb707e6c6745c0667f51c22a6c6c46da2f008f32afde1fc4e2c899a"
+      "bytes": 4491,
+      "sha256": "fe47c4523e9062f574bbc3a4e33148eca8909fb18c59d3b9faf6a52874aeb179"
     },
     "docs/SUPPLEMENT.md": {
       "bytes": 24753,
@@ -741,6 +757,10 @@
     "evaluation/make_figures.py": {
       "bytes": 7600,
       "sha256": "b1f47b7449af68e5b9d1ec28e789ebd833800fff28fab1846ec18fd778887bfb"
+    },
+    "evaluation/register_family_confirmation.py": {
+      "bytes": 1551,
+      "sha256": "ef5ebb6f8d52e03531eaf5d28c9b601b74fcf0579fb771f67462c6ba076a1e8f"
     },
     "evaluation/reproduce.py": {
       "bytes": 30117,

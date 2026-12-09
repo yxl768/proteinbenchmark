@@ -11,12 +11,16 @@
 | 功能距离，各CPU FP32模型 | 8 | 0/8 | 93 |
 | 严格口袋，Qwen9B基础模型 | 2 | 0/2 | 93 |
 | BSA，GPT-OSS MXFP4 | 6 | 0/6 | 93 |
+| 界面角度，Qwen9B CPU FP32 | 2 | 0/2 | 93 |
+| 区域计数，Qwen9B CPU FP32 | 2 | 0/2 | 93 |
 | 增大、减小、稳定各类 | 按类登记 | 按类登记 | 每类39 |
 | 模型或训练方式的家族配对差值 | 先导规模较小，使用有界差值的最大方差 | — | 171 |
 
 先导均为零成功且家族数较小，规划采用[0,1]的正确率范围，避免零方差给出过小样本量。先导家族从确认集排除。配对差值的171组为正态近似规划值，实际结果同时报告家族重采样区间及其宽度。
 
 计算方法采用[NIST的Wilson区间说明](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)。[精度目标](../configs/independent_families_20261209/precision_targets.json)、[先导逐家族记录与样本量](../configs/independent_families_20261209/sample_size.json)和[复算程序](../evaluation/design_family_extension.py)随本版本保存。
+
+角度与计数分别从两个既有家族中按题目哈希选取一个主问题，先导主问题均为0/2。[独立先导计算](../configs/independent_families_20261209/composition_sample_size.json)保存原始回答来源及固定选择。
 
 ~~~sh
 python evaluation/design_family_extension.py --output ../recomputed_family_design
@@ -32,9 +36,13 @@ python evaluation/design_family_extension.py --output ../recomputed_family_desig
 
 β-clasp区域依据[核糖激酶结构与功能研究](https://www.sciencedirect.com/science/article/pii/S2590152425000182)固定。该测量报告这两个区域的几何分离。
 
+T4溶菌酶增加两道题，测量文献定义的Glu22–Gln141 Cα距离以描述跨结构域裂隙运动：258L／257L为9.4709→8.7418 Å，1LYD／4S0W为9.0248→9.1393 Å。两道题分别为减小和稳定，共用一个独立家族。[文献中的d1定义](https://doi.org/10.1021/acs.jpcb.5c01129)在测量前固定。
+
+合并三批提名、T4补充提名与各先导家族后，功能扩展保留两个与E6训练、验证分离的家族、三道题。按类计数为增大0家族、减小1家族、稳定2家族。[联合家族图与筛查摘要](../data_manifest/family_extension_20261209.json)及[完整证据归档](../data_manifest/family_extension_evidence_20261209.zip)保存1018个去重结构条目的登记。
+
 四种模型沿用已公开功能面板的权重、FP32、贪心生成、1,024输出token及工具协议。每模型包含双态坐标、事实、固定测距、自主工具、交换、SE(3)和缺态七个条件。运行包不含评测真值。
 
-[冻结运行包](../baselines/packets/independent_families_20261209.zip)
+[核糖激酶运行包](../baselines/packets/independent_families_20261209.zip) · [T4溶菌酶运行包](../baselines/packets/independent_functional_t4_20261209.zip)
 
 功能距离四种CPU FP32配置已提交，作业编号为20723482–20723485。新增答卷尚未取回。
 
@@ -44,6 +52,6 @@ python evaluation/design_family_extension.py --output ../recomputed_family_desig
 
 角度和区域计数新增两个独立体系：钙调蛋白–SK通道片段（5WBX／5WC5）及FKBP12–FRB（1NSG、2FAP、3FAP）。完整生物学装配产生14道题、84个条件请求，沿用原Qwen9B CPU FP32、256输出token、batch8和评分规则。[新增运行包](../baselines/packets/independent_interface_composition_20261209.zip)保存题面与模型锁定信息。
 
-两批严格口袋筛查分别登记353和423个结构条目；第一批8个位点均未通过全部准入，第二批的独立家族没有可登记的合格配体位点。新增严格口袋家族仍为零。
+三批来源分别登记353、423和251个结构条目，去重为1018个。第一批8个位点均未通过全部准入，后两批未产生前瞻隔离家族的合格配体位点。T4溶菌酶作为既有筛查家族另运行32个物理候选、46个位点，全部因原子质量、配体歧义或位点定义不足而排除。新增严格口袋家族仍为零。
 
-按精度设计，功能确认集仍差92个家族，严格口袋差93个家族。BSA及角度、计数的新增家族需在答卷取回和逐项复算后计入结果。
+按精度设计，功能确认集仍差91个家族，严格口袋差93个家族。BSA及角度、计数的新增家族需在答卷取回和逐项复算后计入结果。

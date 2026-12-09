@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "method": "SHA256(primary|family) selects one available direction; question SHA breaks within-direction ties.",
+  "functional": [
+    {
+      "family": "family/0619a8bdf08b15085930",
+      "primary_question": "FG18c583f50a15004a0f",
+      "primary_change": "decreased",
+      "available_changes": [
+        "decreased",
+        "stable"
+      ]
+    },
+    {
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "primary_question": "FGd30bf1a0555944aa8d",
+      "primary_change": "stable",
+      "available_changes": [
+        "stable"
+      ]
+    }
+  ],
+  "graph_sha256": "a6558c6554fd66d1a64352dfcce16c4b8740cb03663cc8b86d017843a4b8a4f1",
+  "required_families": 93,
+  "admitted_families": 2,
+  "remaining_families": 91
+}

@@ -1,5 +1,7 @@
 # 重现实验说明
 
+独立家族扩展的样本量可单独复算：`python evaluation/design_family_extension.py --output ../recomputed_family_design`及`python evaluation/design_composition_extension.py --output ../recomputed_composition_design.json`。程序从公开原始回答重新评分先导家族，再按冻结区间宽度计算规划数量。[扩展来源归档](../data_manifest/family_extension_evidence_20261209.zip)保存候选、几何筛查及新输入所需的原始结构。
+
 以下命令从conformation_grounding目录运行，使用Python 3.10及以上版本。本次使用Python 3.13。
 
 ## 重新评分

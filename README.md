@@ -8,6 +8,8 @@
 
 原生多链问答覆盖四个复合物体系、30道几何题和450条回答。实验设置与分体系结果见[补充材料S10](conformation_grounding/docs/SUPPLEMENT.md#s10-原生多链问答)，原生读出与交换对照见[复算结果](conformation_grounding/results/native_results.json)。
 
+12月9日启动[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)：冻结家族级样本量设计，新增功能距离两个家族、BSA一个家族及角度／区域计数两个体系。模型答卷仍在生成，严格口袋筛查尚未增加合格家族。
+
 | 目录 | 原方案中的用途 |
 |---|---|
 | [data_manifest](conformation_grounding/data_manifest) | 原始来源、版本、精确序列组和排除日志 |

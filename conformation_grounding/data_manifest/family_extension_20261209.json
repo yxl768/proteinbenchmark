@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-09",
+  "archive": {
+    "path": "data_manifest/family_extension_evidence_20261209.zip",
+    "bytes": 11318143,
+    "sha256": "f77c9c83a508e45eb84568a186372f502feb71a3f67a15ab475aeb3c4774b7e4",
+    "members": 145
+  },
+  "source_entries_by_intake": {
+    "independent_families_20261209": 353,
+    "independent_families_wave2_20261209": 423,
+    "independent_families_wave3_20261209": 251
+  },
+  "distinct_source_entries": 1018,
+  "raw_selected_entries": 15,
+  "functional_joint": {
+    "selected": [
+      {
+        "question_id": "FGd30bf1a0555944aa8d",
+        "family_name": "human_ribokinase",
+        "change": "stable",
+        "group": "family/2f15f2d0b7ab5c71e205",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "features": [
+          "CATH:3.40.1190.20",
+          "ECOD:ECOD_OFFICIAL_H:v295.2:2003.6",
+          "PDB:5BYD",
+          "PDB:5BYE",
+          "PDB:5BYF",
+          "PDB:5C40",
+          "PDB:5C41",
+          "PDB:9CVA",
+          "PDB:9CVB",
+          "PDB:9CWU",
+          "Pfam:PF00294"
+        ]
+      },
+      {
+        "question_id": "FG18c583f50a15004a0f",
+        "family_name": "T4_lysozyme",
+        "change": "decreased",
+        "group": "family/0619a8bdf08b15085930",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "features": [
+          "CATH:1.10.530.40",
+          "ECOD:ECOD_OFFICIAL_H:v295.2:235.1",
+          "PDB:257L",
+          "PDB:258L",
+          "PDB:259L",
+          "PDB:260L",
+          "Pfam:PF00959"
+        ]
+      },
+      {
+        "question_id": "FG0a4f1a0fa6969e2e15",
+        "family_name": "T4_lysozyme",
+        "change": "stable",
+        "group": "family/0619a8bdf08b15085930",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "features": [
+          "CATH:1.10.530.40",
+          "ECOD:ECOD_OFFICIAL_H:v295.2:235.1",
+          "PDB:1LYD",
+          "PDB:2LZM",
+          "PDB:3LZM",
+          "PDB:4LZM",
+          "PDB:4S0W",
+          "PDB:5LZM",
+          "PDB:6LZM",
+          "PDB:7LZM",
+          "Pfam:PF00959"
+        ]
+      }
+    ],
+    "families": 2,
+    "questions": 3,
+    "e6_clear": true,
+    "pilot_clear": true,
+    "groups_by_class": {
+      "increased": 0,
+      "decreased": 1,
+      "stable": 2
+    },
+    "graph_sha256": "a6558c6554fd66d1a64352dfcce16c4b8740cb03663cc8b86d017843a4b8a4f1"
+  },
+  "screening": {
+    "independent_families_20261209": {
+      "functional": {
+        "specifications": 482,
+        "eligible_geometry": 139,
+        "confirmation_questions": 1,
+        "confirmation_families": 1,
+        "by_change": {
+          "stable": 1
+        },
+        "selected_names": [
+          "human_ribokinase"
+        ],
+        "target_families": 93,
+        "remaining_families": 92,
+        "model_responses": 0
+      },
+      "pocket": {
+        "nominated_physical_pairs": 8,
+        "fixed_sites": 8,
+        "admitted_sites": 0,
+        "admitted_families": 0,
+        "target_families": 93,
+        "reasons": {
+          "ValueError:insufficient_aperture_patch": 3,
+          "local_atoms_incomplete_or_ambiguous": 2,
+          "aperture_below_frozen_margin": 2,
+          "measured": 1
+        },
+        "nomination_failures": [],
+        "model_responses": 0
+      },
+      "interface": {
+        "nominated_pairs": 9,
+        "admitted_pairs": 0,
+        "admitted_families": 0,
+        "target_families": 93,
+        "outcomes": {
+          "atom_completeness:A:missing=1:extra=0:OXT_present=False": 5,
+          "assembly1_protein_chain_count:1": 3,
+          "atom_completeness:A:missing=70:extra=0:OXT_present=False": 1
+        },
+        "model_responses": 0
+      }
+    },
+    "independent_families_wave2_20261209": {
+      "functional": {
+        "specifications": 162,
+        "eligible_geometry": 24,
+        "confirmation_questions": 0,
+        "confirmation_families": 0,
+        "by_change": {},
+        "selected_names": [],
+        "target_families": 93,
+        "remaining_families": 93,
+        "model_responses": 0
+      },
+      "pocket": {
+        "nominated_physical_pairs": 0,
+        "fixed_sites": 0,
+        "admitted_sites": 0,
+        "admitted_families": 0,
+        "target_families": 93,
+        "reasons": {},
+        "nomination_failures": [],
+        "model_responses": 0
+      },
+      "interface": {
+        "nominated_pairs": 21,
+        "admitted_pairs": 0,
+        "admitted_families": 0,
+        "target_families": 93,
+        "outcomes": {
+          "atom_completeness:B:missing=621:extra=0:OXT_present=False": 6,
+          "assembly1_protein_chain_count:8": 10,
+          "atom_completeness:A:missing=28:extra=0:OXT_present=False": 4,
+          "complete_assembly_sequences_or_stoichiometry_differ": 1
+        },
+        "model_responses": 0
+      }
+    },
+    "independent_families_wave3_20261209": {
+      "functional": {
+        "specifications": 440,
+        "eligible_geometry": 190,
+        "confirmation_questions": 0,
+        "confirmation_families": 0,
+        "by_change": {},
+        "selected_names": [],
+        "target_families": 93,
+        "remaining_families": 93,
+        "model_responses": 0
+      },
+      "pocket": {
+        "nominated_physical_pairs": 0,
+        "fixed_sites": 0,
+        "admitted_sites": 0,
+        "admitted_families": 0,
+        "target_families": 93,
+        "reasons": {},
+        "nomination_failures": [],
+        "model_responses": 0
+      }
+    },
+    "independent_pocket_historical_20261209": {
+      "nominated_physical_pairs": 32,
+      "fixed_sites": 46,
+      "admitted_sites": 0,
+      "admitted_families": 0,
+      "target_families": null,
+      "eligibility": "historical_untrained",
+      "reasons": {
+        "local_atoms_incomplete_or_ambiguous": 18,
+        "ValueError:insufficient_lining_residues": 11,
+        "ValueError:ambiguous_ligand_atoms": 15,
+        "ValueError:unresolved_aperture_CA": 1,
+        "ValueError:ligand_heavy_atoms_incomplete_or_duplicated": 1
+      },
+      "nomination_failures": [],
+      "model_responses": 0
+    }
+  }
+}
