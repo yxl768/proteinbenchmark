@@ -10,7 +10,7 @@
 |---|---:|---:|---:|
 | 功能距离，各CPU FP32模型 | 8 | 0/8 | 93 |
 | 严格口袋，Qwen9B基础模型 | 2 | 0/2 | 93 |
-| BSA，GPT-OSS MXFP4 | 6 | 0/6 | 93 |
+| BSA，GPT-OSS MXFP4 | 4 | 0/4 | 93 |
 | 界面角度，Qwen9B CPU FP32 | 2 | 0/2 | 93 |
 | 区域计数，Qwen9B CPU FP32 | 2 | 0/2 | 93 |
 | 增大、减小、稳定各类 | 按类登记 | 按类登记 | 每类39 |
@@ -18,12 +18,12 @@
 
 先导均为零成功且家族数较小，规划采用[0,1]的正确率范围，避免零方差给出过小样本量。先导家族从确认集排除。配对差值的171组为正态近似规划值，实际结果同时报告家族重采样区间及其宽度。
 
-计算方法采用[NIST的Wilson区间说明](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)。[精度目标](../configs/independent_families_20261209/precision_targets.json)、[先导逐家族记录与样本量](../configs/independent_families_20261209/sample_size.json)和[复算程序](../evaluation/design_family_extension.py)随本版本保存。
+计算方法采用[NIST的Wilson区间说明](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)。[精度目标](../configs/independent_families_20261209/precision_targets.json)、[联合图下的先导逐家族记录与样本量](../configs/independent_families_20261209/joint_sample_size.json)和[复算程序](../evaluation/design_joint_family_extension.py)随本版本保存。联合图将六个BSA先导构象对归并为四个家族；功能先导仍为八个家族，角度与计数仍各为两个家族。
 
 角度与计数分别从两个既有家族中按题目哈希选取一个主问题，先导主问题均为0/2。[独立先导计算](../configs/independent_families_20261209/composition_sample_size.json)保存原始回答来源及固定选择。
 
 ~~~sh
-python evaluation/design_family_extension.py --output ../recomputed_family_design
+python evaluation/design_joint_family_extension.py --output ../recomputed_joint_sample_size.json
 ~~~
 
 ## 首批数据与执行
@@ -38,20 +38,54 @@ python evaluation/design_family_extension.py --output ../recomputed_family_desig
 
 T4溶菌酶增加两道题，测量文献定义的Glu22–Gln141 Cα距离以描述跨结构域裂隙运动：258L／257L为9.4709→8.7418 Å，1LYD／4S0W为9.0248→9.1393 Å。两道题分别为减小和稳定，共用一个独立家族。[文献中的d1定义](https://doi.org/10.1021/acs.jpcb.5c01129)在测量前固定。
 
-合并三批提名、T4补充提名与各先导家族后，功能扩展保留两个与E6训练、验证分离的家族、三道题。按类计数为增大0家族、减小1家族、稳定2家族。[联合家族图与筛查摘要](../data_manifest/family_extension_20261209.json)及[完整证据归档](../data_manifest/family_extension_evidence_20261209.zip)保存1018个去重结构条目的登记。
+合并三批提名、T4补充提名与各先导家族后，功能扩展保留两个与E6训练、验证分离的家族、三道题。按类计数为增大0家族、减小1家族、稳定2家族。原功能面板按联合图重组后为14题／9家族，其中8题／7家族与E6分离；加入本轮数据后为17题／11家族，其中11题／9家族与E6分离。[联合家族图与筛查摘要](../data_manifest/family_extension_20261209.json)及[完整证据归档](../data_manifest/family_extension_evidence_20261209.zip)保存原三批1018个结构条目及界面补充的两个入选条目。
 
 四种模型沿用已公开功能面板的权重、FP32、贪心生成、1,024输出token及工具协议。每模型包含双态坐标、事实、固定测距、自主工具、交换、SE(3)和缺态七个条件。运行包不含评测真值。
 
 [核糖激酶运行包](../baselines/packets/independent_families_20261209.zip) · [T4溶菌酶运行包](../baselines/packets/independent_functional_t4_20261209.zip)
 
-功能距离四种CPU FP32配置已提交，作业编号为20723482–20723485。新增答卷尚未取回。
+两个家族共三道题，四种CPU FP32配置的七条件均已完成，共84条原始回答。下表为新增题的答案与必需证据均正确数。
+
+| 模型 | 坐标 | 派生几何事实 | 固定测距后作答 | 自主工具 |
+|---|---:|---:|---:|---:|
+| Qwen3.5-9B | 0/3 | 1/3 | 0/3 | 0/3 |
+| Fold2Reason | 0/3 | 2/3 | 2/3 | 0/3 |
+| Llama3-8B | 0/3 | 0/3 | 0/3 | 0/3 |
+| Qwen3.5-27B | 0/3 | 3/3 | 3/3 | 2/3 |
+
+与原面板合并后，各模型坐标条件均为0/17。27B的事实、固定测距与自主工具分别为17/17、17/17、9/17；在联合图确认与E6分离的11题中分别为11/11、11/11、7/11。
 
 ## 界面扩展
 
-完整原子BSA库中另有一个满足原上下文限制的独立家族：S-腺苷甲硫氨酸合成酶1P7L／1FUG。该家族与此前九个BSA家族分离，已启动GPT-OSS MXFP4六条件实跑。全原子题面的原生长度为114,592 token，保留全部原子与原131,072上下文上限。
+完整原子BSA库增加S-腺苷甲硫氨酸合成酶1P7L／1FUG，分辨率分别为2.5／3.2 Å，沿用原BSA库的质量规则。该家族与全部先导及E6训练、验证分离。GPT-OSS MXFP4六条件已完成，最长原生输入为114,592 token，原上下文上限为131,072。原子、交换和刚体变换均为0/1；表面积事实条件耗尽256个输出token，最终文本为空，计0/1。统一模型面板现为七个构象对、五个联合家族，坐标0/7、表面积事实5/7。
 
-角度和区域计数新增两个独立体系：钙调蛋白–SK通道片段（5WBX／5WC5）及FKBP12–FRB（1NSG、2FAP、3FAP）。完整生物学装配产生14道题、84个条件请求，沿用原Qwen9B CPU FP32、256输出token、batch8和评分规则。[新增运行包](../baselines/packets/independent_interface_composition_20261209.zip)保存题面与模型锁定信息。
+角度和区域计数先增加钙调蛋白–SK通道片段（5WBX／5WC5）及FKBP12–FRB（1NSG、2FAP、3FAP）两个体系，共14道题、84条回答。它们在完整联合图中与先导及E6家族连通，作为诊断集保存。[诊断运行包](../baselines/packets/independent_interface_composition_20261209.zip)固定Qwen9B CPU FP32、256输出token、batch8和原评分规则。
+
+补充提名检索两个蛋白伙伴的精确UniProt组合，登记21个条目，保留barnase–barstar的1BRS／1X1U同构建体构象对。原始界面协议要求两态全部物理链拷贝具有至少80%的共同Cα覆盖，查询仅使用全部可观测、占有率为1且无歧义的位置。完整生物学装配产生角度4题、计数4题，六条件共48条回答。联合图确认该家族与先导及E6训练、验证分离。[确认运行包](../baselines/packets/independent_interface_matched_20261209.zip)沿用同一模型配置与测量协议。
+
+| 界面题 | 新确认家族：坐标／事实 | 两个诊断体系：坐标／事实 | 合并既有面板：坐标／事实 |
+|---|---|---|---|
+| 角度 | 0/4／4/4 | 0/8／7/8 | 0/20／18/20 |
+| 区域计数 | 0/4／1/4 | 1/6／5/6 | 3/18／6/18 |
+
+角度与计数均覆盖五个体系，按联合图归并为三个家族，其中一个为本轮确认家族。
 
 三批来源分别登记353、423和251个结构条目，去重为1018个。第一批8个位点均未通过全部准入，后两批未产生前瞻隔离家族的合格配体位点。T4溶菌酶作为既有筛查家族另运行32个物理候选、46个位点，全部因原子质量、配体歧义或位点定义不足而排除。新增严格口袋家族仍为零。
 
-按精度设计，功能确认集仍差91个家族，严格口袋差93个家族。BSA及角度、计数的新增家族需在答卷取回和逐项复算后计入结果。
+## 实际精度与交付
+
+每家族只取预定的一个坐标主问题。功能距离四种配置均为0/2，95% Wilson区间为[0,65.76%]；BSA、角度和计数各为0/1，区间均为[0,79.35%]。
+
+| 确认端点 | 已完成独立家族 | 预定家族数 | 仍缺家族 |
+|---|---:|---:|---:|
+| 功能距离 | 2 | 93 | 91 |
+| 严格口袋 | 0 | 93 | 93 |
+| BSA | 1 | 93 | 92 |
+| 界面角度 | 1 | 93 | 92 |
+| 区域计数 | 1 | 93 | 92 |
+
+功能距离新增的增大、减小、稳定类别分别覆盖0、1、2个家族，距每类39个的目标分别差39、38、37个。同一家族可覆盖多个类别。模型配对差值现有两个确认家族，距171个的规划仍差169个。
+
+本轮共发布222条原始记录：功能距离84条、界面诊断84条、界面确认48条、BSA六条。全库21,476条回答均已重新评分。17份来源mmCIF经Gemmi和Biopython双解析器核对，三道功能题的六个状态距离及22道界面题的装配查询坐标均与原文件一致。
+
+[原生答卷与来源对应](../data_manifest/family_extension_results_20261209.json) · [逐条件指标、家族主问题与区间](../results/family_extension_metrics.json) · [来源结构复算](../results/family_source_verification.json)

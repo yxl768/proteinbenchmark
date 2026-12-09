@@ -127,12 +127,12 @@ def check_geometry(registry):
     checked=Counter(); errors=[]
     for item in registry:
         name=item['id'];qpath=BASE/'questions'/f'{name}.jsonl'
-        if not qpath.exists() or name not in ('contact','distance','functional','gpt_distance_controls','composition','atlas'):continue
+        if not qpath.exists() or not (name in ('contact','distance','gpt_distance_controls','atlas') or name.startswith(('functional','composition'))):continue
         targets={r['request']['request_id']:r['request'] for r in joined_rows(item)}
         for r in rows(qpath):
             t=targets[r['request_id']]
             assert hashlib.sha256(r['prompt'].encode()).hexdigest()==r['prompt_sha256']==t['prompt_sha256']
-            if name=='composition':
+            if name.startswith('composition'):
                 assert equivalent(reconstruct(r|{'task':t['task']}),t['expected'],1e-5),r['request_id']
                 checked['composition_targets']+=1
             elif name=='contact':
@@ -292,7 +292,7 @@ def replay_answers(registry):
             row=dict(r,score=s,response=a)
             recomputed.append(row)
             condition=t.get('scope',t['condition']) if name=='fullchain' else t['condition']
-            if name=='composition':condition=t['task']+':'+condition
+            if name.startswith('composition'):condition=t['task']+':'+condition
             buckets[(r['model'],condition)].append(row)
             failures.append(dict(dataset=name,model=r['model'],condition=condition,request_id=t['request_id'],
                 question_id=t['question_id'],group=t.get('group',t.get('block_id','')),
@@ -321,7 +321,7 @@ def replay_answers(registry):
             elif selected[0]['scorer']=='distance':
                 selectors={'all':lambda r:True}
                 if name=='distance':selectors.update(primary_quality=lambda r:r['request']['cohort']=='family_isolated' and r['request']['quality_qualified'])
-                if name=='functional':selectors.update(external=lambda r:r['request']['cohort']=='external_functional_diagnostic',overlap=lambda r:r['request']['cohort']=='E6_family_overlap')
+                if name.startswith('functional'):selectors.update(external=lambda r:r['request']['cohort']=='external_functional_diagnostic',overlap=lambda r:r['request']['cohort']=='E6_family_overlap')
                 if name=='gpt_distance_controls':selectors.update(functional=lambda r:r['request']['scope']=='functional',distance=lambda r:r['request']['scope']=='distance_representative')
                 for subset,select in selectors.items():
                     part=[dict(r['request'],score=r['score']) for r in selected if select(r)]
@@ -334,7 +334,7 @@ def replay_answers(registry):
             else:
                 if name=='training':fields=('labels_correct','complete_answer_correct')
                 elif name.startswith('pocket_'):fields=('label_correct','complete_answer_correct')
-                elif name in ('composition','native_regional_count'):fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
+                elif name.startswith('composition') or name=='native_regional_count':fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
                 elif name=='native_interface_json':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
                 elif name.startswith('legacy_'):fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
                 elif name=='native_interface_choice':fields=('greedy_valid','greedy_correct','restricted_correct')
@@ -452,6 +452,12 @@ def main():
     native=native_control_summary(scores);save(output/'native_results.json',native)
     from extended_metrics import compute
     extended=compute(scores,BASE,output)
+    from family_extension_metrics import compute as compute_family_extension
+    family_extension=compute_family_extension(scores,BASE,output)
+    family_sources=None
+    if family_extension['status']=='passed':
+        from verify_family_sources import verify_sources
+        family_sources=verify_sources();save(output/'family_source_verification.json',family_sources)
     write_csv(output/'results.csv',tables);save(output/'results.json',tables)
     write_csv(output/'failure_records.csv',failures)
     fs=Counter((r['dataset'],r['model'],r['condition'],r['failure_type']) for r in failures)
@@ -459,7 +465,8 @@ def main():
     write_csv(output/'probe_results.csv',probe_table);save(output/'training_results.json',training)
     report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),probes=probes,
                 training_verified=True,native_verified=True,original_response_archives=archives,
-                extended_metrics=extended,python=sys.version.split()[0],numpy=np.__version__)
+                extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,
+                python=sys.version.split()[0],numpy=np.__version__)
     if args.raw_structures:report['raw_structures']=replay_raw_structures(args.raw_structures)
     save(output/'verification.json',report)
     print(json.dumps(report,ensure_ascii=False,indent=2))

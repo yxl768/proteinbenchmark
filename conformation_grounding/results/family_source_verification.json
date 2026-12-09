@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "archive_sha256": "38a671326e2e49df3df327a37a13625992c9bfa754c000881e2c16bca1912624",
+  "raw_cif_files": 17,
+  "parsed_atoms": 89325,
+  "dual_parser_max_coordinate_error": 0.0,
+  "functional_questions": 3,
+  "functional_state_distances": 6,
+  "functional_CA_lookups": 100,
+  "functional_max_distance_error": 7.993605777301127e-15,
+  "composition_questions": 22,
+  "assembly_CA_lookups": 208,
+  "assembly_max_coordinate_error": 0.0
+}

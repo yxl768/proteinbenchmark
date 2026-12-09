@@ -72,7 +72,7 @@ def main():
         assert (record['changed_native_and_swap_correct'],record['changed_same_answer_after_swap'])==(0,6)
         checks.append(dict(dataset='native_interface_choice',system=system,metric='changed_native_and_swap_correct',correct=0,n=6))
     failure=list(csv.DictReader((folder/'failure_records.csv').open(encoding='utf-8-sig',newline='')))
-    assert len(failure)==21254
+    assert len(failure)==21476
     for model,counts in [('Qwen3.5-9B BF16',[0,0,2015,1826,171]),('Qwen3.5-27B BF16',[0,40,1784,1509,679]),('GPT-OSS-20B MXFP4',[263,346,43,505,2855])]:
         c=Counter(r['failure_type'] for r in failure if r['dataset']=='contact' and r['model']==model)
         assert sum(c.values())==4012
@@ -82,6 +82,52 @@ def main():
     for dataset,n,facts in [('legacy_heavyatom',64,64),('legacy_heterointerface',16,7),('legacy_gate',3,0),('legacy_atcase',10,2)]:
         for condition,count in [('paired',0),('facts',facts)]:
             check(dataset,'Qwen3.5-9B CPU FP32',condition,'complete_answer_correct',count,n)
+
+    for model,counts in [('Qwen3.5-9B CPU FP32',[0,1,0,0]),('Fold2Reason CPU FP32',[0,2,2,0]),
+                         ('Llama3-8B CPU FP32',[0,0,0,0]),('Qwen3.5-27B CPU FP32',[0,3,3,2])]:
+        for condition,count in zip(['paired','facts','fixed_tools','agent'],counts):
+            check('functional_extension',model,condition,'complete_correct',count,3)
+    for dataset,task,n,coordinate,facts in [('composition_extension','interface_angle',8,0,7),
+            ('composition_extension','interface_count',6,1,5),('composition_confirmation','interface_angle',4,0,4),
+            ('composition_confirmation','interface_count',4,0,1)]:
+        for condition,count in [('coordinates',coordinate),('facts',facts)]:
+            check(dataset,'Qwen3.5-9B CPU FP32',task+':'+condition,'complete_correct',count,n)
+    for condition in ('full_atoms','swapped_atoms','se3_atoms','surface_facts','sequence_only','missing_B'):
+        check('bsa_extension','GPT-OSS-20B MXFP4',condition,'complete_correct',int(condition=='sequence_only'),1)
+    extension=json.loads((folder/'family_extension_metrics.json').read_text(encoding='utf-8'))
+    assert extension['native_provenance']['responses']==222
+    assert extension['coverage']['functional']==dict(questions=17,families=11,e6_clear_questions=11,e6_clear_families=9)
+    assert extension['coverage']['interface_angle']==dict(questions=20,families=3,new_confirmation_families=1)
+    assert extension['coverage']['interface_count']==dict(questions=18,families=3,new_confirmation_families=1)
+    assert extension['coverage']['BSA_matched']==dict(questions=7,families=5,new_confirmation_families=1)
+    assert extension['functional_confirmation_classes']==dict(increased=0,decreased=1,stable=2)
+    for row in extension['confirmation_precision']:
+        assert row['planned_families']==93 and not row['recruitment_target_met']
+        assert row['missing_families']==93-row['families']
+    checks.append(dict(metric='family_extension_native_rows',value=222))
+    checks.append(dict(metric='joint_family_coverage',value=extension['coverage']))
+    def pooled(panel,model,condition,correct,n,families,subset='all'):
+        part=[r for r in extension['pooled_same_configuration'] if
+              (r['panel'],r['model'],r['condition'],r['subset'])==(panel,model,condition,subset)]
+        assert len(part)==1
+        row=part[0];assert (row['correct'],row['n'],row['families'])==(correct,n,families),row
+        checks.append(dict(metric='pooled_same_configuration',**row))
+    for model,counts in [('Qwen3.5-9B CPU FP32',[0,5,0,0]),('Fold2Reason CPU FP32',[0,9,10,1]),
+                         ('Llama3-8B CPU FP32',[0,0,0,0]),('Qwen3.5-27B CPU FP32',[0,17,17,9])]:
+        for condition,count in zip(['paired','facts','fixed_tools','agent'],counts):
+            pooled('functional',model,condition,count,17,11)
+    for condition,count in zip(['paired','facts','fixed_tools','agent'],[0,11,11,7]):
+        pooled('functional','Qwen3.5-27B CPU FP32',condition,count,11,9,'E6_clear')
+    for panel,model,n,families,conditions,counts in [
+        ('BSA','GPT-OSS-20B MXFP4',7,5,['full_atoms','surface_facts'],[0,5]),
+        ('interface_angle','Qwen3.5-9B CPU FP32',20,3,['coordinates','facts'],[0,18]),
+        ('interface_count','Qwen3.5-9B CPU FP32',18,3,['coordinates','facts'],[3,6])]:
+        for condition,count in zip(conditions,counts):pooled(panel,model,condition,count,n,families)
+    source=json.loads((folder/'family_source_verification.json').read_text(encoding='utf-8'))
+    assert source['passed'] and source['raw_cif_files']==17 and source['parsed_atoms']==89325
+    assert source['functional_state_distances']==6 and source['assembly_CA_lookups']==208
+    assert source['dual_parser_max_coordinate_error']==source['assembly_max_coordinate_error']==0
+    checks.append(dict(metric='extension_source_geometry',value=source))
 
     extended=json.loads((folder/'extended_metrics.json').read_text(encoding='utf-8'))
     def equal(label,observed,expected):

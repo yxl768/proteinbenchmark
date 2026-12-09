@@ -4,11 +4,11 @@
 
 [原研究方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [实验进度](conformation_grounding/docs/PROGRESS_REPORT.md)
 
-接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存21,254条模型回答、28个探针及438份原始结构的引用与校验和。
+接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存21,476条模型回答、28个探针及438份接触原始结构的引用与校验和，扩展来源另保存17份mmCIF。
 
 原生多链问答覆盖四个复合物体系、30道几何题和450条回答。实验设置与分体系结果见[补充材料S10](conformation_grounding/docs/SUPPLEMENT.md#s10-原生多链问答)，原生读出与交换对照见[复算结果](conformation_grounding/results/native_results.json)。
 
-12月9日启动[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)：冻结家族级样本量设计，新增功能距离两个家族、BSA一个家族及角度／区域计数两个体系。模型答卷仍在生成，严格口袋筛查尚未增加合格家族。
+12月9日[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)完成222条新答卷：功能距离新增两个确认家族，BSA新增一个，角度与计数新增一个；另两个界面体系作为诊断集。家族级样本量设计已完成，严格口袋新增合格家族为零，各端点仍未达到93个确认家族的目标。
 
 | 目录 | 原方案中的用途 |
 |---|---|

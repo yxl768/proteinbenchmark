@@ -2,7 +2,7 @@
   "success": true,
   "manifest": {
     "status": "passed",
-    "files": 403
+    "files": 546
   },
   "geometry": {
     "counts": {
@@ -10,10 +10,14 @@
       "distance_state_distances": 629,
       "functional_state_distances": 106,
       "gpt_distance_controls_state_distances": 372,
-      "composition_targets": 298
+      "composition_targets": 430,
+      "functional_extension_state_distances": 27,
+      "prot2chat_pdb_distances": 876,
+      "prot2chat_pdb_files": 64
     },
     "max_distance_error": 7.105427357601002e-15,
-    "train_test_group_overlap": 0
+    "train_test_group_overlap": 0,
+    "native_pdb_rounding_max_error": 0.001248917238026337
   },
   "answers": {
     "contact": {
@@ -90,9 +94,54 @@
       "answer_records": 27,
       "models": 1,
       "raw_scores_recomputed": true
+    },
+    "prot2chat": {
+      "answer_records": 1168,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "legacy_gate": {
+      "answer_records": 24,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "legacy_heavyatom": {
+      "answer_records": 512,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "legacy_heterointerface": {
+      "answer_records": 128,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "legacy_atcase": {
+      "answer_records": 80,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "functional_extension": {
+      "answer_records": 84,
+      "models": 4,
+      "raw_scores_recomputed": true
+    },
+    "composition_extension": {
+      "answer_records": 84,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "composition_confirmation": {
+      "answer_records": 48,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "bsa_extension": {
+      "answer_records": 6,
+      "models": 1,
+      "raw_scores_recomputed": true
     }
   },
-  "answer_records": 19342,
+  "answer_records": 21476,
   "probes": {
     "heads": 28,
     "states_per_head": 4012,
@@ -100,6 +149,60 @@
   },
   "training_verified": true,
   "native_verified": true,
+  "original_response_archives": {
+    "archives": 3,
+    "responses": 1912,
+    "original_fields_exact": true
+  },
+  "extended_metrics": {
+    "contact_models": 3,
+    "contact_pairs_per_model": 2006,
+    "training_arms": 5,
+    "tolerance_rows": 189,
+    "format_rows": 2040
+  },
+  "family_extension": {
+    "status": "passed",
+    "raw_answers": 222,
+    "coverage": {
+      "functional": {
+        "questions": 17,
+        "families": 11,
+        "e6_clear_questions": 11,
+        "e6_clear_families": 9
+      },
+      "interface_angle": {
+        "questions": 20,
+        "families": 3,
+        "new_confirmation_families": 1
+      },
+      "interface_count": {
+        "questions": 18,
+        "families": 3,
+        "new_confirmation_families": 1
+      },
+      "BSA_matched": {
+        "questions": 7,
+        "families": 5,
+        "new_confirmation_families": 1
+      }
+    },
+    "primary_endpoints": 8
+  },
+  "family_sources": {
+    "passed": true,
+    "archive_sha256": "38a671326e2e49df3df327a37a13625992c9bfa754c000881e2c16bca1912624",
+    "raw_cif_files": 17,
+    "parsed_atoms": 89325,
+    "dual_parser_max_coordinate_error": 0.0,
+    "functional_questions": 3,
+    "functional_state_distances": 6,
+    "functional_CA_lookups": 100,
+    "functional_max_distance_error": 7.993605777301127e-15,
+    "composition_questions": 22,
+    "assembly_CA_lookups": 208,
+    "assembly_max_coordinate_error": 0.0
+  },
   "python": "3.13.5",
-  "numpy": "2.5.3"
+  "numpy": "2.4.4"
 }

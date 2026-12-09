@@ -4,6 +4,12 @@ atlas,Qwen3.5-9B CPU FP32,coordinates,wrong_label_or_inappropriate_refusal,37
 atlas,Qwen3.5-9B CPU FP32,distances,complete,45
 atlas,Qwen3.5-9B CPU FP32,distances,wrong_label_or_inappropriate_refusal,5
 atlas,Qwen3.5-9B CPU FP32,sequence,complete,50
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,wrong_label_or_inappropriate_refusal,1
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,wrong_or_missing_evidence,1
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,wrong_label_or_inappropriate_refusal,1
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,complete,1
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,blank_final_text,1
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,wrong_label_or_inappropriate_refusal,1
 bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,wrong_label_or_inappropriate_refusal,6
 bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,wrong_or_missing_evidence,6
 bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,wrong_label_or_inappropriate_refusal,6
@@ -65,6 +71,55 @@ composition,Qwen3.5-9B CPU FP32,interface_count:sequence,complete,4
 composition,Qwen3.5-9B CPU FP32,interface_count:sequence,wrong_label_or_inappropriate_refusal,4
 composition,Qwen3.5-9B CPU FP32,interface_count:swapped,complete,3
 composition,Qwen3.5-9B CPU FP32,interface_count:swapped,wrong_label_or_inappropriate_refusal,5
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:coordinates,wrong_label_or_inappropriate_refusal,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:coordinates,wrong_or_missing_evidence,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:facts,complete,4
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:missing_B,wrong_label_or_inappropriate_refusal,4
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:se3,wrong_label_or_inappropriate_refusal,1
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:se3,wrong_or_missing_evidence,3
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete,4
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_label_or_inappropriate_refusal,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_or_missing_evidence,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_label_or_inappropriate_refusal,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_or_missing_evidence,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:facts,complete,1
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:facts,wrong_label_or_inappropriate_refusal,1
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:facts,wrong_or_missing_evidence,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete,1
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:missing_B,wrong_or_missing_evidence,3
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:se3,complete,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:se3,wrong_label_or_inappropriate_refusal,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:sequence,wrong_label_or_inappropriate_refusal,4
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:swapped,complete,2
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:swapped,wrong_label_or_inappropriate_refusal,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:coordinates,invalid_schema,4
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:coordinates,wrong_label_or_inappropriate_refusal,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:coordinates,wrong_or_missing_evidence,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:facts,complete,7
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:facts,wrong_label_or_inappropriate_refusal,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:missing_B,invalid_schema,3
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:missing_B,wrong_label_or_inappropriate_refusal,5
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:se3,invalid_schema,4
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:se3,wrong_label_or_inappropriate_refusal,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:se3,wrong_or_missing_evidence,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete,8
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:swapped,invalid_schema,4
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_label_or_inappropriate_refusal,3
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:swapped,wrong_or_missing_evidence,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:coordinates,complete,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_label_or_inappropriate_refusal,3
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:coordinates,wrong_or_missing_evidence,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:facts,complete,5
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:facts,wrong_or_missing_evidence,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:missing_B,wrong_or_missing_evidence,5
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:se3,complete,1
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:se3,wrong_label_or_inappropriate_refusal,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:se3,wrong_or_missing_evidence,3
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:sequence,wrong_label_or_inappropriate_refusal,6
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:swapped,complete,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:swapped,wrong_label_or_inappropriate_refusal,2
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:swapped,wrong_or_missing_evidence,2
 contact,GPT-OSS-20B MXFP4,coordinates,blank_final_text,263
 contact,GPT-OSS-20B MXFP4,coordinates,complete,2855
 contact,GPT-OSS-20B MXFP4,coordinates,invalid_schema,346
@@ -211,6 +266,53 @@ functional,Qwen3.5-9B CPU FP32,se3,wrong_label_or_inappropriate_refusal,4
 functional,Qwen3.5-9B CPU FP32,swapped,invalid_schema,4
 functional,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,5
 functional,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,1
+functional_extension,Fold2Reason CPU FP32,agent,wrong_label_or_inappropriate_refusal,2
+functional_extension,Fold2Reason CPU FP32,agent,wrong_or_missing_evidence,1
+functional_extension,Fold2Reason CPU FP32,facts,complete,2
+functional_extension,Fold2Reason CPU FP32,facts,wrong_label_or_inappropriate_refusal,1
+functional_extension,Fold2Reason CPU FP32,fixed_tools,complete,2
+functional_extension,Fold2Reason CPU FP32,fixed_tools,wrong_label_or_inappropriate_refusal,1
+functional_extension,Fold2Reason CPU FP32,missing,invalid_schema,3
+functional_extension,Fold2Reason CPU FP32,paired,wrong_label_or_inappropriate_refusal,2
+functional_extension,Fold2Reason CPU FP32,paired,wrong_or_missing_evidence,1
+functional_extension,Fold2Reason CPU FP32,se3,wrong_label_or_inappropriate_refusal,1
+functional_extension,Fold2Reason CPU FP32,se3,wrong_or_missing_evidence,2
+functional_extension,Fold2Reason CPU FP32,swapped,invalid_schema,1
+functional_extension,Fold2Reason CPU FP32,swapped,wrong_label_or_inappropriate_refusal,1
+functional_extension,Fold2Reason CPU FP32,swapped,wrong_or_missing_evidence,1
+functional_extension,Llama3-8B CPU FP32,agent,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,facts,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,fixed_tools,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,missing,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,paired,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,se3,invalid_schema,3
+functional_extension,Llama3-8B CPU FP32,swapped,invalid_schema,3
+functional_extension,Qwen3.5-27B CPU FP32,agent,complete,2
+functional_extension,Qwen3.5-27B CPU FP32,agent,invalid_schema,1
+functional_extension,Qwen3.5-27B CPU FP32,facts,complete,3
+functional_extension,Qwen3.5-27B CPU FP32,fixed_tools,complete,3
+functional_extension,Qwen3.5-27B CPU FP32,missing,complete,1
+functional_extension,Qwen3.5-27B CPU FP32,missing,wrong_or_missing_evidence,2
+functional_extension,Qwen3.5-27B CPU FP32,paired,invalid_schema,1
+functional_extension,Qwen3.5-27B CPU FP32,paired,wrong_or_missing_evidence,2
+functional_extension,Qwen3.5-27B CPU FP32,se3,invalid_schema,1
+functional_extension,Qwen3.5-27B CPU FP32,se3,wrong_label_or_inappropriate_refusal,2
+functional_extension,Qwen3.5-27B CPU FP32,swapped,invalid_schema,1
+functional_extension,Qwen3.5-27B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,1
+functional_extension,Qwen3.5-27B CPU FP32,swapped,wrong_or_missing_evidence,1
+functional_extension,Qwen3.5-9B CPU FP32,agent,invalid_schema,1
+functional_extension,Qwen3.5-9B CPU FP32,agent,wrong_label_or_inappropriate_refusal,2
+functional_extension,Qwen3.5-9B CPU FP32,facts,complete,1
+functional_extension,Qwen3.5-9B CPU FP32,facts,invalid_schema,2
+functional_extension,Qwen3.5-9B CPU FP32,fixed_tools,invalid_schema,3
+functional_extension,Qwen3.5-9B CPU FP32,missing,invalid_schema,3
+functional_extension,Qwen3.5-9B CPU FP32,paired,invalid_schema,1
+functional_extension,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,1
+functional_extension,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,1
+functional_extension,Qwen3.5-9B CPU FP32,se3,invalid_schema,3
+functional_extension,Qwen3.5-9B CPU FP32,swapped,invalid_schema,1
+functional_extension,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,1
+functional_extension,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,1
 gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,blank_final_text,14
 gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,complete,7
 gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,invalid_schema,14

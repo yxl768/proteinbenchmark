@@ -1,0 +1,1436 @@
+{
+  "date": "2026-12-09",
+  "archive_path": "results/responses/family_extension_native_20261209.zip",
+  "archive_sha256": "d735bad8a575fb5ff390576c39bc6a90e3f1dbf3a47e0c257f379396bae2972f",
+  "archive_bytes": 984894,
+  "datasets": [
+    {
+      "id": "functional_extension",
+      "questions": 3,
+      "groups": 2,
+      "rows": 84,
+      "unit": "paired_question",
+      "main": false,
+      "cohort": "independent_family_extension_20261209",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 21,
+        "Fold2Reason CPU FP32": 21,
+        "Llama3-8B CPU FP32": 21,
+        "Qwen3.5-27B CPU FP32": 21
+      },
+      "conditions": {
+        "agent": 12,
+        "se3": 12,
+        "missing": 12,
+        "facts": 12,
+        "swapped": 12,
+        "paired": 12,
+        "fixed_tools": 12
+      },
+      "labels_path": "labels_private/functional_extension.jsonl",
+      "response_path": "results/responses/functional_extension.jsonl"
+    },
+    {
+      "id": "composition_extension",
+      "questions": 14,
+      "groups": 1,
+      "rows": 84,
+      "unit": "paired_question",
+      "main": false,
+      "cohort": "independent_family_extension_20261209",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 84
+      },
+      "conditions": {
+        "coordinates": 14,
+        "sequence": 14,
+        "se3": 14,
+        "swapped": 14,
+        "missing_B": 14,
+        "facts": 14
+      },
+      "labels_path": "labels_private/composition_extension.jsonl",
+      "response_path": "results/responses/composition_extension.jsonl"
+    },
+    {
+      "id": "composition_confirmation",
+      "questions": 8,
+      "groups": 1,
+      "rows": 48,
+      "unit": "paired_question",
+      "main": false,
+      "cohort": "independent_family_extension_20261209",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 48
+      },
+      "conditions": {
+        "sequence": 8,
+        "coordinates": 8,
+        "se3": 8,
+        "swapped": 8,
+        "missing_B": 8,
+        "facts": 8
+      },
+      "labels_path": "labels_private/composition_confirmation.jsonl",
+      "response_path": "results/responses/composition_confirmation.jsonl"
+    },
+    {
+      "id": "bsa_extension",
+      "questions": 1,
+      "groups": 1,
+      "rows": 6,
+      "unit": "paired_question",
+      "main": false,
+      "cohort": "independent_family_extension_20261209",
+      "models": {
+        "GPT-OSS-20B MXFP4": 6
+      },
+      "conditions": {
+        "sequence_only": 1,
+        "surface_facts": 1,
+        "missing_B": 1,
+        "full_atoms": 1,
+        "swapped_atoms": 1,
+        "se3_atoms": 1
+      },
+      "labels_path": "labels_private/bsa_extension.jsonl",
+      "response_path": "results/responses/bsa_extension.jsonl"
+    }
+  ],
+  "original_response_rows": 222,
+  "responses": [
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1122a06a6c248932e45d7c8d",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/1122a06a6c248932e45d7c8d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "52d4e2b3ff175db06295f661",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/52d4e2b3ff175db06295f661.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "56632aa5d70db08ea2a00a30",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/56632aa5d70db08ea2a00a30.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "5f10031b05180842ece605f1",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/5f10031b05180842ece605f1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "78c338e002780e356cd173e3",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/78c338e002780e356cd173e3.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "99a0ec0e2be0f024afe1d75e",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/99a0ec0e2be0f024afe1d75e.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fcfa1674cde81616014869ae",
+      "member": "independent_families_20261209/qwen9b/results/qwen9b_cpu/responses/fcfa1674cde81616014869ae.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "1122a06a6c248932e45d7c8d",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/1122a06a6c248932e45d7c8d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "52d4e2b3ff175db06295f661",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/52d4e2b3ff175db06295f661.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "56632aa5d70db08ea2a00a30",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/56632aa5d70db08ea2a00a30.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "5f10031b05180842ece605f1",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/5f10031b05180842ece605f1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "78c338e002780e356cd173e3",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/78c338e002780e356cd173e3.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "99a0ec0e2be0f024afe1d75e",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/99a0ec0e2be0f024afe1d75e.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "fcfa1674cde81616014869ae",
+      "member": "independent_families_20261209/fold2reason/results/fold2reason_cpu/responses/fcfa1674cde81616014869ae.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "1122a06a6c248932e45d7c8d",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/1122a06a6c248932e45d7c8d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "52d4e2b3ff175db06295f661",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/52d4e2b3ff175db06295f661.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "56632aa5d70db08ea2a00a30",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/56632aa5d70db08ea2a00a30.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "5f10031b05180842ece605f1",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/5f10031b05180842ece605f1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "78c338e002780e356cd173e3",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/78c338e002780e356cd173e3.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "99a0ec0e2be0f024afe1d75e",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/99a0ec0e2be0f024afe1d75e.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "fcfa1674cde81616014869ae",
+      "member": "independent_families_20261209/llama3/results/llama3_cpu/responses/fcfa1674cde81616014869ae.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "1122a06a6c248932e45d7c8d",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/1122a06a6c248932e45d7c8d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "52d4e2b3ff175db06295f661",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/52d4e2b3ff175db06295f661.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "56632aa5d70db08ea2a00a30",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/56632aa5d70db08ea2a00a30.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "5f10031b05180842ece605f1",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/5f10031b05180842ece605f1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "78c338e002780e356cd173e3",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/78c338e002780e356cd173e3.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "99a0ec0e2be0f024afe1d75e",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/99a0ec0e2be0f024afe1d75e.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "fcfa1674cde81616014869ae",
+      "member": "independent_families_20261209/qwen27b/results/qwen27b_cpu/responses/fcfa1674cde81616014869ae.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0ab068cdcb2a332e1dc4c871",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/0ab068cdcb2a332e1dc4c871.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1c8a00eae7f71f02727968b1",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/1c8a00eae7f71f02727968b1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "3076a2e82f933443038aba65",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/3076a2e82f933443038aba65.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "64cf3db8506bce17aca088b2",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/64cf3db8506bce17aca088b2.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "75e2ca5b9d3f65b84ef9722b",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/75e2ca5b9d3f65b84ef9722b.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a17bbf2682d4d0206bb7b25d",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/a17bbf2682d4d0206bb7b25d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b0bbc651831c3439ea44981d",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/b0bbc651831c3439ea44981d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b873fc427502e74f73fe4316",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/b873fc427502e74f73fe4316.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "bc94675a6477ecf6b36c6a72",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/bc94675a6477ecf6b36c6a72.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c6937e06ce2ee915507bbffd",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/c6937e06ce2ee915507bbffd.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "d5420daca8b4d223031a1678",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/d5420daca8b4d223031a1678.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "dacf0597783672149363d84d",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/dacf0597783672149363d84d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e4893e5e345269eea32e2937",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/e4893e5e345269eea32e2937.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "ece9a7dae1147b3fadecf5e1",
+      "member": "independent_functional_t4_20261209/qwen9b/results/qwen9b_cpu/responses/ece9a7dae1147b3fadecf5e1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "0ab068cdcb2a332e1dc4c871",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/0ab068cdcb2a332e1dc4c871.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "1c8a00eae7f71f02727968b1",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/1c8a00eae7f71f02727968b1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "3076a2e82f933443038aba65",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/3076a2e82f933443038aba65.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "64cf3db8506bce17aca088b2",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/64cf3db8506bce17aca088b2.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "75e2ca5b9d3f65b84ef9722b",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/75e2ca5b9d3f65b84ef9722b.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "a17bbf2682d4d0206bb7b25d",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/a17bbf2682d4d0206bb7b25d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "b0bbc651831c3439ea44981d",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/b0bbc651831c3439ea44981d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "b873fc427502e74f73fe4316",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/b873fc427502e74f73fe4316.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "bc94675a6477ecf6b36c6a72",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/bc94675a6477ecf6b36c6a72.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "c6937e06ce2ee915507bbffd",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/c6937e06ce2ee915507bbffd.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "d5420daca8b4d223031a1678",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/d5420daca8b4d223031a1678.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "dacf0597783672149363d84d",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/dacf0597783672149363d84d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "e4893e5e345269eea32e2937",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/e4893e5e345269eea32e2937.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "request_id": "ece9a7dae1147b3fadecf5e1",
+      "member": "independent_functional_t4_20261209/fold2reason/results/fold2reason_cpu/responses/ece9a7dae1147b3fadecf5e1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "0ab068cdcb2a332e1dc4c871",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/0ab068cdcb2a332e1dc4c871.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "1c8a00eae7f71f02727968b1",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/1c8a00eae7f71f02727968b1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "3076a2e82f933443038aba65",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/3076a2e82f933443038aba65.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "64cf3db8506bce17aca088b2",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/64cf3db8506bce17aca088b2.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "75e2ca5b9d3f65b84ef9722b",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/75e2ca5b9d3f65b84ef9722b.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "a17bbf2682d4d0206bb7b25d",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/a17bbf2682d4d0206bb7b25d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "b0bbc651831c3439ea44981d",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/b0bbc651831c3439ea44981d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "b873fc427502e74f73fe4316",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/b873fc427502e74f73fe4316.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "bc94675a6477ecf6b36c6a72",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/bc94675a6477ecf6b36c6a72.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "c6937e06ce2ee915507bbffd",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/c6937e06ce2ee915507bbffd.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "d5420daca8b4d223031a1678",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/d5420daca8b4d223031a1678.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "dacf0597783672149363d84d",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/dacf0597783672149363d84d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "e4893e5e345269eea32e2937",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/e4893e5e345269eea32e2937.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "request_id": "ece9a7dae1147b3fadecf5e1",
+      "member": "independent_functional_t4_20261209/llama3/results/llama3_cpu/responses/ece9a7dae1147b3fadecf5e1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "0ab068cdcb2a332e1dc4c871",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/0ab068cdcb2a332e1dc4c871.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "1c8a00eae7f71f02727968b1",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/1c8a00eae7f71f02727968b1.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "3076a2e82f933443038aba65",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/3076a2e82f933443038aba65.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "64cf3db8506bce17aca088b2",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/64cf3db8506bce17aca088b2.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "75e2ca5b9d3f65b84ef9722b",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/75e2ca5b9d3f65b84ef9722b.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "a17bbf2682d4d0206bb7b25d",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/a17bbf2682d4d0206bb7b25d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "b0bbc651831c3439ea44981d",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/b0bbc651831c3439ea44981d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "b873fc427502e74f73fe4316",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/b873fc427502e74f73fe4316.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "bc94675a6477ecf6b36c6a72",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/bc94675a6477ecf6b36c6a72.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "c6937e06ce2ee915507bbffd",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/c6937e06ce2ee915507bbffd.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "d5420daca8b4d223031a1678",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/d5420daca8b4d223031a1678.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "dacf0597783672149363d84d",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/dacf0597783672149363d84d.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "e4893e5e345269eea32e2937",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/e4893e5e345269eea32e2937.json"
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "request_id": "ece9a7dae1147b3fadecf5e1",
+      "member": "independent_functional_t4_20261209/qwen27b/results/qwen27b_cpu/responses/ece9a7dae1147b3fadecf5e1.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "005c59155ab7d77c0cc07848",
+      "member": "independent_interface_composition_20261209/results_0/responses/005c59155ab7d77c0cc07848.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "06c2664c5aa71cf1bf6bd0aa",
+      "member": "independent_interface_composition_20261209/results_0/responses/06c2664c5aa71cf1bf6bd0aa.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0a34a1a0417600724b492096",
+      "member": "independent_interface_composition_20261209/results_0/responses/0a34a1a0417600724b492096.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0dcc89793576fb152a6a2d8a",
+      "member": "independent_interface_composition_20261209/results_0/responses/0dcc89793576fb152a6a2d8a.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0ef2682fa90f94a5dde70341",
+      "member": "independent_interface_composition_20261209/results_0/responses/0ef2682fa90f94a5dde70341.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "100407f5fccde289598f71ae",
+      "member": "independent_interface_composition_20261209/results_0/responses/100407f5fccde289598f71ae.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1044fc3dd90bb57899576f61",
+      "member": "independent_interface_composition_20261209/results_0/responses/1044fc3dd90bb57899576f61.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "131d1e1718aaa655df655ce5",
+      "member": "independent_interface_composition_20261209/results_0/responses/131d1e1718aaa655df655ce5.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1cf8cf32a18ceca5210bf285",
+      "member": "independent_interface_composition_20261209/results_0/responses/1cf8cf32a18ceca5210bf285.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "26c01fc3ca9508a52d1ea5b5",
+      "member": "independent_interface_composition_20261209/results_0/responses/26c01fc3ca9508a52d1ea5b5.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "2b6113d02cb58abfc39a7dfb",
+      "member": "independent_interface_composition_20261209/results_0/responses/2b6113d02cb58abfc39a7dfb.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "2c3958b57088a939f8904f0a",
+      "member": "independent_interface_composition_20261209/results_0/responses/2c3958b57088a939f8904f0a.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "2ceb4adac36021c682c21b02",
+      "member": "independent_interface_composition_20261209/results_0/responses/2ceb4adac36021c682c21b02.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "3a58f5faa50595f0038f5f63",
+      "member": "independent_interface_composition_20261209/results_0/responses/3a58f5faa50595f0038f5f63.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "41e24aa7815ecb62ec9488f6",
+      "member": "independent_interface_composition_20261209/results_0/responses/41e24aa7815ecb62ec9488f6.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "4ab474f6fa7a1a77e4703488",
+      "member": "independent_interface_composition_20261209/results_0/responses/4ab474f6fa7a1a77e4703488.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "4b66dd04c355d1e4e3b4836a",
+      "member": "independent_interface_composition_20261209/results_0/responses/4b66dd04c355d1e4e3b4836a.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "4fcc8812e479c1c4ee6b0360",
+      "member": "independent_interface_composition_20261209/results_0/responses/4fcc8812e479c1c4ee6b0360.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "5939f941c42966862f370878",
+      "member": "independent_interface_composition_20261209/results_0/responses/5939f941c42966862f370878.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6207114b4c1f34562b3e2cca",
+      "member": "independent_interface_composition_20261209/results_0/responses/6207114b4c1f34562b3e2cca.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "67d82834f0f665915100e84a",
+      "member": "independent_interface_composition_20261209/results_0/responses/67d82834f0f665915100e84a.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6911a4b8418a5e473b4952b7",
+      "member": "independent_interface_composition_20261209/results_0/responses/6911a4b8418a5e473b4952b7.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6bc361ede815bc378c3291cb",
+      "member": "independent_interface_composition_20261209/results_0/responses/6bc361ede815bc378c3291cb.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6ede118697280b03c1d4cdae",
+      "member": "independent_interface_composition_20261209/results_0/responses/6ede118697280b03c1d4cdae.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "790ad302dc4b6df0c62dd6ef",
+      "member": "independent_interface_composition_20261209/results_0/responses/790ad302dc4b6df0c62dd6ef.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a4607ce6bea2dd657b952644",
+      "member": "independent_interface_composition_20261209/results_0/responses/a4607ce6bea2dd657b952644.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "aa3c36d5f8382a5aac1fd4ab",
+      "member": "independent_interface_composition_20261209/results_0/responses/aa3c36d5f8382a5aac1fd4ab.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "ab572f0dbca28a2122a41b95",
+      "member": "independent_interface_composition_20261209/results_0/responses/ab572f0dbca28a2122a41b95.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "adb54f7781615222a0a99b95",
+      "member": "independent_interface_composition_20261209/results_0/responses/adb54f7781615222a0a99b95.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b35d2603d31fd98e0eec8380",
+      "member": "independent_interface_composition_20261209/results_0/responses/b35d2603d31fd98e0eec8380.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b80172ad64f13197a4bf2f4a",
+      "member": "independent_interface_composition_20261209/results_0/responses/b80172ad64f13197a4bf2f4a.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c382b4403f170d117251bb48",
+      "member": "independent_interface_composition_20261209/results_0/responses/c382b4403f170d117251bb48.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c5d0216d91ffb06b3caf1eae",
+      "member": "independent_interface_composition_20261209/results_0/responses/c5d0216d91ffb06b3caf1eae.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c5d17d9557309b5aaa0ebed8",
+      "member": "independent_interface_composition_20261209/results_0/responses/c5d17d9557309b5aaa0ebed8.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "cec7d5d53a10b377e90715bb",
+      "member": "independent_interface_composition_20261209/results_0/responses/cec7d5d53a10b377e90715bb.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "d2ac61fe97a5ee41fb910250",
+      "member": "independent_interface_composition_20261209/results_0/responses/d2ac61fe97a5ee41fb910250.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "d9f8387e1ea0bf84db6d3752",
+      "member": "independent_interface_composition_20261209/results_0/responses/d9f8387e1ea0bf84db6d3752.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e34392a205ec8d32434b1d1b",
+      "member": "independent_interface_composition_20261209/results_0/responses/e34392a205ec8d32434b1d1b.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e4a95dc3fc50fd4006aa2429",
+      "member": "independent_interface_composition_20261209/results_0/responses/e4a95dc3fc50fd4006aa2429.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "ef9eaba6389739100110a995",
+      "member": "independent_interface_composition_20261209/results_0/responses/ef9eaba6389739100110a995.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "f4318431727ecc0a05a949a8",
+      "member": "independent_interface_composition_20261209/results_0/responses/f4318431727ecc0a05a949a8.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fd924186b7c89abc5b0344df",
+      "member": "independent_interface_composition_20261209/results_0/responses/fd924186b7c89abc5b0344df.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "00360908d2f1c5ba6a69d385",
+      "member": "independent_interface_composition_20261209/results_1/responses/00360908d2f1c5ba6a69d385.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0b5a563a2cd23cda43cbcbdd",
+      "member": "independent_interface_composition_20261209/results_1/responses/0b5a563a2cd23cda43cbcbdd.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0fc8abf2ee0c9e6be2af35f6",
+      "member": "independent_interface_composition_20261209/results_1/responses/0fc8abf2ee0c9e6be2af35f6.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "14c3b6b73356a267f41815f6",
+      "member": "independent_interface_composition_20261209/results_1/responses/14c3b6b73356a267f41815f6.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "315a7f92743336fb98076c08",
+      "member": "independent_interface_composition_20261209/results_1/responses/315a7f92743336fb98076c08.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "3adf57ee0fc020bc952f07fe",
+      "member": "independent_interface_composition_20261209/results_1/responses/3adf57ee0fc020bc952f07fe.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "3d981857dc5dc071c67f13cc",
+      "member": "independent_interface_composition_20261209/results_1/responses/3d981857dc5dc071c67f13cc.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "3fcfca32c6dbcf0b3500f368",
+      "member": "independent_interface_composition_20261209/results_1/responses/3fcfca32c6dbcf0b3500f368.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "4177cfdbf289c33f4d68aa95",
+      "member": "independent_interface_composition_20261209/results_1/responses/4177cfdbf289c33f4d68aa95.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "59586c92e9b67cbc18165b12",
+      "member": "independent_interface_composition_20261209/results_1/responses/59586c92e9b67cbc18165b12.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "59c4c998ac0d7a5921654723",
+      "member": "independent_interface_composition_20261209/results_1/responses/59c4c998ac0d7a5921654723.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6675ab42caad10360d7e57b8",
+      "member": "independent_interface_composition_20261209/results_1/responses/6675ab42caad10360d7e57b8.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "68ea2a50bd92de50ced8f521",
+      "member": "independent_interface_composition_20261209/results_1/responses/68ea2a50bd92de50ced8f521.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "699ccaed387093d971138a12",
+      "member": "independent_interface_composition_20261209/results_1/responses/699ccaed387093d971138a12.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "69af39fb41675cfb719ffded",
+      "member": "independent_interface_composition_20261209/results_1/responses/69af39fb41675cfb719ffded.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "76bb6248459f12123e96a226",
+      "member": "independent_interface_composition_20261209/results_1/responses/76bb6248459f12123e96a226.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "785fd397ed132e6a0740e7a4",
+      "member": "independent_interface_composition_20261209/results_1/responses/785fd397ed132e6a0740e7a4.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "7bc88222783d59ade643c351",
+      "member": "independent_interface_composition_20261209/results_1/responses/7bc88222783d59ade643c351.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "8322cf5412b2a354c231d080",
+      "member": "independent_interface_composition_20261209/results_1/responses/8322cf5412b2a354c231d080.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "84a9ddec363f69bf7ba98dcd",
+      "member": "independent_interface_composition_20261209/results_1/responses/84a9ddec363f69bf7ba98dcd.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "8c96b4e349f14a635cf8fdf1",
+      "member": "independent_interface_composition_20261209/results_1/responses/8c96b4e349f14a635cf8fdf1.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "97eddc811373cf82c2bad823",
+      "member": "independent_interface_composition_20261209/results_1/responses/97eddc811373cf82c2bad823.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "9f42961c527725ca90bf507b",
+      "member": "independent_interface_composition_20261209/results_1/responses/9f42961c527725ca90bf507b.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a18c02fd0f936ec496cb6cfc",
+      "member": "independent_interface_composition_20261209/results_1/responses/a18c02fd0f936ec496cb6cfc.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a1e6df22972dbcbbcd1998db",
+      "member": "independent_interface_composition_20261209/results_1/responses/a1e6df22972dbcbbcd1998db.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a9bed16b62ef0e0902fd93f7",
+      "member": "independent_interface_composition_20261209/results_1/responses/a9bed16b62ef0e0902fd93f7.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "acfe6f7047e0ef43a8a0cc24",
+      "member": "independent_interface_composition_20261209/results_1/responses/acfe6f7047e0ef43a8a0cc24.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b06d1af44d1a0ac4f62e6ea2",
+      "member": "independent_interface_composition_20261209/results_1/responses/b06d1af44d1a0ac4f62e6ea2.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b62cbfd0a370ad83d94d242f",
+      "member": "independent_interface_composition_20261209/results_1/responses/b62cbfd0a370ad83d94d242f.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "badaf8363b4cbc20e31de1a3",
+      "member": "independent_interface_composition_20261209/results_1/responses/badaf8363b4cbc20e31de1a3.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "bd1104530bf140ae01a1bba2",
+      "member": "independent_interface_composition_20261209/results_1/responses/bd1104530bf140ae01a1bba2.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c276ad38a4972c115f5ef841",
+      "member": "independent_interface_composition_20261209/results_1/responses/c276ad38a4972c115f5ef841.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "d8ce3482a655a200c2e76c5c",
+      "member": "independent_interface_composition_20261209/results_1/responses/d8ce3482a655a200c2e76c5c.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "de1dffc9bb2c3bb04ceef083",
+      "member": "independent_interface_composition_20261209/results_1/responses/de1dffc9bb2c3bb04ceef083.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "df25d4aca9070c1d31c77216",
+      "member": "independent_interface_composition_20261209/results_1/responses/df25d4aca9070c1d31c77216.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e2c4faa7241bcd93dedef883",
+      "member": "independent_interface_composition_20261209/results_1/responses/e2c4faa7241bcd93dedef883.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e6eb9d0d02af617b931840d6",
+      "member": "independent_interface_composition_20261209/results_1/responses/e6eb9d0d02af617b931840d6.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "eda8b2a791fb2e3509bc30f0",
+      "member": "independent_interface_composition_20261209/results_1/responses/eda8b2a791fb2e3509bc30f0.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "eebbbddb7be3404581789aba",
+      "member": "independent_interface_composition_20261209/results_1/responses/eebbbddb7be3404581789aba.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "f520b8146509dc8866d40d21",
+      "member": "independent_interface_composition_20261209/results_1/responses/f520b8146509dc8866d40d21.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fa972c23e0590c5bfb6d93de",
+      "member": "independent_interface_composition_20261209/results_1/responses/fa972c23e0590c5bfb6d93de.json"
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fae401610aced83e7d62ae9a",
+      "member": "independent_interface_composition_20261209/results_1/responses/fae401610aced83e7d62ae9a.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1a4e3557bf48f95040ff3d26",
+      "member": "independent_interface_matched_20261209/results_0/responses/1a4e3557bf48f95040ff3d26.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "28a4c8281c9eba8d25cb6be9",
+      "member": "independent_interface_matched_20261209/results_0/responses/28a4c8281c9eba8d25cb6be9.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "36ca7822bbe65f4a6d145417",
+      "member": "independent_interface_matched_20261209/results_0/responses/36ca7822bbe65f4a6d145417.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "53d8c097dba59998e1231b42",
+      "member": "independent_interface_matched_20261209/results_0/responses/53d8c097dba59998e1231b42.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "6b0d33ec8805ecc79538d5c9",
+      "member": "independent_interface_matched_20261209/results_0/responses/6b0d33ec8805ecc79538d5c9.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "7cad36540b79b33966ff7b59",
+      "member": "independent_interface_matched_20261209/results_0/responses/7cad36540b79b33966ff7b59.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "7fd91460bf4410e22e9515ba",
+      "member": "independent_interface_matched_20261209/results_0/responses/7fd91460bf4410e22e9515ba.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "82c5acc76e8e9f26fbe3f6c8",
+      "member": "independent_interface_matched_20261209/results_0/responses/82c5acc76e8e9f26fbe3f6c8.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "8ee62d0c54bef9e0283a919e",
+      "member": "independent_interface_matched_20261209/results_0/responses/8ee62d0c54bef9e0283a919e.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "994c9d3a3e5c06c60c1a9523",
+      "member": "independent_interface_matched_20261209/results_0/responses/994c9d3a3e5c06c60c1a9523.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "9c47415a72c029a59ce8e674",
+      "member": "independent_interface_matched_20261209/results_0/responses/9c47415a72c029a59ce8e674.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a06e17694ddbe93a14df3bdb",
+      "member": "independent_interface_matched_20261209/results_0/responses/a06e17694ddbe93a14df3bdb.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "b2e2d1f4ecc7529f9b569ac9",
+      "member": "independent_interface_matched_20261209/results_0/responses/b2e2d1f4ecc7529f9b569ac9.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "bce1776b405e21314b7fb3bb",
+      "member": "independent_interface_matched_20261209/results_0/responses/bce1776b405e21314b7fb3bb.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "bd06fec5c9058a0e252a7552",
+      "member": "independent_interface_matched_20261209/results_0/responses/bd06fec5c9058a0e252a7552.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c3ebf0f1643dd22e8292888d",
+      "member": "independent_interface_matched_20261209/results_0/responses/c3ebf0f1643dd22e8292888d.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c7da9184569c055a705d4188",
+      "member": "independent_interface_matched_20261209/results_0/responses/c7da9184569c055a705d4188.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c9e4aacc2370d01db091cdd2",
+      "member": "independent_interface_matched_20261209/results_0/responses/c9e4aacc2370d01db091cdd2.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "d6ee2e60b82d1b9bca5965d8",
+      "member": "independent_interface_matched_20261209/results_0/responses/d6ee2e60b82d1b9bca5965d8.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "dc5b22f95de84da96ad01054",
+      "member": "independent_interface_matched_20261209/results_0/responses/dc5b22f95de84da96ad01054.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "dd3e935bc5f27c9818b67207",
+      "member": "independent_interface_matched_20261209/results_0/responses/dd3e935bc5f27c9818b67207.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e03d21608d4da43aaef75ec3",
+      "member": "independent_interface_matched_20261209/results_0/responses/e03d21608d4da43aaef75ec3.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "ea7ee5581918c805d15cfaac",
+      "member": "independent_interface_matched_20261209/results_0/responses/ea7ee5581918c805d15cfaac.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fed09d3d4e56477abaee8068",
+      "member": "independent_interface_matched_20261209/results_0/responses/fed09d3d4e56477abaee8068.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0033fb125fd692e73cd2a294",
+      "member": "independent_interface_matched_20261209/results_1/responses/0033fb125fd692e73cd2a294.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0dd7b16b156c835a441bed72",
+      "member": "independent_interface_matched_20261209/results_1/responses/0dd7b16b156c835a441bed72.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "0e56f131ecef119424f0094d",
+      "member": "independent_interface_matched_20261209/results_1/responses/0e56f131ecef119424f0094d.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "144ca9a5afc1b4d3ee2122ac",
+      "member": "independent_interface_matched_20261209/results_1/responses/144ca9a5afc1b4d3ee2122ac.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "1afaf54644974ad9f36c3ba6",
+      "member": "independent_interface_matched_20261209/results_1/responses/1afaf54644974ad9f36c3ba6.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "213d8362ca819db81cc76eca",
+      "member": "independent_interface_matched_20261209/results_1/responses/213d8362ca819db81cc76eca.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "31b5a08686968411567cc85a",
+      "member": "independent_interface_matched_20261209/results_1/responses/31b5a08686968411567cc85a.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "36a74c0f09c1928e0d5def83",
+      "member": "independent_interface_matched_20261209/results_1/responses/36a74c0f09c1928e0d5def83.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "411691a388c24adbe4967f53",
+      "member": "independent_interface_matched_20261209/results_1/responses/411691a388c24adbe4967f53.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "4937cc79c58ca3e88489e971",
+      "member": "independent_interface_matched_20261209/results_1/responses/4937cc79c58ca3e88489e971.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "5266f7dd3335f2308ed2572d",
+      "member": "independent_interface_matched_20261209/results_1/responses/5266f7dd3335f2308ed2572d.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "551b932e0cddae707e4ef05c",
+      "member": "independent_interface_matched_20261209/results_1/responses/551b932e0cddae707e4ef05c.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "7316402f27aaaa5a9085ae06",
+      "member": "independent_interface_matched_20261209/results_1/responses/7316402f27aaaa5a9085ae06.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "9df05444e296071fc89e5520",
+      "member": "independent_interface_matched_20261209/results_1/responses/9df05444e296071fc89e5520.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a12ba4c1b304973ab1b37878",
+      "member": "independent_interface_matched_20261209/results_1/responses/a12ba4c1b304973ab1b37878.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "a82a43bb96527aea383eab5e",
+      "member": "independent_interface_matched_20261209/results_1/responses/a82a43bb96527aea383eab5e.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "bc6c04413d6942a5e0762929",
+      "member": "independent_interface_matched_20261209/results_1/responses/bc6c04413d6942a5e0762929.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "c6fab189c67ad94745005d20",
+      "member": "independent_interface_matched_20261209/results_1/responses/c6fab189c67ad94745005d20.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "cff02434bc9d9640493b72d8",
+      "member": "independent_interface_matched_20261209/results_1/responses/cff02434bc9d9640493b72d8.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "da9a02ef6037c1a9c732ac4e",
+      "member": "independent_interface_matched_20261209/results_1/responses/da9a02ef6037c1a9c732ac4e.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e2be1f6683ba4c5065ab4145",
+      "member": "independent_interface_matched_20261209/results_1/responses/e2be1f6683ba4c5065ab4145.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "e30c4cfab1615e30a99adafc",
+      "member": "independent_interface_matched_20261209/results_1/responses/e30c4cfab1615e30a99adafc.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "ee9e17132519fc4b3ff20987",
+      "member": "independent_interface_matched_20261209/results_1/responses/ee9e17132519fc4b3ff20987.json"
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "request_id": "fd7e3b0f2085bea94ef6e43c",
+      "member": "independent_interface_matched_20261209/results_1/responses/fd7e3b0f2085bea94ef6e43c.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__sequence_only",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__sequence_only.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__surface_facts",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__surface_facts.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__missing_B",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__missing_B.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__full_atoms",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__full_atoms.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__swapped_atoms",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__swapped_atoms.json"
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "request_id": "bsa_cached_1P7L_1FUG__se3_atoms",
+      "member": "review/independent_interface_bsa_20261209/bsa/generated_gpt_oss_20b_sycl_b12757/attempts/bsa_cached_1P7L_1FUG__se3_atoms.json"
+    }
+  ],
+  "source_graph_sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270"
+}

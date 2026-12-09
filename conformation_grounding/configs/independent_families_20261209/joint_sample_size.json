@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-09",
+  "graph_sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270",
+  "precision_targets_sha256": "e483066f8b76e18163796c5056126c68c8428e56c88488417797c733fada3f72",
+  "method": "Merge historical pilot rows by the complete joint graph, then keep the predeclared SHA256(question_id) primary within each model and endpoint. Fixed width and conservative planning envelope unchanged.",
+  "pilot_primary_rows": [
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG6e6d46c43842d67a59",
+      "family": "family/044aae5a1040b7331632",
+      "correct": false,
+      "previous_family": "functional_family/07502356751784071f29",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FGd7472271f4eeba3dbd",
+      "family": "family/41d32cbef0564f4e6085",
+      "correct": false,
+      "previous_family": "functional_family/41d32cbef0564f4e6085",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG7ce12e1e16dcf39ee3",
+      "family": "family/49266a30a2e1f8c66b7f",
+      "correct": false,
+      "previous_family": "functional_family/561c3c7df01257bb5bc7",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FGbc3ca7c303a4fd401f",
+      "family": "family/7ade6ae29c3be56c180a",
+      "correct": false,
+      "previous_family": "functional_family/7ade6ae29c3be56c180a",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG781e7cfaf90fdf73ff",
+      "family": "family/46b8fca0fc9ded15fa76",
+      "correct": false,
+      "previous_family": "functional_family/46b8fca0fc9ded15fa76",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG992e5a54f7ef044483",
+      "family": "family/05309eb6c7a1ecc66c4e",
+      "correct": false,
+      "previous_family": "functional_family/05309eb6c7a1ecc66c4e",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG86c3e83fd4795843eb",
+      "family": "family/0ab26055c4972af3b2bc",
+      "correct": false,
+      "previous_family": "functional_family/0ab26055c4972af3b2bc",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG3a624e33f805b840ec",
+      "family": "family/0011323ab35876968dda",
+      "correct": false,
+      "previous_family": "functional_family/2c0aa59f0156145dac28",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG6e6d46c43842d67a59",
+      "family": "family/044aae5a1040b7331632",
+      "correct": false,
+      "previous_family": "functional_family/07502356751784071f29",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FGd7472271f4eeba3dbd",
+      "family": "family/41d32cbef0564f4e6085",
+      "correct": false,
+      "previous_family": "functional_family/41d32cbef0564f4e6085",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG7ce12e1e16dcf39ee3",
+      "family": "family/49266a30a2e1f8c66b7f",
+      "correct": false,
+      "previous_family": "functional_family/561c3c7df01257bb5bc7",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FGbc3ca7c303a4fd401f",
+      "family": "family/7ade6ae29c3be56c180a",
+      "correct": false,
+      "previous_family": "functional_family/7ade6ae29c3be56c180a",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG781e7cfaf90fdf73ff",
+      "family": "family/46b8fca0fc9ded15fa76",
+      "correct": false,
+      "previous_family": "functional_family/46b8fca0fc9ded15fa76",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG992e5a54f7ef044483",
+      "family": "family/05309eb6c7a1ecc66c4e",
+      "correct": false,
+      "previous_family": "functional_family/05309eb6c7a1ecc66c4e",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG86c3e83fd4795843eb",
+      "family": "family/0ab26055c4972af3b2bc",
+      "correct": false,
+      "previous_family": "functional_family/0ab26055c4972af3b2bc",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG3a624e33f805b840ec",
+      "family": "family/0011323ab35876968dda",
+      "correct": false,
+      "previous_family": "functional_family/2c0aa59f0156145dac28",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG6e6d46c43842d67a59",
+      "family": "family/044aae5a1040b7331632",
+      "correct": false,
+      "previous_family": "functional_family/07502356751784071f29",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FGd7472271f4eeba3dbd",
+      "family": "family/41d32cbef0564f4e6085",
+      "correct": false,
+      "previous_family": "functional_family/41d32cbef0564f4e6085",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG7ce12e1e16dcf39ee3",
+      "family": "family/49266a30a2e1f8c66b7f",
+      "correct": false,
+      "previous_family": "functional_family/561c3c7df01257bb5bc7",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FGbc3ca7c303a4fd401f",
+      "family": "family/7ade6ae29c3be56c180a",
+      "correct": false,
+      "previous_family": "functional_family/7ade6ae29c3be56c180a",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG781e7cfaf90fdf73ff",
+      "family": "family/46b8fca0fc9ded15fa76",
+      "correct": false,
+      "previous_family": "functional_family/46b8fca0fc9ded15fa76",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG992e5a54f7ef044483",
+      "family": "family/05309eb6c7a1ecc66c4e",
+      "correct": false,
+      "previous_family": "functional_family/05309eb6c7a1ecc66c4e",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG86c3e83fd4795843eb",
+      "family": "family/0ab26055c4972af3b2bc",
+      "correct": false,
+      "previous_family": "functional_family/0ab26055c4972af3b2bc",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG3a624e33f805b840ec",
+      "family": "family/0011323ab35876968dda",
+      "correct": false,
+      "previous_family": "functional_family/2c0aa59f0156145dac28",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG6e6d46c43842d67a59",
+      "family": "family/044aae5a1040b7331632",
+      "correct": false,
+      "previous_family": "functional_family/07502356751784071f29",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FGd7472271f4eeba3dbd",
+      "family": "family/41d32cbef0564f4e6085",
+      "correct": false,
+      "previous_family": "functional_family/41d32cbef0564f4e6085",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG7ce12e1e16dcf39ee3",
+      "family": "family/49266a30a2e1f8c66b7f",
+      "correct": false,
+      "previous_family": "functional_family/561c3c7df01257bb5bc7",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FGbc3ca7c303a4fd401f",
+      "family": "family/7ade6ae29c3be56c180a",
+      "correct": false,
+      "previous_family": "functional_family/7ade6ae29c3be56c180a",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG781e7cfaf90fdf73ff",
+      "family": "family/46b8fca0fc9ded15fa76",
+      "correct": false,
+      "previous_family": "functional_family/46b8fca0fc9ded15fa76",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG992e5a54f7ef044483",
+      "family": "family/05309eb6c7a1ecc66c4e",
+      "correct": false,
+      "previous_family": "functional_family/05309eb6c7a1ecc66c4e",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG86c3e83fd4795843eb",
+      "family": "family/0ab26055c4972af3b2bc",
+      "correct": false,
+      "previous_family": "functional_family/0ab26055c4972af3b2bc",
+      "panel": "functional"
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG3a624e33f805b840ec",
+      "family": "family/0011323ab35876968dda",
+      "correct": false,
+      "previous_family": "functional_family/2c0aa59f0156145dac28",
+      "panel": "functional"
+    },
+    {
+      "dataset": "pocket_ppt",
+      "model": "base",
+      "question": "pocket_97dd6f7dcf386b23",
+      "family": "family/7da34893cd4f7e6bae9e",
+      "correct": false,
+      "previous_family": "CATH:3.90.470.20",
+      "panel": "strict_pocket"
+    },
+    {
+      "dataset": "pocket_prpp",
+      "model": "base",
+      "question": "strict_site_20261127",
+      "family": "family/10e5bb65b4ed9e7b0e16",
+      "correct": false,
+      "previous_family": "new_family_20261127",
+      "panel": "strict_pocket"
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "question": "bsa_cached_1UVC_1UVB",
+      "family": "family/23e4198e83c6bdc70e85",
+      "correct": false,
+      "previous_family": "cached_1UVC_1UVB",
+      "panel": "bsa_six_groups"
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "question": "bsa_cached_1CBI_1CBR",
+      "family": "family/0011323ab35876968dda",
+      "correct": false,
+      "previous_family": "cached_1CBI_1CBR",
+      "panel": "bsa_six_groups"
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "question": "bsa_cached_3VI7_2CVD",
+      "family": "family/02042d76d2a193a76e83",
+      "correct": false,
+      "previous_family": "cached_3VI7_2CVD",
+      "panel": "bsa_six_groups"
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "question": "bsa_cached_1MKV_2BPP",
+      "family": "family/70bae12827da2f2c07b6",
+      "correct": false,
+      "previous_family": "cached_1MKV_2BPP",
+      "panel": "bsa_six_groups"
+    },
+    {
+      "task": "interface_count",
+      "family": "family/0011323ab35876968dda",
+      "question_id": "M44944ae228f046ff3353",
+      "correct": false,
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "M44944ae228f046ff3353",
+      "previous_family": "E_coli_ATCase"
+    },
+    {
+      "task": "interface_angle",
+      "family": "family/3f2cc71538182cb06de4",
+      "question_id": "Ma9006770eed9b2017e12",
+      "correct": false,
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "Ma9006770eed9b2017e12",
+      "previous_family": "human_hemoglobin"
+    },
+    {
+      "task": "interface_angle",
+      "family": "family/0011323ab35876968dda",
+      "question_id": "Mc1283c5a05198eec2822",
+      "correct": false,
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "Mc1283c5a05198eec2822",
+      "previous_family": "E_coli_ATCase"
+    },
+    {
+      "task": "interface_count",
+      "family": "family/3f2cc71538182cb06de4",
+      "question_id": "Mfb5089e1e477b59ca1b8",
+      "correct": false,
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "Mfb5089e1e477b59ca1b8",
+      "previous_family": "human_hemoglobin"
+    }
+  ],
+  "panel_design": [
+    {
+      "panel": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "pilot_families": 4,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.4898908364545972
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "pilot_families": 8,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.3244075648838801
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "pilot_families": 8,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.3244075648838801
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "pilot_families": 8,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.3244075648838801
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "pilot_families": 8,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.3244075648838801
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "pilot_families": 2,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "pilot_families": 2,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    },
+    {
+      "panel": "strict_pocket",
+      "model": "base",
+      "pilot_families": 2,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93
+    }
+  ],
+  "confirmation_families": 93,
+  "per_class_families": 39,
+  "paired_difference_planning_families": 171
+}

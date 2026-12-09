@@ -1,0 +1,1909 @@
+{
+  "date": "2026-12-09",
+  "native_provenance": {
+    "responses": 222,
+    "archive_members": 349,
+    "native_fields_exact": true
+  },
+  "source_graph_sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270",
+  "coverage": {
+    "functional": {
+      "questions": 17,
+      "families": 11,
+      "e6_clear_questions": 11,
+      "e6_clear_families": 9
+    },
+    "interface_angle": {
+      "questions": 20,
+      "families": 3,
+      "new_confirmation_families": 1
+    },
+    "interface_count": {
+      "questions": 18,
+      "families": 3,
+      "new_confirmation_families": 1
+    },
+    "BSA_matched": {
+      "questions": 7,
+      "families": 5,
+      "new_confirmation_families": 1
+    }
+  },
+  "functional_confirmation_classes": {
+    "increased": 0,
+    "decreased": 1,
+    "stable": 2
+  },
+  "new_condition_results": [
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "correct": 0,
+      "n": 1,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "missing_B",
+      "correct": 0,
+      "n": 1,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "se3_atoms",
+      "correct": 0,
+      "n": 1,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "correct": 1,
+      "n": 1,
+      "families": 1,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "correct": 0,
+      "n": 1,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "bsa_extension",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "swapped_atoms",
+      "correct": 0,
+      "n": 1,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "correct": 4,
+      "n": 4,
+      "families": 1,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "correct": 4,
+      "n": 4,
+      "families": 1,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "correct": 1,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.25
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "correct": 1,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.25
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "correct": 2,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.5
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "correct": 0,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "correct": 2,
+      "n": 4,
+      "families": 1,
+      "family_macro": 0.5
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "correct": 0,
+      "n": 8,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "correct": 7,
+      "n": 8,
+      "families": 1,
+      "family_macro": 0.875
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "correct": 0,
+      "n": 8,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 8,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "correct": 8,
+      "n": 8,
+      "families": 1,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 8,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "correct": 1,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.16666666666666666
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "correct": 5,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.8333333333333334
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "correct": 1,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.16666666666666666
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "correct": 1,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.16666666666666666
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "correct": 0,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "composition_extension",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "correct": 2,
+      "n": 6,
+      "families": 1,
+      "family_macro": 0.3333333333333333
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "correct": 2,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.75
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "correct": 2,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.75
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "correct": 2,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.75
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "correct": 3,
+      "n": 3,
+      "families": 2,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "correct": 3,
+      "n": 3,
+      "families": 2,
+      "family_macro": 1.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "correct": 1,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.25
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "correct": 1,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.5
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    },
+    {
+      "dataset": "functional_extension",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "correct": 0,
+      "n": 3,
+      "families": 2,
+      "family_macro": 0.0
+    }
+  ],
+  "pooled_same_configuration": [
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 1,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.045454545454545456,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.13636363636363635
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "subset": "E6_clear",
+      "correct": 5,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.4444444444444444,
+      "family_bootstrap_ci95": [
+        0.16666666666666666,
+        0.7222222222222222
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 9,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5,
+      "family_bootstrap_ci95": [
+        0.2727272727272727,
+        0.7272727272727273
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "E6_clear",
+      "correct": 5,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.4444444444444444,
+      "family_bootstrap_ci95": [
+        0.16666666666666666,
+        0.7222222222222222
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 10,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5227272727272727,
+      "family_bootstrap_ci95": [
+        0.2727272727272727,
+        0.7727272727272727
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "subset": "E6_clear",
+      "correct": 7,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.6666666666666666,
+      "family_bootstrap_ci95": [
+        0.3888888888888889,
+        0.8888888888888888
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 9,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5909090909090909,
+      "family_bootstrap_ci95": [
+        0.3181818181818182,
+        0.8181818181818182
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "subset": "E6_clear",
+      "correct": 11,
+      "n": 11,
+      "families": 9,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 17,
+      "n": 17,
+      "families": 11,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "E6_clear",
+      "correct": 11,
+      "n": 11,
+      "families": 9,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 17,
+      "n": 17,
+      "families": 11,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "subset": "E6_clear",
+      "correct": 1,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.05555555555555555,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.16666666666666666
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "subset": "all",
+      "correct": 1,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.045454545454545456,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.13636363636363635
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "E6_clear",
+      "correct": 3,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.3333333333333333,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.6666666666666666
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 5,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.3181818181818182,
+      "family_bootstrap_ci95": [
+        0.09090909090909091,
+        0.5909090909090909
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 10,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 0,
+      "n": 13,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "subset": "all",
+      "correct": 0,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "missing_B",
+      "subset": "all",
+      "correct": 0,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "se3_atoms",
+      "subset": "all",
+      "correct": 0,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "subset": "all",
+      "correct": 7,
+      "n": 7,
+      "families": 5,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "subset": "all",
+      "correct": 5,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.6,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "swapped_atoms",
+      "subset": "all",
+      "correct": 0,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "subset": "all",
+      "correct": 0,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 18,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.9444444444444445,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "subset": "all",
+      "correct": 0,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 0,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "subset": "all",
+      "correct": 20,
+      "n": 20,
+      "families": 3,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 0,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "subset": "all",
+      "correct": 3,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.09999999999999999,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 6,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.25,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing_B",
+      "subset": "all",
+      "correct": 4,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.18333333333333335,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "subset": "all",
+      "correct": 4,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.2333333333333333,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "subset": "all",
+      "correct": 4,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.13333333333333333,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "subset": "all",
+      "correct": 7,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.3833333333333333,
+      "family_bootstrap_ci95": null
+    }
+  ],
+  "confirmation_primary_rows": [
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FG18c583f50a15004a0f",
+      "family": "family/0619a8bdf08b15085930",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "question": "FGd30bf1a0555944aa8d",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FG18c583f50a15004a0f",
+      "family": "family/0619a8bdf08b15085930",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "question": "FGd30bf1a0555944aa8d",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FG18c583f50a15004a0f",
+      "family": "family/0619a8bdf08b15085930",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "question": "FGd30bf1a0555944aa8d",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FG18c583f50a15004a0f",
+      "family": "family/0619a8bdf08b15085930",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "FGd30bf1a0555944aa8d",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "correct": false,
+      "condition": "paired"
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "IC41df74d98e4bc8cb2a1d",
+      "family": "family/0efc22e718cbb0bcd1d0",
+      "correct": false,
+      "condition": "coordinates"
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "question": "ICd86847659ec1c5a82b95",
+      "family": "family/0efc22e718cbb0bcd1d0",
+      "correct": false,
+      "condition": "coordinates"
+    },
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "question": "bsa_cached_1P7L_1FUG",
+      "family": "family/ec5d2966ecf1dbff3c59",
+      "correct": false,
+      "condition": "full_atoms"
+    }
+  ],
+  "confirmation_precision": [
+    {
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "correct": 0,
+      "families": 1,
+      "ci95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "observed_full_width": 0.7934506856227626,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 92,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "correct": 0,
+      "families": 2,
+      "ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "observed_full_width": 0.6576197724933468,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 91,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "correct": 0,
+      "families": 2,
+      "ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "observed_full_width": 0.6576197724933468,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 91,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "correct": 0,
+      "families": 2,
+      "ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "observed_full_width": 0.6576197724933468,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 91,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "correct": 0,
+      "families": 2,
+      "ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "observed_full_width": 0.6576197724933468,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 91,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "correct": 0,
+      "families": 1,
+      "ci95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "observed_full_width": 0.7934506856227626,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 92,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "correct": 0,
+      "families": 1,
+      "ci95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "observed_full_width": 0.7934506856227626,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 92,
+      "recruitment_target_met": false
+    },
+    {
+      "panel": "strict_pocket",
+      "correct": null,
+      "families": 0,
+      "ci95": null,
+      "observed_full_width": null,
+      "planned_full_width": 0.2,
+      "planned_families": 93,
+      "missing_families": 93,
+      "recruitment_target_met": false
+    }
+  ],
+  "primary_model_contrasts": [
+    {
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Llama3-8B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    },
+    {
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    },
+    {
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    },
+    {
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    },
+    {
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    },
+    {
+      "model_A": "Qwen3.5-27B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "difference_B_minus_A": 0.0,
+      "families": 2,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "observed_full_width": 0.0,
+      "bootstrap_degenerate": true,
+      "planned_full_width": 0.3,
+      "planned_families": 171,
+      "missing_families": 169
+    }
+  ],
+  "diagnostic_composition": {
+    "systems": 2,
+    "families": 1,
+    "e6_exposed": true,
+    "confirmation_families": 0
+  }
+}

@@ -1,0 +1,2667 @@
+{
+  "success": true,
+  "published_checks": 269,
+  "failure_records": 21476,
+  "checks": [
+    {
+      "dataset": "contact",
+      "model": "Qwen3.5-9B BF16",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 659,
+      "n": 2006,
+      "macro_percent": 33.89
+    },
+    {
+      "dataset": "contact",
+      "model": "Qwen3.5-9B BF16",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 13,
+      "n": 2006,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact",
+      "model": "Qwen3.5-27B BF16",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 741,
+      "n": 2006,
+      "macro_percent": 38.39
+    },
+    {
+      "dataset": "contact",
+      "model": "Qwen3.5-27B BF16",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 98,
+      "n": 2006,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 1449,
+      "n": 2006,
+      "macro_percent": 73.61
+    },
+    {
+      "dataset": "contact",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 1101,
+      "n": 2006,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-9B GPU BF16",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 0,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-9B GPU BF16",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 54,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-9B GPU BF16",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 17,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-9B GPU BF16",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 1,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Fold2Reason GPU BF16",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 2,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Fold2Reason GPU BF16",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 46,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Fold2Reason GPU BF16",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 45,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Fold2Reason GPU BF16",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 1,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Llama3-8B GPU FP16",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 0,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Llama3-8B GPU FP16",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 0,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Llama3-8B GPU FP16",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 0,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Llama3-8B GPU FP16",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 0,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 1,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 59,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 59,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "distance",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "primary_quality",
+      "correct": 49,
+      "n": 59,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 4,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 7,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 8,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 14,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 14,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 7,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "functional",
+      "correct": 5,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "metric": "complete_correct",
+      "subset": "functional",
+      "correct": 9,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "identical_A",
+      "metric": "complete_correct",
+      "subset": "functional",
+      "correct": 6,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "renumbered",
+      "metric": "complete_correct",
+      "subset": "functional",
+      "correct": 2,
+      "n": 14,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "distance",
+      "correct": 1,
+      "n": 48,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "metric": "complete_correct",
+      "subset": "distance",
+      "correct": 36,
+      "n": 48,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "identical_A",
+      "metric": "complete_correct",
+      "subset": "distance",
+      "correct": 1,
+      "n": 48,
+      "macro_percent": null
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "renumbered",
+      "metric": "complete_correct",
+      "subset": "distance",
+      "correct": 1,
+      "n": 48,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B direct",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 23,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B direct",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 3,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B fixed tools",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B fixed tools",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B autonomous tools",
+      "condition": "coordinates",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 58,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "contact_tools",
+      "model": "27B autonomous tools",
+      "condition": "coordinates",
+      "metric": "evidence_pair_correct",
+      "subset": "all",
+      "correct": 46,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "swapped_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "se3_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 5,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 6,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "missing_B",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "contact_ranking:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "contact_ranking:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 12,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "contact_conjunction:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "contact_conjunction:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 7,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "atlas",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 13,
+      "n": 50,
+      "macro_percent": null
+    },
+    {
+      "dataset": "atlas",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "distances",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 45,
+      "n": 50,
+      "macro_percent": null
+    },
+    {
+      "dataset": "atlas",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "sequence",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 50,
+      "n": 50,
+      "macro_percent": null
+    },
+    {
+      "arm": "single_state",
+      "metric": "labels_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 53,
+      "macro": 0.2760416666666667,
+      "ci95": [
+        0.18229166666666666,
+        0.38020833333333337
+      ]
+    },
+    {
+      "arm": "single_state",
+      "metric": "complete_answer_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 4,
+      "macro": 0.020833333333333332,
+      "ci95": [
+        0.0,
+        0.05208333333333333
+      ]
+    },
+    {
+      "arm": "paired",
+      "metric": "labels_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 58,
+      "macro": 0.30208333333333337,
+      "ci95": [
+        0.19270833333333331,
+        0.421875
+      ]
+    },
+    {
+      "arm": "paired",
+      "metric": "complete_answer_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 4,
+      "macro": 0.020833333333333332,
+      "ci95": [
+        0.0,
+        0.057291666666666664
+      ]
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "metric": "labels_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 57,
+      "macro": 0.296875,
+      "ci95": [
+        0.18229166666666669,
+        0.4166666666666667
+      ]
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "metric": "complete_answer_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 4,
+      "macro": 0.020833333333333332,
+      "ci95": [
+        0.0,
+        0.057291666666666664
+      ]
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "metric": "labels_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 49,
+      "macro": 0.2552083333333333,
+      "ci95": [
+        0.15104166666666666,
+        0.36979166666666663
+      ]
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "metric": "complete_answer_correct",
+      "n": 192,
+      "questions": 64,
+      "seeds": 3,
+      "groups": 32,
+      "correct": 5,
+      "macro": 0.026041666666666664,
+      "ci95": [
+        0.0,
+        0.0625
+      ]
+    },
+    {
+      "dataset": "pocket_ppt",
+      "condition": "full_atoms",
+      "correct": 0,
+      "n": 13
+    },
+    {
+      "dataset": "pocket_ppt",
+      "condition": "se3_full_atoms",
+      "correct": 0,
+      "n": 13
+    },
+    {
+      "dataset": "pocket_ppt",
+      "condition": "facts",
+      "correct": 16,
+      "n": 16
+    },
+    {
+      "dataset": "pocket_ppt",
+      "condition": "swapped_facts",
+      "correct": 13,
+      "n": 13
+    },
+    {
+      "dataset": "pocket_prpp",
+      "condition": "full_atoms",
+      "correct": 0,
+      "n": 13
+    },
+    {
+      "dataset": "pocket_prpp",
+      "condition": "se3_full_atoms",
+      "correct": 0,
+      "n": 13
+    },
+    {
+      "dataset": "pocket_prpp",
+      "condition": "facts",
+      "correct": 16,
+      "n": 16
+    },
+    {
+      "dataset": "pocket_prpp",
+      "condition": "swapped_facts",
+      "correct": 13,
+      "n": 13
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 27,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 27,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "IDH3",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "IDH3",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_json",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 0,
+      "n": 9,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 13,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 11,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 14,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "text_facts",
+      "metric": "greedy_correct",
+      "subset": "all",
+      "correct": 12,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "text_facts",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 16,
+      "n": 54,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "IDH3",
+      "correct": 5,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "甘氨酸脱羧酶",
+      "correct": 3,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "model": "EvoLlama CPU FP32",
+      "condition": "native_AB",
+      "metric": "restricted_correct",
+      "subset": "支链酮酸脱氢酶",
+      "correct": 5,
+      "n": 18,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "same_A",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "same_A",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "renumber",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "renumber",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "anonymous",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "anonymous",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "sequence",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "missing_B",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "missing_B",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_regional_count",
+      "model": "EvoLlama CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "IDH3",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "支链酮酸脱氢酶",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
+    },
+    {
+      "dataset": "native_interface_choice",
+      "system": "甘氨酸脱羧酶",
+      "metric": "changed_native_and_swap_correct",
+      "correct": 0,
+      "n": 6
+    },
+    {
+      "dataset": "prot2chat",
+      "model": "Prot2Chat FP32",
+      "condition": "native_structure",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 146,
+      "macro_percent": null
+    },
+    {
+      "dataset": "prot2chat",
+      "model": "Prot2Chat FP32",
+      "condition": "native_replaced",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 146,
+      "macro_percent": null
+    },
+    {
+      "dataset": "prot2chat",
+      "model": "Prot2Chat FP32",
+      "condition": "native_se3",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 146,
+      "macro_percent": null
+    },
+    {
+      "dataset": "prot2chat",
+      "model": "Prot2Chat FP32",
+      "condition": "sequence_only",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 146,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_heavyatom",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_heavyatom",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_heterointerface",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_heterointerface",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 7,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_gate",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_gate",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_atcase",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 10,
+      "macro_percent": null
+    },
+    {
+      "dataset": "legacy_atcase",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_answer_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 10,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 3,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 3,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_extension",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 3,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 7,
+      "n": 8,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_extension",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 5,
+      "n": 6,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 4,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_angle:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 4,
+      "n": 4,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:coordinates",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 4,
+      "macro_percent": null
+    },
+    {
+      "dataset": "composition_confirmation",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "interface_count:facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 4,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "swapped_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "se3_atoms",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "sequence_only",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "dataset": "bsa_extension",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "missing_B",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 1,
+      "macro_percent": null
+    },
+    {
+      "metric": "family_extension_native_rows",
+      "value": 222
+    },
+    {
+      "metric": "joint_family_coverage",
+      "value": {
+        "functional": {
+          "questions": 17,
+          "families": 11,
+          "e6_clear_questions": 11,
+          "e6_clear_families": 9
+        },
+        "interface_angle": {
+          "questions": 20,
+          "families": 3,
+          "new_confirmation_families": 1
+        },
+        "interface_count": {
+          "questions": 18,
+          "families": 3,
+          "new_confirmation_families": 1
+        },
+        "BSA_matched": {
+          "questions": 7,
+          "families": 5,
+          "new_confirmation_families": 1
+        }
+      }
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 5,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.3181818181818182,
+      "family_bootstrap_ci95": [
+        0.09090909090909091,
+        0.5909090909090909
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 9,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5,
+      "family_bootstrap_ci95": [
+        0.2727272727272727,
+        0.7272727272727273
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 10,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5227272727272727,
+      "family_bootstrap_ci95": [
+        0.2727272727272727,
+        0.7727272727272727
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 1,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.045454545454545456,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.13636363636363635
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "subset": "all",
+      "correct": 0,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 17,
+      "n": 17,
+      "families": 11,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "all",
+      "correct": 17,
+      "n": 17,
+      "families": 11,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "subset": "all",
+      "correct": 9,
+      "n": 17,
+      "families": 11,
+      "family_macro": 0.5909090909090909,
+      "family_bootstrap_ci95": [
+        0.3181818181818182,
+        0.8181818181818182
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "subset": "E6_clear",
+      "correct": 0,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "subset": "E6_clear",
+      "correct": 11,
+      "n": 11,
+      "families": 9,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "subset": "E6_clear",
+      "correct": 11,
+      "n": 11,
+      "families": 9,
+      "family_macro": 1.0,
+      "family_bootstrap_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "functional",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "subset": "E6_clear",
+      "correct": 7,
+      "n": 11,
+      "families": 9,
+      "family_macro": 0.6666666666666666,
+      "family_bootstrap_ci95": [
+        0.3888888888888889,
+        0.8888888888888888
+      ]
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "subset": "all",
+      "correct": 0,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "BSA",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "subset": "all",
+      "correct": 5,
+      "n": 7,
+      "families": 5,
+      "family_macro": 0.6,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "subset": "all",
+      "correct": 0,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.0,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "interface_angle",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 18,
+      "n": 20,
+      "families": 3,
+      "family_macro": 0.9444444444444445,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "subset": "all",
+      "correct": 3,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.09999999999999999,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "pooled_same_configuration",
+      "panel": "interface_count",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "subset": "all",
+      "correct": 6,
+      "n": 18,
+      "families": 3,
+      "family_macro": 0.25,
+      "family_bootstrap_ci95": null
+    },
+    {
+      "metric": "extension_source_geometry",
+      "value": {
+        "passed": true,
+        "archive_sha256": "38a671326e2e49df3df327a37a13625992c9bfa754c000881e2c16bca1912624",
+        "raw_cif_files": 17,
+        "parsed_atoms": 89325,
+        "dual_parser_max_coordinate_error": 0.0,
+        "functional_questions": 3,
+        "functional_state_distances": 6,
+        "functional_CA_lookups": 100,
+        "functional_max_distance_error": 7.993605777301127e-15,
+        "composition_questions": 22,
+        "assembly_CA_lookups": 208,
+        "assembly_max_coordinate_error": 0.0
+      }
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/classification",
+      "value": [
+        49.78,
+        49.87,
+        34.14,
+        13.37
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/classification_denominators",
+      "value": [
+        4012,
+        2006,
+        132
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/calibration",
+      "value": [
+        3990,
+        0.4745,
+        0.4745
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/strata",
+      "value": [
+        38.34,
+        31.39,
+        33.56,
+        34.74,
+        33.85
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/strata_denominators",
+      "value": [
+        698,
+        1308,
+        551,
+        307,
+        1148
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/classification",
+      "value": [
+        54.54,
+        54.62,
+        44.69,
+        24.3
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/classification_denominators",
+      "value": [
+        4012,
+        2006,
+        132
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/calibration",
+      "value": [
+        3972,
+        0.4481,
+        0.4484
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/strata",
+      "value": [
+        41.91,
+        36.05,
+        38.85,
+        40.08,
+        37.7
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/strata_denominators",
+      "value": [
+        698,
+        1308,
+        551,
+        307,
+        1148
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/classification",
+      "value": [
+        83.75,
+        83.75,
+        90.65,
+        82.74
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/classification_denominators",
+      "value": [
+        4012,
+        2006,
+        132
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/calibration",
+      "value": [
+        3401,
+        0.0127,
+        0.0104
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/strata",
+      "value": [
+        73.84,
+        74.53,
+        76.18,
+        76.7,
+        70.03
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/strata_denominators",
+      "value": [
+        698,
+        1308,
+        551,
+        307,
+        1148
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/tolerance",
+      "value": [
+        0.19,
+        0.46,
+        1.55
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/tolerance_values",
+      "value": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/tolerance",
+      "value": [
+        1.94,
+        4.51,
+        11.19
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/tolerance_values",
+      "value": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/tolerance",
+      "value": [
+        56.03,
+        56.34,
+        56.73
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/tolerance_values",
+      "value": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "metric": "base/TripletAcc",
+      "value": [
+        21,
+        64,
+        32,
+        32.81
+      ]
+    },
+    {
+      "metric": "single_state/TripletAcc",
+      "value": [
+        53,
+        192,
+        32,
+        27.6
+      ]
+    },
+    {
+      "metric": "paired/TripletAcc",
+      "value": [
+        58,
+        192,
+        32,
+        30.21
+      ]
+    },
+    {
+      "metric": "paired_plus_invariance/TripletAcc",
+      "value": [
+        57,
+        192,
+        32,
+        29.69
+      ]
+    },
+    {
+      "metric": "paired_plus_evidence/TripletAcc",
+      "value": [
+        49,
+        192,
+        32,
+        25.52
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/paired/format",
+      "value": [
+        59,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/facts/format",
+      "value": [
+        59,
+        54,
+        56
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/fixed_tools/format",
+      "value": [
+        59,
+        17,
+        54
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/agent/format",
+      "value": [
+        59,
+        1,
+        1
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/paired/format",
+      "value": [
+        59,
+        2,
+        2
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/facts/format",
+      "value": [
+        59,
+        46,
+        46
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/fixed_tools/format",
+      "value": [
+        59,
+        45,
+        45
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/agent/format",
+      "value": [
+        59,
+        1,
+        1
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/paired/format",
+      "value": [
+        59,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/facts/format",
+      "value": [
+        59,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/fixed_tools/format",
+      "value": [
+        59,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/agent/format",
+      "value": [
+        59,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/paired/format",
+      "value": [
+        59,
+        1,
+        4
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/facts/format",
+      "value": [
+        59,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/fixed_tools/format",
+      "value": [
+        59,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/agent/format",
+      "value": [
+        59,
+        49,
+        51
+      ]
+    },
+    {
+      "metric": "prot2chat/responses",
+      "value": 1168
+    },
+    {
+      "metric": "legacy_heavyatom/responses",
+      "value": 512
+    },
+    {
+      "metric": "legacy_heterointerface/responses",
+      "value": 128
+    },
+    {
+      "metric": "legacy_gate/responses",
+      "value": 24
+    },
+    {
+      "metric": "legacy_atcase/responses",
+      "value": 80
+    },
+    {
+      "metric": "prot2chat/sequence_abstention",
+      "value": [
+        292,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B BF16/distance_MAE",
+      "value": [
+        4.2822,
+        3990,
+        4012
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B BF16/distance_MAE",
+      "value": [
+        1.9128,
+        3972,
+        4012
+      ]
+    },
+    {
+      "metric": "GPT-OSS-20B MXFP4/distance_MAE",
+      "value": [
+        0.0402,
+        3270,
+        4012
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/paired/delta_MAE",
+      "value": [
+        0.9988,
+        49,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/facts/delta_MAE",
+      "value": [
+        0.2188,
+        57,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/fixed_tools/delta_MAE",
+      "value": [
+        0.5528,
+        20,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/agent/delta_MAE",
+      "value": [
+        1.4884,
+        56,
+        59
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/paired/delta_MAE",
+      "value": [
+        0.7916,
+        54,
+        59
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/facts/delta_MAE",
+      "value": [
+        0.369,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/fixed_tools/delta_MAE",
+      "value": [
+        0.3588,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/agent/delta_MAE",
+      "value": [
+        0.7587,
+        58,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/paired/delta_MAE",
+      "value": [
+        0.6877,
+        8,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/facts/delta_MAE",
+      "value": [
+        0.0,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/fixed_tools/delta_MAE",
+      "value": [
+        0.0,
+        59,
+        59
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/agent/delta_MAE",
+      "value": [
+        0.1727,
+        55,
+        59
+      ]
+    },
+    {
+      "metric": "Llama3/distance_numeric_predictions",
+      "value": 0
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/swapped/consistency",
+      "value": [
+        43,
+        15,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/se3/consistency",
+      "value": [
+        38,
+        15,
+        0
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/swapped/consistency",
+      "value": [
+        53,
+        32,
+        2
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/se3/consistency",
+      "value": [
+        53,
+        16,
+        0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/swapped/consistency",
+      "value": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/se3/consistency",
+      "value": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/swapped/consistency",
+      "value": [
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/se3/consistency",
+      "value": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "metric": "GPT-OSS/risk_coverage_endpoints",
+      "value": [
+        6.36,
+        7.84,
+        84.77,
+        1.21
+      ]
+    }
+  ]
+}

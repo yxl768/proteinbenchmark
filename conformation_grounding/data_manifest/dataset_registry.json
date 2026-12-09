@@ -551,5 +551,97 @@
     },
     "labels_path": "labels_private/legacy_atcase.jsonl",
     "response_path": "results/responses/legacy_atcase.jsonl"
+  },
+  {
+    "id": "functional_extension",
+    "questions": 3,
+    "groups": 2,
+    "rows": 84,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "independent_family_extension_20261209",
+    "models": {
+      "Qwen3.5-9B CPU FP32": 21,
+      "Fold2Reason CPU FP32": 21,
+      "Llama3-8B CPU FP32": 21,
+      "Qwen3.5-27B CPU FP32": 21
+    },
+    "conditions": {
+      "agent": 12,
+      "se3": 12,
+      "missing": 12,
+      "facts": 12,
+      "swapped": 12,
+      "paired": 12,
+      "fixed_tools": 12
+    },
+    "labels_path": "labels_private/functional_extension.jsonl",
+    "response_path": "results/responses/functional_extension.jsonl"
+  },
+  {
+    "id": "composition_extension",
+    "questions": 14,
+    "groups": 1,
+    "rows": 84,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "independent_family_extension_20261209",
+    "models": {
+      "Qwen3.5-9B CPU FP32": 84
+    },
+    "conditions": {
+      "coordinates": 14,
+      "sequence": 14,
+      "se3": 14,
+      "swapped": 14,
+      "missing_B": 14,
+      "facts": 14
+    },
+    "labels_path": "labels_private/composition_extension.jsonl",
+    "response_path": "results/responses/composition_extension.jsonl"
+  },
+  {
+    "id": "composition_confirmation",
+    "questions": 8,
+    "groups": 1,
+    "rows": 48,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "independent_family_extension_20261209",
+    "models": {
+      "Qwen3.5-9B CPU FP32": 48
+    },
+    "conditions": {
+      "sequence": 8,
+      "coordinates": 8,
+      "se3": 8,
+      "swapped": 8,
+      "missing_B": 8,
+      "facts": 8
+    },
+    "labels_path": "labels_private/composition_confirmation.jsonl",
+    "response_path": "results/responses/composition_confirmation.jsonl"
+  },
+  {
+    "id": "bsa_extension",
+    "questions": 1,
+    "groups": 1,
+    "rows": 6,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "independent_family_extension_20261209",
+    "models": {
+      "GPT-OSS-20B MXFP4": 6
+    },
+    "conditions": {
+      "sequence_only": 1,
+      "surface_facts": 1,
+      "missing_B": 1,
+      "full_atoms": 1,
+      "swapped_atoms": 1,
+      "se3_atoms": 1
+    },
+    "labels_path": "labels_private/bsa_extension.jsonl",
+    "response_path": "results/responses/bsa_extension.jsonl"
   }
 ]

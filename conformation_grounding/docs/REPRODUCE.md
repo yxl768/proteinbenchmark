@@ -1,6 +1,6 @@
 # 重现实验说明
 
-独立家族扩展的样本量可单独复算：`python evaluation/design_family_extension.py --output ../recomputed_family_design`及`python evaluation/design_composition_extension.py --output ../recomputed_composition_design.json`。程序从公开原始回答重新评分先导家族，再按冻结区间宽度计算规划数量。[扩展来源归档](../data_manifest/family_extension_evidence_20261209.zip)保存候选、几何筛查及新输入所需的原始结构。
+独立家族扩展的样本量可单独复算：`python evaluation/design_joint_family_extension.py --output ../recomputed_joint_sample_size.json`。程序合并完整联合图中的先导记录，再按冻结区间宽度计算规划数量。初版先导评分保留在`design_family_extension.py`与`design_composition_extension.py`。[扩展来源归档](../data_manifest/family_extension_evidence_20261209.zip)保存候选、几何筛查及新输入所需的原始结构。
 
 以下命令从conformation_grounding目录运行，使用Python 3.10及以上版本。本次使用Python 3.13。
 
@@ -13,7 +13,7 @@ python evaluation/reproduce.py --output ../reproduced
 python evaluation/verify_claims.py --results ../reproduced --output ../reproduced/claims_verification.json
 ~~~
 
-程序按文件SHA-256核对交付内容，再从21,254条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料的计数、分母、比例和补充统计，输出到所指定的目录。
+程序按文件SHA-256核对交付内容，再从21,476条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料的计数、分母、比例和补充统计，输出到所指定的目录。
 
 接触与距离实验重新按分组bootstrap计算置信区间。探针和训练主表重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果；补充分类、分层和TripletAcc的区间重新计算。结果表中的n记录该项分母，groups记录分组数。
 
@@ -22,6 +22,8 @@ python evaluation/verify_claims.py --results ../reproduced --output ../reproduce
 新增归档包括Prot2Chat四种条件的1,168条答卷，以及重原子、异源界面、历史门控和ATCase的744条答卷。程序按request_id和prompt_sha256关联题面、回答和真值，复算原评分；Prot2Chat的876条含结构请求还从实际PDB输入核对查询距离。
 
 三个[原始答卷压缩包](../results/archives)保留这些运行产生的原文件。程序核对压缩包和成员文件SHA-256，并逐字段比较原始答卷与统一格式中的response记录。来源对应关系见[新增归档索引](../data_manifest/public_evidence_20261209.json)。
+
+本轮222条新回答由`family_extension_metrics.py`随主入口复算，逐字段核对原生归档，并输出`family_extension_metrics.json`，其中包含完整联合图分组、同配置合并结果、预定家族主问题、Wilson区间及样本量缺口。
 
 extended_metrics.py随主入口生成以下文件：
 
@@ -50,6 +52,14 @@ Gemmi与Biopython分别解析原始mmCIF，核对223对完整化学序列及4,01
 距离变化与组合推理题还从题面坐标复算。界面面积变化的原子输入与口袋开放程度的独立核验记录保存在对应目录。
 
 [界面原子坐标](../structures/bsa_normalized_atoms.jsonl) · [独立复算记录](../labels_private/evidence)
+
+扩展来源的17份mmCIF、三道功能题及22道界面题可单独核验：
+
+~~~sh
+python evaluation/verify_family_sources.py --output ../reproduced/family_source_verification.json
+~~~
+
+该程序核对89,325个原子在两种解析器下的坐标，按作者残基号重建六个功能状态距离，并应用生物学装配操作重建208个界面查询坐标。
 
 ## 重新绘图
 

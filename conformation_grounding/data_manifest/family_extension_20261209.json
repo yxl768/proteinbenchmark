@@ -2,17 +2,36 @@
   "date": "2026-12-09",
   "archive": {
     "path": "data_manifest/family_extension_evidence_20261209.zip",
-    "bytes": 11318143,
-    "sha256": "f77c9c83a508e45eb84568a186372f502feb71a3f67a15ab475aeb3c4774b7e4",
-    "members": 145
+    "bytes": 14021540,
+    "sha256": "38a671326e2e49df3df327a37a13625992c9bfa754c000881e2c16bca1912624",
+    "members": 190
   },
   "source_entries_by_intake": {
     "independent_families_20261209": 353,
     "independent_families_wave2_20261209": 423,
     "independent_families_wave3_20261209": 251
   },
-  "distinct_source_entries": 1018,
-  "raw_selected_entries": 15,
+  "distinct_source_entries": 1020,
+  "raw_selected_entries": 17,
+  "joint_graph": {
+    "member": "experiments/independent_interface_matched_20261209/family_components.json",
+    "sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270"
+  },
+  "matched_interface": {
+    "groups": [
+      "family/0efc22e718cbb0bcd1d0"
+    ],
+    "roles": [
+      "historical_pocket_exposure"
+    ],
+    "e6_clear": true,
+    "pilot_clear": true,
+    "source_sequences": [
+      "a55f4f6f8034de8530775b266225c907bb62c3a97b6e4d2716da47ed535c73bb",
+      "de6ee3cdb0fd76b4756d3c3bacbc6b22567b1cee43248044f4385c3b9af675c2"
+    ],
+    "graph_sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270"
+  },
   "functional_joint": {
     "selected": [
       {
