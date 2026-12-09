@@ -2,6 +2,10 @@
   "version": "proteinbenchmark-20261209",
   "date": "2026-12-09",
   "files": {
+    "baselines/family_extension_dispatch.py": {
+      "bytes": 3094,
+      "sha256": "d01878edba87ac3222d918bc0758207afab0865ef55a543c243f7008cb10413b"
+    },
     "baselines/packets/atlas_contact_qa_20261121.zip": {
       "bytes": 24887,
       "sha256": "5b5e9130bb17bc1136ebad4c8667886ec88b40d36f0fcadeabca48994bcf2c2f"
@@ -478,6 +482,10 @@
       "bytes": 62621,
       "sha256": "d4a1d6066f091c95c8084113bda908b7c1771985a1056b6d0b87ca42ffdaa557"
     },
+    "configs/independent_families_20261209/composition_sample_size.json": {
+      "bytes": 2175,
+      "sha256": "620b68072304df6bc6a1748a57914c01a96aa9d2fcdb34652da8c6322dde013d"
+    },
     "configs/independent_families_20261209/precision_targets.json": {
       "bytes": 1612,
       "sha256": "e483066f8b76e18163796c5056126c68c8428e56c88488417797c733fada3f72"
@@ -653,6 +661,10 @@
     "docs/SUPPLEMENT.md": {
       "bytes": 24753,
       "sha256": "a6957947be1f209c3caed9590ad11df2a376a24cf9dd2f49814c584694064963"
+    },
+    "evaluation/design_composition_extension.py": {
+      "bytes": 2940,
+      "sha256": "c1a92f6e4bc3088147282d3cfbee29597c6ad533fcdee22d3d4452fdda6ef764"
     },
     "evaluation/design_family_extension.py": {
       "bytes": 6473,

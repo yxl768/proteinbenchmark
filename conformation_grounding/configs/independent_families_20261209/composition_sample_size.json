@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "confidence": 0.95,
+  "primary_unit": "One hash-selected coordinate question per independent family.",
+  "model": "Qwen3.5-9B CPU FP32",
+  "pilot_primary_rows": [
+    {
+      "task": "interface_count",
+      "family": "E_coli_ATCase",
+      "question_id": "M44944ae228f046ff3353",
+      "correct": false
+    },
+    {
+      "task": "interface_angle",
+      "family": "human_hemoglobin",
+      "question_id": "Ma9006770eed9b2017e12",
+      "correct": false
+    },
+    {
+      "task": "interface_angle",
+      "family": "E_coli_ATCase",
+      "question_id": "Mc1283c5a05198eec2822",
+      "correct": false
+    },
+    {
+      "task": "interface_count",
+      "family": "human_hemoglobin",
+      "question_id": "Mfb5089e1e477b59ca1b8",
+      "correct": false
+    }
+  ],
+  "panel_design": [
+    {
+      "task": "interface_angle",
+      "pilot_families": 2,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93,
+      "class_specific_full_width": 0.3,
+      "required_families_per_class": 39
+    },
+    {
+      "task": "interface_count",
+      "pilot_families": 2,
+      "pilot_correct": 0,
+      "pilot_ci95": [
+        0.0,
+        0.6576197724933468
+      ],
+      "planning_rate_envelope": [
+        0,
+        1
+      ],
+      "primary_full_width": 0.2,
+      "required_families": 93,
+      "class_specific_full_width": 0.3,
+      "required_families_per_class": 39
+    }
+  ],
+  "pilot_exclusion": "Original hemoglobin and ATCase families excluded from the new endpoint confirmation cohort.",
+  "family_definition": "Connected components of all partner sequences, Pfam, CATH superfamily, official ECOD H and the frozen MMseqs rule.",
+  "planning": "Both pilot panels have fewer than12 families; maximize the Wilson width over [0,1].",
+  "source_files": {
+    "labels_private/composition.jsonl": "89998597202f90d0d98bbfe18a1bb97dc5eb02b47f6b76b6cd655f5e3efcad04",
+    "results/responses/composition.jsonl": "beccfd6e8dd69bc69172b3d001ce5a03e19c48d5b19b96da15006b2395a3fdda"
+  }
+}
