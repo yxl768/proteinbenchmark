@@ -66,6 +66,10 @@
       "bytes": 72276,
       "sha256": "1805c4cec5ecee8414f82da0dd0b71dcc8d0458c2058375ea19ec3f5ebd97a5b"
     },
+    "baselines/packets/independent_interface_composition_20261209.zip": {
+      "bytes": 18397,
+      "sha256": "16800c31fd026e9e9be7eb92266c9d9390fe257d80d05024b3bf067e0e99f1b3"
+    },
     "baselines/packets/prospective_ppt_blind_20261125.zip": {
       "bytes": 123117,
       "sha256": "d17316fa61a4d00fd1ded2e4eff64d01d830d2e414f4b7f42a2fc83001abce7a"
@@ -607,8 +611,8 @@
       "sha256": "455593c32cf263b500a05e21f04c7c70c397425aa1317f695ab7de791431c47e"
     },
     "docs/INDEPENDENT_FAMILIES.md": {
-      "bytes": 3018,
-      "sha256": "ea9856cfa1c39577b7214c801262a592cbde1273a362a93bab5c1bdad309c229"
+      "bytes": 3930,
+      "sha256": "15abb8dc7df9011eca5d84f716c316ddbe93d1b428672fd621a39b3adffa7bca"
     },
     "docs/MANUSCRIPT.md": {
       "bytes": 19134,
