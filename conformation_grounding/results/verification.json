@@ -2,7 +2,7 @@
   "success": true,
   "manifest": {
     "status": "passed",
-    "files": 546
+    "files": 579
   },
   "geometry": {
     "counts": {
@@ -139,9 +139,14 @@
       "answer_records": 6,
       "models": 1,
       "raw_scores_recomputed": true
+    },
+    "guide_gate_controls": {
+      "answer_records": 55,
+      "models": 3,
+      "raw_scores_recomputed": true
     }
   },
-  "answer_records": 21476,
+  "answer_records": 21531,
   "probes": {
     "heads": 28,
     "states_per_head": 4012,
@@ -150,8 +155,8 @@
   "training_verified": true,
   "native_verified": true,
   "original_response_archives": {
-    "archives": 3,
-    "responses": 1912,
+    "archives": 4,
+    "responses": 1967,
     "original_fields_exact": true
   },
   "extended_metrics": {
@@ -202,6 +207,37 @@
     "composition_questions": 22,
     "assembly_CA_lookups": 208,
     "assembly_max_coordinate_error": 0.0
+  },
+  "evidence_audit": {
+    "e3": {
+      "tables": 266,
+      "failure_examples": 178,
+      "guide_responses": 55
+    },
+    "single_dual": {
+      "checkpoints": 13,
+      "questions": 64,
+      "groups": 32
+    },
+    "tools": {
+      "calls": 357,
+      "execution_errors": 0
+    },
+    "data": {
+      "primary": 59,
+      "current_clear_primary": 57,
+      "token_hash_multiple_prompts": 0,
+      "prompt_metadata_verified": 21495
+    },
+    "pocket_intake": {
+      "archive_members_verified": 164,
+      "constructs": 8,
+      "selected_entries": 31,
+      "chains": 32,
+      "complete_annotations": 17,
+      "independent_families": 0,
+      "exclusion": "CATH:3.10.200.10 in frozen historical pocket exclusion registry"
+    }
   },
   "python": "3.13.5",
   "numpy": "2.4.4"

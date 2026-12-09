@@ -21475,3 +21475,58 @@ bsa_extension,GPT-OSS-20B MXFP4,missing_B,bsa_cached_1P7L_1FUG__missing_B,bsa_ca
 bsa_extension,GPT-OSS-20B MXFP4,full_atoms,bsa_cached_1P7L_1FUG__full_atoms,bsa_cached_1P7L_1FUG,family/ec5d2966ecf1dbff3c59,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,44
 bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,bsa_cached_1P7L_1FUG__swapped_atoms,bsa_cached_1P7L_1FUG,family/ec5d2966ecf1dbff3c59,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,44
 bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,bsa_cached_1P7L_1FUG__se3_atoms,bsa_cached_1P7L_1FUG,family/ec5d2966ecf1dbff3c59,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,42
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,19609e253421cee77738678a,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,83
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,1f384fa1e11bd703cbd52391,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,31af13c73a51854f2237c3c7,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,101
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,3b51040a2a7ca83dce19ee61,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,83
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,3ec7b09a2ca3477209f0e1bd,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,99
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,492366eee693774da0b5d18b,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,50b46caedae1e8b12b23168e,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,5586fce61c00434f60f5717e,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,99
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,590fdb52dfb14c08d5c5075c,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,69
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,697a96239666d9a5ff2a93ca,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,102
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,6dfc4ef88fa7abe60a925524,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,6edbfde2f4e8166cf158bf47,GRb814792f0650382,AdK,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,88
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,85b634a5480abc3be6859dae,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,82
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,9aef7cdddb918a6e320a1cf7,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,99
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,9cba931dd92b76f698d35656,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,99
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,a5389d80336b893056dd8735,GRb814792f0650382,AdK,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,88
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,a54f2d5e772fc9b8b30f2122,GR987ebe6400cbb2a,yeast_TIM,wrong_or_missing_evidence,1,1,1,0,0,,94
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,ab638328ace94f075b9854ec,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,124
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,b8a2215629575031937d496c,GR987ebe6400cbb2a,yeast_TIM,wrong_or_missing_evidence,1,1,1,0,0,,94
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,c407b3770e167b9c88e3c9ba,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,54
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,d839e9eedebc92f6ce33dc10,GR94f5e85a03b66f6,AdK,invalid_schema,0,0,1,0,0,,99
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,e7fac82b4f28d219d1d0cb1f,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,100
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,f5728684f7d758fd8cfcf1d8,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,f5f1d574f73cdde4d8d4b7dd,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,77
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,ff54a4e6e2b22b6d8f2e79b2,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,92
+guide_gate_controls,Fold2Reason CPU FP32,paired,00cceb8b351bb7f837621ad3,GRb814792f0650382,AdK,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,64
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,17091650814a6a2354113c6e,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,63
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,2bd4be1fde7da2be60d56bb2,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,61
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,39d078390c9fd011f944a0ab,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,62
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,42723012dc3a6e3ff285a2ae,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,58
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,4f0ebf34dab5fecf5d2fa588,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,54
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,51c185411379a1a5ea92b490,GR987ebe6400cbb2a,yeast_TIM,wrong_or_missing_evidence,1,1,1,0,0,,54
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,5ba9dae21517df1daea814e4,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,paired,5fc2fa855e06ad664f4ac559,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,54
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,6336d50aeb37456697eb9961,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,67d572ca8dc5dc30469385f7,GR987ebe6400cbb2a,yeast_TIM,wrong_or_missing_evidence,1,1,1,0,0,,54
+guide_gate_controls,Fold2Reason CPU FP32,paired,6cc78ce38bd807abada87bd0,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,paired,756b19a3b99d5cd613f07b28,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,7b2db902f05e8591d79336b7,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,82
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,9ac8537629c9c3bea92bfd9b,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,a8cd8305bed9a093f4f118cf,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,abc58b618c82f18860985e6e,GRb814792f0650382,AdK,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,64
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,b9c29e6a7fc25e3ade5804f5,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,ba24178e9974ea4c405ffa9b,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,61
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,c1aaa3207d34f93c5933446b,GR987ebe6400cbb2a,yeast_TIM,wrong_label_or_inappropriate_refusal,1,0,1,0,0,,54
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,d6afe09ec16053401cfb7356,GR94f5e85a03b66f6,AdK,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,da1646263d98643d2470682c,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,,82
+guide_gate_controls,Fold2Reason CPU FP32,paired,e11815d18aa46b11beee1f06,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,61
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,e5e2a4f9cbd98cc1da3bfc29,GR4ba51978e4ca7c3,MalE,wrong_or_missing_evidence,1,1,1,0,0,,60
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,f3f8af3925e4049fed6f8a47,GRb814792f0650382,AdK,wrong_or_missing_evidence,1,1,1,0,0,,54
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,71ea6d45af6070f8c2b2a191,GRb814792f0650382,AdK,wrong_label_or_inappropriate_refusal,1,0,1,0,0,0,62
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,92618e12af510ba081bfdc54,GR4ba51978e4ca7c3,MalE,complete,1,1,1,1,1,2,85
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,d78c9aa4c0d7e4d24ad81520,GR94f5e85a03b66f6,AdK,complete,1,1,1,1,1,2,87
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,f80f67c2ee4b355e9e847dbc,GR987ebe6400cbb2a,yeast_TIM,complete,1,1,1,1,1,2,89
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,fccaf7949bf107491bd4b48e,GR6400ba1ff09786b,MalE,wrong_or_missing_evidence,1,1,1,0,0,0,54

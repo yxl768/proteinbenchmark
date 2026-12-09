@@ -1,0 +1,31 @@
+{
+  "e3": {
+    "tables": 266,
+    "failure_examples": 178,
+    "guide_responses": 55
+  },
+  "single_dual": {
+    "checkpoints": 13,
+    "questions": 64,
+    "groups": 32
+  },
+  "tools": {
+    "calls": 357,
+    "execution_errors": 0
+  },
+  "data": {
+    "primary": 59,
+    "current_clear_primary": 57,
+    "token_hash_multiple_prompts": 0,
+    "prompt_metadata_verified": 21495
+  },
+  "pocket_intake": {
+    "archive_members_verified": 164,
+    "constructs": 8,
+    "selected_entries": 31,
+    "chains": 32,
+    "complete_annotations": 17,
+    "independent_families": 0,
+    "exclusion": "CATH:3.10.200.10 in frozen historical pocket exclusion registry"
+  }
+}

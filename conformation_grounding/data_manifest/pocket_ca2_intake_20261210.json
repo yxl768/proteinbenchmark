@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "archive": "data_manifest/pocket_ca2_intake_20261210.zip",
+  "sha256": "100aa28f7c7439793e6b269788d7184396167a3e6c4655f367a7d0f3125159ae",
+  "members": 165,
+  "source": "RCSB exact seed UniProt, diffraction <=2.5 A",
+  "metadata_records": 1255,
+  "pre_geometry_constructs": 8,
+  "pre_geometry_entries": 31,
+  "annotated_chains": 32,
+  "annotation_complete": 17,
+  "annotation_incomplete": 15,
+  "eligible_independent_families": 0,
+  "excluding_CATH": "3.10.200.10",
+  "physical_geometry_runs": 0,
+  "model_responses": 0
+}

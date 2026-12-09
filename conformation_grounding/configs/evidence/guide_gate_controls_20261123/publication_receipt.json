@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "77612b7b803f66c7d6d8466f291fceba9a0dcba32b824d98b37dd88538a08917",
+  "native_rows": 55,
+  "score_fields_verified": 6,
+  "expected_token_hashes_verified": 50,
+  "frozen_source_sha256": {
+    "experiments/guide_gate_controls_20261123/requests.jsonl": "4854417a4cf10eb7525757f3476f94a8ec4965e1faa094a77529b39ad558bd2d",
+    "experiments/guide_gate_controls_20261123/targets_private.jsonl": "bd7ae695b1668d54f345a8454d2f0d6d8e863f994d67bbc4f92e1b82aaf14975",
+    "evaluation/guide_gate_controls_20261123.py": "ee7419d68b2ac1d3aa7466b50ae3b6128c0f5364fb6b9f69bb61bd184eb476b9"
+  }
+}

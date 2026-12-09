@@ -72,7 +72,7 @@ def main():
         assert (record['changed_native_and_swap_correct'],record['changed_same_answer_after_swap'])==(0,6)
         checks.append(dict(dataset='native_interface_choice',system=system,metric='changed_native_and_swap_correct',correct=0,n=6))
     failure=list(csv.DictReader((folder/'failure_records.csv').open(encoding='utf-8-sig',newline='')))
-    assert len(failure)==21476
+    assert len(failure)==21531
     for model,counts in [('Qwen3.5-9B BF16',[0,0,2015,1826,171]),('Qwen3.5-27B BF16',[0,40,1784,1509,679]),('GPT-OSS-20B MXFP4',[263,346,43,505,2855])]:
         c=Counter(r['failure_type'] for r in failure if r['dataset']=='contact' and r['model']==model)
         assert sum(c.values())==4012
@@ -182,6 +182,38 @@ def main():
             equal(model+'/'+condition+'/consistency',[r[k] for k in ('both_valid','label_and_numeric_consistent','both_complete')],expected)
     curve=extended['contact']['GPT-OSS-20B MXFP4']['calibration']['risk_coverage']
     equal('GPT-OSS/risk_coverage_endpoints',[round(r[k]*100,2) for r in (curve[0],curve[-1]) for k in ('coverage','risk')],[6.36,7.84,84.77,1.21])
+    audit=json.loads((folder/'screening_input_audit.json').read_text(encoding='utf-8'))
+    equal('distance/frozen_and_current_denominators',
+        [audit['screening']['total'],audit['screening']['primary'],audit['screening']['primary_frozen_groups'],
+         audit['current_joint_graph']['clear_primary'],audit['current_joint_graph']['clear_primary_groups']], [86,59,45,57,43])
+    equal('distance/cohort_quality_counts',
+        [r['n'] for r in audit['screening']['cohort_quality_counts']],[12,59,1,14])
+    equal('inputs/coverage',[sum(r[k] for r in audit['input_inventory']) for k in
+        ('responses','prompt_metadata_verified','visible_prompts_verified','recorded_input_token_hashes','nested_token_trace_rounds','expected_token_hash_matches')],
+        [21531,21495,21147,8019,359,50])
+    equal('inputs/token_hash_multiple_prompts',len(audit['token_hash_multiple_prompts']),0)
+    equal('inputs/cache_identity_audit',audit['cache_identity_audit'],dict(records=9576,unique_model_cache_keys=9430,reused_records=146,multiple_prompt_keys=[]))
+    equal('e6/split_pairs',audit['e6_split']['pairs'],dict(train=92,validation=8,frozen_test=32))
+    for model,counts in [('Qwen3.5-9B GPU BF16',[0,52,16,1]),('Fold2Reason GPU BF16',[2,44,43,1]),
+                         ('Llama3-8B GPU FP16',[0,0,0,0]),('Qwen3.5-27B CPU FP32',[1,57,57,48])]:
+        selected=[r for r in audit['current_joint_graph']['sensitivity'] if r['model']==model]
+        equal(model+'/current_isolation',[next(r['metric']['sum'] for r in selected if r['condition']==c)
+            for c in ('paired','facts','fixed_tools','agent')],counts)
+    e3=json.loads((folder/'e3_controls.json').read_text(encoding='utf-8'))
+    equal('E3/table_and_geometry_counts',[len(e3['tables']),e3['guide_state_distances_verified']],[266,110])
+    for model,label,full in [('Qwen3.5-9B CPU FP32',3,0),('Fold2Reason CPU FP32',3,0),('Qwen3.5-9B CPU FP32 agent',4,3)]:
+        r=next(r for r in e3['tables'] if (r['dataset'],r['model'],r['condition'])==('guide_gate_controls',model,'paired'))
+        equal(model+'/guide_neutral',[r['metrics']['label']['sum'],r['metrics']['complete']['sum'],r['metrics']['complete']['n']],[label,full,5])
+    equal('E3/failure_examples',len(json.loads((folder/'e3_failure_examples.json').read_text(encoding='utf-8'))),178)
+    equal('E3/false_hint_prediction_changes',sum(r['predictions']['paired']!=r['predictions']['conflicting_hint'] for r in e3['hint_pairs']),0)
+    comp=json.loads((folder/'single_dual_comparison.json').read_text(encoding='utf-8'))
+    equal('protocol/checkpoints',len(comp['checkpoints']),13)
+    for arm,single,dual in [('base',8,21),('single_state',19,53),('paired',13,58),('paired_plus_invariance',6,57),('paired_plus_evidence',6,49)]:
+        m=next(r['metrics'] for r in comp['arms'] if r['arm']==arm)
+        equal(arm+'/single_dual_counts',[m['single_pair']['sum'],m['dual_pair']['sum'],m['dual_triplet']['sum']],[single,dual,dual])
+    tool=json.loads((folder/'tool_error_audit.json').read_text(encoding='utf-8'))
+    equal('tools/calls_and_execution_errors',[len(tool['calls']),sum(not r['execution_correct'] for r in tool['calls'])],[357,0])
+    equal('pocket/intake_eligible',json.loads((folder/'pocket_intake_verification.json').read_text(encoding='utf-8'))['independent_families'],0)
     out=Path(args.output);out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(dict(success=True,published_checks=len(checks),failure_records=len(failure),checks=checks),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Published claims verified:',len(checks),'Failure records:',len(failure))

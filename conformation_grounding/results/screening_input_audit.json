@@ -1,0 +1,1278 @@
+{
+  "cache_identity_audit": {
+    "records": 9576,
+    "unique_model_cache_keys": 9430,
+    "reused_records": 146,
+    "multiple_prompt_keys": []
+  },
+  "e6_split": {
+    "questions": {
+      "train": 942,
+      "validation": 82,
+      "frozen_test": 64
+    },
+    "pairs": {
+      "train": 92,
+      "validation": 8,
+      "frozen_test": 32
+    },
+    "pair_overlap": 0
+  },
+  "screening": {
+    "total": 86,
+    "cohort_quality_counts": [
+      {
+        "cohort": "family_isolated",
+        "qualified": false,
+        "n": 12
+      },
+      {
+        "cohort": "family_isolated",
+        "qualified": true,
+        "n": 59
+      },
+      {
+        "cohort": "historical_retest",
+        "qualified": false,
+        "n": 1
+      },
+      {
+        "cohort": "historical_retest",
+        "qualified": true,
+        "n": 14
+      }
+    ],
+    "primary": 59,
+    "primary_frozen_groups": 45,
+    "rejection_reasons": {
+      "A:covalent_adduct_or_crosslink": 6,
+      "B:covalent_adduct_or_crosslink": 6,
+      "B:interchain_disulfide": 3,
+      "A:annotated_polymer_modification": 3,
+      "B:annotated_polymer_modification": 3,
+      "A:interchain_disulfide": 2,
+      "disulfide_topology_mismatch": 2
+    }
+  },
+  "current_joint_graph": {
+    "sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270",
+    "isolated_nominees": 71,
+    "clear_nominees": 69,
+    "clear_primary": 57,
+    "clear_primary_groups": 43,
+    "records": [
+      {
+        "question_id": "DXd36ae72b91567a27e03f",
+        "sequence_sha256": "4c4f40b00926333d4f38d711bf934b222c93a29103f19bd850cce36cfcf57c8e",
+        "original_group": "distance_family/4c4f40b00926333d4f38",
+        "group": "family/2f15f2d0b7ab5c71e205",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX9ae70c392ef16751df7c",
+        "sequence_sha256": "c7f2f60db0a9c7df03efde85d15b9b557d62d8831333278ee59699ccc92f0edb",
+        "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
+        "group": "family/10e5bb65b4ed9e7b0e16",
+        "roles": [
+          "pilot_strict_pocket"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX300554d332df01b0870a",
+        "sequence_sha256": "c7f2f60db0a9c7df03efde85d15b9b557d62d8831333278ee59699ccc92f0edb",
+        "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
+        "group": "family/10e5bb65b4ed9e7b0e16",
+        "roles": [
+          "pilot_strict_pocket"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX27d344b0a8a11607e3bf",
+        "sequence_sha256": "c7f2f60db0a9c7df03efde85d15b9b557d62d8831333278ee59699ccc92f0edb",
+        "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
+        "group": "family/10e5bb65b4ed9e7b0e16",
+        "roles": [
+          "pilot_strict_pocket"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXbf47be32801c62deab0d",
+        "sequence_sha256": "31dc7f13cafc0038ea172454dc2bcd08ece276a29f7ec3d9b39b5d0907b79e72",
+        "original_group": "distance_family/31dc7f13cafc0038ea17",
+        "group": "family/31dc7f13cafc0038ea17",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXd9c9150c2291f3cf580e",
+        "sequence_sha256": "9bffcef049861de4b4ac1c4016c59d50009339b601400c020cb34cc9566bb395",
+        "original_group": "distance_family/11a90e49a2049234be5b",
+        "group": "family/0011323ab35876968dda",
+        "roles": [
+          "E6_train",
+          "E6_validation",
+          "historical_aperture",
+          "historical_pocket_exposure",
+          "pilot_composition",
+          "pilot_functional",
+          "pilot_interface"
+        ],
+        "E6_clear": false,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX121e421ca7c4549ce254",
+        "sequence_sha256": "5fc39d8764bdfe0347882488735d595cc9c663afb9bf5eb2a1caffaf1864b81d",
+        "original_group": "distance_family/3b3c2fa7c8c6dcc90b27",
+        "group": "family/3b3c2fa7c8c6dcc90b27",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX39c6d8ea7da541c2d007",
+        "sequence_sha256": "9b056a15e772a5ca99a49a4368ba728f444a3b028c32618e71103b9e68dae2c6",
+        "original_group": "distance_family/0bc51622dd02d8a07d80",
+        "group": "family/0bc51622dd02d8a07d80",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX6cc1e768193cc5c7e5be",
+        "sequence_sha256": "81af5dc2cab32dbcad464c17bff40c673286a7cf88c103becff483f963f90747",
+        "original_group": "distance_family/0bc51622dd02d8a07d80",
+        "group": "family/0bc51622dd02d8a07d80",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX8ffa89de5a1aeb036152",
+        "sequence_sha256": "d5ec0547ae80ef5bae278a173a25f62db72b6b7df4ba30d6143a099ab324524b",
+        "original_group": "distance_family/0bc51622dd02d8a07d80",
+        "group": "family/0bc51622dd02d8a07d80",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX50a8a6263d6fff4b7ca5",
+        "sequence_sha256": "cd9681f1955c70e70f51a060ad35cdfca910eb8d717b59d49b238229fdb4feb0",
+        "original_group": "distance_family/cd9681f1955c70e70f51",
+        "group": "family/cd9681f1955c70e70f51",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX90d12c3c3c05905c554e",
+        "sequence_sha256": "4d3f451055f2a79990a3b10f8d9932c34827bf36607a24a54e38a09bc0d47cca",
+        "original_group": "distance_family/4d3f451055f2a79990a3",
+        "group": "family/4d3f451055f2a79990a3",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX73ae7dc0f45ec32a113f",
+        "sequence_sha256": "4d3f451055f2a79990a3b10f8d9932c34827bf36607a24a54e38a09bc0d47cca",
+        "original_group": "distance_family/4d3f451055f2a79990a3",
+        "group": "family/4d3f451055f2a79990a3",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX90e9c0987ec4498fe836",
+        "sequence_sha256": "9c33dda36b30cd49543a0c00e9d19734c863f4485b0e6d2658a5a907e9a17fe3",
+        "original_group": "distance_family/0fab3c1393eb9e801737",
+        "group": "family/0fab3c1393eb9e801737",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX3b188f0e763fc9b4ddf8",
+        "sequence_sha256": "391fcc41eaf4eb65b3ddf004e085cc33e52492980a8e9f95d021c9fae407de4e",
+        "original_group": "distance_family/391fcc41eaf4eb65b3dd",
+        "group": "family/391fcc41eaf4eb65b3dd",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX0c9d44b8f019cc289f46",
+        "sequence_sha256": "0b1f7f2773d6dc1237cb74607886328448248ab5b872be1fb78d21627e3124b6",
+        "original_group": "distance_family/0b1f7f2773d6dc1237cb",
+        "group": "family/0619a8bdf08b15085930",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX805d0f30165981958000",
+        "sequence_sha256": "56e484087ddae725805d759086d180269c6a17ce6574e9f0bac5b5e1240ca232",
+        "original_group": "distance_family/0b1f7f2773d6dc1237cb",
+        "group": "family/0619a8bdf08b15085930",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX590670a303f222310b2c",
+        "sequence_sha256": "932a9a2ed2adb912817402aa49cb2d1d59ddc4a9fa579f7e0b9ddd2ac3f08099",
+        "original_group": "distance_family/932a9a2ed2adb9128174",
+        "group": "family/932a9a2ed2adb9128174",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXea80f22241e26e054c76",
+        "sequence_sha256": "932a9a2ed2adb912817402aa49cb2d1d59ddc4a9fa579f7e0b9ddd2ac3f08099",
+        "original_group": "distance_family/932a9a2ed2adb9128174",
+        "group": "family/932a9a2ed2adb9128174",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX6aa3d83c29b90e8b3d6f",
+        "sequence_sha256": "1fbbcfa41ab567612e998e69a25d8b371e84eecb14f72fecf49ff9309a3bb83d",
+        "original_group": "distance_family/183289e78e5238eba854",
+        "group": "family/183289e78e5238eba854",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX2ed95c61a462f54be444",
+        "sequence_sha256": "3e8156f9d98d94b084aa4c995857d4b587aedf568c6afb2a31b865640c14d80e",
+        "original_group": "distance_family/3e8156f9d98d94b084aa",
+        "group": "family/3e8156f9d98d94b084aa",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX4d5c391374671b9a0727",
+        "sequence_sha256": "e1326b94cb757c1baef1b35869001beb65bb87801aa412678d1d0ceee5d376db",
+        "original_group": "distance_family/b8b8a07e87ef9a46d357",
+        "group": "family/b8b8a07e87ef9a46d357",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX2c2fda9a18a4b70fa5cc",
+        "sequence_sha256": "b8b8a07e87ef9a46d357efcea699303d039f7d4630af0631e78eb3e64cb8f069",
+        "original_group": "distance_family/b8b8a07e87ef9a46d357",
+        "group": "family/b8b8a07e87ef9a46d357",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX212081eef6f98e0ab3ac",
+        "sequence_sha256": "f930ec18ac3aa60c98d43540ddf5ac56e6927920349f56d6cabd3ac4ff79db46",
+        "original_group": "distance_family/f930ec18ac3aa60c98d4",
+        "group": "family/f930ec18ac3aa60c98d4",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX943e96cba0000170d74c",
+        "sequence_sha256": "cb7ea32a917709b7540cab6af0cfb315b242bf4d053d88c56310788296d9934f",
+        "original_group": "distance_family/cb7ea32a917709b7540c",
+        "group": "family/cb7ea32a917709b7540c",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX11cda25b6d3b74a2a7c5",
+        "sequence_sha256": "7699e642abef7ce4506c99b82ef52ab668987240a8505a79ac288fcc733a492f",
+        "original_group": "distance_family/0ab26055c4972af3b2bc",
+        "group": "family/0ab26055c4972af3b2bc",
+        "roles": [
+          "pilot_functional"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX366784c79fbca8e280ba",
+        "sequence_sha256": "16f55076de82449947f15d7db0042751fb62819d5f7c2ec9f193c77b2e5f3c05",
+        "original_group": "distance_family/0ab26055c4972af3b2bc",
+        "group": "family/0ab26055c4972af3b2bc",
+        "roles": [
+          "pilot_functional"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX4a2e85c77ab5147376ca",
+        "sequence_sha256": "7901acf1a6c965ef103ac403456e2f849f9bda68091593a8da2bcfa2ab91d255",
+        "original_group": "distance_family/7901acf1a6c965ef103a",
+        "group": "family/7901acf1a6c965ef103a",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX78d3dd6f8d3cbd01fd17",
+        "sequence_sha256": "7901acf1a6c965ef103ac403456e2f849f9bda68091593a8da2bcfa2ab91d255",
+        "original_group": "distance_family/7901acf1a6c965ef103a",
+        "group": "family/7901acf1a6c965ef103a",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX9bbb1041ee3fe815c582",
+        "sequence_sha256": "000f1e9698aaffae370f820060a81acd66d4e838f83bd745a005bc146cfde7a6",
+        "original_group": "distance_family/000f1e9698aaffae370f",
+        "group": "family/000f1e9698aaffae370f",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DXe32604677394688a21cc",
+        "sequence_sha256": "2e09ee7f499e41ebde6bbffe77a759ff9636887001224968508432b5777b34a7",
+        "original_group": "distance_family/000f1e9698aaffae370f",
+        "group": "family/000f1e9698aaffae370f",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX2181152d65fd8f5cfcb7",
+        "sequence_sha256": "000f1e9698aaffae370f820060a81acd66d4e838f83bd745a005bc146cfde7a6",
+        "original_group": "distance_family/000f1e9698aaffae370f",
+        "group": "family/000f1e9698aaffae370f",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX841511116f9e453162bf",
+        "sequence_sha256": "524d59a0562056b058f76d006a8e484fb7a97cf98253bffd615333d57886744a",
+        "original_group": "distance_family/524d59a0562056b058f7",
+        "group": "family/524d59a0562056b058f7",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXbb2fc81a303d7f852367",
+        "sequence_sha256": "7da34893cd4f7e6bae9e6bde36fa09c43b742119ba10cd7f9e3ed70e0b3d56c0",
+        "original_group": "distance_family/7da34893cd4f7e6bae9e",
+        "group": "family/7da34893cd4f7e6bae9e",
+        "roles": [
+          "pilot_strict_pocket"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX69f65316301b5b447c59",
+        "sequence_sha256": "68107f856c1c37f766e337689e57d7c3f24c1ea4c3f578ebd194f7b77ef877cf",
+        "original_group": "distance_family/461d156406fc645c1551",
+        "group": "family/461d156406fc645c1551",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXc044723fdb05e9b36bef",
+        "sequence_sha256": "d1fc8513329b5372ab2b2bc964a289e377dbdc59957a6f400da365c24a2e5ea9",
+        "original_group": "distance_family/d1fc8513329b5372ab2b",
+        "group": "family/d1fc8513329b5372ab2b",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX2f2421bcc1d170e2ee10",
+        "sequence_sha256": "3502b9d06d9b02bc684d847aa358a2912ca2ff8d1f5d80ed10560d781f9370ed",
+        "original_group": "distance_family/2ad99e6c720ec39b6bec",
+        "group": "family/0011323ab35876968dda",
+        "roles": [
+          "E6_train",
+          "E6_validation",
+          "historical_aperture",
+          "historical_pocket_exposure",
+          "pilot_composition",
+          "pilot_functional",
+          "pilot_interface"
+        ],
+        "E6_clear": false,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXdf9509a407b7ce5f7cec",
+        "sequence_sha256": "ccb81bf023ee831b21b7cb68163e11737edf91ec4664ad89210dd2177f0150e6",
+        "original_group": "distance_family/562d102c2931b9da5fee",
+        "group": "family/562d102c2931b9da5fee",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX1554a5ddaef3cc7d117a",
+        "sequence_sha256": "9662f99828bb05bf6f36d8b1f656ea62bec155aa743e665309bc7d2392a7ca12",
+        "original_group": "distance_family/9662f99828bb05bf6f36",
+        "group": "family/9662f99828bb05bf6f36",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX1f652927f38ac9ccaf19",
+        "sequence_sha256": "4842929c13887808823efe58acfddddcd45b0fbf5e5115f03a66fda006a7221f",
+        "original_group": "distance_family/4842929c13887808823e",
+        "group": "family/4842929c13887808823e",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXb3970e4f9b4ef87f5938",
+        "sequence_sha256": "d609a2a51d10b70fedc6d25b38280a57895a46076198f9112cc9bedb4c7d133b",
+        "original_group": "distance_family/0454b89639f524492094",
+        "group": "family/0454b89639f524492094",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX3c6e93e4f4826123741c",
+        "sequence_sha256": "e1f7318a01f141aa68c3dde9c7ff90adeccdcb766454fa61e37bcf9f264b28a4",
+        "original_group": "distance_family/0ed5b65e0d4917844266",
+        "group": "family/0ed5b65e0d4917844266",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXf89982041935c940e3ea",
+        "sequence_sha256": "c460e3bd19de807046d50d92177bfebe2dff8ecbc10e0f8bba7416c897bd42a9",
+        "original_group": "distance_family/0883ef7c2bf6cdc9e076",
+        "group": "family/0883ef7c2bf6cdc9e076",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXd50756e0aca53f74a470",
+        "sequence_sha256": "f5a748db5a3a907d860625cf4dcc5ae81a8f0477da4410881001ce7ec1a82e62",
+        "original_group": "distance_family/0883ef7c2bf6cdc9e076",
+        "group": "family/0883ef7c2bf6cdc9e076",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXdc23685e2e6d7ef1ebd0",
+        "sequence_sha256": "3fdb0ecddf682ea329409cbd65f1023ab86b89d3649887fc5fd63ee07a63f307",
+        "original_group": "distance_family/3fdb0ecddf682ea32940",
+        "group": "family/3fdb0ecddf682ea32940",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX0be51c33c7931a92f220",
+        "sequence_sha256": "7e29d58baf7d33676c70f8971457e724e07e0270df4c9e083de874f408e19694",
+        "original_group": "distance_family/3fdb0ecddf682ea32940",
+        "group": "family/3fdb0ecddf682ea32940",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX41d1e06332a46fd11dbb",
+        "sequence_sha256": "0a36dd03aa8ce427d08b2ee9f7e466abb47dca651093c05a23ccccb5ae4117e6",
+        "original_group": "distance_family/0a36dd03aa8ce427d08b",
+        "group": "family/0620a839859d831a5823",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX03feed39f216387dadb3",
+        "sequence_sha256": "16c002c1ec20819d8c056797ef2e30d460ea1708f2969b6a282034e7edd33e27",
+        "original_group": "distance_family/16c002c1ec20819d8c05",
+        "group": "family/16c002c1ec20819d8c05",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX047e81798ab398946d9e",
+        "sequence_sha256": "05309eb6c7a1ecc66c4e1288969edb903ef2c6e66666d2ae7d25d2f5930c0fbc",
+        "original_group": "distance_family/05309eb6c7a1ecc66c4e",
+        "group": "family/05309eb6c7a1ecc66c4e",
+        "roles": [
+          "pilot_functional"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX4ab62b9256526878c319",
+        "sequence_sha256": "182b4c3702b748ee5b9a3e073232737f1e83f5ce36afd927d0abfe9bb9b606a7",
+        "original_group": "distance_family/182b4c3702b748ee5b9a",
+        "group": "family/182b4c3702b748ee5b9a",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX0f6d3bb4beac018a87b2",
+        "sequence_sha256": "29e681bb43e748d135c24a63c83f46b88566ee47fcfa136abfe17e6602a40d95",
+        "original_group": "distance_family/29e681bb43e748d135c2",
+        "group": "family/29e681bb43e748d135c2",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX8fd3f69d000b664e8a58",
+        "sequence_sha256": "584f2cad7947dd24fdb541aaddfafbf252f3f143d7a9498b92e76c71ef8f8b27",
+        "original_group": "distance_family/0049daab308b3dbb0399",
+        "group": "family/0049daab308b3dbb0399",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX8a311d6b72dadbdb2ff8",
+        "sequence_sha256": "f96d68611963bbe91623d2b0207fd7ba6f6e2b32c326540418fe938f4c49d0d1",
+        "original_group": "distance_family/0049daab308b3dbb0399",
+        "group": "family/0049daab308b3dbb0399",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX0c4305eb4fcfd02a05e5",
+        "sequence_sha256": "7d8d2e43448b86ab06f699222c94dfb08e6e6adc5d0b7fe94ae8ff1557abf97c",
+        "original_group": "distance_family/7d8d2e43448b86ab06f6",
+        "group": "family/7d8d2e43448b86ab06f6",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DXb9adf627c11fe17a9a66",
+        "sequence_sha256": "7d8d2e43448b86ab06f699222c94dfb08e6e6adc5d0b7fe94ae8ff1557abf97c",
+        "original_group": "distance_family/7d8d2e43448b86ab06f6",
+        "group": "family/7d8d2e43448b86ab06f6",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX4e3174f46d02ab2bab62",
+        "sequence_sha256": "5810c70237f236023ed05d5854d0286afb3b6a4d43c910b72b31059a024b1b2d",
+        "original_group": "distance_family/5810c70237f236023ed0",
+        "group": "family/5810c70237f236023ed0",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX2ac5db03a3be2a2424e1",
+        "sequence_sha256": "e84fdb628b89192d29067d58e0a3a2365b8f576bc9711a9a325b4b349afc5b93",
+        "original_group": "distance_family/e84fdb628b89192d2906",
+        "group": "family/70bae12827da2f2c07b6",
+        "roles": [
+          "pilot_interface"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX43276f6bcc678e2f3f8a",
+        "sequence_sha256": "c38e8a0305e2b0014c920c0524707b2f96d771364ab9d78b32d071b39d10afea",
+        "original_group": "distance_family/bc26bad80a35ab2ca9dc",
+        "group": "family/bc26bad80a35ab2ca9dc",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX685c02bcf767b3b7f827",
+        "sequence_sha256": "bc26bad80a35ab2ca9dc02168dda9203bcdb0ecf8c40127f28956bfa8f80433c",
+        "original_group": "distance_family/bc26bad80a35ab2ca9dc",
+        "group": "family/bc26bad80a35ab2ca9dc",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DXccd4d5773cb0ca1f2388",
+        "sequence_sha256": "bc26bad80a35ab2ca9dc02168dda9203bcdb0ecf8c40127f28956bfa8f80433c",
+        "original_group": "distance_family/bc26bad80a35ab2ca9dc",
+        "group": "family/bc26bad80a35ab2ca9dc",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DXc88d061153e9f15b6ae9",
+        "sequence_sha256": "3b8accbd989636f087469528c059aef94b67b812e2e25efed6b502daf2b6f9ce",
+        "original_group": "distance_family/15953534051f19a8c412",
+        "group": "family/15953534051f19a8c412",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX063ab05dea7fc5b339a7",
+        "sequence_sha256": "3b8accbd989636f087469528c059aef94b67b812e2e25efed6b502daf2b6f9ce",
+        "original_group": "distance_family/15953534051f19a8c412",
+        "group": "family/15953534051f19a8c412",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXc93ee08ae112d4e0edea",
+        "sequence_sha256": "c79c60e81cf90728fc45094813298ddf7169b6320fe9b5288370e673774aea7e",
+        "original_group": "distance_family/49571d60ae1fc2ea76d1",
+        "group": "family/49571d60ae1fc2ea76d1",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXa9acec7da42c80bdfb1a",
+        "sequence_sha256": "63bbd5dd1d01b61a2bf38a3fd7fd2b09008aac234acc889772b620b35b8cf592",
+        "original_group": "distance_family/49571d60ae1fc2ea76d1",
+        "group": "family/49571d60ae1fc2ea76d1",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX4b90b772890615699a4e",
+        "sequence_sha256": "7d003d4329ca260a410cf57a4a8259e864294c41b8179adc565f3265a84632eb",
+        "original_group": "distance_family/7d003d4329ca260a410c",
+        "group": "family/49266a30a2e1f8c66b7f",
+        "roles": [
+          "historical_pocket_exposure",
+          "pilot_functional"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX57e46f39dd34e807699e",
+        "sequence_sha256": "3e423732490cd6baa72e5cfea1826d774302a7764feb7b96bc87ca337024dcb0",
+        "original_group": "distance_family/0b77930f7cc4a6ff8c9c",
+        "group": "family/0b77930f7cc4a6ff8c9c",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX151fa5f4ec9fe9c3764b",
+        "sequence_sha256": "3e423732490cd6baa72e5cfea1826d774302a7764feb7b96bc87ca337024dcb0",
+        "original_group": "distance_family/0b77930f7cc4a6ff8c9c",
+        "group": "family/0b77930f7cc4a6ff8c9c",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX6269275f28be089c27e0",
+        "sequence_sha256": "02fb1ebe37add899c7f432f504d8ac87b5f328c384459cfb430f37c95d60ee1d",
+        "original_group": "distance_family/02fb1ebe37add899c7f4",
+        "group": "family/02fb1ebe37add899c7f4",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": false
+      },
+      {
+        "question_id": "DX536243b4fef9513e34f8",
+        "sequence_sha256": "28a96568f7ca16893e339dafefa1022aca1eb01105b9aa9d9cbb3754bf8b2cb1",
+        "original_group": "distance_family/28a96568f7ca16893e33",
+        "group": "family/28a96568f7ca16893e33",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DXef989d604c9ee6edf0eb",
+        "sequence_sha256": "bf55b780c3cc0327f50bf92aa7f4ed4a0385fc1bda13e4fd6036cf446243dabc",
+        "original_group": "distance_family/bf55b780c3cc0327f50b",
+        "group": "family/bf55b780c3cc0327f50b",
+        "roles": [],
+        "E6_clear": true,
+        "original_primary": true
+      },
+      {
+        "question_id": "DX23958b77bb60e3232182",
+        "sequence_sha256": "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b",
+        "original_group": "distance_family/02042d76d2a193a76e83",
+        "group": "family/02042d76d2a193a76e83",
+        "roles": [
+          "pilot_interface"
+        ],
+        "E6_clear": true,
+        "original_primary": true
+      }
+    ],
+    "sensitivity": [
+      {
+        "model": "Fold2Reason GPU BF16",
+        "condition": "paired",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 2.0,
+          "micro": 0.03508771929824561,
+          "macro": 0.01937984496124031,
+          "ci95": [
+            0.0,
+            0.050387596899224806
+          ]
+        }
+      },
+      {
+        "model": "Fold2Reason GPU BF16",
+        "condition": "facts",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 44.0,
+          "micro": 0.7719298245614035,
+          "macro": 0.7906976744186046,
+          "ci95": [
+            0.6782945736434108,
+            0.8914728682170543
+          ]
+        }
+      },
+      {
+        "model": "Fold2Reason GPU BF16",
+        "condition": "fixed_tools",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 43.0,
+          "micro": 0.7543859649122807,
+          "macro": 0.7674418604651163,
+          "ci95": [
+            0.6511627906976744,
+            0.872093023255814
+          ]
+        }
+      },
+      {
+        "model": "Fold2Reason GPU BF16",
+        "condition": "agent",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 1.0,
+          "micro": 0.017543859649122806,
+          "macro": 0.011627906976744186,
+          "ci95": [
+            0.0,
+            0.03488372093023256
+          ]
+        }
+      },
+      {
+        "model": "Llama3-8B GPU FP16",
+        "condition": "paired",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "model": "Llama3-8B GPU FP16",
+        "condition": "facts",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "model": "Llama3-8B GPU FP16",
+        "condition": "fixed_tools",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "model": "Llama3-8B GPU FP16",
+        "condition": "agent",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "paired",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 1.0,
+          "micro": 0.017543859649122806,
+          "macro": 0.023255813953488372,
+          "ci95": [
+            0.0,
+            0.06976744186046512
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "facts",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 57.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "fixed_tools",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 57.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "agent",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 48.0,
+          "micro": 0.8421052631578947,
+          "macro": 0.8023255813953488,
+          "ci95": [
+            0.6744186046511628,
+            0.9069767441860465
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-9B GPU BF16",
+        "condition": "paired",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-9B GPU BF16",
+        "condition": "facts",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 52.0,
+          "micro": 0.9122807017543859,
+          "macro": 0.8953488372093024,
+          "ci95": [
+            0.8023255813953488,
+            0.9767441860465116
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-9B GPU BF16",
+        "condition": "fixed_tools",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 16.0,
+          "micro": 0.2807017543859649,
+          "macro": 0.2596899224806201,
+          "ci95": [
+            0.1511627906976744,
+            0.37984496124031003
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.5-9B GPU BF16",
+        "condition": "agent",
+        "metric": {
+          "n": 57,
+          "groups": 43,
+          "sum": 1.0,
+          "micro": 0.017543859649122806,
+          "macro": 0.011627906976744186,
+          "ci95": [
+            0.0,
+            0.03488372093023256
+          ]
+        }
+      }
+    ]
+  },
+  "contact_split_overlap": {
+    "pair_id": [],
+    "sequence_group_id": [],
+    "homology_component_id": [],
+    "dependency_group_id": []
+  },
+  "input_inventory": [
+    {
+      "dataset": "contact",
+      "responses": 12036,
+      "unique_model_request_keys": 12036,
+      "prompt_metadata_verified": 12036,
+      "visible_prompts_verified": 12036,
+      "recorded_input_token_hashes": 4012,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 8024
+    },
+    {
+      "dataset": "distance",
+      "responses": 2060,
+      "unique_model_request_keys": 2060,
+      "prompt_metadata_verified": 2060,
+      "visible_prompts_verified": 2060,
+      "recorded_input_token_hashes": 2060,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "functional",
+      "responses": 344,
+      "unique_model_request_keys": 344,
+      "prompt_metadata_verified": 344,
+      "visible_prompts_verified": 344,
+      "recorded_input_token_hashes": 344,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "gpt_distance_controls",
+      "responses": 248,
+      "unique_model_request_keys": 248,
+      "prompt_metadata_verified": 248,
+      "visible_prompts_verified": 248,
+      "recorded_input_token_hashes": 248,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "fullchain",
+      "responses": 256,
+      "unique_model_request_keys": 256,
+      "prompt_metadata_verified": 256,
+      "visible_prompts_verified": 256,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "training",
+      "responses": 2912,
+      "unique_model_request_keys": 2912,
+      "prompt_metadata_verified": 2912,
+      "visible_prompts_verified": 2912,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "bsa_six_groups",
+      "responses": 36,
+      "unique_model_request_keys": 36,
+      "prompt_metadata_verified": 0,
+      "visible_prompts_verified": 36,
+      "recorded_input_token_hashes": 36,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "contact_tools",
+      "responses": 384,
+      "unique_model_request_keys": 384,
+      "prompt_metadata_verified": 384,
+      "visible_prompts_verified": 0,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 359,
+      "cache_identity_records": 384
+    },
+    {
+      "dataset": "pocket_ppt",
+      "responses": 84,
+      "unique_model_request_keys": 84,
+      "prompt_metadata_verified": 84,
+      "visible_prompts_verified": 84,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "pocket_prpp",
+      "responses": 84,
+      "unique_model_request_keys": 84,
+      "prompt_metadata_verified": 84,
+      "visible_prompts_verified": 84,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "composition",
+      "responses": 298,
+      "unique_model_request_keys": 298,
+      "prompt_metadata_verified": 298,
+      "visible_prompts_verified": 298,
+      "recorded_input_token_hashes": 298,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "atlas",
+      "responses": 150,
+      "unique_model_request_keys": 150,
+      "prompt_metadata_verified": 150,
+      "visible_prompts_verified": 150,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "native_interface_json",
+      "responses": 207,
+      "unique_model_request_keys": 207,
+      "prompt_metadata_verified": 207,
+      "visible_prompts_verified": 207,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "native_interface_choice",
+      "responses": 216,
+      "unique_model_request_keys": 216,
+      "prompt_metadata_verified": 216,
+      "visible_prompts_verified": 216,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "native_regional_count",
+      "responses": 27,
+      "unique_model_request_keys": 27,
+      "prompt_metadata_verified": 27,
+      "visible_prompts_verified": 27,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "prot2chat",
+      "responses": 1168,
+      "unique_model_request_keys": 1168,
+      "prompt_metadata_verified": 1168,
+      "visible_prompts_verified": 1168,
+      "recorded_input_token_hashes": 0,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 1168
+    },
+    {
+      "dataset": "legacy_gate",
+      "responses": 24,
+      "unique_model_request_keys": 24,
+      "prompt_metadata_verified": 24,
+      "visible_prompts_verified": 24,
+      "recorded_input_token_hashes": 24,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "legacy_heavyatom",
+      "responses": 512,
+      "unique_model_request_keys": 512,
+      "prompt_metadata_verified": 512,
+      "visible_prompts_verified": 512,
+      "recorded_input_token_hashes": 512,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "legacy_heterointerface",
+      "responses": 128,
+      "unique_model_request_keys": 128,
+      "prompt_metadata_verified": 128,
+      "visible_prompts_verified": 128,
+      "recorded_input_token_hashes": 128,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "legacy_atcase",
+      "responses": 80,
+      "unique_model_request_keys": 80,
+      "prompt_metadata_verified": 80,
+      "visible_prompts_verified": 80,
+      "recorded_input_token_hashes": 80,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "functional_extension",
+      "responses": 84,
+      "unique_model_request_keys": 84,
+      "prompt_metadata_verified": 84,
+      "visible_prompts_verified": 84,
+      "recorded_input_token_hashes": 84,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "composition_extension",
+      "responses": 84,
+      "unique_model_request_keys": 84,
+      "prompt_metadata_verified": 84,
+      "visible_prompts_verified": 84,
+      "recorded_input_token_hashes": 84,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "composition_confirmation",
+      "responses": 48,
+      "unique_model_request_keys": 48,
+      "prompt_metadata_verified": 48,
+      "visible_prompts_verified": 48,
+      "recorded_input_token_hashes": 48,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "bsa_extension",
+      "responses": 6,
+      "unique_model_request_keys": 6,
+      "prompt_metadata_verified": 6,
+      "visible_prompts_verified": 6,
+      "recorded_input_token_hashes": 6,
+      "expected_token_hash_matches": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "guide_gate_controls",
+      "responses": 55,
+      "unique_model_request_keys": 55,
+      "prompt_metadata_verified": 55,
+      "visible_prompts_verified": 55,
+      "recorded_input_token_hashes": 55,
+      "expected_token_hash_matches": 50,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    }
+  ],
+  "token_hash_multiple_prompts": [],
+  "tensor_replay_limit": "Recorded token hashes can be checked for consistency. Tensors were not saved for every historical run; missing hashes remain unverified.",
+  "historical_retest_scope": "The 15 retest questions remain a separate frozen cohort; this graph sensitivity audit covers all 71 newly nominated sequences."
+}

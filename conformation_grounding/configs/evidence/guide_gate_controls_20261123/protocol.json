@@ -1,0 +1,22 @@
+{
+  "name": "guide_gate_controls_20261123",
+  "questions": 5,
+  "requests": 55,
+  "design": "1d8279f28f643e8d7a40865338153b3e0b2e21f0fd49e54f026180256d3ccf2b",
+  "arms": [
+    "qwen35_9b",
+    "fold2reason",
+    "qwen35_9b_agent"
+  ],
+  "conditions": [
+    "paired",
+    "matching_hint",
+    "conflicting_hint",
+    "identical_context",
+    "outside_only"
+  ],
+  "private_answers": "bd7ae695b1668d54f345a8454d2f0d6d8e863f994d67bbc4f92e1b82aaf14975",
+  "geometry": "4ba5b55620ebde48b54d040198ce46d6adae35b1dd23083222b0531c498fbd06",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "scorer": "001041fb5bc7af3fea9301b826c5d8dfd498a2b56814148cb3c9456d79afd78e"
+}

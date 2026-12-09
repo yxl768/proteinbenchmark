@@ -1,0 +1,75 @@
+[
+  {
+    "model": "9b",
+    "mode": "direct",
+    "request_ids": [
+      "590fdb52dfb14c08d5c5075c",
+      "d839e9eedebc92f6ce33dc10",
+      "50b46caedae1e8b12b23168e",
+      "85b634a5480abc3be6859dae",
+      "ab638328ace94f075b9854ec",
+      "f5f1d574f73cdde4d8d4b7dd",
+      "697a96239666d9a5ff2a93ca",
+      "ff54a4e6e2b22b6d8f2e79b2",
+      "f5728684f7d758fd8cfcf1d8",
+      "1f384fa1e11bd703cbd52391",
+      "492366eee693774da0b5d18b",
+      "6dfc4ef88fa7abe60a925524",
+      "b8a2215629575031937d496c",
+      "9aef7cdddb918a6e320a1cf7",
+      "9cba931dd92b76f698d35656",
+      "31af13c73a51854f2237c3c7",
+      "3ec7b09a2ca3477209f0e1bd",
+      "6edbfde2f4e8166cf158bf47",
+      "c407b3770e167b9c88e3c9ba",
+      "e7fac82b4f28d219d1d0cb1f",
+      "a5389d80336b893056dd8735",
+      "a54f2d5e772fc9b8b30f2122",
+      "3b51040a2a7ca83dce19ee61",
+      "5586fce61c00434f60f5717e",
+      "19609e253421cee77738678a"
+    ]
+  },
+  {
+    "model": "fold2reason",
+    "mode": "direct",
+    "request_ids": [
+      "da1646263d98643d2470682c",
+      "6336d50aeb37456697eb9961",
+      "5ba9dae21517df1daea814e4",
+      "7b2db902f05e8591d79336b7",
+      "d6afe09ec16053401cfb7356",
+      "6cc78ce38bd807abada87bd0",
+      "42723012dc3a6e3ff285a2ae",
+      "b9c29e6a7fc25e3ade5804f5",
+      "a8cd8305bed9a093f4f118cf",
+      "756b19a3b99d5cd613f07b28",
+      "9ac8537629c9c3bea92bfd9b",
+      "51c185411379a1a5ea92b490",
+      "e5e2a4f9cbd98cc1da3bfc29",
+      "2bd4be1fde7da2be60d56bb2",
+      "e11815d18aa46b11beee1f06",
+      "00cceb8b351bb7f837621ad3",
+      "17091650814a6a2354113c6e",
+      "39d078390c9fd011f944a0ab",
+      "ba24178e9974ea4c405ffa9b",
+      "f3f8af3925e4049fed6f8a47",
+      "67d572ca8dc5dc30469385f7",
+      "abc58b618c82f18860985e6e",
+      "4f0ebf34dab5fecf5d2fa588",
+      "5fc2fa855e06ad664f4ac559",
+      "c1aaa3207d34f93c5933446b"
+    ]
+  },
+  {
+    "model": "9b",
+    "mode": "agent",
+    "request_ids": [
+      "d78c9aa4c0d7e4d24ad81520",
+      "fccaf7949bf107491bd4b48e",
+      "92618e12af510ba081bfdc54",
+      "71ea6d45af6070f8c2b2a191",
+      "f80f67c2ee4b355e9e847dbc"
+    ]
+  }
+]

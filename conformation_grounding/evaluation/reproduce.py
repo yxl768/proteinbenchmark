@@ -263,6 +263,7 @@ def replay_answers(registry):
                 valid=s['schema_valid'];label=s['labels_correct'];evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
             elif r['scorer']=='legacy_qa':
                 s=score_legacy_qa(t,r['target'],a)
+                s['at_token_limit']=a['output_tokens']==t.get('max_new_tokens',256)
                 valid=s['schema_valid'];label=s['labels_correct'] if s['labels_correct'] is not None else s['change_correct'] if s['change_correct'] is not None else s['distances_correct']
                 evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
             elif r['scorer']=='native_choice':
@@ -336,7 +337,7 @@ def replay_answers(registry):
                 elif name.startswith('pocket_'):fields=('label_correct','complete_answer_correct')
                 elif name.startswith('composition') or name=='native_regional_count':fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
                 elif name=='native_interface_json':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
-                elif name.startswith('legacy_'):fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
+                elif name.startswith('legacy_') or name=='guide_gate_controls':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
                 elif name=='native_interface_choice':fields=('greedy_valid','greedy_correct','restricted_correct')
                 elif name=='atlas':fields=('free_valid','free_correct')
                 else:fields=('answer_correct','complete_correct')
@@ -454,6 +455,8 @@ def main():
     extended=compute(scores,BASE,output)
     from family_extension_metrics import compute as compute_family_extension
     family_extension=compute_family_extension(scores,BASE,output)
+    from evidence_audit import compute as compute_audit
+    evidence_audit=compute_audit(scores,BASE,output)
     family_sources=None
     if family_extension['status']=='passed':
         from verify_family_sources import verify_sources
@@ -465,7 +468,7 @@ def main():
     write_csv(output/'probe_results.csv',probe_table);save(output/'training_results.json',training)
     report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),probes=probes,
                 training_verified=True,native_verified=True,original_response_archives=archives,
-                extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,
+                extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,evidence_audit=evidence_audit,
                 python=sys.version.split()[0],numpy=np.__version__)
     if args.raw_structures:report['raw_structures']=replay_raw_structures(args.raw_structures)
     save(output/'verification.json',report)

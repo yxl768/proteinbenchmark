@@ -13,7 +13,7 @@ python evaluation/reproduce.py --output ../reproduced
 python evaluation/verify_claims.py --results ../reproduced --output ../reproduced/claims_verification.json
 ~~~
 
-程序按文件SHA-256核对交付内容，再从21,476条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料的计数、分母、比例和补充统计，输出到所指定的目录。
+程序按文件SHA-256核对交付内容，再从21,531条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料的计数、分母、比例和补充统计，输出到所指定的目录。
 
 接触与距离实验重新按分组bootstrap计算置信区间。探针和训练主表重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果；补充分类、分层和TripletAcc的区间重新计算。结果表中的n记录该项分母，groups记录分组数。
 
@@ -21,7 +21,9 @@ python evaluation/verify_claims.py --results ../reproduced --output ../reproduce
 
 新增归档包括Prot2Chat四种条件的1,168条答卷，以及重原子、异源界面、历史门控和ATCase的744条答卷。程序按request_id和prompt_sha256关联题面、回答和真值，复算原评分；Prot2Chat的876条含结构请求还从实际PDB输入核对查询距离。
 
-三个[原始答卷压缩包](../results/archives)保留这些运行产生的原文件。程序核对压缩包和成员文件SHA-256，并逐字段比较原始答卷与统一格式中的response记录。来源对应关系见[新增归档索引](../data_manifest/public_evidence_20261209.json)。
+四个[原始答卷压缩包](../results/archives)保留这些运行产生的原文件。程序核对压缩包和成员文件SHA-256，并逐字段比较原始答卷与统一格式中的response记录。来源对应关系见[新增归档索引](../data_manifest/public_evidence_20261209.json)。
+
+变化方向提示与背景坐标对照的55条原始记录已接入同一入口，核对原生压缩包及50条预定输入token哈希。`evidence_audit.py`同时复算E3、单态／双态、工具执行与筛选／输入审核。
 
 本轮222条新回答由`family_extension_metrics.py`随主入口复算，逐字段核对原生归档，并输出`family_extension_metrics.json`，其中包含完整联合图分组、同配置合并结果、预定家族主问题、Wilson区间及样本量缺口。
 
@@ -33,6 +35,18 @@ extended_metrics.py随主入口生成以下文件：
 | extended_metrics.csv | 单态和四类分类的点估计及区间 |
 | contact_classification_rows.jsonl | 三模型的逐题四类变化预测 |
 | format_diagnostic_rows.jsonl | 去除单个外层代码框前后的逐题评分 |
+
+## 新增审核输出
+
+| 文件 | 内容 |
+|---|---|
+| e3_controls.json／csv | 266行条件统计、分母、Macro与区间 |
+| e3_failure_examples.json | 178条失败的原始全文、预测与真值 |
+| screening_input_audit.json | 86→59筛选、最新图57题敏感性、划分与输入哈希 |
+| single_dual_comparison.json | 同检查点同题的输入协议差值、区间及token消耗 |
+| single_dual_question_scores.json | 13个检查点的逐题配对得分 |
+| tool_error_audit.json | 357次调用的选择、执行和最终判断 |
+| pocket_intake_verification.json | CA2提名归档、31条目与排除依据核对 |
 
 ## 从原始结构独立复算
 

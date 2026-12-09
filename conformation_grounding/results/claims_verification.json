@@ -1,7 +1,7 @@
 {
   "success": true,
-  "published_checks": 269,
-  "failure_records": 21476,
+  "published_checks": 293,
+  "failure_records": 21531,
   "checks": [
     {
       "dataset": "contact",
@@ -2662,6 +2662,187 @@
         84.77,
         1.21
       ]
+    },
+    {
+      "metric": "distance/frozen_and_current_denominators",
+      "value": [
+        86,
+        59,
+        45,
+        57,
+        43
+      ]
+    },
+    {
+      "metric": "distance/cohort_quality_counts",
+      "value": [
+        12,
+        59,
+        1,
+        14
+      ]
+    },
+    {
+      "metric": "inputs/coverage",
+      "value": [
+        21531,
+        21495,
+        21147,
+        8019,
+        359,
+        50
+      ]
+    },
+    {
+      "metric": "inputs/token_hash_multiple_prompts",
+      "value": 0
+    },
+    {
+      "metric": "inputs/cache_identity_audit",
+      "value": {
+        "records": 9576,
+        "unique_model_cache_keys": 9430,
+        "reused_records": 146,
+        "multiple_prompt_keys": []
+      }
+    },
+    {
+      "metric": "e6/split_pairs",
+      "value": {
+        "train": 92,
+        "validation": 8,
+        "frozen_test": 32
+      }
+    },
+    {
+      "metric": "Qwen3.5-9B GPU BF16/current_isolation",
+      "value": [
+        0.0,
+        52.0,
+        16.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "Fold2Reason GPU BF16/current_isolation",
+      "value": [
+        2.0,
+        44.0,
+        43.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "Llama3-8B GPU FP16/current_isolation",
+      "value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/current_isolation",
+      "value": [
+        1.0,
+        57.0,
+        57.0,
+        48.0
+      ]
+    },
+    {
+      "metric": "E3/table_and_geometry_counts",
+      "value": [
+        266,
+        110
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/guide_neutral",
+      "value": [
+        3.0,
+        0.0,
+        5
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/guide_neutral",
+      "value": [
+        3.0,
+        0.0,
+        5
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32 agent/guide_neutral",
+      "value": [
+        4.0,
+        3.0,
+        5
+      ]
+    },
+    {
+      "metric": "E3/failure_examples",
+      "value": 178
+    },
+    {
+      "metric": "E3/false_hint_prediction_changes",
+      "value": 0
+    },
+    {
+      "metric": "protocol/checkpoints",
+      "value": 13
+    },
+    {
+      "metric": "base/single_dual_counts",
+      "value": [
+        8.0,
+        21.0,
+        21.0
+      ]
+    },
+    {
+      "metric": "single_state/single_dual_counts",
+      "value": [
+        19.0,
+        53.0,
+        53.0
+      ]
+    },
+    {
+      "metric": "paired/single_dual_counts",
+      "value": [
+        13.0,
+        58.0,
+        58.0
+      ]
+    },
+    {
+      "metric": "paired_plus_invariance/single_dual_counts",
+      "value": [
+        6.0,
+        57.0,
+        57.0
+      ]
+    },
+    {
+      "metric": "paired_plus_evidence/single_dual_counts",
+      "value": [
+        6.0,
+        49.0,
+        49.0
+      ]
+    },
+    {
+      "metric": "tools/calls_and_execution_errors",
+      "value": [
+        357,
+        0
+      ]
+    },
+    {
+      "metric": "pocket/intake_eligible",
+      "value": 0
     }
   ]
 }

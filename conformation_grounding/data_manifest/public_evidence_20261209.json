@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "archived_response_rows": 1912,
+  "archived_response_rows": 1967,
   "source_files": {
     "experiments/native_extension_20261027/requests.jsonl": {
       "sha256": "ec635a93f01d6b927fb219d054bfeda21266eba9c1a763cdd688b0dc03747643",
@@ -406,6 +406,15 @@
         "legacy_atcase"
       ],
       "sha256": "9aa062ceee5e06b11ca0d9df3ec88b9179fbace38264fd0c0d699586a6289afa"
+    },
+    {
+      "path": "results/archives/gate_replicates_results_20587494_20261123_212354.zip",
+      "sha256": "77612b7b803f66c7d6d8466f291fceba9a0dcba32b824d98b37dd88538a08917",
+      "format": "native_json",
+      "datasets": [
+        "guide_gate_controls"
+      ],
+      "responses": 55
     }
   ]
 }

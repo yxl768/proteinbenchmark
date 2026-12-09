@@ -1,0 +1,20 @@
+{
+  "source_questions": {
+    "experiments/functional_gate_replicates_20261122/questions_private.json": "7d0193034681b8efdd425f7918bd807dd26da0956ba5e247da21d12b8a15d9e9",
+    "experiments/functional_gate_stable_20261123/questions_private.json": "9faf130063242e6ba24e433febd0c18972b0b16f5c8e8023af39837b37a09912"
+  },
+  "conditions": [
+    "paired",
+    "matching_hint",
+    "conflicting_hint",
+    "identical_context",
+    "outside_only"
+  ],
+  "arms": [
+    "qwen35_9b",
+    "fold2reason",
+    "qwen35_9b_agent"
+  ],
+  "guide_sha256": "911e0c128bbd886ec09168fa1a44109c9e0899b502568d3b4a244bca99223ed4",
+  "design": "All three frozen changed and two stable pairs, descriptive separate strata. Same six CA atoms per state. Keep both reporter atoms. Add four SHA-ranked distal canonical single occupancy-one CA sites with shared positions, at least five indices and ten Angstrom away from both reporters in both states. Align B to A on all common valid CAs by proper rotation. Natural neutral, correct hint and false hint have identical coordinates. For the second contrast keep all input coordinates identical versus changing only the four distal sites, holding both queried atoms bit-identical. These are synthetic prompts. One neutral agent arm matches the direct neutral prompts. Separate direction, full, hint endorsement, paired correctness and equality from correctness. No labels supplied to the neutral or outside controls."
+}

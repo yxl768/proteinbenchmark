@@ -643,5 +643,28 @@
     },
     "labels_path": "labels_private/bsa_extension.jsonl",
     "response_path": "results/responses/bsa_extension.jsonl"
+  },
+  {
+    "id": "guide_gate_controls",
+    "questions": 5,
+    "groups": 3,
+    "rows": 55,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "guide_gate_controls_20261123",
+    "models": {
+      "Qwen3.5-9B CPU FP32": 25,
+      "Fold2Reason CPU FP32": 25,
+      "Qwen3.5-9B CPU FP32 agent": 5
+    },
+    "conditions": {
+      "paired": 15,
+      "matching_hint": 10,
+      "conflicting_hint": 10,
+      "identical_context": 10,
+      "outside_only": 10
+    },
+    "labels_path": "labels_private/guide_gate_controls.jsonl",
+    "response_path": "results/responses/guide_gate_controls.jsonl"
   }
 ]

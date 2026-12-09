@@ -1,0 +1,16 @@
+{
+  "files": {
+    "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+    "job.py": "3e72983297301d0671da3b1dca7730f17aa87d31002a5f25dccd8726bfcb7877",
+    "runner.py": "93f17ba95f35a4174253c7d1dd5a3904c593f7608de08f4372e6102888fb9ddc",
+    "adapter_loader.py": "9d096ed8872ef657e860be85947e54e8d051dfddb24ec56dab3c52e7a44eecb0",
+    "geometry_tools.py": "2951ad841e1cf61042cc9adb210c03d96be1d9107bfbda60d2f741dd290c0a9d",
+    "requests.jsonl": "4854417a4cf10eb7525757f3476f94a8ec4965e1faa094a77529b39ad558bd2d",
+    "protocol.json": "5c00ec0a6ce8abd86cc9135f6af028ddc028e9377192ed5fe018b8a6ee3796a4",
+    "plan.json": "a96a4a2c1e41429df41c9814169e4cacd27bab33c25fa0fb599757d7ef5c4697"
+  },
+  "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "adapter_weights_sha256": "0636a4e9da024c1b202b1e5612ceb37315f04450a0080c5ff4d22e265d6ff8d5",
+  "adapter_config_sha256": "f8e43a32971164a2967939b2d4fc1aa394ab2d9a3e57ef41cff7e53e704c931d",
+  "evaluator_labels_in_packet": false
+}

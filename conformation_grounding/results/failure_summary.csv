@@ -328,6 +328,26 @@ gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_label_or_inappropriate_
 gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_or_missing_evidence,15
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,complete,45
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,invalid_schema,17
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,wrong_label_or_inappropriate_refusal,2
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,wrong_or_missing_evidence,3
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,wrong_or_missing_evidence,5
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,wrong_label_or_inappropriate_refusal,1
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,wrong_or_missing_evidence,4
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,wrong_or_missing_evidence,5
+guide_gate_controls,Fold2Reason CPU FP32,paired,wrong_label_or_inappropriate_refusal,2
+guide_gate_controls,Fold2Reason CPU FP32,paired,wrong_or_missing_evidence,3
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,wrong_label_or_inappropriate_refusal,2
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,wrong_or_missing_evidence,3
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,invalid_schema,1
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,wrong_or_missing_evidence,4
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,wrong_label_or_inappropriate_refusal,1
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,wrong_or_missing_evidence,4
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,wrong_or_missing_evidence,5
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,2
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,3
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,complete,3
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,wrong_label_or_inappropriate_refusal,1
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,wrong_or_missing_evidence,1
 legacy_atcase,Qwen3.5-9B CPU FP32,facts,complete,2
 legacy_atcase,Qwen3.5-9B CPU FP32,facts,invalid_schema,8
 legacy_atcase,Qwen3.5-9B CPU FP32,missing,invalid_schema,1

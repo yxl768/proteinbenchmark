@@ -4,11 +4,13 @@
 
 [原研究方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [实验进度](conformation_grounding/docs/PROGRESS_REPORT.md)
 
-接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存21,476条模型回答、28个探针及438份接触原始结构的引用与校验和，扩展来源另保存17份mmCIF。
+接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存21,531条模型回答、28个探针及438份接触原始结构的引用与校验和，扩展来源另保存17份mmCIF。
 
 原生多链问答覆盖四个复合物体系、30道几何题和450条回答。实验设置与分体系结果见[补充材料S10](conformation_grounding/docs/SUPPLEMENT.md#s10-原生多链问答)，原生读出与交换对照见[复算结果](conformation_grounding/results/native_results.json)。
 
 12月9日[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)完成222条新答卷：功能距离新增两个确认家族，BSA新增一个，角度与计数新增一个；另两个界面体系作为诊断集。家族级样本量设计已完成，严格口袋新增合格家族为零，各端点仍未达到93个确认家族的目标。
+
+12月10日补入55条E3原始答卷，并统一[统计口径](conformation_grounding/docs/STATISTICS.md)、[对照总表](conformation_grounding/docs/E3_CONTROLS.md)、[筛选与输入审核](conformation_grounding/docs/DATA_AUDIT.md)。最新图的距离隔离敏感性子集为57题／43家族。[同检查点单态／双态比较及工具拆解](conformation_grounding/docs/SINGLE_DUAL_AND_TOOLS.md)覆盖13个检查点与357次工具返回。V图像轨道尚未运行。
 
 | 目录 | 原方案中的用途 |
 |---|---|

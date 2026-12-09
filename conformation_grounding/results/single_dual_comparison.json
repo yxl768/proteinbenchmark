@@ -1,0 +1,1602 @@
+{
+  "protocol": "same checkpoint, 64 fixed questions, 32 original groups, coordinate+ESM3 inputs; greedy CPU FP32; 128 new tokens per call",
+  "bootstrap": {
+    "unit": "32 groups, all seeds retained in each group",
+    "seed": 20261210,
+    "draws": 10000
+  },
+  "checkpoints": [
+    {
+      "model": "base",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 8.0,
+          "micro": 0.125,
+          "macro": 0.125,
+          "ci95": [
+            0.046875,
+            0.21875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 13.0,
+          "micro": 0.203125,
+          "macro": 0.203125,
+          "ci95": [
+            0.0625,
+            0.34375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 13.0,
+          "micro": 0.203125,
+          "macro": 0.203125,
+          "ci95": [
+            0.0625,
+            0.34375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 5587,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7113
+      }
+    },
+    {
+      "model": "paired/seed_17",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 6.0,
+          "micro": 0.09375,
+          "macro": 0.09375,
+          "ci95": [
+            0.03125,
+            0.1875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 22.0,
+          "micro": 0.34375,
+          "macro": 0.34375,
+          "ci95": [
+            0.21875,
+            0.46875
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 22.0,
+          "micro": 0.34375,
+          "macro": 0.34375,
+          "ci95": [
+            0.21875,
+            0.46875
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.125,
+            0.375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.125,
+            0.375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 5951,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7113
+      }
+    },
+    {
+      "model": "paired/seed_27",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.140625,
+            0.34375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.140625,
+            0.34375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6456,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7000
+      }
+    },
+    {
+      "model": "paired/seed_7",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 6.0,
+          "micro": 0.09375,
+          "macro": 0.09375,
+          "ci95": [
+            0.03125,
+            0.1875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 20.0,
+          "micro": 0.3125,
+          "macro": 0.3125,
+          "ci95": [
+            0.1875,
+            0.4375
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 20.0,
+          "micro": 0.3125,
+          "macro": 0.3125,
+          "ci95": [
+            0.1875,
+            0.4375
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.09375,
+            0.34375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.09375,
+            0.34375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 5892,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7078
+      }
+    },
+    {
+      "model": "paired_plus_evidence/seed_17",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 4.0,
+          "micro": 0.0625,
+          "macro": 0.0625,
+          "ci95": [
+            0.0,
+            0.140625
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.296875,
+          "macro": 0.296875,
+          "ci95": [
+            0.171875,
+            0.421875
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.296875,
+          "macro": 0.296875,
+          "ci95": [
+            0.171875,
+            0.421875
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.109375,
+            0.359375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.109375,
+            0.359375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6797,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7222
+      }
+    },
+    {
+      "model": "paired_plus_evidence/seed_27",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.140625,
+            0.359375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 7132,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7182
+      }
+    },
+    {
+      "model": "paired_plus_evidence/seed_7",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.109375,
+            0.328125
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.109375,
+            0.328125
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 12.0,
+          "micro": 0.1875,
+          "macro": 0.1875,
+          "ci95": [
+            0.078125,
+            0.296875
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 12.0,
+          "micro": 0.1875,
+          "macro": 0.1875,
+          "ci95": [
+            0.078125,
+            0.296875
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6924,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7215
+      }
+    },
+    {
+      "model": "paired_plus_invariance/seed_17",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 22.0,
+          "micro": 0.34375,
+          "macro": 0.34375,
+          "ci95": [
+            0.21875,
+            0.46875
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 22.0,
+          "micro": 0.34375,
+          "macro": 0.34375,
+          "ci95": [
+            0.21875,
+            0.46875
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6599,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7091
+      }
+    },
+    {
+      "model": "paired_plus_invariance/seed_27",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 17.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.375
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 17.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.375
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.15625,
+            0.359375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 16.0,
+          "micro": 0.25,
+          "macro": 0.25,
+          "ci95": [
+            0.15625,
+            0.359375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6463,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 6983
+      }
+    },
+    {
+      "model": "paired_plus_invariance/seed_7",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 4.0,
+          "micro": 0.0625,
+          "macro": 0.0625,
+          "ci95": [
+            0.0,
+            0.140625
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.15625,
+            0.40625
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.15625,
+            0.40625
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.09375,
+            0.34375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 14.0,
+          "micro": 0.21875,
+          "macro": 0.21875,
+          "ci95": [
+            0.09375,
+            0.34375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6092,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7083
+      }
+    },
+    {
+      "model": "single_state/seed_17",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 11.0,
+          "micro": 0.171875,
+          "macro": 0.171875,
+          "ci95": [
+            0.078125,
+            0.265625
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.171875,
+            0.390625
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.171875,
+            0.390625
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 7.0,
+          "micro": 0.109375,
+          "macro": 0.109375,
+          "ci95": [
+            -0.015625,
+            0.234375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 7.0,
+          "micro": 0.109375,
+          "macro": 0.109375,
+          "ci95": [
+            -0.015625,
+            0.234375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 5875,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7118
+      }
+    },
+    {
+      "model": "single_state/seed_27",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 6.0,
+          "micro": 0.09375,
+          "macro": 0.09375,
+          "ci95": [
+            0.03125,
+            0.1875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.171875,
+            0.40625
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 18.0,
+          "micro": 0.28125,
+          "macro": 0.28125,
+          "ci95": [
+            0.171875,
+            0.40625
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 12.0,
+          "micro": 0.1875,
+          "macro": 0.1875,
+          "ci95": [
+            0.0625,
+            0.3125
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 12.0,
+          "micro": 0.1875,
+          "macro": 0.1875,
+          "ci95": [
+            0.0625,
+            0.3125
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 5908,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7064
+      }
+    },
+    {
+      "model": "single_state/seed_7",
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 17.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.390625
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 17.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.390625
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 1.0,
+          "micro": 0.015625,
+          "macro": 0.015625,
+          "ci95": [
+            0.0,
+            0.046875
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.109375,
+            0.359375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 15.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.109375,
+            0.359375
+          ]
+        }
+      },
+      "usage": {
+        "single_calls": 128,
+        "single_input_tokens": 24771,
+        "single_output_tokens": 6293,
+        "dual_calls": 64,
+        "dual_input_tokens": 24771,
+        "dual_output_tokens": 7043
+      }
+    }
+  ],
+  "arms": [
+    {
+      "arm": "base",
+      "seeds": 1,
+      "questions": 64,
+      "metrics": {
+        "single_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 8.0,
+          "micro": 0.125,
+          "macro": 0.125,
+          "ci95": [
+            0.046875,
+            0.21875
+          ]
+        },
+        "dual_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        },
+        "dual_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 21.0,
+          "micro": 0.328125,
+          "macro": 0.328125,
+          "ci95": [
+            0.203125,
+            0.453125
+          ]
+        },
+        "single_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 3.0,
+          "micro": 0.046875,
+          "macro": 0.046875,
+          "ci95": [
+            0.0,
+            0.109375
+          ]
+        },
+        "dual_complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "delta_pair": {
+          "n": 64,
+          "groups": 32,
+          "sum": 13.0,
+          "micro": 0.203125,
+          "macro": 0.203125,
+          "ci95": [
+            0.0625,
+            0.34375
+          ]
+        },
+        "delta_triplet": {
+          "n": 64,
+          "groups": 32,
+          "sum": 13.0,
+          "micro": 0.203125,
+          "macro": 0.203125,
+          "ci95": [
+            0.0625,
+            0.34375
+          ]
+        }
+      }
+    },
+    {
+      "arm": "paired",
+      "seeds": 3,
+      "questions": 64,
+      "metrics": {
+        "single_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 13.0,
+          "micro": 0.06770833333333333,
+          "macro": 0.06770833333333333,
+          "ci95": [
+            0.020833333333333332,
+            0.13020833333333331
+          ]
+        },
+        "dual_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 58.0,
+          "micro": 0.3020833333333333,
+          "macro": 0.30208333333333337,
+          "ci95": [
+            0.19270833333333331,
+            0.4166666666666667
+          ]
+        },
+        "dual_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 58.0,
+          "micro": 0.3020833333333333,
+          "macro": 0.30208333333333337,
+          "ci95": [
+            0.19270833333333331,
+            0.4166666666666667
+          ]
+        },
+        "single_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 7.0,
+          "micro": 0.036458333333333336,
+          "macro": 0.03645833333333333,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "dual_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 4.0,
+          "micro": 0.020833333333333332,
+          "macro": 0.020833333333333332,
+          "ci95": [
+            0.0,
+            0.057291666666666664
+          ]
+        },
+        "delta_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 45.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.13020833333333334,
+            0.3385416666666667
+          ]
+        },
+        "delta_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 45.0,
+          "micro": 0.234375,
+          "macro": 0.234375,
+          "ci95": [
+            0.13020833333333334,
+            0.3385416666666667
+          ]
+        }
+      }
+    },
+    {
+      "arm": "paired_plus_evidence",
+      "seeds": 3,
+      "questions": 64,
+      "metrics": {
+        "single_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 6.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.07291666666666666
+          ]
+        },
+        "dual_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 49.0,
+          "micro": 0.2552083333333333,
+          "macro": 0.2552083333333333,
+          "ci95": [
+            0.15104166666666666,
+            0.36458333333333337
+          ]
+        },
+        "dual_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 49.0,
+          "micro": 0.2552083333333333,
+          "macro": 0.2552083333333333,
+          "ci95": [
+            0.15104166666666666,
+            0.36458333333333337
+          ]
+        },
+        "single_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.010416666666666666,
+          "macro": 0.010416666666666666,
+          "ci95": [
+            0.0,
+            0.03125
+          ]
+        },
+        "dual_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 5.0,
+          "micro": 0.026041666666666668,
+          "macro": 0.026041666666666664,
+          "ci95": [
+            0.0,
+            0.0625
+          ]
+        },
+        "delta_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 43.0,
+          "micro": 0.22395833333333334,
+          "macro": 0.22395833333333331,
+          "ci95": [
+            0.11979166666666666,
+            0.3333333333333333
+          ]
+        },
+        "delta_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 43.0,
+          "micro": 0.22395833333333334,
+          "macro": 0.22395833333333331,
+          "ci95": [
+            0.11979166666666666,
+            0.3333333333333333
+          ]
+        }
+      }
+    },
+    {
+      "arm": "paired_plus_invariance",
+      "seeds": 3,
+      "questions": 64,
+      "metrics": {
+        "single_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 6.0,
+          "micro": 0.03125,
+          "macro": 0.03125,
+          "ci95": [
+            0.0,
+            0.07291666666666666
+          ]
+        },
+        "dual_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 57.0,
+          "micro": 0.296875,
+          "macro": 0.296875,
+          "ci95": [
+            0.1875,
+            0.41666666666666663
+          ]
+        },
+        "dual_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 57.0,
+          "micro": 0.296875,
+          "macro": 0.296875,
+          "ci95": [
+            0.1875,
+            0.41666666666666663
+          ]
+        },
+        "single_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 2.0,
+          "micro": 0.010416666666666666,
+          "macro": 0.010416666666666666,
+          "ci95": [
+            0.0,
+            0.03125
+          ]
+        },
+        "dual_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 4.0,
+          "micro": 0.020833333333333332,
+          "macro": 0.020833333333333332,
+          "ci95": [
+            0.0,
+            0.057291666666666664
+          ]
+        },
+        "delta_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 51.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.3802083333333333
+          ]
+        },
+        "delta_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 51.0,
+          "micro": 0.265625,
+          "macro": 0.265625,
+          "ci95": [
+            0.15625,
+            0.3802083333333333
+          ]
+        }
+      }
+    },
+    {
+      "arm": "single_state",
+      "seeds": 3,
+      "questions": 64,
+      "metrics": {
+        "single_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.09895833333333333,
+          "macro": 0.09895833333333333,
+          "ci95": [
+            0.041666666666666664,
+            0.16666666666666669
+          ]
+        },
+        "dual_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 53.0,
+          "micro": 0.2760416666666667,
+          "macro": 0.2760416666666667,
+          "ci95": [
+            0.18229166666666666,
+            0.375
+          ]
+        },
+        "dual_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 53.0,
+          "micro": 0.2760416666666667,
+          "macro": 0.2760416666666667,
+          "ci95": [
+            0.18229166666666666,
+            0.375
+          ]
+        },
+        "single_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 7.0,
+          "micro": 0.036458333333333336,
+          "macro": 0.03645833333333333,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "dual_complete": {
+          "n": 192,
+          "groups": 32,
+          "sum": 4.0,
+          "micro": 0.020833333333333332,
+          "macro": 0.020833333333333332,
+          "ci95": [
+            0.0,
+            0.05208333333333333
+          ]
+        },
+        "delta_pair": {
+          "n": 192,
+          "groups": 32,
+          "sum": 34.0,
+          "micro": 0.17708333333333334,
+          "macro": 0.17708333333333331,
+          "ci95": [
+            0.07278645833333344,
+            0.28645833333333337
+          ]
+        },
+        "delta_triplet": {
+          "n": 192,
+          "groups": 32,
+          "sum": 34.0,
+          "micro": 0.17708333333333334,
+          "macro": 0.17708333333333331,
+          "ci95": [
+            0.07278645833333344,
+            0.28645833333333337
+          ]
+        }
+      }
+    }
+  ]
+}

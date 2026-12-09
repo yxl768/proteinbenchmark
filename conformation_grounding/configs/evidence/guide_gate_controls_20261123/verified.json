@@ -1,0 +1,104 @@
+{
+  "job": "20587494",
+  "allocations": [
+    [
+      "20587495",
+      "20587494_0",
+      "COMPLETED",
+      "0:0",
+      "32",
+      "819",
+      "freecpuQ",
+      "free"
+    ],
+    [
+      "20587496",
+      "20587494_1",
+      "COMPLETED",
+      "0:0",
+      "32",
+      "730",
+      "freecpuQ",
+      "free"
+    ],
+    [
+      "20587494",
+      "20587494_2",
+      "COMPLETED",
+      "0:0",
+      "32",
+      "478",
+      "freecpuQ",
+      "free"
+    ]
+  ],
+  "complete": true,
+  "responses": 55,
+  "questions": 5,
+  "conditions": {
+    "qwen35_9b": {
+      "paired": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "matching_hint": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "conflicting_hint": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "identical_context": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "outside_only": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      }
+    },
+    "fold2reason": {
+      "paired": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "matching_hint": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "conflicting_hint": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "identical_context": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      },
+      "outside_only": {
+        "n": 5,
+        "full": 0,
+        "calls": 0
+      }
+    },
+    "qwen35_9b_agent": {
+      "paired": {
+        "n": 5,
+        "full": 3,
+        "calls": 6
+      }
+    }
+  },
+  "archive": "review/guide_gate_controls_20261123/received/gate_replicates_results_20587494_20261123_212354.zip",
+  "archive_sha256": "77612b7b803f66c7d6d8466f291fceba9a0dcba32b824d98b37dd88538a08917",
+  "score_sha256": "4e502c581c77a061778d1761a9195faabbd6733637ff9c6d3f4026d37c9409c8"
+}
