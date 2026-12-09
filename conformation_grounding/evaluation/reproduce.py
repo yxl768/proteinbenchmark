@@ -31,6 +31,7 @@ from frozen.composition import assess as assess_composition, reconstruct, equiva
 from frozen.metrics import strict_object
 from frozen.native_contact import score_row as score_native_contact
 from frozen.native_choice import score_choice
+from frozen.legacy_qa import score_row as score_legacy_qa
 
 
 def load(path):return json.loads(Path(path).read_text(encoding='utf-8-sig'))
@@ -54,6 +55,36 @@ def verify_manifest():
         path=BASE/name
         if not path.is_file() or sha(path)!=entry['sha256']:raise ValueError('File hash mismatch: '+name)
     return {'status':'passed','files':len(manifest['files'])}
+
+
+def verify_response_archives():
+    provenance=load(BASE/'data_manifest/public_evidence_20261209.json')
+    total=0
+    for entry in provenance['response_archives']:
+        path=BASE/entry['path'];assert sha(path)==entry['sha256'],path
+        original={}
+        with zipfile.ZipFile(path) as archive:
+            if entry['format']=='jsonl':
+                for name,digest in entry['members_sha256'].items():
+                    raw=archive.read(name);assert hashlib.sha256(raw).hexdigest()==digest,name
+                    for line in raw.decode('utf-8-sig').splitlines():
+                        if line.strip():
+                            r=json.loads(line);assert r['request_id'] not in original
+                            original[r['request_id']]=r
+            else:
+                for name in archive.namelist():
+                    if '/responses/' in name and name.endswith('.json'):
+                        r=json.loads(archive.read(name));assert r['request_id'] not in original
+                        original[r['request_id']]=r
+        exported={}
+        for dataset in entry['datasets']:
+            for r in rows(BASE/f'results/responses/{dataset}.jsonl'):
+                response=r['response'];rid=response['request_id'];assert rid not in exported
+                exported[rid]=response
+        assert original==exported,entry['path']
+        total+=len(original)
+    assert total==provenance['archived_response_rows']
+    return dict(archives=len(provenance['response_archives']),responses=total,original_fields_exact=True)
 
 
 def parsed_response(response):
@@ -121,10 +152,36 @@ def check_geometry(registry):
                     d=math.dist(*means);error=abs(d-truth['distance_'+side]);errors.append(error)
                     assert error<.001,(name,r['request_id'],side,error)
                     checked[name+'_state_distances']+=1
+    # Check the exact native PDB inputs against the archived single-state targets.
+    native=next((item for item in registry if item['id']=='prot2chat'),None)
+    if native:
+        native_targets={r['request']['request_id']:r['request'] for r in joined_rows(native)}
+        pdb_cache={};native_rounding_error=0.
+        for q in rows(BASE/'questions/prot2chat.jsonl'):
+            t=native_targets[q['request_id']]
+            assert hashlib.sha256(q['prompt'].encode()).hexdigest()==q['prompt_sha256']==t['prompt_sha256']
+            transport=q.get('transport')
+            if not transport:
+                assert t['expected_abstain'];continue
+            path=BASE/transport['pdb_path'];digest=transport['pdb_sha256']
+            if digest not in pdb_cache:
+                assert sha(path)==digest
+                pdb_cache[digest]={int(line[22:26]):[float(line[a:b]) for a,b in ((30,38),(38,46),(46,54))]
+                    for line in path.read_text().splitlines() if line.startswith('ATOM') and line[12:16].strip()=='CA'}
+            points=[pdb_cache[digest][int(atom.split(':')[1])] for atom in t['atom_pair']]
+            d=math.dist(*points);error=abs(d-t['distance_angstrom'])
+            native_rounding_error=max(native_rounding_error,error)
+            # Each PDB coordinate is rounded to 3 decimals: two-point distance
+            # error is bounded by sqrt(3)*0.001 angstrom.
+            assert error<=math.sqrt(3)*.001+1e-10,q['request_id']
+            assert ('contact' if d<8 else 'no_contact')==t['answer']
+            checked['prot2chat_pdb_distances']+=1
+        checked['prot2chat_pdb_files']=len(pdb_cache)
     split=load(BASE/'splits/contact_members.json')
     for key in split['main_heldout']:
         assert not set(split['main_heldout'][key])&set(split['main_development'][key]),key
-    return dict(counts=dict(checked),max_distance_error=max(errors),train_test_group_overlap=0)
+    return dict(counts=dict(checked),max_distance_error=max(errors),train_test_group_overlap=0,
+                native_pdb_rounding_max_error=native_rounding_error if native else None)
 
 
 def replay_raw_structures(raw_dir):
@@ -204,6 +261,10 @@ def replay_answers(registry):
                 s=score_native_contact(t,r['target'],a)
                 s['at_token_limit']=a['output_tokens']==t['max_new_tokens']
                 valid=s['schema_valid'];label=s['labels_correct'];evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
+            elif r['scorer']=='legacy_qa':
+                s=score_legacy_qa(t,r['target'],a)
+                valid=s['schema_valid'];label=s['labels_correct'] if s['labels_correct'] is not None else s['change_correct'] if s['change_correct'] is not None else s['distances_correct']
+                evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
             elif r['scorer']=='native_choice':
                 s=score_choice(t,r['target'],a)
                 valid=s['greedy_valid'];label=s['greedy_correct'];evidence=True;complete=label
@@ -245,6 +306,7 @@ def replay_answers(registry):
             if item.get('unit')=='paired_question' and selected[0]['scorer']=='contact':
                 pp=pair_rows([r['request'] for r in selected],[r['response'] for r in selected])
                 for subset,part in [('all',pp),('changed',[p for p in pp if p['changed']]),('stable',[p for p in pp if not p['changed']])]:
+                    if not part:continue
                     for field in ('pair_correct','evidence_pair_correct'):
                         v=metric(part,field)
                         tables.append(dict(dataset=name,model=model,condition=condition,subset=subset,metric=field,unit='paired_question',
@@ -274,6 +336,7 @@ def replay_answers(registry):
                 elif name.startswith('pocket_'):fields=('label_correct','complete_answer_correct')
                 elif name in ('composition','native_regional_count'):fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
                 elif name=='native_interface_json':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
+                elif name.startswith('legacy_'):fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
                 elif name=='native_interface_choice':fields=('greedy_valid','greedy_correct','restricted_correct')
                 elif name=='atlas':fields=('free_valid','free_correct')
                 else:fields=('answer_correct','complete_correct')
@@ -383,16 +446,20 @@ def main():
     output.mkdir(parents=True,exist_ok=True)
     registry=load(BASE/'data_manifest/dataset_registry.json')
     geometry=check_geometry(registry)
+    archives=verify_response_archives()
     tables,failures,verified,scores=replay_answers(registry)
     probes,probe_table=replay_probes();training=verify_training(scores)
     native=native_control_summary(scores);save(output/'native_results.json',native)
+    from extended_metrics import compute
+    extended=compute(scores,BASE,output)
     write_csv(output/'results.csv',tables);save(output/'results.json',tables)
     write_csv(output/'failure_records.csv',failures)
     fs=Counter((r['dataset'],r['model'],r['condition'],r['failure_type']) for r in failures)
     write_csv(output/'failure_summary.csv',[dict(dataset=a,model=b,condition=c,failure_type=d,count=n) for (a,b,c,d),n in sorted(fs.items())])
     write_csv(output/'probe_results.csv',probe_table);save(output/'training_results.json',training)
     report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),probes=probes,
-                training_verified=True,native_verified=True,python=sys.version.split()[0],numpy=np.__version__)
+                training_verified=True,native_verified=True,original_response_archives=archives,
+                extended_metrics=extended,python=sys.version.split()[0],numpy=np.__version__)
     if args.raw_structures:report['raw_structures']=replay_raw_structures(args.raw_structures)
     save(output/'verification.json',report)
     print(json.dumps(report,ensure_ascii=False,indent=2))

@@ -96,8 +96,25 @@ def distance_training():
     finish(fig,'distance_and_training')
 
 
+def risk_coverage():
+    data=load(BASE/'results/extended_metrics.json')['contact']
+    models=['Qwen3.5-9B BF16','Qwen3.5-27B BF16','GPT-OSS-20B MXFP4']
+    fig,ax=plt.subplots(figsize=(7.5,4.5))
+    for model,color in zip(models,COLORS):
+        curve=data[model]['calibration']['risk_coverage']
+        ax.plot([r['coverage']*100 for r in curve],[r['risk']*100 for r in curve],
+            marker='o',markersize=5,linewidth=1.6,color=color,label=model)
+    ax.set(xlim=(0,102),ylim=(0,55),xlabel='覆盖率：保留回答数 / 4,012（%）',
+           ylabel='风险：保留回答中的错误比例（%）')
+    ax.set_title('接触分类的置信度与风险覆盖率',loc='left',pad=13)
+    ax.grid(alpha=.18);ax.legend(frameon=False,loc='upper left',fontsize=9)
+    fig.tight_layout()
+    finish(fig,'contact_risk_coverage')
+
+
 if __name__=='__main__':
-    contact();distance_training()
+    contact();distance_training();risk_coverage()
     (OUT/'sources.json').write_text(json.dumps({'contact_results':['results/evidence/scale_extension_20261129/strong/*.summary.json','results/evidence/scale_extension_20261129/strong/raw_replay_and_cost.json'],
-        'distance_and_training':['results/results.json','results/training_results.json']},indent=2)+'\n',encoding='utf-8')
-    print('Created two figures in PNG and SVG')
+        'distance_and_training':['results/results.json','results/training_results.json'],
+        'contact_risk_coverage':['results/extended_metrics.json']},indent=2)+'\n',encoding='utf-8')
+    print('Created three figures in PNG and SVG')

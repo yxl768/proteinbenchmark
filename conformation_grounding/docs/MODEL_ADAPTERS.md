@@ -48,3 +48,12 @@ E6训练使用dispatch.py的submit与collect子命令。先执行运行包中的
 [接触工具实验题目子集](../questions/contact_tools_request_ids.json)
 
 原生多链题面位于questions/native_interface_json.jsonl、native_interface_choice.jsonl和native_regional_count.jsonl。pdb_files逐项连接structures/native中的实际输入；results/archives保留原始回答归档，configs/evidence保存协议和模型文件指纹。自由问答沿用接触及区域计数评分器，选择题从保存的候选分数复算五类读出。
+
+
+## Prot2Chat与历史补充问答
+
+Prot2Chat使用官方代码提交c6817c855cdae60074577425e4733f3219c634c2、权重修订4fc1786068e775cb1bf176521932ab42c55724f2、FP32、贪心生成、512输出token。questions/prot2chat.jsonl保存原始提示及transport.pdb_path，后者相对于conformation_grounding目录。原始输出见results/responses/prot2chat.jsonl。运行配置、权重文件指纹和完成回执位于configs/evidence/prot2chat_20261209。
+
+重原子接触、历史异源界面、门控与ATCase题面使用legacy_前缀；对应原始答卷、标签及配置分别位于results/responses、labels_private和configs/evidence/legacy_qa_20261209。全部任务沿用原评分函数，由evaluation/reproduce.py统一重算。
+
+[新增归档来源与SHA-256](../data_manifest/public_evidence_20261209.json)

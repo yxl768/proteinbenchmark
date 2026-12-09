@@ -226,6 +226,80 @@ gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_label_or_inappropriate_
 gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,wrong_or_missing_evidence,15
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,complete,45
 gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,invalid_schema,17
+legacy_atcase,Qwen3.5-9B CPU FP32,facts,complete,2
+legacy_atcase,Qwen3.5-9B CPU FP32,facts,invalid_schema,8
+legacy_atcase,Qwen3.5-9B CPU FP32,missing,invalid_schema,1
+legacy_atcase,Qwen3.5-9B CPU FP32,missing,other_failure,2
+legacy_atcase,Qwen3.5-9B CPU FP32,missing,wrong_label_or_inappropriate_refusal,6
+legacy_atcase,Qwen3.5-9B CPU FP32,missing,wrong_or_missing_evidence,1
+legacy_atcase,Qwen3.5-9B CPU FP32,paired,invalid_schema,10
+legacy_atcase,Qwen3.5-9B CPU FP32,se3,invalid_schema,9
+legacy_atcase,Qwen3.5-9B CPU FP32,se3,wrong_or_missing_evidence,1
+legacy_atcase,Qwen3.5-9B CPU FP32,sequence,invalid_schema,10
+legacy_atcase,Qwen3.5-9B CPU FP32,single_A,complete,1
+legacy_atcase,Qwen3.5-9B CPU FP32,single_A,wrong_label_or_inappropriate_refusal,3
+legacy_atcase,Qwen3.5-9B CPU FP32,single_A,wrong_or_missing_evidence,6
+legacy_atcase,Qwen3.5-9B CPU FP32,single_B,invalid_schema,1
+legacy_atcase,Qwen3.5-9B CPU FP32,single_B,wrong_label_or_inappropriate_refusal,5
+legacy_atcase,Qwen3.5-9B CPU FP32,single_B,wrong_or_missing_evidence,4
+legacy_atcase,Qwen3.5-9B CPU FP32,swapped,invalid_schema,8
+legacy_atcase,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,2
+legacy_gate,Qwen3.5-9B CPU FP32,facts,invalid_schema,1
+legacy_gate,Qwen3.5-9B CPU FP32,facts,wrong_label_or_inappropriate_refusal,2
+legacy_gate,Qwen3.5-9B CPU FP32,missing,invalid_schema,3
+legacy_gate,Qwen3.5-9B CPU FP32,paired,invalid_schema,1
+legacy_gate,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,1
+legacy_gate,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,1
+legacy_gate,Qwen3.5-9B CPU FP32,se3,invalid_schema,2
+legacy_gate,Qwen3.5-9B CPU FP32,se3,wrong_label_or_inappropriate_refusal,1
+legacy_gate,Qwen3.5-9B CPU FP32,sequence,invalid_schema,3
+legacy_gate,Qwen3.5-9B CPU FP32,single_A,invalid_schema,1
+legacy_gate,Qwen3.5-9B CPU FP32,single_A,wrong_label_or_inappropriate_refusal,2
+legacy_gate,Qwen3.5-9B CPU FP32,single_B,invalid_schema,1
+legacy_gate,Qwen3.5-9B CPU FP32,single_B,wrong_label_or_inappropriate_refusal,2
+legacy_gate,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,1
+legacy_gate,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,2
+legacy_heavyatom,Qwen3.5-9B CPU FP32,facts,complete,64
+legacy_heavyatom,Qwen3.5-9B CPU FP32,missing,wrong_label_or_inappropriate_refusal,41
+legacy_heavyatom,Qwen3.5-9B CPU FP32,missing,wrong_or_missing_evidence,23
+legacy_heavyatom,Qwen3.5-9B CPU FP32,paired,invalid_schema,1
+legacy_heavyatom,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,53
+legacy_heavyatom,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,10
+legacy_heavyatom,Qwen3.5-9B CPU FP32,se3,wrong_label_or_inappropriate_refusal,55
+legacy_heavyatom,Qwen3.5-9B CPU FP32,se3,wrong_or_missing_evidence,9
+legacy_heavyatom,Qwen3.5-9B CPU FP32,sequence,complete,46
+legacy_heavyatom,Qwen3.5-9B CPU FP32,sequence,invalid_schema,18
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_A,invalid_schema,2
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_A,wrong_label_or_inappropriate_refusal,41
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_A,wrong_or_missing_evidence,21
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_B,invalid_schema,11
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_B,wrong_label_or_inappropriate_refusal,35
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_B,wrong_or_missing_evidence,18
+legacy_heavyatom,Qwen3.5-9B CPU FP32,swapped,invalid_schema,1
+legacy_heavyatom,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,53
+legacy_heavyatom,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,10
+legacy_heterointerface,Qwen3.5-9B CPU FP32,facts,complete,7
+legacy_heterointerface,Qwen3.5-9B CPU FP32,facts,invalid_schema,9
+legacy_heterointerface,Qwen3.5-9B CPU FP32,missing,wrong_label_or_inappropriate_refusal,11
+legacy_heterointerface,Qwen3.5-9B CPU FP32,missing,wrong_or_missing_evidence,5
+legacy_heterointerface,Qwen3.5-9B CPU FP32,paired,invalid_schema,11
+legacy_heterointerface,Qwen3.5-9B CPU FP32,paired,wrong_label_or_inappropriate_refusal,2
+legacy_heterointerface,Qwen3.5-9B CPU FP32,paired,wrong_or_missing_evidence,3
+legacy_heterointerface,Qwen3.5-9B CPU FP32,se3,complete,1
+legacy_heterointerface,Qwen3.5-9B CPU FP32,se3,invalid_schema,8
+legacy_heterointerface,Qwen3.5-9B CPU FP32,se3,wrong_label_or_inappropriate_refusal,6
+legacy_heterointerface,Qwen3.5-9B CPU FP32,se3,wrong_or_missing_evidence,1
+legacy_heterointerface,Qwen3.5-9B CPU FP32,sequence,invalid_schema,16
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_A,invalid_schema,11
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_A,wrong_label_or_inappropriate_refusal,4
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_A,wrong_or_missing_evidence,1
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_B,complete,1
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_B,invalid_schema,8
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_B,wrong_label_or_inappropriate_refusal,2
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_B,wrong_or_missing_evidence,5
+legacy_heterointerface,Qwen3.5-9B CPU FP32,swapped,invalid_schema,12
+legacy_heterointerface,Qwen3.5-9B CPU FP32,swapped,wrong_label_or_inappropriate_refusal,3
+legacy_heterointerface,Qwen3.5-9B CPU FP32,swapped,wrong_or_missing_evidence,1
 native_interface_choice,EvoLlama CPU FP32,native_AB,invalid_schema,54
 native_interface_choice,EvoLlama CPU FP32,sequence,invalid_schema,54
 native_interface_choice,EvoLlama CPU FP32,swapped,invalid_schema,54
@@ -420,6 +494,10 @@ pocket_prpp,single_state_7,missing_B_facts,complete,1
 pocket_prpp,single_state_7,se3_full_atoms,invalid_schema,1
 pocket_prpp,single_state_7,sequence,complete,1
 pocket_prpp,single_state_7,swapped_facts,complete,1
+prot2chat,Prot2Chat FP32,native_replaced,invalid_schema,292
+prot2chat,Prot2Chat FP32,native_se3,invalid_schema,292
+prot2chat,Prot2Chat FP32,native_structure,invalid_schema,292
+prot2chat,Prot2Chat FP32,sequence_only,invalid_schema,292
 training,base,paired,complete,2
 training,base,paired,wrong_label_or_inappropriate_refusal,43
 training,base,paired,wrong_or_missing_evidence,19

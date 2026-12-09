@@ -11,11 +11,24 @@ python evaluation/reproduce.py --output ../reproduced
 python evaluation/verify_claims.py --results ../reproduced --output ../reproduced/claims_verification.json
 ~~~
 
-程序按文件SHA-256核对交付内容，再从19,342条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料中的125项计数、分母和比例，输出到所指定的目录。
+程序按文件SHA-256核对交付内容，再从21,254条原始回答重新解析、评分和汇总，重算28个探针的预测。verify_claims.py核对主稿与补充材料的计数、分母、比例和补充统计，输出到所指定的目录。
 
-接触与距离实验重新按分组bootstrap计算置信区间。探针和训练实验重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果。结果表中的n记录该项分母，groups记录分组数。
+接触与距离实验重新按分组bootstrap计算置信区间。探针和训练主表重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果；补充分类、分层和TripletAcc的区间重新计算。结果表中的n记录该项分母，groups记录分组数。
 
 原生多链的450条回答随主入口重新评分。程序复算207条自由问答、216条选择题及27条区域计数，核对存档逐题分数，并从相同题目和选项顺序重建双态交换对照。输出的native_results.json保存各体系的读出与交换结果。
+
+新增归档包括Prot2Chat四种条件的1,168条答卷，以及重原子、异源界面、历史门控和ATCase的744条答卷。程序按request_id和prompt_sha256关联题面、回答和真值，复算原评分；Prot2Chat的876条含结构请求还从实际PDB输入核对查询距离。
+
+三个[原始答卷压缩包](../results/archives)保留这些运行产生的原文件。程序核对压缩包和成员文件SHA-256，并逐字段比较原始答卷与统一格式中的response记录。来源对应关系见[新增归档索引](../data_manifest/public_evidence_20261209.json)。
+
+extended_metrics.py随主入口生成以下文件：
+
+| 文件 | 内容 |
+|---|---|
+| extended_metrics.json | 单态和四类分类、校准、风险覆盖率、分层、TripletAcc、数值误差、控制一致性和容差扫描 |
+| extended_metrics.csv | 单态和四类分类的点估计及区间 |
+| contact_classification_rows.jsonl | 三模型的逐题四类变化预测 |
+| format_diagnostic_rows.jsonl | 去除单个外层代码框前后的逐题评分 |
 
 ## 从原始结构独立复算
 
@@ -43,6 +56,6 @@ python -m pip install -r configs/requirements-figures.txt
 python evaluation/make_figures.py --output ../reproduced_figures
 ~~~
 
-两张图读取接触评分、距离结果和训练结果，输出PNG、SVG及数据来源索引。模型重新推理、工具调用和训练入口见模型接入说明。
+三张图读取接触评分、距离结果、训练结果和风险覆盖率，输出PNG、SVG及数据来源索引。模型重新推理、工具调用和训练入口见模型接入说明。
 
 [模型接入说明](MODEL_ADAPTERS.md)

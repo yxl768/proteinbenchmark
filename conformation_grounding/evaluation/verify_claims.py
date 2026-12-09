@@ -72,11 +72,70 @@ def main():
         assert (record['changed_native_and_swap_correct'],record['changed_same_answer_after_swap'])==(0,6)
         checks.append(dict(dataset='native_interface_choice',system=system,metric='changed_native_and_swap_correct',correct=0,n=6))
     failure=list(csv.DictReader((folder/'failure_records.csv').open(encoding='utf-8-sig',newline='')))
-    assert len(failure)==19342
+    assert len(failure)==21254
     for model,counts in [('Qwen3.5-9B BF16',[0,0,2015,1826,171]),('Qwen3.5-27B BF16',[0,40,1784,1509,679]),('GPT-OSS-20B MXFP4',[263,346,43,505,2855])]:
         c=Counter(r['failure_type'] for r in failure if r['dataset']=='contact' and r['model']==model)
         assert sum(c.values())==4012
         assert [c[k] for k in ['blank_final_text','invalid_schema','wrong_label_or_inappropriate_refusal','wrong_or_missing_evidence','complete']]==counts
+    for condition in ('native_structure','native_replaced','native_se3','sequence_only'):
+        check('prot2chat','Prot2Chat FP32',condition,'pair_correct',0,146)
+    for dataset,n,facts in [('legacy_heavyatom',64,64),('legacy_heterointerface',16,7),('legacy_gate',3,0),('legacy_atcase',10,2)]:
+        for condition,count in [('paired',0),('facts',facts)]:
+            check(dataset,'Qwen3.5-9B CPU FP32',condition,'complete_answer_correct',count,n)
+
+    extended=json.loads((folder/'extended_metrics.json').read_text(encoding='utf-8'))
+    def equal(label,observed,expected):
+        assert observed==expected,(label,observed,expected)
+        checks.append(dict(metric=label,value=observed))
+    models=['Qwen3.5-9B BF16','Qwen3.5-27B BF16','GPT-OSS-20B MXFP4']
+    classification_expected=[[49.78,49.87,34.14,13.37],[54.54,54.62,44.69,24.30],[83.75,83.75,90.65,82.74]]
+    calibration_expected=[[3990,.4745,.4745],[3972,.4481,.4484],[3401,.0127,.0104]]
+    strata_expected=[[38.34,31.39,33.56,34.74,33.85],[41.91,36.05,38.85,40.08,37.70],[73.84,74.53,76.18,76.70,70.03]]
+    strata=['medium_6_23','long_24_plus','before_2015','2015_to_2019','2020_onwards']
+    for model,cls,cal,st in zip(models,classification_expected,calibration_expected,strata_expected):
+        r=extended['contact'][model]
+        equal(model+'/classification',
+            [round(r['single_state']['metrics'][k]['value']*100,2) for k in ('accuracy','balanced_accuracy','macro_f1')]
+            +[round(r['derived_change']['metrics']['macro_f1']['value']*100,2)],cls)
+        equal(model+'/classification_denominators',[r['single_state']['n'],r['derived_change']['n'],r['single_state']['groups']],[4012,2006,132])
+        equal(model+'/calibration',[r['calibration']['valid'],round(r['calibration']['brier'],4),round(r['calibration']['ece_10_bins'],4)],cal)
+        equal(model+'/strata',[round(r['strata'][k]['pair_acc']['macro']*100,2) for k in strata],st)
+        equal(model+'/strata_denominators',[r['strata'][k]['pair_acc']['n'] for k in strata],[698,1308,551,307,1148])
+    for model,expected in zip(models,[[.19,.46,1.55],[1.94,4.51,11.19],[56.03,56.34,56.73]]):
+        part=[r for r in extended['tolerance_sensitivity'] if r['dataset']=='contact' and r['model']==model]
+        equal(model+'/tolerance',[round(r['macro']*100,2) for r in part],expected)
+        equal(model+'/tolerance_values',[r['tolerance_angstrom'] for r in part],[.25,.5,1.])
+    for arm,count,n,macro in [('base',21,64,32.81),('single_state',53,192,27.60),('paired',58,192,30.21),
+            ('paired_plus_invariance',57,192,29.69),('paired_plus_evidence',49,192,25.52)]:
+        r=extended['training_triplet'][arm]
+        equal(arm+'/TripletAcc',[r['correct'],r['n'],r['groups'],round(r['macro']*100,2)],[count,n,32,macro])
+    for model,strict,relaxed in [('Qwen3.5-9B GPU BF16',[0,54,17,1],[0,56,54,1]),
+            ('Fold2Reason GPU BF16',[2,46,45,1],[2,46,45,1]),('Llama3-8B GPU FP16',[0,0,0,0],[0,0,0,0]),
+            ('Qwen3.5-27B CPU FP32',[1,59,59,49],[4,59,59,51])]:
+        for condition,a,b in zip(('paired','facts','fixed_tools','agent'),strict,relaxed):
+            r=next(r for r in extended['format_diagnostics'] if (r['dataset'],r['model'],r['condition'])==('distance',model,condition))
+            equal(model+'/'+condition+'/format',[r['n'],r['strict_complete'],r['fence_only_complete']],[59,a,b])
+    for dataset,n in [('prot2chat',1168),('legacy_heavyatom',512),('legacy_heterointerface',128),('legacy_gate',24),('legacy_atcase',80)]:
+        equal(dataset+'/responses',sum(r['dataset']==dataset for r in failure),n)
+    sequence=[r for r in failure if r['dataset']=='prot2chat' and r['condition']=='sequence_only']
+    equal('prot2chat/sequence_abstention',[len(sequence),sum(int(r['label_correct']) for r in sequence)],[292,0])
+    for model,mae,n in zip(models,[4.2822,1.9128,.0402],[3990,3972,3270]):
+        r=extended['contact'][model]['distance_mae']
+        equal(model+'/distance_MAE',[round(r['value'],4),r['numeric_predictions'],r['denominator']],[mae,n,4012])
+    for model,values in [('Qwen3.5-9B GPU BF16',[(.9988,49),(.2188,57),(.5528,20),(1.4884,56)]),
+            ('Fold2Reason GPU BF16',[(.7916,54),(.3690,59),(.3588,59),(.7587,58)]),
+            ('Qwen3.5-27B CPU FP32',[(.6877,8),(0.,59),(0.,59),(.1727,55)])]:
+        for condition,(value,n) in zip(('paired','facts','fixed_tools','agent'),values):
+            r=next(r for r in extended['distance_mae'] if (r['dataset'],r['model'],r['condition'],r['field'])==('distance',model,condition,'delta'))
+            equal(model+'/'+condition+'/delta_MAE',[round(r['mae'],4),r['numeric_predictions'],r['denominator']],[value,n,59])
+    equal('Llama3/distance_numeric_predictions',len([r for r in extended['distance_mae'] if r['dataset']=='distance' and r['model']=='Llama3-8B GPU FP16']),0)
+    for model,values in [('Qwen3.5-9B GPU BF16',[[43,15,0],[38,15,0]]),('Fold2Reason GPU BF16',[[53,32,2],[53,16,0]]),
+            ('Llama3-8B GPU FP16',[[0,0,0],[0,0,0]]),('Qwen3.5-27B CPU FP32',[[3,1,0],[2,1,0]])]:
+        for condition,expected in zip(('swapped','se3'),values):
+            r=next(r for r in extended['controls'] if (r['dataset'],r['model'],r['condition'])==('distance',model,condition))
+            equal(model+'/'+condition+'/consistency',[r[k] for k in ('both_valid','label_and_numeric_consistent','both_complete')],expected)
+    curve=extended['contact']['GPT-OSS-20B MXFP4']['calibration']['risk_coverage']
+    equal('GPT-OSS/risk_coverage_endpoints',[round(r[k]*100,2) for r in (curve[0],curve[-1]) for k in ('coverage','risk')],[6.36,7.84,84.77,1.21])
     out=Path(args.output);out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(dict(success=True,published_checks=len(checks),failure_records=len(failure),checks=checks),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Published claims verified:',len(checks),'Failure records:',len(failure))

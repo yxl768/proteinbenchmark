@@ -1,0 +1,59 @@
+{
+  "protocol": {
+    "date": "2026-11-13",
+    "model": "Qwen3.5-9B",
+    "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "task": "heterointerface",
+    "conditions": [
+      "single_A",
+      "single_B",
+      "paired",
+      "facts",
+      "swapped",
+      "se3",
+      "sequence",
+      "missing"
+    ],
+    "requests": 80,
+    "questions": 10,
+    "families": 1,
+    "selection": "All ten questions from the SHA-selected 2AT1/3AT1 full A6B6 ATCase assembly pair. Distinct new external family; not a newly blind large-sample test.",
+    "question_source_sha256": "511228ee87376d7e5c8055ea41ddfe00a2e04fd51e93c49e40bce4bbeda0c5c1",
+    "original_template_sha256": "cf10cfd1c95f5741d1869c9fd20b84aa14032faf24589f00a997a19dccd7ae7f",
+    "scoring": "Strict JSON and exact enums; invalid/unsupported outputs remain failures. Contact pair correctness, change, and distance/witness correctness separate. Numeric tolerances 0.1 A heavy-atom, 0.5 A gate/CA interface. Score each task and condition separately; family/group bootstrap only when supported by sample size. Sequence and missing-state controls require insufficient evidence, not stable.",
+    "max_input_tokens": 4096,
+    "max_new_tokens": 256,
+    "dtype": "float32",
+    "device": "cpu",
+    "input": "Explicit query coordinates for all native X and Y chain copies. Full sequences supplied to the sequence control. No chain collapse; no omitted copy at the queried residues.",
+    "distinction": "Coordinate-text LLM QA, separate from the native ProteinMPNN encoder/readout. Not a pretrained native-multichain protein-LLM result."
+  },
+  "packet_lock": {
+    "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "requests_sha256": "8c409087c9f7ce0aa79a47006b1080f36ef8923390e544768d18c6c94455f833",
+    "runner_sha256": "36ec25118ef16f39d22462a9176b6e6d3f4e76778b0ac616ccd21aad6462c321",
+    "protocol_sha256": "bb16a003c2eca7ab83e03944c7dd7fa07a00a1695db9bcc38d060c838af0a765",
+    "evaluator_labels_in_packet": false
+  },
+  "runtime": {
+    "results/completion.json": {
+      "job": "20546212",
+      "requests": 80,
+      "actual_files": 80
+    },
+    "results/runtime.json": {
+      "job": "20546212",
+      "device": "cpu",
+      "dtype": "float32",
+      "host": "node0859",
+      "threads": 32,
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "runner_sha256": "36ec25118ef16f39d22462a9176b6e6d3f4e76778b0ac616ccd21aad6462c321",
+      "requests_sha256": "8c409087c9f7ce0aa79a47006b1080f36ef8923390e544768d18c6c94455f833",
+      "max_new_tokens": 256,
+      "batch": 8
+    }
+  }
+}

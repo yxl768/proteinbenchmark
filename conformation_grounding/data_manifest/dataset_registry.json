@@ -439,5 +439,117 @@
     },
     "labels_path": "labels_private/native_regional_count.jsonl",
     "response_path": "results/responses/native_regional_count.jsonl"
+  },
+  {
+    "id": "prot2chat",
+    "questions": 146,
+    "groups": 12,
+    "rows": 1168,
+    "unit": "paired_question",
+    "main": false,
+    "models": {
+      "Prot2Chat FP32": 1168
+    },
+    "conditions": {
+      "native_structure": 292,
+      "sequence_only": 292,
+      "native_se3": 292,
+      "native_replaced": 292
+    },
+    "labels_path": "labels_private/prot2chat.jsonl",
+    "response_path": "results/responses/prot2chat.jsonl",
+    "structure_pairs": 16
+  },
+  {
+    "id": "legacy_gate",
+    "questions": 3,
+    "groups": 2,
+    "rows": 24,
+    "unit": "request",
+    "main": false,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 24
+    },
+    "conditions": {
+      "single_A": 3,
+      "single_B": 3,
+      "paired": 3,
+      "facts": 3,
+      "swapped": 3,
+      "se3": 3,
+      "sequence": 3,
+      "missing": 3
+    },
+    "labels_path": "labels_private/legacy_gate.jsonl",
+    "response_path": "results/responses/legacy_gate.jsonl"
+  },
+  {
+    "id": "legacy_heavyatom",
+    "questions": 64,
+    "groups": 32,
+    "rows": 512,
+    "unit": "request",
+    "main": false,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 512
+    },
+    "conditions": {
+      "single_A": 64,
+      "single_B": 64,
+      "paired": 64,
+      "facts": 64,
+      "swapped": 64,
+      "se3": 64,
+      "sequence": 64,
+      "missing": 64
+    },
+    "labels_path": "labels_private/legacy_heavyatom.jsonl",
+    "response_path": "results/responses/legacy_heavyatom.jsonl"
+  },
+  {
+    "id": "legacy_heterointerface",
+    "questions": 16,
+    "groups": 2,
+    "rows": 128,
+    "unit": "request",
+    "main": false,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 128
+    },
+    "conditions": {
+      "single_A": 16,
+      "single_B": 16,
+      "paired": 16,
+      "facts": 16,
+      "swapped": 16,
+      "se3": 16,
+      "sequence": 16,
+      "missing": 16
+    },
+    "labels_path": "labels_private/legacy_heterointerface.jsonl",
+    "response_path": "results/responses/legacy_heterointerface.jsonl"
+  },
+  {
+    "id": "legacy_atcase",
+    "questions": 10,
+    "groups": 1,
+    "rows": 80,
+    "unit": "request",
+    "main": false,
+    "models": {
+      "Qwen3.5-9B CPU FP32": 80
+    },
+    "conditions": {
+      "single_A": 10,
+      "single_B": 10,
+      "paired": 10,
+      "facts": 10,
+      "swapped": 10,
+      "se3": 10,
+      "sequence": 10,
+      "missing": 10
+    },
+    "labels_path": "labels_private/legacy_atcase.jsonl",
+    "response_path": "results/responses/legacy_atcase.jsonl"
   }
 ]

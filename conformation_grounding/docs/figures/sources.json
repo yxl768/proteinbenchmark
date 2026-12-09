@@ -6,5 +6,8 @@
   "distance_and_training": [
     "results/results.json",
     "results/training_results.json"
+  ],
+  "contact_risk_coverage": [
+    "results/extended_metrics.json"
   ]
 }

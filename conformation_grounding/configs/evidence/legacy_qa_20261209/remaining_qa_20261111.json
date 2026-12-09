@@ -1,0 +1,71 @@
+{
+  "protocol": {
+    "date": "2026-11-11",
+    "model": "Qwen3.5-9B",
+    "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "tasks_separate": true,
+    "conditions": [
+      "single_A",
+      "single_B",
+      "paired",
+      "facts",
+      "swapped",
+      "se3",
+      "sequence",
+      "missing"
+    ],
+    "heavyatom_selection": "From the frozen 506-question/131-group geometry pool, first 32 eligible groups by SHA256, then first changed and first stable question by question-ID SHA256. Frozen before model outputs; 64 questions. This is a heavy-atom contact task on two complete residues, not all-atom pocket discovery.",
+    "gate_selection": "All three newly screened natural-stable questions, two existing gate families. Do not count rigid transformations or duplicate structures as natural stable samples.",
+    "heteromer_selection": "All nine frozen hemoglobin questions and seven processed bovine-insulin A/B questions. Two families; explicitly identify covalent processed chains separately. Counts are families, not chain copies.",
+    "scoring": "Strict JSON and exact enums; invalid/unsupported outputs remain failures. Contact pair correctness, change, and distance/witness correctness separate. Numeric tolerances 0.1 A heavy-atom, 0.5 A gate/CA interface. Score each task and condition separately; family/group bootstrap only when supported by sample size. Sequence and missing-state controls require insufficient evidence, not stable.",
+    "no_labels_in_coordinate_prompts": true,
+    "facts_are_derived_input_ablation": true,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 256,
+    "dtype": "float32",
+    "device": "cpu",
+    "requests": 664,
+    "counts": {
+      "gate": {
+        "questions": 3,
+        "groups": 2
+      },
+      "heavyatom": {
+        "questions": 64,
+        "groups": 32
+      },
+      "heterointerface": {
+        "questions": 16,
+        "groups": 2
+      }
+    }
+  },
+  "packet_lock": {
+    "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "requests_sha256": "eceb546cfee4f3231e1f98bd23b0064f4190fb2a6fd3f17857d03ec55309480f",
+    "runner_sha256": "2ad84d878d06ce58c2a788cb301830da45a9f3080b798ccd9c578e4046f980bb",
+    "protocol_sha256": "f35accba02542de206644382a8bfda229cd7971857e7f9ffd05cbc3313c4bf69",
+    "evaluator_labels_in_packet": false
+  },
+  "runtime": {
+    "results/completion.json": {
+      "job": "20545816",
+      "requests": 664,
+      "actual_files": 664
+    },
+    "results/runtime.json": {
+      "job": "20545816",
+      "device": "cpu",
+      "dtype": "float32",
+      "host": "node0871",
+      "threads": 32,
+      "torch": "2.6.0+cu118",
+      "transformers": "5.19.0",
+      "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "runner_sha256": "2ad84d878d06ce58c2a788cb301830da45a9f3080b798ccd9c578e4046f980bb",
+      "requests_sha256": "eceb546cfee4f3231e1f98bd23b0064f4190fb2a6fd3f17857d03ec55309480f",
+      "max_new_tokens": 256,
+      "batch": 8
+    }
+  }
+}
