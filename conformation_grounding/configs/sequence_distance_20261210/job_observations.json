@@ -4,11 +4,58 @@
   "observed_at_beijing": "2026-12-10 16:38:00",
   "root": "/public/home/hpc8205250602/sequence_controls_20261210",
   "jobs": [
-    {"job": "20730576", "route": "Qwen3.5-9B BF16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
-    {"job": "20730577", "route": "Fold2Reason BF16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
-    {"job": "20730578", "route": "Llama3-8B FP16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
-    {"job": "20730579", "route": "Qwen3.5-27B CPU FP32 distance S", "planned": 54, "observed": 54, "state": "COMPLETED", "exit_code": "0:0", "elapsed_seconds": 3061, "allocated_cpus": 16, "completion_verified_by_remote_monitor": true, "minutes": 360},
-    {"job": "20730580", "route": "Qwen3.5-27B BF16 contact S", "planned": 264, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 180, "updated_minutes": 90}
+    {
+      "job": "20730576",
+      "route": "Qwen3.5-9B BF16 distance S",
+      "planned": 54,
+      "observed": 0,
+      "state": "PENDING",
+      "reason": "Priority",
+      "initial_minutes": 120,
+      "updated_minutes": 30
+    },
+    {
+      "job": "20730577",
+      "route": "Fold2Reason BF16 distance S",
+      "planned": 54,
+      "observed": 0,
+      "state": "PENDING",
+      "reason": "Priority",
+      "initial_minutes": 120,
+      "updated_minutes": 30
+    },
+    {
+      "job": "20730578",
+      "route": "Llama3-8B FP16 distance S",
+      "planned": 54,
+      "observed": 0,
+      "state": "PENDING",
+      "reason": "Priority",
+      "initial_minutes": 120,
+      "updated_minutes": 30
+    },
+    {
+      "job": "20730579",
+      "route": "Qwen3.5-27B CPU FP32 distance S",
+      "planned": 54,
+      "observed": 54,
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 3061,
+      "allocated_cpus": 16,
+      "completion_verified_by_remote_monitor": true,
+      "minutes": 360
+    },
+    {
+      "job": "20730580",
+      "route": "Qwen3.5-27B BF16 contact S",
+      "planned": 264,
+      "observed": 0,
+      "state": "PENDING",
+      "reason": "Priority",
+      "initial_minutes": 180,
+      "updated_minutes": 90
+    }
   ],
   "snapshot": {
     "filename": "sequence_controls_snapshot_20261210T083800784467Z.zip",
@@ -25,11 +72,46 @@
   "new_locally_replayed_responses": 54,
   "remaining_scheduled_responses": 426,
   "queue_recheck": {
-    "observed_at_beijing": "2026-12-10 18:00:54",
-    "source": "Refreshed terminal: date -Iseconds, squeue and monitor.log",
-    "pending_jobs": ["20730576", "20730577", "20730578", "20730580"],
+    "observed_at_beijing": "2026-12-10 19:30:41",
+    "source": "Refreshed SCOW allJobs table in the authenticated browser",
+    "pending_jobs": [
+      "20730576",
+      "20730577",
+      "20730578",
+      "20730580"
+    ],
     "reason": "Priority",
+    "actual_start_times": null,
     "returned_responses": 54,
     "remaining_responses": 426
-  }
+  },
+  "queue_rechecks": [
+    {
+      "observed_at_beijing": "2026-12-10 18:00:54",
+      "source": "Refreshed terminal: date -Iseconds, squeue and monitor.log",
+      "pending_jobs": [
+        "20730576",
+        "20730577",
+        "20730578",
+        "20730580"
+      ],
+      "reason": "Priority",
+      "returned_responses": 54,
+      "remaining_responses": 426
+    },
+    {
+      "observed_at_beijing": "2026-12-10 19:30:41",
+      "source": "Refreshed SCOW allJobs table in the authenticated browser",
+      "pending_jobs": [
+        "20730576",
+        "20730577",
+        "20730578",
+        "20730580"
+      ],
+      "reason": "Priority",
+      "actual_start_times": null,
+      "returned_responses": 54,
+      "remaining_responses": 426
+    }
+  ]
 }
