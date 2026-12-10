@@ -1,0 +1,12 @@
+{
+  "status": "prepared_not_executed",
+  "observed_model_responses": 0,
+  "selected_questions": 54,
+  "current_families": 40,
+  "configurations": 4,
+  "planned_calls": 216,
+  "checks": "all packet hashes, inherited runner/weight-lock bytes, budget invariants, sequence hashes, prompt-only field allowlist and parent mapping passed",
+  "archive": "baselines/packets/sequence_distance_20261210.zip",
+  "archive_sha256": "f76c4e481536e0089439b291c6cadfb8fe901dc26b595454f5eaccf4e6114df0",
+  "archive_bytes": 198384
+}

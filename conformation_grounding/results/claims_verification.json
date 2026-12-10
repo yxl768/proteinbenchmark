@@ -1,7 +1,7 @@
 {
   "success": true,
-  "published_checks": 293,
-  "failure_records": 21531,
+  "published_checks": 601,
+  "failure_records": 22579,
   "checks": [
     {
       "dataset": "contact",
@@ -2669,8 +2669,8 @@
         86,
         59,
         45,
-        57,
-        43
+        54,
+        40
       ]
     },
     {
@@ -2683,7 +2683,7 @@
       ]
     },
     {
-      "metric": "inputs/coverage",
+      "metric": "inputs/historical_coverage",
       "value": [
         21531,
         21495,
@@ -2718,7 +2718,7 @@
       "metric": "Qwen3.5-9B GPU BF16/current_isolation",
       "value": [
         0.0,
-        52.0,
+        49.0,
         16.0,
         1.0
       ]
@@ -2727,8 +2727,8 @@
       "metric": "Fold2Reason GPU BF16/current_isolation",
       "value": [
         2.0,
-        44.0,
-        43.0,
+        41.0,
+        41.0,
         1.0
       ]
     },
@@ -2745,13 +2745,13 @@
       "metric": "Qwen3.5-27B CPU FP32/current_isolation",
       "value": [
         1.0,
-        57.0,
-        57.0,
-        48.0
+        54.0,
+        54.0,
+        45.0
       ]
     },
     {
-      "metric": "E3/table_and_geometry_counts",
+      "metric": "E3/historical_table_and_geometry_counts",
       "value": [
         266,
         110
@@ -2782,7 +2782,7 @@
       ]
     },
     {
-      "metric": "E3/failure_examples",
+      "metric": "E3/historical_failure_examples",
       "value": 178
     },
     {
@@ -2834,15 +2834,3241 @@
       ]
     },
     {
-      "metric": "tools/calls_and_execution_errors",
+      "metric": "tools/historical_calls_and_execution_errors",
       "value": [
         357,
         0
       ]
     },
     {
+      "metric": "tools/current_execution_errors",
+      "value": 0
+    },
+    {
+      "metric": "completion/original_answers",
+      "value": 1048
+    },
+    {
+      "metric": "completion/calibration_answers",
+      "value": 18
+    },
+    {
+      "metric": "completion/functional_coverage",
+      "value": {
+        "questions": 19,
+        "families": 11,
+        "E6_clear_questions": 12,
+        "E6_clear_families": 9
+      }
+    },
+    {
+      "metric": "completion/functional_direction_families",
+      "value": {
+        "increased": 0,
+        "decreased": 2,
+        "stable": 3
+      }
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/all/current_functional_counts",
+      "value": [
+        0.0,
+        5.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/all/current_functional_denominators",
+      "value": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/E6_clear/current_functional_counts",
+      "value": [
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/E6_clear/current_functional_denominators",
+      "value": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/all/current_functional_counts",
+      "value": [
+        0.0,
+        10.0,
+        11.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/all/current_functional_denominators",
+      "value": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/E6_clear/current_functional_counts",
+      "value": [
+        0.0,
+        5.0,
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/E6_clear/current_functional_denominators",
+      "value": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "metric": "Llama3-8B CPU FP32/all/current_functional_counts",
+      "value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Llama3-8B CPU FP32/all/current_functional_denominators",
+      "value": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "metric": "Llama3-8B CPU FP32/E6_clear/current_functional_counts",
+      "value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "Llama3-8B CPU FP32/E6_clear/current_functional_denominators",
+      "value": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/all/current_functional_counts",
+      "value": [
+        0.0,
+        19.0,
+        19.0,
+        9.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/all/current_functional_denominators",
+      "value": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/E6_clear/current_functional_counts",
+      "value": [
+        0.0,
+        12.0,
+        12.0,
+        6.0
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/E6_clear/current_functional_denominators",
+      "value": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "metric": "completion/interface_coverage",
+      "value": {
+        "BSA": {
+          "questions": 7,
+          "families": 4
+        },
+        "interface_angle": {
+          "questions": 20,
+          "families": 3
+        },
+        "interface_count": {
+          "questions": 18,
+          "families": 3
+        }
+      }
+    },
+    {
+      "metric": "completion/current_distance",
+      "value": [
+        54,
+        40
+      ]
+    },
+    {
+      "metric": "completion/strict_fixed_sites",
+      "value": 1081
+    },
+    {
+      "metric": "completion/strict_unique_sites",
+      "value": 1080
+    },
+    {
+      "metric": "completion/strict_unique_chain_pairs",
+      "value": 243
+    },
+    {
+      "metric": "completion/full_joint_graph",
+      "value": [
+        12,
+        4081,
+        1012,
+        15670
+      ]
+    },
+    {
+      "metric": "completion/strict_admitted",
+      "value": 0
+    },
+    {
+      "metric": "completion/visual_requests",
+      "value": 480
+    },
+    {
+      "metric": "completion/visual/V",
+      "value": [
+        64,
+        0.0,
+        0.0,
+        0.0,
+        64
+      ]
+    },
+    {
+      "metric": "completion/visual/C",
+      "value": [
+        64,
+        64.0,
+        19.0,
+        19.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/visual/F",
+      "value": [
+        64,
+        64.0,
+        64.0,
+        46.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/visual/S",
+      "value": [
+        64,
+        45.0,
+        45.0,
+        45.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/visual/N_local",
+      "value": [
+        32,
+        32.0,
+        19.0,
+        19.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/visual/N_outside",
+      "value": [
+        32,
+        32.0,
+        19.0,
+        19.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/visual/N_facts",
+      "value": [
+        32,
+        32.0,
+        32.0,
+        19.0,
+        0
+      ]
+    },
+    {
+      "metric": "completion/natural/N_local/strata",
+      "value": {
+        "absent": {
+          "n": 13,
+          "pair_correct": 0,
+          "triplet_correct": 0
+        },
+        "retained": {
+          "n": 19,
+          "pair_correct": 19,
+          "triplet_correct": 19
+        }
+      }
+    },
+    {
+      "metric": "completion/natural/N_outside/strata",
+      "value": {
+        "absent": {
+          "n": 13,
+          "pair_correct": 0,
+          "triplet_correct": 0
+        },
+        "retained": {
+          "n": 19,
+          "pair_correct": 19,
+          "triplet_correct": 19
+        }
+      }
+    },
+    {
+      "metric": "completion/choice_requests",
+      "value": 512
+    },
+    {
+      "metric": "completion/choice_questions",
+      "value": 64
+    },
+    {
+      "metric": "completion/e6_current_isolation",
+      "value": [
+        64,
+        32,
+        16,
+        32
+      ]
+    },
+    {
+      "metric": "completion/e6_clear/base",
+      "value": [
+        32,
+        11.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/e6_clear/single_state",
+      "value": [
+        96,
+        32.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/e6_clear/paired",
+      "value": [
+        96,
+        31.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/e6_clear/paired_plus_invariance",
+      "value": [
+        96,
+        30.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/e6_clear/paired_plus_evidence",
+      "value": [
+        96,
+        25.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "completion/protocol_clear/base",
+      "value": [
+        5.0,
+        11.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/protocol_clear/single_state",
+      "value": [
+        14.0,
+        32.0,
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/protocol_clear/paired",
+      "value": [
+        9.0,
+        31.0,
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/protocol_clear/paired_plus_invariance",
+      "value": [
+        5.0,
+        30.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "completion/protocol_clear/paired_plus_evidence",
+      "value": [
+        5.0,
+        25.0,
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "metric": "Fold2Reason CPU FP32/confirmation_n_and_gap",
+      "value": [
+        3,
+        93,
+        90
+      ]
+    },
+    {
+      "metric": "Llama3-8B CPU FP32/confirmation_n_and_gap",
+      "value": [
+        3,
+        93,
+        90
+      ]
+    },
+    {
+      "metric": "Qwen3.5-27B CPU FP32/confirmation_n_and_gap",
+      "value": [
+        3,
+        93,
+        90
+      ]
+    },
+    {
+      "metric": "Qwen3.5-9B CPU FP32/confirmation_n_and_gap",
+      "value": [
+        3,
+        93,
+        90
+      ]
+    },
+    {
+      "metric": "visual_contact/answer_prompt_coverage",
+      "value": [
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "metric": "natural_outside/answer_prompt_coverage",
+      "value": [
+        160,
+        160,
+        160
+      ]
+    },
+    {
+      "metric": "visual_choice/answer_prompt_coverage",
+      "value": [
+        512,
+        512,
+        512
+      ]
+    },
+    {
+      "metric": "functional_cinnamomin/answer_prompt_coverage",
+      "value": [
+        56,
+        56,
+        56
+      ]
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 1,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "strict_change_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "evidence_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "metric": "complete_correct",
+      "subset": "all",
+      "correct": 2,
+      "n": 2,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 46,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 64,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 45,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 45,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 45,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 45,
+      "n": 64,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_swapped",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_swapped",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_swapped",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_SE3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_SE3",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_SE3",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_SE3",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_missing_B",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_missing_B",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_missing_B",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_missing_B",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_same_A",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_same_A",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_same_A",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_same_A",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 0,
+      "n": 16,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_local",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_local",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_local",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_local",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_SE3",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_SE3",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_SE3",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_SE3",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_swapped",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_swapped",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 20,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_swapped",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_swapped",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_facts",
+      "metric": "schema_valid",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_facts",
+      "metric": "pair_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_facts",
+      "metric": "triplet_correct",
+      "subset": "all",
+      "correct": 19,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_facts",
+      "metric": "abstention_correct",
+      "subset": "all",
+      "correct": 32,
+      "n": 32,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "free_valid",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 27,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 27,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "free_valid",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 39,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 39,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "free_valid",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 58,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 59,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "free_valid",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "free_correct",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "metric": "restricted_correct",
+      "subset": "all",
+      "correct": 128,
+      "n": 128,
+      "macro_percent": null
+    },
+    {
       "metric": "pocket/intake_eligible",
       "value": 0
+    },
+    {
+      "metric": "delivery/numeric/BSA_matched/GPT-OSS-20B MXFP4/full_atoms/BSA/states_A_B",
+      "value": {
+        "dataset": "BSA_matched",
+        "model": "GPT-OSS-20B MXFP4",
+        "condition": "full_atoms",
+        "task": "BSA",
+        "unit": "angstrom^2",
+        "field": "states_A_B",
+        "responses": 7,
+        "fields": 14,
+        "expected_numeric": 14,
+        "numeric_available": 0,
+        "relative_available": 0,
+        "zero_truth": 0,
+        "MAE": null,
+        "mean_relative_absolute_error": null
+      }
+    },
+    {
+      "metric": "delivery/numeric/BSA_matched/GPT-OSS-20B MXFP4/surface_facts/BSA/states_A_B",
+      "value": {
+        "dataset": "BSA_matched",
+        "model": "GPT-OSS-20B MXFP4",
+        "condition": "surface_facts",
+        "task": "BSA",
+        "unit": "angstrom^2",
+        "field": "states_A_B",
+        "responses": 7,
+        "fields": 14,
+        "expected_numeric": 14,
+        "numeric_available": 10,
+        "relative_available": 10,
+        "zero_truth": 0,
+        "MAE": 1.0007199140425598,
+        "mean_relative_absolute_error": 0.0005652841071957655
+      }
+    },
+    {
+      "metric": "delivery/numeric/interface_matched/Qwen3.5-9B CPU FP32/coordinates/interface_angle/states_A_B",
+      "value": {
+        "dataset": "interface_matched",
+        "model": "Qwen3.5-9B CPU FP32",
+        "condition": "coordinates",
+        "task": "interface_angle",
+        "unit": "degree",
+        "field": "states_A_B",
+        "responses": 20,
+        "fields": 40,
+        "expected_numeric": 40,
+        "numeric_available": 29,
+        "relative_available": 29,
+        "zero_truth": 0,
+        "MAE": 65.87004325645503,
+        "mean_relative_absolute_error": 0.9148201019402793
+      }
+    },
+    {
+      "metric": "delivery/numeric/interface_matched/Qwen3.5-9B CPU FP32/coordinates/interface_count/states_A_B",
+      "value": {
+        "dataset": "interface_matched",
+        "model": "Qwen3.5-9B CPU FP32",
+        "condition": "coordinates",
+        "task": "interface_count",
+        "unit": "count",
+        "field": "states_A_B",
+        "responses": 18,
+        "fields": 36,
+        "expected_numeric": 36,
+        "numeric_available": 36,
+        "relative_available": 29,
+        "zero_truth": 7,
+        "MAE": 2.0277777777777777,
+        "mean_relative_absolute_error": 0.7241379310344828
+      }
+    },
+    {
+      "metric": "delivery/numeric/interface_matched/Qwen3.5-9B CPU FP32/facts/interface_angle/states_A_B",
+      "value": {
+        "dataset": "interface_matched",
+        "model": "Qwen3.5-9B CPU FP32",
+        "condition": "facts",
+        "task": "interface_angle",
+        "unit": "degree",
+        "field": "states_A_B",
+        "responses": 20,
+        "fields": 40,
+        "expected_numeric": 40,
+        "numeric_available": 38,
+        "relative_available": 38,
+        "zero_truth": 0,
+        "MAE": 2.442812040134126e-07,
+        "mean_relative_absolute_error": 4.258086165088798e-09
+      }
+    },
+    {
+      "metric": "delivery/numeric/interface_matched/Qwen3.5-9B CPU FP32/facts/interface_count/states_A_B",
+      "value": {
+        "dataset": "interface_matched",
+        "model": "Qwen3.5-9B CPU FP32",
+        "condition": "facts",
+        "task": "interface_count",
+        "unit": "count",
+        "field": "states_A_B",
+        "responses": 18,
+        "fields": 36,
+        "expected_numeric": 36,
+        "numeric_available": 36,
+        "relative_available": 29,
+        "zero_truth": 7,
+        "MAE": 2.25,
+        "mean_relative_absolute_error": 0.43103448275862066
+      }
+    },
+    {
+      "metric": "delivery/numeric/pocket_ppt/fixed_13_configurations/facts/pocket_volume/states_A_B",
+      "value": {
+        "dataset": "pocket_ppt",
+        "model": "fixed_13_configurations",
+        "condition": "facts",
+        "task": "pocket_volume",
+        "unit": "angstrom^3",
+        "field": "states_A_B",
+        "responses": 13,
+        "fields": 26,
+        "expected_numeric": 26,
+        "numeric_available": 26,
+        "relative_available": 26,
+        "zero_truth": 0,
+        "MAE": 0.0,
+        "mean_relative_absolute_error": 0.0
+      }
+    },
+    {
+      "metric": "delivery/numeric/pocket_ppt/fixed_13_configurations/full_atoms/pocket_volume/states_A_B",
+      "value": {
+        "dataset": "pocket_ppt",
+        "model": "fixed_13_configurations",
+        "condition": "full_atoms",
+        "task": "pocket_volume",
+        "unit": "angstrom^3",
+        "field": "states_A_B",
+        "responses": 13,
+        "fields": 26,
+        "expected_numeric": 26,
+        "numeric_available": 0,
+        "relative_available": 0,
+        "zero_truth": 0,
+        "MAE": null,
+        "mean_relative_absolute_error": null
+      }
+    },
+    {
+      "metric": "delivery/numeric/pocket_prpp/fixed_13_configurations/facts/pocket_volume/states_A_B",
+      "value": {
+        "dataset": "pocket_prpp",
+        "model": "fixed_13_configurations",
+        "condition": "facts",
+        "task": "pocket_volume",
+        "unit": "angstrom^3",
+        "field": "states_A_B",
+        "responses": 13,
+        "fields": 26,
+        "expected_numeric": 26,
+        "numeric_available": 26,
+        "relative_available": 26,
+        "zero_truth": 0,
+        "MAE": 0.0,
+        "mean_relative_absolute_error": 0.0
+      }
+    },
+    {
+      "metric": "delivery/numeric/pocket_prpp/fixed_13_configurations/full_atoms/pocket_volume/states_A_B",
+      "value": {
+        "dataset": "pocket_prpp",
+        "model": "fixed_13_configurations",
+        "condition": "full_atoms",
+        "task": "pocket_volume",
+        "unit": "angstrom^3",
+        "field": "states_A_B",
+        "responses": 13,
+        "fields": 26,
+        "expected_numeric": 26,
+        "numeric_available": 0,
+        "relative_available": 0,
+        "zero_truth": 0,
+        "MAE": null,
+        "mean_relative_absolute_error": null
+      }
+    },
+    {
+      "metric": "delivery/cost/functional_cinnamomin/Qwen3.5-27B CPU FP32/agent",
+      "value": {
+        "dataset": "functional_cinnamomin",
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "agent",
+        "endpoint": "complete_correct",
+        "unit": "request",
+        "responses": 2,
+        "n": 2,
+        "success": 0,
+        "totals": {
+          "input_tokens": 768.0,
+          "output_tokens": 182.0,
+          "total_tokens": 950.0,
+          "model_calls": 2.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "coverage": {
+          "input_tokens": 2,
+          "output_tokens": 2,
+          "total_tokens": 2,
+          "model_calls": 2,
+          "tool_calls": 2,
+          "seconds": 0
+        },
+        "per_success": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "model_calls": null,
+          "tool_calls": null,
+          "seconds": null
+        },
+        "seconds_methods": []
+      }
+    },
+    {
+      "metric": "delivery/cost/functional_cinnamomin/Qwen3.5-27B CPU FP32/facts",
+      "value": {
+        "dataset": "functional_cinnamomin",
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "facts",
+        "endpoint": "complete_correct",
+        "unit": "request",
+        "responses": 2,
+        "n": 2,
+        "success": 2,
+        "totals": {
+          "input_tokens": 542.0,
+          "output_tokens": 202.0,
+          "total_tokens": 744.0,
+          "model_calls": 2.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "coverage": {
+          "input_tokens": 2,
+          "output_tokens": 2,
+          "total_tokens": 2,
+          "model_calls": 2,
+          "tool_calls": 2,
+          "seconds": 0
+        },
+        "per_success": {
+          "input_tokens": 271.0,
+          "output_tokens": 101.0,
+          "total_tokens": 372.0,
+          "model_calls": 1.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "seconds_methods": []
+      }
+    },
+    {
+      "metric": "delivery/cost/functional_cinnamomin/Qwen3.5-27B CPU FP32/fixed_tools",
+      "value": {
+        "dataset": "functional_cinnamomin",
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "fixed_tools",
+        "endpoint": "complete_correct",
+        "unit": "request",
+        "responses": 2,
+        "n": 2,
+        "success": 2,
+        "totals": {
+          "input_tokens": 586.0,
+          "output_tokens": 202.0,
+          "total_tokens": 788.0,
+          "model_calls": 2.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "coverage": {
+          "input_tokens": 2,
+          "output_tokens": 2,
+          "total_tokens": 2,
+          "model_calls": 2,
+          "tool_calls": 2,
+          "seconds": 0
+        },
+        "per_success": {
+          "input_tokens": 293.0,
+          "output_tokens": 101.0,
+          "total_tokens": 394.0,
+          "model_calls": 1.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "seconds_methods": []
+      }
+    },
+    {
+      "metric": "delivery/cost/functional_cinnamomin/Qwen3.5-27B CPU FP32/paired",
+      "value": {
+        "dataset": "functional_cinnamomin",
+        "model": "Qwen3.5-27B CPU FP32",
+        "condition": "paired",
+        "endpoint": "complete_correct",
+        "unit": "request",
+        "responses": 2,
+        "n": 2,
+        "success": 0,
+        "totals": {
+          "input_tokens": 658.0,
+          "output_tokens": 174.0,
+          "total_tokens": 832.0,
+          "model_calls": 2.0,
+          "tool_calls": 0.0,
+          "seconds": null
+        },
+        "coverage": {
+          "input_tokens": 2,
+          "output_tokens": 2,
+          "total_tokens": 2,
+          "model_calls": 2,
+          "tool_calls": 2,
+          "seconds": 0
+        },
+        "per_success": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "model_calls": null,
+          "tool_calls": null,
+          "seconds": null
+        },
+        "seconds_methods": []
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_contact/Qwen3.5-9B full conditional CPU FP32/C",
+      "value": {
+        "dataset": "visual_contact",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "C",
+        "endpoint": "triplet_correct",
+        "unit": "request",
+        "responses": 64,
+        "n": 64,
+        "success": 19,
+        "totals": {
+          "input_tokens": 48345.0,
+          "output_tokens": 2626.0,
+          "total_tokens": 50971.0,
+          "model_calls": 64.0,
+          "tool_calls": null,
+          "seconds": 4105.868815422058
+        },
+        "coverage": {
+          "input_tokens": 64,
+          "output_tokens": 64,
+          "total_tokens": 64,
+          "model_calls": 64,
+          "tool_calls": 0,
+          "seconds": 64
+        },
+        "per_success": {
+          "input_tokens": 2544.4736842105262,
+          "output_tokens": 138.21052631578948,
+          "total_tokens": 2682.684210526316,
+          "model_calls": 3.3684210526315788,
+          "tool_calls": null,
+          "seconds": 216.0983587064241
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_contact/Qwen3.5-9B full conditional CPU FP32/F",
+      "value": {
+        "dataset": "visual_contact",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "F",
+        "endpoint": "triplet_correct",
+        "unit": "request",
+        "responses": 64,
+        "n": 64,
+        "success": 46,
+        "totals": {
+          "input_tokens": 16203.0,
+          "output_tokens": 2671.0,
+          "total_tokens": 18874.0,
+          "model_calls": 64.0,
+          "tool_calls": null,
+          "seconds": 4081.2149168252945
+        },
+        "coverage": {
+          "input_tokens": 64,
+          "output_tokens": 64,
+          "total_tokens": 64,
+          "model_calls": 64,
+          "tool_calls": 0,
+          "seconds": 64
+        },
+        "per_success": {
+          "input_tokens": 352.2391304347826,
+          "output_tokens": 58.06521739130435,
+          "total_tokens": 410.30434782608694,
+          "model_calls": 1.391304347826087,
+          "tool_calls": null,
+          "seconds": 88.72206340924554
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_contact/Qwen3.5-9B full conditional CPU FP32/S",
+      "value": {
+        "dataset": "visual_contact",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "S",
+        "endpoint": "triplet_correct",
+        "unit": "request",
+        "responses": 64,
+        "n": 64,
+        "success": 45,
+        "totals": {
+          "input_tokens": 21346.0,
+          "output_tokens": 2463.0,
+          "total_tokens": 23809.0,
+          "model_calls": 64.0,
+          "tool_calls": null,
+          "seconds": 4141.077241182327
+        },
+        "coverage": {
+          "input_tokens": 64,
+          "output_tokens": 64,
+          "total_tokens": 64,
+          "model_calls": 64,
+          "tool_calls": 0,
+          "seconds": 64
+        },
+        "per_success": {
+          "input_tokens": 474.35555555555555,
+          "output_tokens": 54.733333333333334,
+          "total_tokens": 529.0888888888888,
+          "model_calls": 1.4222222222222223,
+          "tool_calls": null,
+          "seconds": 92.0239386929406
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_contact/Qwen3.5-9B full conditional CPU FP32/V",
+      "value": {
+        "dataset": "visual_contact",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "V",
+        "endpoint": "triplet_correct",
+        "unit": "request",
+        "responses": 64,
+        "n": 64,
+        "success": 0,
+        "totals": {
+          "input_tokens": 56510.0,
+          "output_tokens": 8192.0,
+          "total_tokens": 64702.0,
+          "model_calls": 64.0,
+          "tool_calls": null,
+          "seconds": 4141.077241182327
+        },
+        "coverage": {
+          "input_tokens": 64,
+          "output_tokens": 64,
+          "total_tokens": 64,
+          "model_calls": 64,
+          "tool_calls": 0,
+          "seconds": 64
+        },
+        "per_success": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "model_calls": null,
+          "tool_calls": null,
+          "seconds": null
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_choice/Qwen3.5-9B full conditional CPU FP32/C",
+      "value": {
+        "dataset": "visual_choice",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "C",
+        "endpoint": "free_correct",
+        "unit": "request",
+        "responses": 128,
+        "n": 128,
+        "success": 27,
+        "totals": {
+          "input_tokens": 98226.0,
+          "output_tokens": 128.0,
+          "total_tokens": 98354.0,
+          "model_calls": 128.0,
+          "tool_calls": null,
+          "seconds": 2016.960082769394
+        },
+        "coverage": {
+          "input_tokens": 128,
+          "output_tokens": 128,
+          "total_tokens": 128,
+          "model_calls": 128,
+          "tool_calls": 0,
+          "seconds": 128
+        },
+        "per_success": {
+          "input_tokens": 3638.0,
+          "output_tokens": 4.7407407407407405,
+          "total_tokens": 3642.740740740741,
+          "model_calls": 4.7407407407407405,
+          "tool_calls": null,
+          "seconds": 74.70222528775533
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_choice/Qwen3.5-9B full conditional CPU FP32/F",
+      "value": {
+        "dataset": "visual_choice",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "F",
+        "endpoint": "free_correct",
+        "unit": "request",
+        "responses": 128,
+        "n": 128,
+        "success": 58,
+        "totals": {
+          "input_tokens": 33942.0,
+          "output_tokens": 128.0,
+          "total_tokens": 34070.0,
+          "model_calls": 128.0,
+          "tool_calls": null,
+          "seconds": 726.3237748146057
+        },
+        "coverage": {
+          "input_tokens": 128,
+          "output_tokens": 128,
+          "total_tokens": 128,
+          "model_calls": 128,
+          "tool_calls": 0,
+          "seconds": 128
+        },
+        "per_success": {
+          "input_tokens": 585.2068965517242,
+          "output_tokens": 2.206896551724138,
+          "total_tokens": 587.4137931034483,
+          "model_calls": 2.206896551724138,
+          "tool_calls": null,
+          "seconds": 12.522823703700098
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_choice/Qwen3.5-9B full conditional CPU FP32/S",
+      "value": {
+        "dataset": "visual_choice",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "S",
+        "endpoint": "free_correct",
+        "unit": "request",
+        "responses": 128,
+        "n": 128,
+        "success": 128,
+        "totals": {
+          "input_tokens": 44228.0,
+          "output_tokens": 128.0,
+          "total_tokens": 44356.0,
+          "model_calls": 128.0,
+          "tool_calls": null,
+          "seconds": 726.3237748146057
+        },
+        "coverage": {
+          "input_tokens": 128,
+          "output_tokens": 128,
+          "total_tokens": 128,
+          "model_calls": 128,
+          "tool_calls": 0,
+          "seconds": 128
+        },
+        "per_success": {
+          "input_tokens": 345.53125,
+          "output_tokens": 1.0,
+          "total_tokens": 346.53125,
+          "model_calls": 1.0,
+          "tool_calls": null,
+          "seconds": 5.674404490739107
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/cost/visual_choice/Qwen3.5-9B full conditional CPU FP32/V",
+      "value": {
+        "dataset": "visual_choice",
+        "model": "Qwen3.5-9B full conditional CPU FP32",
+        "condition": "V",
+        "endpoint": "free_correct",
+        "unit": "request",
+        "responses": 128,
+        "n": 128,
+        "success": 39,
+        "totals": {
+          "input_tokens": 114684.0,
+          "output_tokens": 128.0,
+          "total_tokens": 114812.0,
+          "model_calls": 128.0,
+          "tool_calls": null,
+          "seconds": 2016.960082769394
+        },
+        "coverage": {
+          "input_tokens": 128,
+          "output_tokens": 128,
+          "total_tokens": 128,
+          "model_calls": 128,
+          "tool_calls": 0,
+          "seconds": 128
+        },
+        "per_success": {
+          "input_tokens": 2940.6153846153848,
+          "output_tokens": 3.282051282051282,
+          "total_tokens": 2943.897435897436,
+          "model_calls": 3.282051282051282,
+          "tool_calls": null,
+          "seconds": 51.716925199215225
+        },
+        "seconds_methods": [
+          "batch_wall_seconds_equal_share"
+        ]
+      }
+    },
+    {
+      "metric": "delivery/numeric_fields",
+      "value": 1257
+    },
+    {
+      "metric": "delivery/cost_coverage",
+      "value": [
+        22579,
+        513,
+        248
+      ]
+    },
+    {
+      "metric": "delivery/PRPP_thresholds",
+      "value": {
+        "(40, 0.15)": true,
+        "(50, 0.2)": true,
+        "(60, 0.25)": false
+      }
+    },
+    {
+      "metric": "delivery/allocated_CPU_seconds",
+      "value": 538408
+    },
+    {
+      "metric": "delivery/AI_review_coverage",
+      "value": [
+        170,
+        335,
+        9,
+        13,
+        8
+      ]
+    },
+    {
+      "metric": "delivery/historical_27B",
+      "value": [
+        128,
+        23,
+        11
+      ]
+    },
+    {
+      "metric": "delivery/historical_9B",
+      "value": "recovered_historical_preflight_chain"
+    },
+    {
+      "metric": "delivery/9B_checkpoint_files",
+      "value": [
+        13,
+        4
+      ]
+    },
+    {
+      "metric": "delivery/9B_original_answer_matches",
+      "value": 4012
+    },
+    {
+      "metric": "delivery/9B_prompt_and_cache_identities",
+      "value": 4012
+    },
+    {
+      "metric": "delivery/9B_historical_job",
+      "value": "20458916"
+    },
+    {
+      "metric": "delivery/9B_provenance_checks",
+      "value": 44
+    },
+    {
+      "metric": "delivery/9B_checkpoint_identity",
+      "value": "452f94126f5fab63f3b623c2bf3781e30600740d8b733b5f622ed618332ea46e"
+    },
+    {
+      "metric": "delivery/9B_added_model_answers",
+      "value": 0
+    },
+    {
+      "metric": "plan/common_probe_estimates",
+      "value": 42
+    },
+    {
+      "metric": "plan/common_probe_questions",
+      "value": 1991
+    },
+    {
+      "metric": "plan/common_qa_questions",
+      "value": 146
+    },
+    {
+      "metric": "plan/common_146/Qwen3.5-9B BF16",
+      "value": [
+        48,
+        146,
+        12
+      ]
+    },
+    {
+      "metric": "plan/common_146/Qwen3.5-27B BF16",
+      "value": [
+        51,
+        146,
+        12
+      ]
+    },
+    {
+      "metric": "plan/common_146/GPT-OSS-20B MXFP4",
+      "value": [
+        113,
+        146,
+        12
+      ]
+    },
+    {
+      "metric": "plan/common_146/Prot2Chat FP32",
+      "value": [
+        0,
+        146,
+        12
+      ]
+    },
+    {
+      "metric": "plan/answer_disposition_coverage",
+      "value": [
+        22633,
+        30
+      ]
+    },
+    {
+      "metric": "plan/answer_disposition_counts",
+      "value": {
+        "valid_answer": 16884,
+        "abstention": 730,
+        "technical_failure": 5019
+      }
+    },
+    {
+      "metric": "plan/confirmation_contrasts",
+      "value": 21
+    },
+    {
+      "metric": "plan/confirmation_counts",
+      "value": {
+        "functional": 3,
+        "strict_pocket": 0,
+        "BSA": 1,
+        "interface_angle": 1,
+        "interface_count": 1
+      }
+    },
+    {
+      "metric": "plan/old_pool_unmeasured",
+      "value": 0
+    },
+    {
+      "metric": "plan/old_pool_ready_unrun",
+      "value": 0
+    },
+    {
+      "metric": "plan/probe_current_isolation",
+      "value": [
+        1284,
+        143,
+        127
+      ]
+    },
+    {
+      "metric": "plan/probe_current_overlap",
+      "value": [
+        722,
+        80,
+        2
+      ]
+    },
+    {
+      "metric": "plan/probe_isolated_common_support",
+      "value": 1269
+    },
+    {
+      "metric": "plan/probe_mapping_and_score_rows",
+      "value": [
+        2006,
+        168
+      ]
+    },
+    {
+      "metric": "plan/probe_historical_overlap",
+      "value": 0
+    },
+    {
+      "metric": "plan/probe_frozen_heads",
+      "value": [
+        606,
+        28,
+        0
+      ]
+    },
+    {
+      "metric": "plan/probe_isolated_changed/esm3",
+      "value": [
+        37.87,
+        31.84,
+        43.95
+      ]
+    },
+    {
+      "metric": "plan/probe_isolated_changed/dplm2_tokenizer",
+      "value": [
+        39.84,
+        33.88,
+        45.96
+      ]
+    },
+    {
+      "metric": "plan/visual_information_review",
+      "value": [
+        128,
+        64,
+        16,
+        0
+      ]
+    },
+    {
+      "metric": "plan/visual_information_images",
+      "value": [
+        112,
+        64,
+        32,
+        4
+      ]
+    },
+    {
+      "metric": "plan/visual_information_linked_choices",
+      "value": [
+        128,
+        64
+      ]
+    },
+    {
+      "metric": "plan/visual_information_retained_denominator",
+      "value": 64
+    },
+    {
+      "metric": "plan/sequence_expected_responses",
+      "value": 480
+    },
+    {
+      "metric": "plan/sequence_combined_response_count",
+      "value": 22633
+    },
+    {
+      "metric": "plan/sequence_imported_response_count",
+      "value": [
+        54,
+        54
+      ]
+    },
+    {
+      "metric": "plan/sequence_archive_members",
+      "value": 214
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_refusal",
+      "value": [
+        54,
+        54,
+        40
+      ]
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_technical_failures",
+      "value": 0
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_family_refusal",
+      "value": [
+        40,
+        40
+      ]
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_family_interval",
+      "value": [
+        91.24,
+        100.0
+      ]
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_tokens",
+      "value": {
+        "input_tokens": 34520,
+        "output_tokens": 1890
+      }
+    },
+    {
+      "metric": "plan/sequence_27B_CPU_resources",
+      "value": [
+        48976,
+        0
+      ]
+    },
+    {
+      "metric": "plan/sequence_observed_remote_counts",
+      "value": [
+        54,
+        426
+      ]
+    },
+    {
+      "metric": "plan/sequence_snapshot_hash",
+      "value": "25078253f37e95641a7b36474f3a28579d558f97aa70fc2eac5d9080e3d9c864"
     }
   ]
 }

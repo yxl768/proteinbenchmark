@@ -55,11 +55,11 @@
     }
   },
   "current_joint_graph": {
-    "sha256": "6f5409b0415c885d8a113a59ecff372bf1001d37a09a371c47b906f147a8b270",
+    "sha256": "7e5de92b88783cdb3c1080ac9499f2d0842e56bfefbf4461cb48e48cff703f60",
     "isolated_nominees": 71,
-    "clear_nominees": 69,
-    "clear_primary": 57,
-    "clear_primary_groups": 43,
+    "clear_nominees": 66,
+    "clear_primary": 54,
+    "clear_primary_groups": 40,
     "records": [
       {
         "question_id": "DXd36ae72b91567a27e03f",
@@ -78,6 +78,7 @@
         "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
         "group": "family/10e5bb65b4ed9e7b0e16",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_strict_pocket"
         ],
         "E6_clear": true,
@@ -89,6 +90,7 @@
         "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
         "group": "family/10e5bb65b4ed9e7b0e16",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_strict_pocket"
         ],
         "E6_clear": true,
@@ -100,6 +102,7 @@
         "original_group": "distance_family/10e5bb65b4ed9e7b0e16",
         "group": "family/10e5bb65b4ed9e7b0e16",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_strict_pocket"
         ],
         "E6_clear": true,
@@ -198,8 +201,10 @@
         "question_id": "DX90e9c0987ec4498fe836",
         "sequence_sha256": "9c33dda36b30cd49543a0c00e9d19734c863f4485b0e6d2658a5a907e9a17fe3",
         "original_group": "distance_family/0fab3c1393eb9e801737",
-        "group": "family/0fab3c1393eb9e801737",
-        "roles": [],
+        "group": "family/0ddf27dcd4b56321ccad",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -208,7 +213,9 @@
         "sequence_sha256": "391fcc41eaf4eb65b3ddf004e085cc33e52492980a8e9f95d021c9fae407de4e",
         "original_group": "distance_family/391fcc41eaf4eb65b3dd",
         "group": "family/391fcc41eaf4eb65b3dd",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -238,8 +245,10 @@
         "question_id": "DX590670a303f222310b2c",
         "sequence_sha256": "932a9a2ed2adb912817402aa49cb2d1d59ddc4a9fa579f7e0b9ddd2ac3f08099",
         "original_group": "distance_family/932a9a2ed2adb9128174",
-        "group": "family/932a9a2ed2adb9128174",
-        "roles": [],
+        "group": "family/26e9aa56b1d7f92614d6",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -247,8 +256,10 @@
         "question_id": "DXea80f22241e26e054c76",
         "sequence_sha256": "932a9a2ed2adb912817402aa49cb2d1d59ddc4a9fa579f7e0b9ddd2ac3f08099",
         "original_group": "distance_family/932a9a2ed2adb9128174",
-        "group": "family/932a9a2ed2adb9128174",
-        "roles": [],
+        "group": "family/26e9aa56b1d7f92614d6",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -257,7 +268,9 @@
         "sequence_sha256": "1fbbcfa41ab567612e998e69a25d8b371e84eecb14f72fecf49ff9309a3bb83d",
         "original_group": "distance_family/183289e78e5238eba854",
         "group": "family/183289e78e5238eba854",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -265,9 +278,17 @@
         "question_id": "DX2ed95c61a462f54be444",
         "sequence_sha256": "3e8156f9d98d94b084aa4c995857d4b587aedf568c6afb2a31b865640c14d80e",
         "original_group": "distance_family/3e8156f9d98d94b084aa",
-        "group": "family/3e8156f9d98d94b084aa",
-        "roles": [],
-        "E6_clear": true,
+        "group": "family/0011323ab35876968dda",
+        "roles": [
+          "E6_train",
+          "E6_validation",
+          "historical_aperture",
+          "historical_pocket_exposure",
+          "pilot_composition",
+          "pilot_functional",
+          "pilot_interface"
+        ],
+        "E6_clear": false,
         "original_primary": true
       },
       {
@@ -302,7 +323,9 @@
         "sequence_sha256": "cb7ea32a917709b7540cab6af0cfb315b242bf4d053d88c56310788296d9934f",
         "original_group": "distance_family/cb7ea32a917709b7540c",
         "group": "family/cb7ea32a917709b7540c",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -312,6 +335,7 @@
         "original_group": "distance_family/0ab26055c4972af3b2bc",
         "group": "family/0ab26055c4972af3b2bc",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_functional"
         ],
         "E6_clear": true,
@@ -323,6 +347,7 @@
         "original_group": "distance_family/0ab26055c4972af3b2bc",
         "group": "family/0ab26055c4972af3b2bc",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_functional"
         ],
         "E6_clear": true,
@@ -333,7 +358,9 @@
         "sequence_sha256": "7901acf1a6c965ef103ac403456e2f849f9bda68091593a8da2bcfa2ab91d255",
         "original_group": "distance_family/7901acf1a6c965ef103a",
         "group": "family/7901acf1a6c965ef103a",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -342,7 +369,9 @@
         "sequence_sha256": "7901acf1a6c965ef103ac403456e2f849f9bda68091593a8da2bcfa2ab91d255",
         "original_group": "distance_family/7901acf1a6c965ef103a",
         "group": "family/7901acf1a6c965ef103a",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -407,7 +436,9 @@
         "sequence_sha256": "d1fc8513329b5372ab2b2bc964a289e377dbdc59957a6f400da365c24a2e5ea9",
         "original_group": "distance_family/d1fc8513329b5372ab2b",
         "group": "family/d1fc8513329b5372ab2b",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -442,7 +473,9 @@
         "sequence_sha256": "9662f99828bb05bf6f36d8b1f656ea62bec155aa743e665309bc7d2392a7ca12",
         "original_group": "distance_family/9662f99828bb05bf6f36",
         "group": "family/9662f99828bb05bf6f36",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -495,8 +528,10 @@
         "question_id": "DXdc23685e2e6d7ef1ebd0",
         "sequence_sha256": "3fdb0ecddf682ea329409cbd65f1023ab86b89d3649887fc5fd63ee07a63f307",
         "original_group": "distance_family/3fdb0ecddf682ea32940",
-        "group": "family/3fdb0ecddf682ea32940",
-        "roles": [],
+        "group": "family/2d8c576f5912ae8d5e23",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -504,8 +539,10 @@
         "question_id": "DX0be51c33c7931a92f220",
         "sequence_sha256": "7e29d58baf7d33676c70f8971457e724e07e0270df4c9e083de874f408e19694",
         "original_group": "distance_family/3fdb0ecddf682ea32940",
-        "group": "family/3fdb0ecddf682ea32940",
-        "roles": [],
+        "group": "family/2d8c576f5912ae8d5e23",
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -525,7 +562,9 @@
         "sequence_sha256": "16c002c1ec20819d8c056797ef2e30d460ea1708f2969b6a282034e7edd33e27",
         "original_group": "distance_family/16c002c1ec20819d8c05",
         "group": "family/16c002c1ec20819d8c05",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -563,7 +602,9 @@
         "sequence_sha256": "584f2cad7947dd24fdb541aaddfafbf252f3f143d7a9498b92e76c71ef8f8b27",
         "original_group": "distance_family/0049daab308b3dbb0399",
         "group": "family/0049daab308b3dbb0399",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": false
       },
@@ -572,7 +613,9 @@
         "sequence_sha256": "f96d68611963bbe91623d2b0207fd7ba6f6e2b32c326540418fe938f4c49d0d1",
         "original_group": "distance_family/0049daab308b3dbb0399",
         "group": "family/0049daab308b3dbb0399",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -607,8 +650,9 @@
         "question_id": "DX2ac5db03a3be2a2424e1",
         "sequence_sha256": "e84fdb628b89192d29067d58e0a3a2365b8f576bc9711a9a325b4b349afc5b93",
         "original_group": "distance_family/e84fdb628b89192d2906",
-        "group": "family/70bae12827da2f2c07b6",
+        "group": "family/0e2674b0c05c246afdf1",
         "roles": [
+          "historical_pocket_exposure",
           "pilot_interface"
         ],
         "E6_clear": true,
@@ -681,12 +725,17 @@
         "question_id": "DX4b90b772890615699a4e",
         "sequence_sha256": "7d003d4329ca260a410cf57a4a8259e864294c41b8179adc565f3265a84632eb",
         "original_group": "distance_family/7d003d4329ca260a410c",
-        "group": "family/49266a30a2e1f8c66b7f",
+        "group": "family/0011323ab35876968dda",
         "roles": [
+          "E6_train",
+          "E6_validation",
+          "historical_aperture",
           "historical_pocket_exposure",
-          "pilot_functional"
+          "pilot_composition",
+          "pilot_functional",
+          "pilot_interface"
         ],
-        "E6_clear": true,
+        "E6_clear": false,
         "original_primary": true
       },
       {
@@ -694,7 +743,9 @@
         "sequence_sha256": "3e423732490cd6baa72e5cfea1826d774302a7764feb7b96bc87ca337024dcb0",
         "original_group": "distance_family/0b77930f7cc4a6ff8c9c",
         "group": "family/0b77930f7cc4a6ff8c9c",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -703,7 +754,9 @@
         "sequence_sha256": "3e423732490cd6baa72e5cfea1826d774302a7764feb7b96bc87ca337024dcb0",
         "original_group": "distance_family/0b77930f7cc4a6ff8c9c",
         "group": "family/0b77930f7cc4a6ff8c9c",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -730,7 +783,9 @@
         "sequence_sha256": "bf55b780c3cc0327f50bf92aa7f4ed4a0385fc1bda13e4fd6036cf446243dabc",
         "original_group": "distance_family/bf55b780c3cc0327f50b",
         "group": "family/bf55b780c3cc0327f50b",
-        "roles": [],
+        "roles": [
+          "historical_pocket_exposure"
+        ],
         "E6_clear": true,
         "original_primary": true
       },
@@ -738,11 +793,17 @@
         "question_id": "DX23958b77bb60e3232182",
         "sequence_sha256": "6373b6705e7be21e7850774e1e4c2d7e04f6f91654c28e2ebe893b5ac750b06b",
         "original_group": "distance_family/02042d76d2a193a76e83",
-        "group": "family/02042d76d2a193a76e83",
+        "group": "family/0011323ab35876968dda",
         "roles": [
+          "E6_train",
+          "E6_validation",
+          "historical_aperture",
+          "historical_pocket_exposure",
+          "pilot_composition",
+          "pilot_functional",
           "pilot_interface"
         ],
-        "E6_clear": true,
+        "E6_clear": false,
         "original_primary": true
       }
     ],
@@ -751,14 +812,14 @@
         "model": "Fold2Reason GPU BF16",
         "condition": "paired",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 2.0,
-          "micro": 0.03508771929824561,
-          "macro": 0.01937984496124031,
+          "micro": 0.037037037037037035,
+          "macro": 0.020833333333333332,
           "ci95": [
             0.0,
-            0.050387596899224806
+            0.05416666666666666
           ]
         }
       },
@@ -766,14 +827,14 @@
         "model": "Fold2Reason GPU BF16",
         "condition": "facts",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 44.0,
-          "micro": 0.7719298245614035,
-          "macro": 0.7906976744186046,
+          "n": 54,
+          "groups": 40,
+          "sum": 41.0,
+          "micro": 0.7592592592592593,
+          "macro": 0.775,
           "ci95": [
-            0.6782945736434108,
-            0.8914728682170543
+            0.6541666666666666,
+            0.8833333333333332
           ]
         }
       },
@@ -781,14 +842,14 @@
         "model": "Fold2Reason GPU BF16",
         "condition": "fixed_tools",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 43.0,
-          "micro": 0.7543859649122807,
-          "macro": 0.7674418604651163,
+          "n": 54,
+          "groups": 40,
+          "sum": 41.0,
+          "micro": 0.7592592592592593,
+          "macro": 0.775,
           "ci95": [
-            0.6511627906976744,
-            0.872093023255814
+            0.6541666666666666,
+            0.8833333333333332
           ]
         }
       },
@@ -796,14 +857,14 @@
         "model": "Fold2Reason GPU BF16",
         "condition": "agent",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 1.0,
-          "micro": 0.017543859649122806,
-          "macro": 0.011627906976744186,
+          "micro": 0.018518518518518517,
+          "macro": 0.0125,
           "ci95": [
             0.0,
-            0.03488372093023256
+            0.0375
           ]
         }
       },
@@ -811,8 +872,8 @@
         "model": "Llama3-8B GPU FP16",
         "condition": "paired",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,
@@ -826,8 +887,8 @@
         "model": "Llama3-8B GPU FP16",
         "condition": "facts",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,
@@ -841,8 +902,8 @@
         "model": "Llama3-8B GPU FP16",
         "condition": "fixed_tools",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,
@@ -856,8 +917,8 @@
         "model": "Llama3-8B GPU FP16",
         "condition": "agent",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,
@@ -871,14 +932,14 @@
         "model": "Qwen3.5-27B CPU FP32",
         "condition": "paired",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 1.0,
-          "micro": 0.017543859649122806,
-          "macro": 0.023255813953488372,
+          "micro": 0.018518518518518517,
+          "macro": 0.025,
           "ci95": [
             0.0,
-            0.06976744186046512
+            0.075
           ]
         }
       },
@@ -886,9 +947,9 @@
         "model": "Qwen3.5-27B CPU FP32",
         "condition": "facts",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 57.0,
+          "n": 54,
+          "groups": 40,
+          "sum": 54.0,
           "micro": 1.0,
           "macro": 1.0,
           "ci95": [
@@ -901,9 +962,9 @@
         "model": "Qwen3.5-27B CPU FP32",
         "condition": "fixed_tools",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 57.0,
+          "n": 54,
+          "groups": 40,
+          "sum": 54.0,
           "micro": 1.0,
           "macro": 1.0,
           "ci95": [
@@ -916,14 +977,14 @@
         "model": "Qwen3.5-27B CPU FP32",
         "condition": "agent",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 48.0,
-          "micro": 0.8421052631578947,
-          "macro": 0.8023255813953488,
+          "n": 54,
+          "groups": 40,
+          "sum": 45.0,
+          "micro": 0.8333333333333334,
+          "macro": 0.7875,
           "ci95": [
-            0.6744186046511628,
-            0.9069767441860465
+            0.6625,
+            0.9
           ]
         }
       },
@@ -931,8 +992,8 @@
         "model": "Qwen3.5-9B GPU BF16",
         "condition": "paired",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,
@@ -946,14 +1007,14 @@
         "model": "Qwen3.5-9B GPU BF16",
         "condition": "facts",
         "metric": {
-          "n": 57,
-          "groups": 43,
-          "sum": 52.0,
-          "micro": 0.9122807017543859,
-          "macro": 0.8953488372093024,
+          "n": 54,
+          "groups": 40,
+          "sum": 49.0,
+          "micro": 0.9074074074074074,
+          "macro": 0.8875,
           "ci95": [
-            0.8023255813953488,
-            0.9767441860465116
+            0.7875,
+            0.975
           ]
         }
       },
@@ -961,14 +1022,14 @@
         "model": "Qwen3.5-9B GPU BF16",
         "condition": "fixed_tools",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 16.0,
-          "micro": 0.2807017543859649,
-          "macro": 0.2596899224806201,
+          "micro": 0.2962962962962963,
+          "macro": 0.2791666666666667,
           "ci95": [
-            0.1511627906976744,
-            0.37984496124031003
+            0.16666666666666666,
+            0.4041666666666666
           ]
         }
       },
@@ -976,14 +1037,14 @@
         "model": "Qwen3.5-9B GPU BF16",
         "condition": "agent",
         "metric": {
-          "n": 57,
-          "groups": 43,
+          "n": 54,
+          "groups": 40,
           "sum": 1.0,
-          "micro": 0.017543859649122806,
-          "macro": 0.011627906976744186,
+          "micro": 0.018518518518518517,
+          "macro": 0.0125,
           "ci95": [
             0.0,
-            0.03488372093023256
+            0.0375
           ]
         }
       }
@@ -1004,6 +1065,7 @@
       "visible_prompts_verified": 12036,
       "recorded_input_token_hashes": 4012,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 8024
     },
@@ -1015,6 +1077,7 @@
       "visible_prompts_verified": 2060,
       "recorded_input_token_hashes": 2060,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1026,6 +1089,7 @@
       "visible_prompts_verified": 344,
       "recorded_input_token_hashes": 344,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1037,6 +1101,7 @@
       "visible_prompts_verified": 248,
       "recorded_input_token_hashes": 248,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1048,6 +1113,7 @@
       "visible_prompts_verified": 256,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1059,6 +1125,7 @@
       "visible_prompts_verified": 2912,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1070,6 +1137,7 @@
       "visible_prompts_verified": 36,
       "recorded_input_token_hashes": 36,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1081,6 +1149,7 @@
       "visible_prompts_verified": 0,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 359,
       "cache_identity_records": 384
     },
@@ -1092,6 +1161,7 @@
       "visible_prompts_verified": 84,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1103,6 +1173,7 @@
       "visible_prompts_verified": 84,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1114,6 +1185,7 @@
       "visible_prompts_verified": 298,
       "recorded_input_token_hashes": 298,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1125,6 +1197,7 @@
       "visible_prompts_verified": 150,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1136,6 +1209,7 @@
       "visible_prompts_verified": 207,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1147,6 +1221,7 @@
       "visible_prompts_verified": 216,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1158,6 +1233,7 @@
       "visible_prompts_verified": 27,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1169,6 +1245,7 @@
       "visible_prompts_verified": 1168,
       "recorded_input_token_hashes": 0,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 1168
     },
@@ -1180,6 +1257,7 @@
       "visible_prompts_verified": 24,
       "recorded_input_token_hashes": 24,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1191,6 +1269,7 @@
       "visible_prompts_verified": 512,
       "recorded_input_token_hashes": 512,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1202,6 +1281,7 @@
       "visible_prompts_verified": 128,
       "recorded_input_token_hashes": 128,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1213,6 +1293,7 @@
       "visible_prompts_verified": 80,
       "recorded_input_token_hashes": 80,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1224,6 +1305,7 @@
       "visible_prompts_verified": 84,
       "recorded_input_token_hashes": 84,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1235,6 +1317,7 @@
       "visible_prompts_verified": 84,
       "recorded_input_token_hashes": 84,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1246,6 +1329,7 @@
       "visible_prompts_verified": 48,
       "recorded_input_token_hashes": 48,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1257,6 +1341,7 @@
       "visible_prompts_verified": 6,
       "recorded_input_token_hashes": 6,
       "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     },
@@ -1268,6 +1353,55 @@
       "visible_prompts_verified": 55,
       "recorded_input_token_hashes": 55,
       "expected_token_hash_matches": 50,
+      "recorded_pixel_tensor_hashes": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "responses": 56,
+      "unique_model_request_keys": 56,
+      "prompt_metadata_verified": 56,
+      "visible_prompts_verified": 56,
+      "recorded_input_token_hashes": 56,
+      "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "visual_contact",
+      "responses": 320,
+      "unique_model_request_keys": 320,
+      "prompt_metadata_verified": 320,
+      "visible_prompts_verified": 320,
+      "recorded_input_token_hashes": 320,
+      "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 128,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "natural_outside",
+      "responses": 160,
+      "unique_model_request_keys": 160,
+      "prompt_metadata_verified": 160,
+      "visible_prompts_verified": 160,
+      "recorded_input_token_hashes": 160,
+      "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 0,
+      "nested_token_trace_rounds": 0,
+      "cache_identity_records": 0
+    },
+    {
+      "dataset": "visual_choice",
+      "responses": 512,
+      "unique_model_request_keys": 512,
+      "prompt_metadata_verified": 512,
+      "visible_prompts_verified": 512,
+      "recorded_input_token_hashes": 512,
+      "expected_token_hash_matches": 0,
+      "recorded_pixel_tensor_hashes": 128,
       "nested_token_trace_rounds": 0,
       "cache_identity_records": 0
     }

@@ -1,0 +1,59 @@
+{
+  "recovered_on": "2026-12-10",
+  "execution_date": "2026-10-29",
+  "job_id": "20458916",
+  "status": "recovered_historical_preflight_chain",
+  "input_archive": "baselines/packets/provenance_9b_original_20261029.zip",
+  "output_archive": "results/evidence/delivery_20261210/provenance_9b_results_20261029.zip",
+  "metadata_directory": "configs/delivery_20261210/provenance_9b",
+  "published_answers": "results/responses/contact.jsonl",
+  "published_model": "Qwen3.5-9B BF16",
+  "verifier": "evaluation/verify_9b_provenance.py",
+  "report": "docs/HISTORICAL_PROVENANCE.md",
+  "answer_records": 4012,
+  "checkpoint_files": 13,
+  "weight_shards": 4,
+  "new_model_answers": 0,
+  "files": {
+    "baselines/packets/provenance_9b_original_20261029.zip": {
+      "bytes": 974202,
+      "sha256": "671b46e6a6e44969ec865e9ee5708e3e253257552a084dbf05bee293723ab616"
+    },
+    "results/evidence/delivery_20261210/provenance_9b_results_20261029.zip": {
+      "bytes": 785133,
+      "sha256": "080144a4f97d5ade6db5ab9fd6addf2b9ed90a0bb06d018f771f1ed6540d368e"
+    },
+    "configs/delivery_20261210/provenance_9b/checkpoint_expected.json": {
+      "bytes": 1946,
+      "sha256": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6"
+    },
+    "configs/delivery_20261210/provenance_9b/completion.json": {
+      "bytes": 344,
+      "sha256": "a32823354b9d6e9bd893fbac0843fcebe27e8c63354c7f5bc90cfa683b093025"
+    },
+    "configs/delivery_20261210/provenance_9b/import_receipt.json": {
+      "bytes": 336,
+      "sha256": "d9d77bd2fe8c4c28ac03eea7cd1ca11a89c84de9e372701bf03e0da59f476f37"
+    },
+    "configs/delivery_20261210/provenance_9b/packet.lock.json": {
+      "bytes": 179529,
+      "sha256": "dfbb21e24ea089e4f3a81d0215914cc1bb2cb58b6cfbd95e75a5ddee8525ada7"
+    },
+    "configs/delivery_20261210/provenance_9b/preflight.json": {
+      "bytes": 359523,
+      "sha256": "56d6caf9ec219f02ae6f092ffbc919c2ddfeb421e444022ffe49ca6467369bfd"
+    },
+    "configs/delivery_20261210/provenance_9b/results.manifest.json": {
+      "bytes": 988,
+      "sha256": "4295ef5b07162c8e0677ecad0aa98ec93bc3953aa90d8927d24865b9029e5b45"
+    },
+    "configs/delivery_20261210/provenance_9b/run_config.json": {
+      "bytes": 161303,
+      "sha256": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2"
+    },
+    "configs/delivery_20261210/provenance_9b/runtime.json": {
+      "bytes": 1939,
+      "sha256": "00e7923e119c53fb8e81bfc061574a128b11b204121a09ff8484119730a5a445"
+    }
+  }
+}

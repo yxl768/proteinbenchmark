@@ -1,0 +1,27 @@
+{
+  "name": "sequence_distance_20261210",
+  "models": [
+    "fold2reason"
+  ],
+  "questions": 54,
+  "groups": 40,
+  "requests_per_model": 54,
+  "conditions": {
+    "sequence_only": 54
+  },
+  "max_input_tokens": 8192,
+  "max_new_tokens": 1024,
+  "do_sample": false,
+  "seed": 20261129,
+  "batch": 4,
+  "execution_device": "gpu",
+  "precision": "bfloat16",
+  "training": false,
+  "private_labels_in_packet": false,
+  "profile_request_ids": [],
+  "parent_archive": "distance_common_20261129.zip",
+  "parent_member": "distance_common_20261129",
+  "parent_protocol_sha256": "01457fee4098b36fe3ba169795e5b2703c6c8442886988619210ba1974879a55",
+  "instruction_change": "none",
+  "input_change": "Replace coordinates with source sequence; preserve both query_patches lists."
+}

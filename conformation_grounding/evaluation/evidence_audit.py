@@ -30,6 +30,8 @@ def grouped(values,field):
 
 def bits(r):
     s=r['score'];sc=r['scorer']
+    if sc=='paired_labels':return dict(schema=s['schema_valid'],label=s['triplet_correct'],evidence=None,complete=s['triplet_correct'])
+    if sc=='visual_choice':return dict(schema=s['free_valid'],label=s['free_correct'],evidence=None,complete=s['free_correct'])
     if sc=='contact':return dict(schema=not s['technical_failure'],label=s['correct'],evidence=s['evidence_correct'],complete=s['correct'] and s['evidence_correct'])
     label=next((s[k] for k in ('labels_correct','label_correct','answer_correct','strict_change_correct','change_correct','greedy_correct') if s.get(k) is not None),False)
     complete=next((s[k] for k in ('complete_answer_correct','complete_correct','greedy_correct') if k in s),False)
@@ -44,9 +46,11 @@ def e3(all_scores,base,out):
     wanted={'swapped','swapped_atoms','swapped_facts','swapped_surface_facts','se3','native_se3','se3_atoms','se3_full_atoms',
         'renumber','renumbered','anonymous','identical_A','identical_context','same_A','same_A_surface_facts',
         'missing','missing_B','missing_B_facts','missing_B_surface_facts','missing_all_surface_facts',
-        'sequence','sequence_only','native_replaced','matching_hint','conflicting_hint','outside_only'}
+        'sequence','sequence_only','native_replaced','matching_hint','conflicting_hint','outside_only',
+        'V_swapped','V_SE3','V_missing_B','V_same_A','S','N_outside','N_outside_SE3','N_outside_swapped'}
     table=[];failures=[];bucket=defaultdict(list)
     for ds,rr in all_scores.items():
+        if ds=='visual_choice':continue  # Option-order averages and their diagnostics have a separate matched table.
         for r in rr:
             c=r['request']['condition']
             if c not in wanted and not (ds=='guide_gate_controls' and c=='paired'):continue
@@ -162,7 +166,8 @@ def protocol_comparison(all_scores,out):
 
 def tools_audit(all_scores,base,out):
     summary=[];calls=[]
-    for ds in ('distance','functional','functional_extension','guide_gate_controls'):
+    for ds in ('distance','functional','functional_extension','functional_cinnamomin','guide_gate_controls'):
+        if ds not in all_scores:continue
         prompts={q['request_id']:q for q in rows(base/f'questions/{ds}.jsonl')}
         rr=[r for r in all_scores[ds] if (r['request']['condition']=='agent' or ds=='guide_gate_controls' and r['model'].endswith(' agent')) and (ds!='distance' or r['request']['cohort']=='family_isolated' and r['request']['quality_qualified'])]
         by=defaultdict(list)
@@ -244,6 +249,10 @@ def screening_and_inputs(all_scores,base,out):
     manifest=load(base/'data_manifest/family_extension_20261209.json')
     with zipfile.ZipFile(base/manifest['archive']['path']) as z:
         raw=z.read(manifest['joint_graph']['member']);assert sha(raw)==manifest['joint_graph']['sha256'];graph=json.loads(raw)['members']
+    if (base/'data_manifest/completion_sources_20261210.json').exists():
+        manifest=load(base/'data_manifest/completion_sources_20261210.json')
+        with zipfile.ZipFile(base/manifest['archive_path']) as z:
+            raw=z.read(manifest['joint_graph']['member']);assert sha(raw)==manifest['joint_graph']['sha256'];graph=json.loads(raw)['members']
     # The 71 nominated isolated records include full sequences. Retests retain their frozen cohort.
     sourceq=load(base/'labels_private/evidence/distance_family_expansion_20261129/questions_private.json')
     current=[]
@@ -274,10 +283,11 @@ def screening_and_inputs(all_scores,base,out):
                 q=qs[rid];assert sha(q['prompt'].encode())==q['prompt_sha256']==a['prompt_sha256'];matched+=1
                 if q.get('expected_input_ids_sha256'):
                     assert a.get('input_ids_sha256')==q['expected_input_ids_sha256'];expected+=1
-            if a.get('input_ids_sha256'):
+            token_hash=a.get('input_ids_sha256') or a.get('inputs',{}).get('input_ids_sha256')
+            if token_hash:
                 hashed+=1
                 # Agent records can refer to the final multi-turn input, so inspect separately.
-                namespace=(r['model'],t['condition'],a['input_ids_sha256'])
+                namespace=(r['model'],t['condition'],token_hash)
                 hash_to_prompts[namespace].add(a['prompt_sha256'])
             cache_keys+=bool(a.get('cache_identity_sha256'))
             if a.get('cache_identity_sha256'):
@@ -289,6 +299,7 @@ def screening_and_inputs(all_scores,base,out):
         assert all(v.get('input_ids_sha256') and v.get('truncation') is False for v in nested)
         inputs.append(dict(dataset=ds,responses=len(rr),unique_model_request_keys=len(seen),prompt_metadata_verified=metadata,
             visible_prompts_verified=matched,recorded_input_token_hashes=hashed,expected_token_hash_matches=expected,
+            recorded_pixel_tensor_hashes=sum(bool(r['response'].get('inputs',{}).get('pixel_values_sha256')) for r in rr),
             nested_token_trace_rounds=len(nested),cache_identity_records=cache_keys))
     split=load(base/'splits/contact_members.json')
     overlaps={k:sorted(set(split['main_heldout'][k])&set(split['main_development'][k])) for k in split['main_heldout']}

@@ -1,0 +1,11 @@
+{
+  "status": "prepared_not_executed",
+  "observed_model_responses": 0,
+  "questions": 132,
+  "original_homology_groups": 132,
+  "planned_calls": 264,
+  "checks": "all hashes, inherited inference bytes, original budgets, payload allowlist, same-sequence A/B pairing and parent mappings passed",
+  "archive": "baselines/packets/sequence_contact27b_20261210.zip",
+  "archive_sha256": "89479977db9c4c45518eb2bcb24d33405fbdbacb3891dbd27885f365b689f8e4",
+  "archive_bytes": 122069
+}

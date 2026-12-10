@@ -32,6 +32,8 @@ from frozen.metrics import strict_object
 from frozen.native_contact import score_row as score_native_contact
 from frozen.native_choice import score_choice
 from frozen.legacy_qa import score_row as score_legacy_qa
+from paired_label_metrics import score as score_paired_labels
+from visual_choice_metrics import score as score_visual_choice
 
 
 def load(path):return json.loads(Path(path).read_text(encoding='utf-8-sig'))
@@ -255,6 +257,10 @@ def replay_answers(registry):
                 valid=not s['technical_failure'];label=s['correct'];evidence=s['evidence_correct'];complete=label and evidence
             elif r['scorer']=='distance':
                 s=assessed(t['target'],a);valid=s['schema_valid'];label=s['change_correct'];evidence=s['evidence_correct'];complete=s['complete_correct']
+            elif r['scorer']=='paired_labels':
+                s=score_paired_labels(raw,r['target']);valid=s['schema_valid'];label=s['triplet_correct'];evidence=True;complete=label
+            elif r['scorer']=='visual_choice':
+                s=score_visual_choice(a,r['target'],t['options']);valid=s['free_valid'];label=s['free_correct'];evidence=True;complete=label
             elif r['scorer']=='e6':
                 s=score_row(t,r['target'],a);valid=s['schema_valid'];label=s['labels_correct'];evidence=s['distances_correct'] and s['witnesses_correct'];complete=s['complete_answer_correct']
             elif r['scorer']=='native_contact':
@@ -298,8 +304,8 @@ def replay_answers(registry):
             failures.append(dict(dataset=name,model=r['model'],condition=condition,request_id=t['request_id'],
                 question_id=t['question_id'],group=t.get('group',t.get('block_id','')),
                 failure_type=fail_type(raw,valid,label,evidence,complete),
-                schema_valid=int(valid),label_correct=int(label),evidence_required=int(r['scorer'] not in ('atlas','native_choice')),
-                evidence_correct=int(evidence) if r['scorer'] not in ('atlas','native_choice') else None,complete_correct=int(complete),
+                schema_valid=int(valid),label_correct=int(label),evidence_required=int(r['scorer'] not in ('atlas','native_choice','paired_labels','visual_choice')),
+                evidence_correct=int(evidence) if r['scorer'] not in ('atlas','native_choice','paired_labels','visual_choice') else None,complete_correct=int(complete),
                 tool_calls=len(a['tool_trace']) if 'tool_trace' in a else None,
                 output_tokens=a.get('output_tokens',(a.get('usage') or {}).get('completion_tokens'))))
         all_scores[name]=recomputed
@@ -333,7 +339,9 @@ def replay_answers(registry):
                         tables.append(dict(dataset=name,model=model,condition=condition,subset=subset,metric=field,unit='paired_question',
                             n=len(part),groups=v['groups'],correct=m['correct'],micro=m['correct']/len(part),macro=m['family']['mean'],ci_low=ci[0] if ci else None,ci_high=ci[1] if ci else None))
             else:
-                if name=='training':fields=('labels_correct','complete_answer_correct')
+                if selected[0]['scorer']=='paired_labels':fields=('schema_valid','pair_correct','triplet_correct','abstention_correct')
+                elif selected[0]['scorer']=='visual_choice':fields=('free_valid','free_correct','restricted_correct')
+                elif name=='training':fields=('labels_correct','complete_answer_correct')
                 elif name.startswith('pocket_'):fields=('label_correct','complete_answer_correct')
                 elif name.startswith('composition') or name=='native_regional_count':fields=('schema_valid','labels_correct','evidence_correct','complete_correct')
                 elif name=='native_interface_json':fields=('schema_valid','labels_correct','change_correct','distances_correct','witnesses_correct','complete_answer_correct')
@@ -457,6 +465,24 @@ def main():
     family_extension=compute_family_extension(scores,BASE,output)
     from evidence_audit import compute as compute_audit
     evidence_audit=compute_audit(scores,BASE,output)
+    from completion_metrics import compute as compute_completion
+    completion=compute_completion(scores,BASE,output)
+    from delivery_metrics import compute as compute_delivery
+    delivery=compute_delivery(scores,BASE,output)
+    from review_delivery import compute as compute_review_delivery
+    delivery_review=compute_review_delivery(BASE,output)
+    from common_panel_metrics import compute as compute_common_panels
+    common_panels=compute_common_panels(scores,BASE,output)
+    from confirmation_precision import compute as compute_confirmation_precision
+    confirmation_precision=compute_confirmation_precision(scores,BASE,output)
+    from sequence_controls_results import compute as compute_sequence_controls
+    sequence_controls=compute_sequence_controls(BASE,output)
+    from answer_disposition import compute as compute_disposition
+    disposition=compute_disposition(scores,BASE,output,sequence_controls)
+    from probe_family_audit import compute as compute_probe_family_audit
+    probe_family_audit=compute_probe_family_audit(BASE,output)
+    from visual_information_audit import compute as compute_visual_information_audit
+    visual_information_audit=compute_visual_information_audit(BASE,output)
     family_sources=None
     if family_extension['status']=='passed':
         from verify_family_sources import verify_sources
@@ -466,9 +492,16 @@ def main():
     fs=Counter((r['dataset'],r['model'],r['condition'],r['failure_type']) for r in failures)
     write_csv(output/'failure_summary.csv',[dict(dataset=a,model=b,condition=c,failure_type=d,count=n) for (a,b,c,d),n in sorted(fs.items())])
     write_csv(output/'probe_results.csv',probe_table);save(output/'training_results.json',training)
-    report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),probes=probes,
+    report=dict(success=True,manifest=integrity,geometry=geometry,answers=verified,answer_records=len(failures),
+                combined_answer_records=sequence_controls['combined_completed_response_records'],probes=probes,
                 training_verified=True,native_verified=True,original_response_archives=archives,
-                extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,evidence_audit=evidence_audit,
+                extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,evidence_audit=evidence_audit,completion=completion,delivery=delivery,delivery_review=delivery_review,
+                common_panels=common_panels,answer_disposition=disposition,confirmation_precision=confirmation_precision,
+                probe_family_audit=probe_family_audit,visual_information_audit=visual_information_audit,
+                sequence_controls=dict(status=sequence_controls['status'],completed=sequence_controls['completed'],
+                    observed_response_records=sequence_controls['observed_response_records'],
+                    completed_response_records=sequence_controls['completed_response_records'],
+                    combined_completed_response_records=sequence_controls['combined_completed_response_records']),
                 python=sys.version.split()[0],numpy=np.__version__)
     if args.raw_structures:report['raw_structures']=replay_raw_structures(args.raw_structures)
     save(output/'verification.json',report)

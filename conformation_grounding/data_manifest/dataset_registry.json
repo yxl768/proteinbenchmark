@@ -666,5 +666,96 @@
     },
     "labels_path": "labels_private/guide_gate_controls.jsonl",
     "response_path": "results/responses/guide_gate_controls.jsonl"
+  },
+  {
+    "id": "functional_cinnamomin",
+    "questions": 2,
+    "groups": 1,
+    "rows": 56,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "completion_20261210",
+    "models": {
+      "Qwen3.5-9B CPU FP32": 14,
+      "Fold2Reason CPU FP32": 14,
+      "Llama3-8B CPU FP32": 14,
+      "Qwen3.5-27B CPU FP32": 14
+    },
+    "conditions": {
+      "swapped": 8,
+      "missing": 8,
+      "agent": 8,
+      "facts": 8,
+      "se3": 8,
+      "paired": 8,
+      "fixed_tools": 8
+    },
+    "labels_path": "labels_private/functional_cinnamomin.jsonl",
+    "response_path": "results/responses/functional_cinnamomin.jsonl"
+  },
+  {
+    "id": "visual_contact",
+    "questions": 64,
+    "groups": 32,
+    "rows": 320,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "completion_20261210",
+    "models": {
+      "Qwen3.5-9B full conditional CPU FP32": 320
+    },
+    "conditions": {
+      "V": 64,
+      "C": 64,
+      "F": 64,
+      "S": 64,
+      "V_swapped": 16,
+      "V_SE3": 16,
+      "V_missing_B": 16,
+      "V_same_A": 16
+    },
+    "labels_path": "labels_private/visual_contact.jsonl",
+    "response_path": "results/responses/visual_contact.jsonl"
+  },
+  {
+    "id": "natural_outside",
+    "questions": 32,
+    "groups": 32,
+    "rows": 160,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "completion_20261210",
+    "models": {
+      "Qwen3.5-9B full conditional CPU FP32": 160
+    },
+    "conditions": {
+      "N_local": 32,
+      "N_outside": 32,
+      "N_outside_SE3": 32,
+      "N_outside_swapped": 32,
+      "N_facts": 32
+    },
+    "labels_path": "labels_private/natural_outside.jsonl",
+    "response_path": "results/responses/natural_outside.jsonl"
+  },
+  {
+    "id": "visual_choice",
+    "questions": 64,
+    "groups": 32,
+    "rows": 512,
+    "unit": "paired_question",
+    "main": false,
+    "cohort": "completion_20261210",
+    "models": {
+      "Qwen3.5-9B full conditional CPU FP32": 512
+    },
+    "conditions": {
+      "C": 128,
+      "V": 128,
+      "F": 128,
+      "S": 128
+    },
+    "labels_path": "labels_private/visual_choice.jsonl",
+    "response_path": "results/responses/visual_choice.jsonl"
   }
 ]

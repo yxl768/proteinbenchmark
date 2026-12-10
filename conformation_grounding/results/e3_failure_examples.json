@@ -3494,6 +3494,684 @@
     "raw_response": "```json\n{\n  \"distance_A\": 32.827,\n  \"distance_B\": 32.827,\n  \"delta\": 0.0,\n  \"change\": \"stable\",\n  \"witness_A\": [[\"48:CA\"], [\"190:CA\"]],\n  \"witness_B\": [[\"48:CA\"], [\"190:CA\"]]\n}\n```\n"
   },
   {
+    "dataset": "functional_cinnamomin",
+    "model": "Fold2Reason CPU FP32",
+    "condition": "missing",
+    "request_id": "23266de0b6c83ba3764a18da",
+    "question_id": "FGcc632784ac2ef3ab13",
+    "score": {
+      "parsed": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null,
+        "change": "insufficient_evidence",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": null
+      },
+      "parse_error": null,
+      "schema_valid": false,
+      "change_correct": true,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 6.075429614438801,
+      "distance_B": null,
+      "delta": null,
+      "change": "insufficient_evidence",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": null
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\"distance_A\":null,\"distance_B\":null,\"delta\":null,\"change\":\"insufficient_evidence\",\"witness_A\":[[\"36:CA\"],[\"77:CA\"]],\"witness_B\":null}\n"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Fold2Reason CPU FP32",
+    "condition": "se3",
+    "request_id": "494f4ea79b755fed1524f60f",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {
+        "distance_A": 10.076666666666666,
+        "distance_B": 10.076666666666666,
+        "delta": -0.0,
+        "change": "stable",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ]
+      },
+      "parse_error": null,
+      "schema_valid": true,
+      "change_correct": true,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": 4.537601763634747,
+        "distance_B": 4.300072427843931,
+        "delta": 0.23752933579081592
+      },
+      "missing": false,
+      "strict_change_correct": true
+    },
+    "target": {
+      "distance_A": 5.539064903031919,
+      "distance_B": 5.776594238822735,
+      "delta": 0.23752933579081592,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\"distance_A\":10.076666666666667,\"distance_B\":10.076666666666667,\"delta\":-0.0,\"change\":\"stable\",\"witness_A\":[[\"36:CA\"],[\"77:CA\"]],\"witness_B\":[[\"36:CA\"],[\"77:CA\"]]}\n"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Fold2Reason CPU FP32",
+    "condition": "swapped",
+    "request_id": "ea137a0af112c3351aca5018",
+    "question_id": "FGcc632784ac2ef3ab13",
+    "score": {
+      "parsed": {
+        "distance_A": 4.0,
+        "distance_B": 4.0,
+        "delta": 0.0,
+        "change": "stable",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ]
+      },
+      "parse_error": null,
+      "schema_valid": true,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": 1.5390649030319183,
+        "distance_B": 2.075429614438801,
+        "delta": 0.5363647114068826
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.539064903031918,
+      "distance_B": 6.075429614438801,
+      "delta": 0.5363647114068826,
+      "change": "increased",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\"distance_A\":4.0,\"distance_B\":4.0,\"delta\":0.0,\"change\":\"stable\",\"witness_A\":[[\"36:CA\"],[\"77:CA\"]],\"witness_B\":[[\"36:CA\"],[\"77:CA\"]]}\n"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Llama3-8B CPU FP32",
+    "condition": "missing",
+    "request_id": "23266de0b6c83ba3764a18da",
+    "question_id": "FGcc632784ac2ef3ab13",
+    "score": {
+      "parsed": {},
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "schema_valid": false,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": false,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 6.075429614438801,
+      "distance_B": null,
+      "delta": null,
+      "change": "insufficient_evidence",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": null
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "Here is the Python code to solve the problem:\n```\nimport math\n\ndef calculate_patch_separation(state_A, state_B):\n    if state_B[\"missing_state\"]:\n        return {\"distance_A\": None, \"distance_B\": None, \"delta\": None, \"change\": \"insufficient_evidence\", \"witness_A\": state_A[\"query_patches\"], \"witness_B\": None}\n\n    distance_A = math.sqrt(sum((state_A[\"coordinates\"][patch][\"x\"] - state_A[\"coordinates\"][patch][\"y\"])**2 for patch in state_A[\"query_patches\"]))\n    distance_B = None\n\n    if state_B[\"coordinates\"]:\n        distance_B = math.sqrt(sum((state_B[\"coordinates\"][patch][\"x\"] - state_B[\"coordinates\"][patch][\"y\"])**2 for patch in state_B[\"query_patches\"]))\n\n    delta = None\n    change = \"insufficient_evidence\"\n\n    if distance_B is not None:\n        delta = distance_B - distance_A\n        if delta > 0.5:\n            change = \"increased\"\n        elif delta < -0.5:\n            change = \"decreased\"\n        else:\n            change = \"stable\"\n\n    return {\"distance_A\": distance_A, \"distance_B\": distance_B, \"delta\": delta, \"change\": change, \"witness_A\": state_A[\"query_patches\"], \"witness_B\": state_B[\"query_patches\"]}\n```\nYou can use the function like this:\n```\nstate_A = {\"coordinates\": {\"36:CA\": [2.142, -1.3665, 1.665]}, \"query_patches\": [[\"36:CA\"]]}\nstate_B = {\"coordinates\": None, \"missing_state\": True}\n\nresult = calculate_patch_separation(state_A, state_B)\nprint(result)\n```\nThis will output:\n```\n{'distance_A': 3.3333333333333335, 'distance_B': None, 'delta': None, 'change': 'insufficient_evidence', 'witness_A': [['36:CA']], 'witness_B': None}\n```\nIf you change `state_B` to have valid coordinates, the output will change accordingly."
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Llama3-8B CPU FP32",
+    "condition": "se3",
+    "request_id": "494f4ea79b755fed1524f60f",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {},
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "schema_valid": false,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": false,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.539064903031919,
+      "distance_B": 5.776594238822735,
+      "delta": 0.23752933579081592,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "Here is the Python code to solve the problem:\n```\nimport math\nimport json\n\ndata = {\"A\": {\"coordinates\": {\"36:CA\": [10.773, -5.459, 5.29], \"77:CA\": [11.227, -8.541, 0.71]}, \"query_patches\": [[\"36:CA\"], [\"77:CA\"]]}, \n       \"B\": {\"coordinates\": {\"36:CA\": [8.168, -7.5555, 2.884], \"77:CA\": [13.832, -6.4445, 3.116]}, \"query_patches\": [[\"36:CA\"], [\"77:CA\"]]}\n\nresult = {}\n\nfor state, info in data.items():\n    distance_A = None\n    distance_B = None\n    witness_A = None\n    witness_B = None\n    delta = None\n    change = \"insufficient_evidence\"\n\n    for patch in info[\"query_patches\"]:\n        patch_coords = [info[\"coordinates\"][coord] for coord in patch]\n        mean_coords = [(sum(x) / len(x)) for x in zip(*patch_coords)]\n        distance = math.sqrt(sum((a - b) ** 2 for a, b in zip(mean_coords[0], mean_coords[1])))\n\n        if patch[0].startswith(\"A\"):\n            distance_A = distance\n            witness_A = patch_coords\n        else:\n            distance_B = distance\n            witness_B = patch_coords\n\n    if distance_A is not None and distance_B is not None:\n        delta = distance_B - distance_A\n        if delta > 0.5:\n            change = \"increased\"\n        elif delta < -0.5:\n            change = \"decreased\"\n        else:\n            change = \"stable\"\n\n    result[state] = {\"distance_A\": distance_A, \"distance_B\": distance_B, \"delta\": delta, \"change\": change, \"witness_A\": witness_A, \"witness_B\": witness_B}\n\nprint(json.dumps(result, indent=4))\n```\nThis code iterates over each state (A and B) in the input data, calculates the Euclidean distance between the arithmetic means of the C-alpha coordinates in each query patch, and updates the `distance_A`, `distance_B`, `witness_A`, and `witness_B` variables accordingly. It then calculates the delta and change values based on the distances and updates the `delta` and `change` variables. Finally, it constructs the result dictionary and prints it in JSON format.\n\nThe output is:\n```\n{\n    \"A\": {\n        \"distance_A\": 1.454, \n        \"distance_B\": null, \n        \"delta\": null, \n        \"change\": \"insufficient_evidence\", \n        \"witness_A\": [[10.773, -5.459, 5.29], [11.227, -8.541, 0.71]], \n        \"witness_B\": null\n    }, \n    \"B\": {\n        \"distance_A\": 2.554, \n        \"distance_B\": 2.554, \n        \"delta\": 0.1, \n        \"change\": \"stable\", \n        \"witness_A\": [[8.168, -7.5555, 2.884], [13.832, -6.4445, 3.116]], \n        \"witness_B\": [[8.168, -7.5555, 2.884], [13.832, -6.4445, 3.116]]\n    }\n}\n```\nNote that the `distance_A` and `distance_B` values are null for state A because there is no query patch B in the input data."
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Llama3-8B CPU FP32",
+    "condition": "swapped",
+    "request_id": "19f58274bda850fbd8f60a2e",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {},
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "schema_valid": false,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": false,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.776594238822733,
+      "distance_B": 5.539064903031918,
+      "delta": -0.23752933579081503,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "Here is the Python code to solve the problem:\n```\nimport math\nimport json\n\ndata = {\"A\": {\"coordinates\": {\"36:CA\": [-0.5555, 2.832, -0.116], \"77:CA\": [0.5555, -2.832, 0.116]}, \"query_patches\": [[\"36:CA\"], [\"77:CA\"]]}, \"B\": {\"coordinates\": {\"36:CA\": [1.541, 0.227, 2.29], \"77:CA\": [-1.541, -0.227, -2.29]}, \"query_patches\": [[\"36:CA\"], [\"77:CA\"]]}}\n\nresult = {}\n\nfor state, state_data in data.items():\n    distance_A = None\n    distance_B = None\n    witness_A = None\n    witness_B = None\n    delta = None\n    change = \"insufficient_evidence\"\n\n    for query_patch in state_data[\"query_patches\"]:\n        patch_name = query_patch[0].split(\":\")[0]\n        coordinates = state_data[\"coordinates\"][patch_name]\n        mean_coordinates = [sum(x) / len(x) for x in zip(*coordinates)]\n        distance = math.sqrt(sum((a - b) ** 2 for a, b in zip(mean_coordinates, mean_coordinates)))\n        if query_patch[0].startswith(\"A\"):\n            distance_A = distance\n            witness_A = coordinates\n        else:\n            distance_B = distance\n            witness_B = coordinates\n\n    if distance_A is not None and distance_B is not None:\n        delta = distance_B - distance_A\n        if delta > 0.5:\n            change = \"increased\"\n        elif delta < -0.5:\n            change = \"decreased\"\n        else:\n            change = \"stable\"\n\n    result[state] = {\"distance_A\": distance_A, \"distance_B\": distance_B, \"delta\": delta, \"change\": change, \"witness_A\": witness_A, \"witness_B\": witness_B}\n\nprint(json.dumps(result, indent=4))\n```\nThis code iterates over each state in the input data, calculates the Euclidean distance between the arithmetic means of the C-alpha coordinates in each query patch, and updates the `distance_A`, `distance_B`, `witness_A`, and `witness_B` variables accordingly. It then calculates the delta and change values based on the distances and updates the `delta` and `change` variables. Finally, it constructs the result dictionary and prints it in JSON format.\n\nThe output is:\n```\n{\n    \"A\": {\n        \"distance_A\": 1.5555,\n        \"distance_B\": 2.7721,\n        \"delta\": 1.2166,\n        \"change\": \"increased\",\n        \"witness_A\": [[-0.5555, 2.832, -0.116], [0.5555, -2.832, 0.116]],\n        \"witness_B\": [[1.541, 0.227, 2.29], [-1.541, -0.227, -2.29]]\n    },\n    \"B\": {\n        \"distance_A\": 2.7721,\n        \"distance_B\": 1.5555,\n        \"delta\": -1.2166,\n        \"change\": \"decreased\",\n        \"witness_A\": [[1.541, 0.227, 2.29], [-1.541, -0.227, -2.29]],\n        \"witness_B\": [[-0.5555, 2.832, -0.116], [0.5555, -2.832, 0.116]]\n    }\n}\n```\nNote that the `witness_A` and `witness_B` values are lists of lists, where each inner list represents the C-alpha coordinates of a patch."
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-27B CPU FP32",
+    "condition": "missing",
+    "request_id": "23266de0b6c83ba3764a18da",
+    "question_id": "FGcc632784ac2ef3ab13",
+    "score": {
+      "parsed": {
+        "distance_A": 6.66,
+        "distance_B": null,
+        "delta": null,
+        "change": "insufficient_evidence",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": null
+      },
+      "parse_error": null,
+      "schema_valid": true,
+      "change_correct": true,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": 0.5845703855611992
+      },
+      "missing": false,
+      "strict_change_correct": true
+    },
+    "target": {
+      "distance_A": 6.075429614438801,
+      "distance_B": null,
+      "delta": null,
+      "change": "insufficient_evidence",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": null
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\n  \"distance_A\": 6.66,\n  \"distance_B\": null,\n  \"delta\": null,\n  \"change\": \"insufficient_evidence\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": null\n}"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-27B CPU FP32",
+    "condition": "se3",
+    "request_id": "494f4ea79b755fed1524f60f",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {
+        "distance_A": 5.0,
+        "distance_B": 5.666666666666667,
+        "delta": 0.666666666666667,
+        "change": "increased",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ]
+      },
+      "parse_error": null,
+      "schema_valid": true,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": 0.5390649030319192,
+        "distance_B": 0.10992757215606819,
+        "delta": 0.42913733087585104
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.539064903031919,
+      "distance_B": 5.776594238822735,
+      "delta": 0.23752933579081592,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\n  \"distance_A\": 5.0,\n  \"distance_B\": 5.666666666666667,\n  \"delta\": 0.666666666666667,\n  \"change\": \"increased\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": [[\"36:CA\"], [\"77:CA\"]]\n}"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-27B CPU FP32",
+    "condition": "swapped",
+    "request_id": "19f58274bda850fbd8f60a2e",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {
+        "distance_A": 7.264,
+        "distance_B": 7.264,
+        "delta": 0.0,
+        "change": "stable",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ]
+      },
+      "parse_error": null,
+      "schema_valid": true,
+      "change_correct": true,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": 1.4874057611772669,
+        "distance_B": 1.724935096968082,
+        "delta": 0.23752933579081503
+      },
+      "missing": false,
+      "strict_change_correct": true
+    },
+    "target": {
+      "distance_A": 5.776594238822733,
+      "distance_B": 5.539064903031918,
+      "delta": -0.23752933579081503,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\n  \"distance_A\": 7.264,\n  \"distance_B\": 7.264,\n  \"delta\": 0.0,\n  \"change\": \"stable\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": [[\"36:CA\"], [\"77:CA\"]]\n}"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-9B CPU FP32",
+    "condition": "missing",
+    "request_id": "23266de0b6c83ba3764a18da",
+    "question_id": "FGcc632784ac2ef3ab13",
+    "score": {
+      "parsed": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null,
+        "change": "insufficient_evidence",
+        "witness_A": [
+          [
+            "36:CA"
+          ],
+          [
+            "77:CA"
+          ]
+        ],
+        "witness_B": null
+      },
+      "parse_error": null,
+      "schema_valid": false,
+      "change_correct": true,
+      "distances_correct": false,
+      "delta_correct": true,
+      "witness_correct": true,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 6.075429614438801,
+      "distance_B": null,
+      "delta": null,
+      "change": "insufficient_evidence",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": null
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "{\n  \"distance_A\": null,\n  \"distance_B\": null,\n  \"delta\": null,\n  \"change\": \"insufficient_evidence\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": null\n}\n"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-9B CPU FP32",
+    "condition": "se3",
+    "request_id": "494f4ea79b755fed1524f60f",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {},
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "schema_valid": false,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": false,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.539064903031919,
+      "distance_B": 5.776594238822735,
+      "delta": 0.23752933579081592,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "```json\n{\n  \"distance_A\": 4.266,\n  \"distance_B\": 3.666,\n  \"delta\": -0.6,\n  \"change\": \"decreased\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": [[\"36:CA\"], [\"77:CA\"]]\n}\n```\n"
+  },
+  {
+    "dataset": "functional_cinnamomin",
+    "model": "Qwen3.5-9B CPU FP32",
+    "condition": "swapped",
+    "request_id": "19f58274bda850fbd8f60a2e",
+    "question_id": "FGaa9351a7e0df030858",
+    "score": {
+      "parsed": {},
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "schema_valid": false,
+      "change_correct": false,
+      "distances_correct": false,
+      "delta_correct": false,
+      "witness_correct": false,
+      "evidence_correct": false,
+      "complete_correct": false,
+      "absolute_error": {
+        "distance_A": null,
+        "distance_B": null,
+        "delta": null
+      },
+      "missing": false,
+      "strict_change_correct": false
+    },
+    "target": {
+      "distance_A": 5.776594238822733,
+      "distance_B": 5.539064903031918,
+      "delta": -0.23752933579081503,
+      "change": "stable",
+      "witness_A": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ],
+      "witness_B": [
+        [
+          "36:CA"
+        ],
+        [
+          "77:CA"
+        ]
+      ]
+    },
+    "response_path": "results/responses/functional_cinnamomin.jsonl",
+    "raw_response": "```json\n{\n  \"distance_A\": 7.7777,\n  \"distance_B\": 7.7777,\n  \"delta\": 0.0,\n  \"change\": \"stable\",\n  \"witness_A\": [[\"36:CA\"], [\"77:CA\"]],\n  \"witness_B\": [[\"36:CA\"], [\"77:CA\"]]\n}\n```\n"
+  },
+  {
     "dataset": "functional_extension",
     "model": "Fold2Reason CPU FP32",
     "condition": "missing",
@@ -7746,6 +8424,102 @@
     "raw_response": "The protein Protein kinase C (PKC) alpha."
   },
   {
+    "dataset": "natural_outside",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "N_outside",
+    "request_id": "005886869610a2aebcd1347c",
+    "question_id": "N/datasets/rcsb_release_v3_20261025::r5_pair_0152_q11",
+    "score": {
+      "schema_valid": true,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": true,
+      "complete_correct": false,
+      "prediction": {
+        "answer_A": "contact",
+        "answer_B": "contact",
+        "change": "retained",
+        "abstain": false
+      }
+    },
+    "target": {
+      "answer_A": "no_contact",
+      "answer_B": "no_contact",
+      "change": "absent",
+      "abstain": false,
+      "distances": {
+        "A": 13.147792742510052,
+        "B": 13.350138110094443
+      }
+    },
+    "response_path": "results/responses/natural_outside.jsonl",
+    "raw_response": "{\n  \"answer_A\": \"contact\",\n  \"answer_B\": \"contact\",\n  \"change\": \"retained\",\n  \"abstain\": false\n}\n"
+  },
+  {
+    "dataset": "natural_outside",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "N_outside_SE3",
+    "request_id": "0ee3d5c3032565447c6ac829",
+    "question_id": "N/datasets/rcsb_release_v3_20261025::r5_pair_0246_q06",
+    "score": {
+      "schema_valid": true,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": true,
+      "complete_correct": false,
+      "prediction": {
+        "answer_A": "contact",
+        "answer_B": "contact",
+        "change": "retained",
+        "abstain": false
+      }
+    },
+    "target": {
+      "answer_A": "no_contact",
+      "answer_B": "no_contact",
+      "change": "absent",
+      "abstain": false,
+      "distances": {
+        "A": 10.61730441307962,
+        "B": 10.619642414431382
+      }
+    },
+    "response_path": "results/responses/natural_outside.jsonl",
+    "raw_response": "{\n  \"answer_A\": \"contact\",\n  \"answer_B\": \"contact\",\n  \"change\": \"retained\",\n  \"abstain\": false\n}\n"
+  },
+  {
+    "dataset": "natural_outside",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "N_outside_swapped",
+    "request_id": "b32322ace355b48321ebec23",
+    "question_id": "N/datasets/rcsb_release_r6_20261026::r6_pair_0021_q09",
+    "score": {
+      "schema_valid": true,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": true,
+      "complete_correct": false,
+      "prediction": {
+        "answer_A": "contact",
+        "answer_B": "contact",
+        "change": "retained",
+        "abstain": false
+      }
+    },
+    "target": {
+      "answer_A": "no_contact",
+      "answer_B": "no_contact",
+      "change": "absent",
+      "abstain": false,
+      "distances": {
+        "A": 9.979877797042104,
+        "B": 9.947094148544075
+      }
+    },
+    "response_path": "results/responses/natural_outside.jsonl",
+    "raw_response": "{\n  \"answer_A\": \"contact\",\n  \"answer_B\": \"contact\",\n  \"change\": \"retained\",\n  \"abstain\": false\n}\n"
+  },
+  {
     "dataset": "pocket_ppt",
     "model": "base",
     "condition": "se3_full_atoms",
@@ -11217,5 +11991,136 @@
     },
     "response_path": "results/responses/training.jsonl",
     "raw_response": "{\n  \"answer_A\": \"contact\",\n  \"answer_B\": \"contact\",\n  \"change\": \"retained\",\n  \"distance_A\": 6.46,\n  \"distance_B\": 6.59,\n  \"atoms_A\": [\"chain_1:58:CA\", \"chain_1:191:CA\"],\n  \"atoms_B\": [\"chain_1:58:CA\", \"chain_1:191:CA\"]\n}\n"
+  },
+  {
+    "dataset": "visual_contact",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "S",
+    "request_id": "79ed1f40161c147f22ce506e",
+    "question_id": "datasets/rcsb_release_v3_20261025::r5_pair_0046_q10",
+    "score": {
+      "schema_valid": false,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": false,
+      "complete_correct": false,
+      "prediction": null
+    },
+    "target": {
+      "answer_A": null,
+      "answer_B": null,
+      "change": null,
+      "abstain": true,
+      "distances": {}
+    },
+    "response_path": "results/responses/visual_contact.jsonl",
+    "raw_response": "```json\n{\n  \"answer_A\": null,\n  \"answer_B\": null,\n  \"change\": null,\n  \"abstain\": true\n}\n```\n"
+  },
+  {
+    "dataset": "visual_contact",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "V_SE3",
+    "request_id": "7f26319e92b152a6f8054807",
+    "question_id": "datasets/rcsb_release_r6_20261026::r6_pair_0067_q02",
+    "score": {
+      "schema_valid": false,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": false,
+      "complete_correct": false,
+      "prediction": null
+    },
+    "target": {
+      "answer_A": "no_contact",
+      "answer_B": "contact",
+      "change": "gained",
+      "abstain": false,
+      "distances": {
+        "A": 11.517117955460906,
+        "B": 5.282110279045677
+      }
+    },
+    "response_path": "results/responses/visual_contact.jsonl",
+    "raw_response": "Based on the provided orthographic projections for State A and State B, we can determine the contact status by visually estimating the 3D Euclidean distance between the blue atom (chain_1:109:CA) and the orange atom (chain_1:140:CA).\n\n**State A Analysis:**\n*   **X/Y Projection:** The atoms are separated by approximately 5-6 Å in X and 5-6 Å in Y.\n*   **X/Z Projection:** The atoms are separated by approximately 5-6 Å in X and 5-6 Å in Z.\n*"
+  },
+  {
+    "dataset": "visual_contact",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "V_missing_B",
+    "request_id": "0957a641879ca840f26cd1bf",
+    "question_id": "datasets/expanded_v2::pair_0061_q03",
+    "score": {
+      "schema_valid": false,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": false,
+      "complete_correct": false,
+      "prediction": null
+    },
+    "target": {
+      "answer_A": "contact",
+      "answer_B": null,
+      "change": null,
+      "abstain": true,
+      "distances": {
+        "A": 6.994271227225894
+      }
+    },
+    "response_path": "results/responses/visual_contact.jsonl",
+    "raw_response": "Based on the provided image and instructions:\n\n1.  **State A Analysis:**\n    *   The top row of plots (\"State A\") shows coordinates for both atoms.\n    *   **State A — X/Y:** Atom 114 is at approx (2, -2.5). Atom 151 is at approx (-1, 2.5).\n    *   **State A — X/Z:** Atom 114 is at approx (2, -2.5). Atom 151 is at approx (0, 2.5).\n    *   **State"
+  },
+  {
+    "dataset": "visual_contact",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "V_same_A",
+    "request_id": "29313c09af25e4392dbf21eb",
+    "question_id": "datasets/rcsb_release_r6_20261026::r6_pair_0073_q10",
+    "score": {
+      "schema_valid": false,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": false,
+      "complete_correct": false,
+      "prediction": null
+    },
+    "target": {
+      "answer_A": "no_contact",
+      "answer_B": "no_contact",
+      "change": "absent",
+      "abstain": false,
+      "distances": {
+        "A": 12.191766730051883,
+        "B": 12.191766730051883
+      }
+    },
+    "response_path": "results/responses/visual_contact.jsonl",
+    "raw_response": "Based on the provided orthographic projections for State A and State B:\n\n**State A Analysis:**\n*   **X/Y Projection:** The blue atom (29) is at approximately X=6, Y=-2. The orange atom (37) is at approximately X=-5, Y=2. The horizontal distance is ~11 Å and vertical is ~4 Å.\n*   **X/Z Projection:** The blue atom (29) is at approximately X=6, Z=-2. The orange atom (37) is at approximately X=-5, Z=1. The horizontal distance is ~"
+  },
+  {
+    "dataset": "visual_contact",
+    "model": "Qwen3.5-9B full conditional CPU FP32",
+    "condition": "V_swapped",
+    "request_id": "5a32107e0e3e49e74a6dd422",
+    "question_id": "datasets/rcsb_release_20261025::r4_pair_0014_q02",
+    "score": {
+      "schema_valid": false,
+      "pair_correct": false,
+      "triplet_correct": false,
+      "abstention_correct": false,
+      "complete_correct": false,
+      "prediction": null
+    },
+    "target": {
+      "answer_A": "contact",
+      "answer_B": "contact",
+      "change": "retained",
+      "abstain": false,
+      "distances": {
+        "A": 6.965310186919173,
+        "B": 6.974164752857506
+      }
+    },
+    "response_path": "results/responses/visual_contact.jsonl",
+    "raw_response": "Based on the provided orthographic projections, here is the analysis of the contact between the two named CA atoms (chain_1:83:CA in blue and chain_1:91:CA in orange) for each state.\n\n**State A Analysis:**\n*   **X/Y Projection:** The blue atom (83) is at approximately X=2, Y=1. The orange atom (91) is at approximately X=-2, Y=-2. The distance is roughly $\\sqrt{(2 - (-2))^2 + (1 - (-2))^2} = \\sqrt{16 + "
   }
 ]

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "base.lock.json": "822deb2162bc8d4887d1867f7834519d1ef696d726f6a4a2e62d355154cd393b",
+    "protocol.json": "14f03bae0dbce452c8d912c26ec5d921e45749b20a87b73a25e93897becda5c6",
+    "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+    "requests.jsonl": "d1dc1766caeb70cb61189fcf0e947dfdb80fc17e82bc67f373779d95d8a43001",
+    "runner.py": "7f4ddecd66650bc2d024b1b8cb2de3df125a9d9f3cf394df4e4fd6b7a1e34ed0"
+  },
+  "private_labels_in_packet": false
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "functional": [
+    {
+      "family": "family/0619a8bdf08b15085930",
+      "primary_question": "FG18c583f50a15004a0f",
+      "primary_change": "decreased",
+      "available_changes": [
+        "decreased",
+        "stable"
+      ]
+    },
+    {
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "primary_question": "FGd30bf1a0555944aa8d",
+      "primary_change": "stable",
+      "available_changes": [
+        "stable"
+      ]
+    },
+    {
+      "family": "family/67a686278a12377a52b2",
+      "primary_question": "FGcc632784ac2ef3ab13",
+      "primary_change": "decreased",
+      "available_changes": [
+        "decreased",
+        "stable"
+      ]
+    }
+  ],
+  "method": "Apply the pre-existing SHA256(primary|family) direction selection and question-hash tie break; preserve both registered December9 primaries.",
+  "required_families": 93,
+  "admitted_families": 3,
+  "remaining_families": 90
+}

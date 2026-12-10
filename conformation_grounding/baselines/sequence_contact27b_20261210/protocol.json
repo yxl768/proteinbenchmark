@@ -1,0 +1,43 @@
+{
+  "name": "sequence_contact27b_20261210",
+  "frozen_date": "2026-12-10",
+  "status": "prepared_not_executed",
+  "model": "Qwen3.5-27B BF16",
+  "questions": 132,
+  "original_homology_groups": 132,
+  "planned_calls": 264,
+  "observed_model_responses": 0,
+  "selection": "One question from every original homology_component_id, selected by the minimum SHA-256 of sequence_contact27b_20261210|question_id. Preserve both states. No labels or responses are read.",
+  "parent_archive_sha256": "e60c5405bb7136ab2a25e60f25850ac7acf03fbbe87a4cb3167a5a60fdfd311e",
+  "parent_archive_name": "strong27full_20261129.zip",
+  "source_questions_sha256": "20c5f344af9138e12af51c09e2e8de0bbd095c30d6949fc3d7eba5fa148491d3",
+  "inherited_files": {
+    "checkpoint_expected.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de",
+    "conformation_grounding/baselines.py": "b5ba0365f408f34c36be853a9c9c2cf0c09f260c38a023415fb768ebcce1704e",
+    "conformation_grounding/device_audit_20261029.py": "270d593e49cfdd22703b9229209a2e0adbaa0b12fafaf7c6d2fd56c0601aea4f",
+    "conformation_grounding/extension_runner_20261027.py": "3e59a8fd57a535edc5cf7aa141b13a341dbc970eaedef4aa7cd12a00e84ef1fb",
+    "conformation_grounding/io.py": "af492eacdce4f4f12676a2a66ad7a87778627da4c1bfadc5e4e78f99cd02d34a",
+    "conformation_grounding/prompts.py": "d2e95e1047e7a68cc54acb067f388aad5bcd901b0c6cae9aab9ce65cf12429ce",
+    "conformation_grounding/run.py": "19ae7ed3f8e341f3345b48e7ba149b54ab8b9449aa29c4e86bbb59b8fca0b7aa",
+    "conformation_grounding/tool_backend.py": "2dcd6f257dbe9b1033b5712232df94c8fb04894d2edb757f363adca049a2c184",
+    "conformation_grounding/week3.py": "b4860d7d7816d0e86db6c6003820d737ba26844299eeaf24e8ee3d1932ea2d87",
+    "conformation_grounding/__init__.py": "6edb0201d4edb0583326991d2a183e51fae6324f9773988d9504ab66b64a5e54"
+  },
+  "runner_change": "Only input_track metadata changes from text_local_CA to sequence_only; inference functions are unchanged.",
+  "max_input_tokens": 4096,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "do_sample": false,
+  "device": "two CUDA GPUs",
+  "dtype": "torch.bfloat16",
+  "batch": 1,
+  "environment": {
+    "torch": "2.6.0+cu118",
+    "transformers": "5.19.0"
+  },
+  "instruction_change": "none",
+  "input_change": "Remove coordinates only; sequence, query_atoms, task and cutoff remain byte-equivalent JSON values.",
+  "state_pair_semantics": "Both S prompts are identical; separate A/B request IDs preserve the parent denominator.",
+  "scoring": "Expected abstain=true, answer=null, evidence.distance_angstrom=null; report both-state refusal and state refusal.",
+  "scope": "Original heldout diagnostic subset; the 132 groups are the frozen original grouping, not newly confirmed independent families."
+}

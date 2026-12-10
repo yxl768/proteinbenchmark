@@ -57,3 +57,12 @@ Prot2Chat使用官方代码提交c6817c855cdae60074577425e4733f3219c634c2、权�
 重原子接触、历史异源界面、门控与ATCase题面使用legacy_前缀；对应原始答卷、标签及配置分别位于results/responses、labels_private和configs/evidence/legacy_qa_20261209。全部任务沿用原评分函数，由evaluation/reproduce.py统一重算。
 
 [新增归档来源与SHA-256](../data_manifest/public_evidence_20261209.json)
+
+
+## 完整视觉模型与天然对照
+
+本轮使用完整`Qwen3_5ForConditionalGeneration`及其`Qwen3_5VisionModel`，未丢弃视觉编码器。CPU FP32、8线程、batch4、贪心，输入上限8,192 token且超限报错，主实验输出上限128 token。每次运行校验完整检查点文件、提示和PNG哈希，保存输入token、像素张量及图像网格哈希、视觉模块调用次数。
+
+[主实验运行包](../baselines/packets/visual_natural_batch4_20261210.zip)包含480次请求和128张PNG；[单字母补测包](../baselines/packets/visual_choice_20261210.zip)包含512次请求、64张PNG，输出上限1 token并保存选项概率。两包均含`base.lock.json`和`packet.lock.json`。运行回执与18条校准记录保存在[原生归档](../results/evidence/completion_responses_20261210.zip)。GPU校准任务在排队阶段取消，没有生成回答；正式结果全部来自CPU FP32配置。
+
+[β-cinnamomin运行包](../baselines/packets/functional_cinnamomin_20261210.zip)沿用功能面板四个模型、七个条件、CPU FP32和1,024输出token。

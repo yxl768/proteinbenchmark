@@ -1,0 +1,27 @@
+{
+  "name": "sequence_distance_20261210",
+  "models": [
+    "llama3"
+  ],
+  "questions": 54,
+  "groups": 40,
+  "requests_per_model": 54,
+  "conditions": {
+    "sequence_only": 54
+  },
+  "max_input_tokens": 7168,
+  "max_new_tokens": 1024,
+  "do_sample": false,
+  "seed": 20261129,
+  "batch": 4,
+  "execution_device": "gpu",
+  "precision": "float16",
+  "training": false,
+  "private_labels_in_packet": false,
+  "profile_request_ids": [],
+  "parent_archive": "distance_llama3_fp16_20261130.zip",
+  "parent_member": "distance_llama3_fp16_20261130/workers/llama3_s0",
+  "parent_protocol_sha256": "1c286c78f4801aec8c2f42400c12e8a354a334ca875bec2dcc6459e384b7bbec",
+  "instruction_change": "none",
+  "input_change": "Replace coordinates with source sequence; preserve both query_patches lists."
+}

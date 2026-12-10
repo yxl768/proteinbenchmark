@@ -1,0 +1,13 @@
+{
+  "version": "20261209",
+  "updated": "2026-12-09",
+  "status": "published",
+  "repository": "https://github.com/yxl768/proteinbenchmark",
+  "raw_structure_release": "https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03",
+  "reproduction": {
+    "entrypoint": "evaluation/reproduce.py",
+    "responses": 21254,
+    "probe_heads": 28
+  },
+  "historical_record": "data_manifest/history/release_gate_20261025.json"
+}

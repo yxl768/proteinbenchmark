@@ -1,0 +1,1335 @@
+{
+  "status": "passed",
+  "family_primary_rows": [
+    {
+      "panel": "functional",
+      "family": "family/0619a8bdf08b15085930",
+      "question": "FG18c583f50a15004a0f",
+      "model": "Fold2Reason CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "swapped": false,
+        "facts": false,
+        "se3": false,
+        "fixed_tools": false,
+        "paired": false,
+        "agent": false,
+        "missing": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "question": "FGd30bf1a0555944aa8d",
+      "model": "Fold2Reason CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "agent": false,
+        "se3": false,
+        "missing": false,
+        "facts": true,
+        "swapped": false,
+        "paired": false,
+        "fixed_tools": true
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/67a686278a12377a52b2",
+      "question": "FGcc632784ac2ef3ab13",
+      "model": "Fold2Reason CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "missing": false,
+        "agent": false,
+        "fixed_tools": false,
+        "paired": false,
+        "se3": false,
+        "swapped": false,
+        "facts": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/0619a8bdf08b15085930",
+      "question": "FG18c583f50a15004a0f",
+      "model": "Llama3-8B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "swapped": false,
+        "facts": false,
+        "se3": false,
+        "fixed_tools": false,
+        "paired": false,
+        "agent": false,
+        "missing": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "question": "FGd30bf1a0555944aa8d",
+      "model": "Llama3-8B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "agent": false,
+        "se3": false,
+        "missing": false,
+        "facts": false,
+        "swapped": false,
+        "paired": false,
+        "fixed_tools": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/67a686278a12377a52b2",
+      "question": "FGcc632784ac2ef3ab13",
+      "model": "Llama3-8B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "missing": false,
+        "agent": false,
+        "fixed_tools": false,
+        "paired": false,
+        "se3": false,
+        "swapped": false,
+        "facts": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/0619a8bdf08b15085930",
+      "question": "FG18c583f50a15004a0f",
+      "model": "Qwen3.5-27B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "swapped": false,
+        "facts": true,
+        "se3": false,
+        "fixed_tools": true,
+        "paired": false,
+        "agent": true,
+        "missing": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "question": "FGd30bf1a0555944aa8d",
+      "model": "Qwen3.5-27B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "agent": true,
+        "se3": false,
+        "missing": false,
+        "facts": true,
+        "swapped": false,
+        "paired": false,
+        "fixed_tools": true
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/67a686278a12377a52b2",
+      "question": "FGcc632784ac2ef3ab13",
+      "model": "Qwen3.5-27B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "missing": false,
+        "agent": false,
+        "fixed_tools": true,
+        "paired": false,
+        "se3": false,
+        "swapped": false,
+        "facts": true
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/0619a8bdf08b15085930",
+      "question": "FG18c583f50a15004a0f",
+      "model": "Qwen3.5-9B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "swapped": false,
+        "facts": false,
+        "se3": false,
+        "fixed_tools": false,
+        "paired": false,
+        "agent": false,
+        "missing": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/2f15f2d0b7ab5c71e205",
+      "question": "FGd30bf1a0555944aa8d",
+      "model": "Qwen3.5-9B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "agent": false,
+        "se3": false,
+        "missing": false,
+        "facts": true,
+        "swapped": false,
+        "paired": false,
+        "fixed_tools": false
+      }
+    },
+    {
+      "panel": "functional",
+      "family": "family/67a686278a12377a52b2",
+      "question": "FGcc632784ac2ef3ab13",
+      "model": "Qwen3.5-9B CPU FP32",
+      "baseline": "paired",
+      "conditions": {
+        "missing": false,
+        "agent": false,
+        "fixed_tools": false,
+        "paired": false,
+        "se3": false,
+        "swapped": false,
+        "facts": false
+      }
+    },
+    {
+      "panel": "interface_angle",
+      "family": "family/0efc22e718cbb0bcd1d0",
+      "question": "IC41df74d98e4bc8cb2a1d",
+      "model": "Qwen3.5-9B CPU FP32",
+      "baseline": "coordinates",
+      "conditions": {
+        "coordinates": false,
+        "se3": false,
+        "sequence": true,
+        "missing_B": false,
+        "facts": true,
+        "swapped": false
+      }
+    },
+    {
+      "panel": "interface_count",
+      "family": "family/0efc22e718cbb0bcd1d0",
+      "question": "ICd86847659ec1c5a82b95",
+      "model": "Qwen3.5-9B CPU FP32",
+      "baseline": "coordinates",
+      "conditions": {
+        "sequence": false,
+        "coordinates": false,
+        "se3": true,
+        "swapped": false,
+        "facts": false,
+        "missing_B": false
+      }
+    },
+    {
+      "panel": "BSA",
+      "family": "family/7e0f1f31cc7ee851612f",
+      "question": "bsa_cached_1P7L_1FUG",
+      "model": "GPT-OSS-20B MXFP4",
+      "baseline": "full_atoms",
+      "conditions": {
+        "sequence_only": true,
+        "surface_facts": false,
+        "missing_B": false,
+        "full_atoms": false,
+        "swapped_atoms": false,
+        "se3_atoms": false
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "families": 1,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.9875,
+        0.9875
+      ],
+      "observed_full_width": 1.975,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "BSA",
+      "model_A": "GPT-OSS-20B MXFP4",
+      "model_B": "GPT-OSS-20B MXFP4",
+      "condition_A": "full_atoms",
+      "condition_B": "surface_facts",
+      "family_records": [
+        {
+          "family": "family/7e0f1f31cc7ee851612f",
+          "question": "bsa_cached_1P7L_1FUG",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 170,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.3333333333333333,
+      "ci95": [
+        -0.7637364089643177,
+        0.9339810982694496
+      ],
+      "observed_full_width": 1.6977175072337674,
+      "discordant_B_only": 1,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Fold2Reason CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.3333333333333333,
+      "ci95": [
+        -0.7637364089643177,
+        0.9339810982694496
+      ],
+      "observed_full_width": 1.6977175072337674,
+      "discordant_B_only": 1,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Fold2Reason CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "fixed_tools",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Fold2Reason CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "agent",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Llama3-8B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Llama3-8B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "fixed_tools",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Llama3-8B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "agent",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 1.0,
+      "ci95": [
+        -0.5358411166387222,
+        1.0
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 3,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-27B CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": true
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 1.0,
+      "ci95": [
+        -0.5358411166387222,
+        1.0
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 3,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-27B CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "fixed_tools",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": true
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.6666666666666666,
+      "ci95": [
+        -0.7019016565888107,
+        0.9958158506449566
+      ],
+      "observed_full_width": 1.6977175072337674,
+      "discordant_B_only": 2,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-27B CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "agent",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.3333333333333333,
+      "ci95": [
+        -0.7637364089643177,
+        0.9339810982694496
+      ],
+      "observed_full_width": 1.6977175072337674,
+      "discordant_B_only": 1,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-9B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": true
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-9B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "fixed_tools",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-9B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "agent",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 1,
+      "difference_B_minus_A": 1.0,
+      "ci95": [
+        -0.9750000000000001,
+        1.0
+      ],
+      "observed_full_width": 1.975,
+      "discordant_B_only": 1,
+      "discordant_A_only": 0,
+      "panel": "interface_angle",
+      "model_A": "Qwen3.5-9B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "coordinates",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0efc22e718cbb0bcd1d0",
+          "question": "IC41df74d98e4bc8cb2a1d",
+          "A": false,
+          "B": true
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 170,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 1,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.9875,
+        0.9875
+      ],
+      "observed_full_width": 1.975,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "interface_count",
+      "model_A": "Qwen3.5-9B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "coordinates",
+      "condition_B": "facts",
+      "family_records": [
+        {
+          "family": "family/0efc22e718cbb0bcd1d0",
+          "question": "ICd86847659ec1c5a82b95",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 170,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Llama3-8B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Fold2Reason CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Qwen3.5-27B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Llama3-8B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    },
+    {
+      "families": 3,
+      "difference_B_minus_A": 0.0,
+      "ci95": [
+        -0.7679205583193611,
+        0.7679205583193611
+      ],
+      "observed_full_width": 1.5358411166387222,
+      "discordant_B_only": 0,
+      "discordant_A_only": 0,
+      "panel": "functional",
+      "model_A": "Qwen3.5-27B CPU FP32",
+      "model_B": "Qwen3.5-9B CPU FP32",
+      "condition_A": "paired",
+      "condition_B": "paired",
+      "family_records": [
+        {
+          "family": "family/0619a8bdf08b15085930",
+          "question": "FG18c583f50a15004a0f",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/2f15f2d0b7ab5c71e205",
+          "question": "FGd30bf1a0555944aa8d",
+          "A": false,
+          "B": false
+        },
+        {
+          "family": "family/67a686278a12377a52b2",
+          "question": "FGcc632784ac2ef3ab13",
+          "A": false,
+          "B": false
+        }
+      ],
+      "planned_families": 171,
+      "missing_families": 168,
+      "planned_normal_approximation_full_width": 0.3,
+      "achieved_planned_family_count": false
+    }
+  ],
+  "deficits": [
+    {
+      "panel": "functional",
+      "confirmation_families": 3,
+      "primary_target": 93,
+      "primary_missing": 90,
+      "paired_difference_target": 171,
+      "paired_difference_missing": 168,
+      "achieved_primary_target": false
+    },
+    {
+      "panel": "strict_pocket",
+      "confirmation_families": 0,
+      "primary_target": 93,
+      "primary_missing": 93,
+      "paired_difference_target": 171,
+      "paired_difference_missing": 171,
+      "achieved_primary_target": false
+    },
+    {
+      "panel": "BSA",
+      "confirmation_families": 1,
+      "primary_target": 93,
+      "primary_missing": 92,
+      "paired_difference_target": 171,
+      "paired_difference_missing": 170,
+      "achieved_primary_target": false
+    },
+    {
+      "panel": "interface_angle",
+      "confirmation_families": 1,
+      "primary_target": 93,
+      "primary_missing": 92,
+      "paired_difference_target": 171,
+      "paired_difference_missing": 170,
+      "achieved_primary_target": false
+    },
+    {
+      "panel": "interface_count",
+      "confirmation_families": 1,
+      "primary_target": 93,
+      "primary_missing": 92,
+      "paired_difference_target": 171,
+      "paired_difference_missing": 170,
+      "achieved_primary_target": false
+    }
+  ],
+  "candidate_closure": {
+    "source_archive": "data_manifest/completion_sources_20261210.zip",
+    "source_sha256": "1854f326ed0d6975a5ca48a7472956304ed72cb522c1ffb7dc5adffaff666ff0",
+    "scope": "Four frozen December10 pocket batches and their two interface batches; excludes unsearched external sources.",
+    "previously_remaining_physical_nominees": 583,
+    "covered_by_final_batch": 583,
+    "unmeasured_remaining_nominees": 0,
+    "pocket_batches": [
+      {
+        "batch": "strict_unexposed_expansion_20261210",
+        "nominated_sites": 86,
+        "screened_sites": 86,
+        "unmeasured_sites": 0,
+        "admitted_sites": 0
+      },
+      {
+        "batch": "cryptobench_intake_20261210",
+        "nominated_sites": 3,
+        "screened_sites": 3,
+        "unmeasured_sites": 0,
+        "admitted_sites": 0
+      },
+      {
+        "batch": "cryptobench_family_expand_20261210",
+        "nominated_sites": 160,
+        "screened_sites": 160,
+        "unmeasured_sites": 0,
+        "admitted_sites": 0
+      },
+      {
+        "batch": "strict_remaining_constructs_20261210",
+        "nominated_sites": 832,
+        "screened_sites": 832,
+        "unmeasured_sites": 0,
+        "admitted_sites": 0
+      }
+    ],
+    "interface_batches": [
+      {
+        "batch": "strict_unexposed_expansion_20261210",
+        "nominated_pairs": 135,
+        "screened_pairs": 135,
+        "unmeasured_pairs": 0,
+        "admitted_pairs": 0
+      },
+      {
+        "batch": "cryptobench_family_expand_20261210",
+        "nominated_pairs": 35,
+        "screened_pairs": 35,
+        "unmeasured_pairs": 0,
+        "admitted_pairs": 0
+      }
+    ],
+    "ready_unrun_qualified_cases": 0
+  },
+  "functional_class_precision": [
+    {
+      "model": "Fold2Reason CPU FP32",
+      "direction": "increased",
+      "families": 0,
+      "correct": 0,
+      "exact_binomial_ci95": null,
+      "planned_families": 39,
+      "missing_families": 39,
+      "family_questions": {}
+    },
+    {
+      "model": "Fold2Reason CPU FP32",
+      "direction": "decreased",
+      "families": 2,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.841886116991581
+      ],
+      "planned_families": 39,
+      "missing_families": 37,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG18c583f50a15004a0f",
+        "family/67a686278a12377a52b2": "FGcc632784ac2ef3ab13"
+      }
+    },
+    {
+      "model": "Fold2Reason CPU FP32",
+      "direction": "stable",
+      "families": 3,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.7075982261787135
+      ],
+      "planned_families": 39,
+      "missing_families": 36,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG0a4f1a0fa6969e2e15",
+        "family/2f15f2d0b7ab5c71e205": "FGd30bf1a0555944aa8d",
+        "family/67a686278a12377a52b2": "FGaa9351a7e0df030858"
+      }
+    },
+    {
+      "model": "Llama3-8B CPU FP32",
+      "direction": "increased",
+      "families": 0,
+      "correct": 0,
+      "exact_binomial_ci95": null,
+      "planned_families": 39,
+      "missing_families": 39,
+      "family_questions": {}
+    },
+    {
+      "model": "Llama3-8B CPU FP32",
+      "direction": "decreased",
+      "families": 2,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.841886116991581
+      ],
+      "planned_families": 39,
+      "missing_families": 37,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG18c583f50a15004a0f",
+        "family/67a686278a12377a52b2": "FGcc632784ac2ef3ab13"
+      }
+    },
+    {
+      "model": "Llama3-8B CPU FP32",
+      "direction": "stable",
+      "families": 3,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.7075982261787135
+      ],
+      "planned_families": 39,
+      "missing_families": 36,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG0a4f1a0fa6969e2e15",
+        "family/2f15f2d0b7ab5c71e205": "FGd30bf1a0555944aa8d",
+        "family/67a686278a12377a52b2": "FGaa9351a7e0df030858"
+      }
+    },
+    {
+      "model": "Qwen3.5-27B CPU FP32",
+      "direction": "increased",
+      "families": 0,
+      "correct": 0,
+      "exact_binomial_ci95": null,
+      "planned_families": 39,
+      "missing_families": 39,
+      "family_questions": {}
+    },
+    {
+      "model": "Qwen3.5-27B CPU FP32",
+      "direction": "decreased",
+      "families": 2,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.841886116991581
+      ],
+      "planned_families": 39,
+      "missing_families": 37,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG18c583f50a15004a0f",
+        "family/67a686278a12377a52b2": "FGcc632784ac2ef3ab13"
+      }
+    },
+    {
+      "model": "Qwen3.5-27B CPU FP32",
+      "direction": "stable",
+      "families": 3,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.7075982261787135
+      ],
+      "planned_families": 39,
+      "missing_families": 36,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG0a4f1a0fa6969e2e15",
+        "family/2f15f2d0b7ab5c71e205": "FGd30bf1a0555944aa8d",
+        "family/67a686278a12377a52b2": "FGaa9351a7e0df030858"
+      }
+    },
+    {
+      "model": "Qwen3.5-9B CPU FP32",
+      "direction": "increased",
+      "families": 0,
+      "correct": 0,
+      "exact_binomial_ci95": null,
+      "planned_families": 39,
+      "missing_families": 39,
+      "family_questions": {}
+    },
+    {
+      "model": "Qwen3.5-9B CPU FP32",
+      "direction": "decreased",
+      "families": 2,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.841886116991581
+      ],
+      "planned_families": 39,
+      "missing_families": 37,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG18c583f50a15004a0f",
+        "family/67a686278a12377a52b2": "FGcc632784ac2ef3ab13"
+      }
+    },
+    {
+      "model": "Qwen3.5-9B CPU FP32",
+      "direction": "stable",
+      "families": 3,
+      "correct": 0,
+      "exact_binomial_ci95": [
+        0.0,
+        0.7075982261787135
+      ],
+      "planned_families": 39,
+      "missing_families": 36,
+      "family_questions": {
+        "family/0619a8bdf08b15085930": "FG0a4f1a0fa6969e2e15",
+        "family/2f15f2d0b7ab5c71e205": "FGd30bf1a0555944aa8d",
+        "family/67a686278a12377a52b2": "FGaa9351a7e0df030858"
+      }
+    }
+  ],
+  "method": {
+    "unit": "One registered binary complete-correctness score per independent family.",
+    "interval": "Bonferroni combination of two 97.5% Clopper-Pearson intervals for B-only and A-only discordance proportions; subtract their bounds.",
+    "coverage": "Pointwise at least 95% under independent identically distributed family sampling.",
+    "planning": "171 families remains the frozen normal-approximation planning target, not a guarantee for this finite-sample interval width.",
+    "primary_selection": "Existing family register, unchanged; no selection on model outcomes."
+  },
+  "source_files": {
+    "configs/completion_20261210/confirmation_register.json": "79f2cd4ceae5ab05cf1633f51b45892e099a2f95607c1a52d390edad8ecc6443",
+    "configs/independent_families_20261209/precision_targets.json": "e483066f8b76e18163796c5056126c68c8428e56c88488417797c733fada3f72"
+  }
+}

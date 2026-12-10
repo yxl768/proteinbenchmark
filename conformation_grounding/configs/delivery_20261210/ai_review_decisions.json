@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-10",
+  "reviewer_type": "AI",
+  "reviewer": "Codex current chat",
+  "human_signatures": 0,
+  "protocol_amendment": "Project owner replaces the original manual stratified and disputed-case review with AI review.",
+  "evidence_path": "results/ai_review_evidence.json",
+  "evidence_sha256": "4d83892de59ba61bca5cf99dac3c6eba263509c4dd4541001e90446feaece286",
+  "basis": "AI review of stratified evidence summaries, all pocket/BSA case summaries, quality exclusions, full-grid failures and deterministic replay outputs.",
+  "decisions": [
+    {
+      "scope": "distance_quality",
+      "cases": 13,
+      "decision": "retain_quality_exclusions",
+      "reason": "Covalent chemistry or disulfide topology violates the frozen construction quality rule."
+    },
+    {
+      "scope": "pocket_and_BSA",
+      "cases": 9,
+      "decision": "retain_targets",
+      "reason": "Preserve BSA_total and state mapping; publish PRPP geometric threshold sensitivity."
+    },
+    {
+      "scope": "strict_full_grid",
+      "cases": 8,
+      "decision": "retain_exclusions",
+      "reason": "All eight fail primary volume criterion; two also disagree on geometric direction."
+    },
+    {
+      "scope": "BSA_family_count",
+      "decision": "correct_document",
+      "old": 5,
+      "new": 4
+    },
+    {
+      "scope": "numerical_error",
+      "decision": "publish_with_coverage",
+      "reason": "Zero truth is excluded only from relative error; missing numerical responses stay in coverage denominator."
+    },
+    {
+      "scope": "functional_and_E6_split",
+      "decision": "retain_current_graph_sensitivity",
+      "reason": "Current isolation uses the joint graph; archived cohort names remain historical metadata."
+    },
+    {
+      "scope": "visual_and_natural",
+      "decision": "retain_observed_failures",
+      "reason": "Formatting failure, wrong absent labels and visual control coverage remain separate from input availability."
+    }
+  ],
+  "modified_labels": 0,
+  "modified_admission_thresholds": 0
+}

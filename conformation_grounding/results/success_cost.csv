@@ -1,0 +1,514 @@
+﻿dataset,model,condition,endpoint,unit,responses,n,success,totals_input_tokens,totals_output_tokens,totals_total_tokens,totals_model_calls,totals_tool_calls,totals_seconds,coverage_input_tokens,coverage_output_tokens,coverage_total_tokens,coverage_model_calls,coverage_tool_calls,coverage_seconds,per_success_input_tokens,per_success_output_tokens,per_success_total_tokens,per_success_model_calls,per_success_tool_calls,per_success_seconds
+contact,GPT-OSS-20B MXFP4,coordinates,evidence_pair_correct,paired_question,4012,2006,1101,2294428.0,693773.0,2988201.0,4012.0,,285033.05199999997,4012,4012,4012,4012,0,4012,2083.949137148047,630.1298819255222,2714.0790190735693,3.6439600363306086,,258.8856058128973
+contact,Qwen3.5-27B BF16,coordinates,evidence_pair_correct,paired_question,4012,2006,98,2506787.0,354983.0,2861770.0,4012.0,,57412.81869523041,4012,4012,4012,4012,0,4012,25579.45918367347,3622.2755102040815,29201.73469387755,40.93877551020408,,585.8450887268409
+contact,Qwen3.5-9B BF16,coordinates,evidence_pair_correct,paired_question,4012,2006,13,2506787.0,332591.0,2839378.0,4012.0,,19624.956672551576,4012,4012,4012,4012,0,4012,192829.76923076922,25583.923076923078,218413.6923076923,308.61538461538464,,1509.6120517347367
+distance,Fold2Reason GPU BF16,agent,complete_correct,request,86,86,1,106582.0,18600.0,125182.0,86.0,0.0,,86,86,86,86,86,0,106582.0,18600.0,125182.0,86.0,0.0,
+distance,Fold2Reason GPU BF16,facts,complete_correct,request,86,86,64,36087.0,21585.0,57672.0,86.0,0.0,,86,86,86,86,86,0,563.859375,337.265625,901.125,1.34375,0.0,
+distance,Fold2Reason GPU BF16,fixed_tools,complete_correct,request,86,86,63,37979.0,21539.0,59518.0,86.0,0.0,,86,86,86,86,86,0,602.8412698412699,341.8888888888889,944.7301587301587,1.3650793650793651,0.0,
+distance,Fold2Reason GPU BF16,missing,complete_correct,request,57,57,0,40598.0,6985.0,47583.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Fold2Reason GPU BF16,paired,complete_correct,request,86,86,5,101852.0,20754.0,122606.0,86.0,0.0,,86,86,86,86,86,0,20370.4,4150.8,24521.2,17.2,0.0,
+distance,Fold2Reason GPU BF16,se3,complete_correct,request,57,57,1,85657.0,15054.0,100711.0,57.0,0.0,,57,57,57,57,57,0,85657.0,15054.0,100711.0,57.0,0.0,
+distance,Fold2Reason GPU BF16,swapped,complete_correct,request,57,57,5,68875.0,14181.0,83056.0,57.0,0.0,,57,57,57,57,57,0,13775.0,2836.2,16611.2,11.4,0.0,
+distance,Llama3-8B GPU FP16,agent,complete_correct,request,86,86,0,82486.0,58817.0,141303.0,86.0,0.0,,86,86,86,86,86,0,,,,,,
+distance,Llama3-8B GPU FP16,facts,complete_correct,request,86,86,0,30145.0,67775.0,97920.0,86.0,0.0,,86,86,86,86,86,0,,,,,,
+distance,Llama3-8B GPU FP16,fixed_tools,complete_correct,request,86,86,0,32037.0,69537.0,101574.0,86.0,0.0,,86,86,86,86,86,0,,,,,,
+distance,Llama3-8B GPU FP16,missing,complete_correct,request,57,57,0,32452.0,51409.0,83861.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Llama3-8B GPU FP16,paired,complete_correct,request,86,86,0,77842.0,64703.0,142545.0,86.0,0.0,,86,86,86,86,86,0,,,,,,
+distance,Llama3-8B GPU FP16,se3,complete_correct,request,57,57,0,57496.0,43265.0,100761.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Llama3-8B GPU FP16,swapped,complete_correct,request,57,57,0,52643.0,41624.0,94267.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Qwen3.5-27B CPU FP32,agent,complete_correct,request,86,86,76,335120.0,23005.0,358125.0,242.0,156.0,,86,86,86,86,86,0,4409.473684210527,302.69736842105266,4712.171052631579,3.1842105263157894,2.0526315789473686,
+distance,Qwen3.5-27B CPU FP32,facts,complete_correct,request,86,86,86,36087.0,22900.0,58987.0,86.0,0.0,,86,86,86,86,86,0,419.6162790697674,266.27906976744185,685.8953488372093,1.0,0.0,
+distance,Qwen3.5-27B CPU FP32,fixed_tools,complete_correct,request,86,86,86,37979.0,23189.0,61168.0,86.0,0.0,,86,86,86,86,86,0,441.6162790697674,269.63953488372096,711.2558139534884,1.0,0.0,
+distance,Qwen3.5-27B CPU FP32,missing,complete_correct,request,57,57,10,40598.0,9489.0,50087.0,57.0,0.0,,57,57,57,57,57,0,4059.8,948.9,5008.7,5.7,0.0,
+distance,Qwen3.5-27B CPU FP32,paired,complete_correct,request,86,86,1,101852.0,24127.0,125979.0,86.0,0.0,,86,86,86,86,86,0,101852.0,24127.0,125979.0,86.0,0.0,
+distance,Qwen3.5-27B CPU FP32,se3,complete_correct,request,57,57,0,85657.0,16270.0,101927.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Qwen3.5-27B CPU FP32,swapped,complete_correct,request,57,57,1,68875.0,16223.0,85098.0,57.0,0.0,,57,57,57,57,57,0,68875.0,16223.0,85098.0,57.0,0.0,
+distance,Qwen3.5-9B GPU BF16,agent,complete_correct,request,86,86,1,106582.0,18438.0,125020.0,86.0,0.0,,86,86,86,86,86,0,106582.0,18438.0,125020.0,86.0,0.0,
+distance,Qwen3.5-9B GPU BF16,facts,complete_correct,request,86,86,71,36087.0,24958.0,61045.0,86.0,0.0,,86,86,86,86,86,0,508.2676056338028,351.5211267605634,859.7887323943662,1.2112676056338028,0.0,
+distance,Qwen3.5-9B GPU BF16,fixed_tools,complete_correct,request,86,86,24,37979.0,24690.0,62669.0,86.0,0.0,,86,86,86,86,86,0,1582.4583333333333,1028.75,2611.2083333333335,3.5833333333333335,0.0,
+distance,Qwen3.5-9B GPU BF16,missing,complete_correct,request,57,57,0,40598.0,9077.0,49675.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Qwen3.5-9B GPU BF16,paired,complete_correct,request,86,86,0,101852.0,23113.0,124965.0,86.0,0.0,,86,86,86,86,86,0,,,,,,
+distance,Qwen3.5-9B GPU BF16,se3,complete_correct,request,57,57,0,85657.0,15987.0,101644.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+distance,Qwen3.5-9B GPU BF16,swapped,complete_correct,request,57,57,0,68875.0,15695.0,84570.0,57.0,0.0,,57,57,57,57,57,0,,,,,,
+functional,Fold2Reason CPU FP32,agent,complete_correct,request,14,14,1,11462.0,2021.0,13483.0,14.0,0.0,,14,14,14,14,14,0,11462.0,2021.0,13483.0,14.0,0.0,
+functional,Fold2Reason CPU FP32,facts,complete_correct,request,14,14,7,4814.0,2451.0,7265.0,14.0,0.0,,14,14,14,14,14,0,687.7142857142857,350.14285714285717,1037.857142857143,2.0,0.0,
+functional,Fold2Reason CPU FP32,fixed_tools,complete_correct,request,14,14,8,5122.0,2463.0,7585.0,14.0,0.0,,14,14,14,14,14,0,640.25,307.875,948.125,1.75,0.0,
+functional,Fold2Reason CPU FP32,missing,complete_correct,request,10,10,0,5720.0,965.0,6685.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Fold2Reason CPU FP32,paired,complete_correct,request,14,14,0,10692.0,2062.0,12754.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Fold2Reason CPU FP32,se3,complete_correct,request,10,10,0,11656.0,1917.0,13573.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Fold2Reason CPU FP32,swapped,complete_correct,request,10,10,0,9316.0,1854.0,11170.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Llama3-8B CPU FP32,agent,complete_correct,request,14,14,0,9228.0,7878.0,17106.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Llama3-8B CPU FP32,facts,complete_correct,request,14,14,0,4175.0,8439.0,12614.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Llama3-8B CPU FP32,fixed_tools,complete_correct,request,14,14,0,4483.0,8920.0,13403.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Llama3-8B CPU FP32,missing,complete_correct,request,10,10,0,4685.0,5621.0,10306.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Llama3-8B CPU FP32,paired,complete_correct,request,14,14,0,8472.0,10533.0,19005.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Llama3-8B CPU FP32,se3,complete_correct,request,10,10,0,7952.0,8114.0,16066.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Llama3-8B CPU FP32,swapped,complete_correct,request,10,10,0,7266.0,7055.0,14321.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-27B CPU FP32,agent,complete_correct,request,14,14,7,31632.0,2519.0,34151.0,28.0,14.0,,14,14,14,14,14,0,4518.857142857143,359.85714285714283,4878.714285714285,4.0,2.0,
+functional,Qwen3.5-27B CPU FP32,facts,complete_correct,request,14,14,14,4814.0,2625.0,7439.0,14.0,0.0,,14,14,14,14,14,0,343.85714285714283,187.5,531.3571428571429,1.0,0.0,
+functional,Qwen3.5-27B CPU FP32,fixed_tools,complete_correct,request,14,14,14,5122.0,2580.0,7702.0,14.0,0.0,,14,14,14,14,14,0,365.85714285714283,184.28571428571428,550.1428571428571,1.0,0.0,
+functional,Qwen3.5-27B CPU FP32,missing,complete_correct,request,10,10,0,5720.0,1331.0,7051.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-27B CPU FP32,paired,complete_correct,request,14,14,0,10692.0,2551.0,13243.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Qwen3.5-27B CPU FP32,se3,complete_correct,request,10,10,0,11656.0,2237.0,13893.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-27B CPU FP32,swapped,complete_correct,request,10,10,0,9316.0,2155.0,11471.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,agent,complete_correct,request,14,14,0,11462.0,2022.0,13484.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,facts,complete_correct,request,14,14,4,4814.0,2939.0,7753.0,14.0,0.0,,14,14,14,14,14,0,1203.5,734.75,1938.25,3.5,0.0,
+functional,Qwen3.5-9B CPU FP32,fixed_tools,complete_correct,request,14,14,0,5122.0,2874.0,7996.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,missing,complete_correct,request,10,10,0,5720.0,1310.0,7030.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,paired,complete_correct,request,14,14,0,10692.0,2356.0,13048.0,14.0,0.0,,14,14,14,14,14,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,se3,complete_correct,request,10,10,0,11656.0,2157.0,13813.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+functional,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,10,10,0,9316.0,2101.0,11417.0,10.0,0.0,,10,10,10,10,10,0,,,,,,
+gpt_distance_controls,GPT-OSS-20B MXFP4,identical_A,complete_correct,request,62,62,7,57278.0,34498.0,91776.0,62.0,,7348.4155689,62,62,62,62,0,62,8182.571428571428,4928.285714285715,13110.857142857143,8.857142857142858,,1049.7736527
+gpt_distance_controls,GPT-OSS-20B MXFP4,paired,complete_correct,request,62,62,6,57449.0,24735.0,82184.0,62.0,,5722.860576899997,62,62,62,62,0,62,9574.833333333334,4122.5,13697.333333333334,10.333333333333334,,953.8100961499995
+gpt_distance_controls,GPT-OSS-20B MXFP4,renumbered,complete_correct,request,62,62,3,57489.0,28182.0,85671.0,62.0,,6285.7590304000105,62,62,62,62,0,62,19163.0,9394.0,28557.0,20.666666666666668,,2095.253010133337
+gpt_distance_controls,GPT-OSS-20B MXFP4,sequence_only,complete_correct,request,62,62,45,33189.0,5067.0,38256.0,62.0,,1426.6505651999923,62,62,62,62,0,62,737.5333333333333,112.6,850.1333333333333,1.3777777777777778,,31.703345893333164
+fullchain,Qwen3.5-9B FP16,full_chain,evidence_pair_correct,paired_question,128,64,2,1114074.0,10629.0,1124703.0,128.0,,957.0569561691955,128,128,128,128,0,128,557037.0,5314.5,562351.5,64.0,,478.52847808459774
+fullchain,Qwen3.5-9B FP16,local,evidence_pair_correct,paired_question,128,64,0,80809.0,10624.0,91433.0,128.0,,587.6047972058877,128,128,128,128,0,128,,,,,,
+training,base,paired,complete_correct,request,64,64,2,24771.0,7113.0,31884.0,64.0,,,64,64,64,64,0,0,12385.5,3556.5,15942.0,32.0,,
+training,base,renumber,complete_correct,request,16,16,1,6305.0,1809.0,8114.0,16.0,,,16,16,16,16,0,0,6305.0,1809.0,8114.0,16.0,,
+training,base,se3,complete_correct,request,16,16,1,6224.0,1773.0,7997.0,16.0,,,16,16,16,16,0,0,6224.0,1773.0,7997.0,16.0,,
+training,base,single_A,complete_correct,request,64,64,11,12400.0,2832.0,15232.0,64.0,,,64,64,64,64,0,0,1127.2727272727273,257.45454545454544,1384.7272727272727,5.818181818181818,,
+training,base,single_B,complete_correct,request,64,64,7,12371.0,2755.0,15126.0,64.0,,,64,64,64,64,0,0,1767.2857142857142,393.57142857142856,2160.8571428571427,9.142857142857142,,
+training,paired/seed_17,paired,complete_correct,request,64,64,2,24771.0,7113.0,31884.0,64.0,,,64,64,64,64,0,0,12385.5,3556.5,15942.0,32.0,,
+training,paired/seed_17,renumber,complete_correct,request,16,16,1,6305.0,1798.0,8103.0,16.0,,,16,16,16,16,0,0,6305.0,1798.0,8103.0,16.0,,
+training,paired/seed_17,se3,complete_correct,request,16,16,1,6224.0,1763.0,7987.0,16.0,,,16,16,16,16,0,0,6224.0,1763.0,7987.0,16.0,,
+training,paired/seed_17,single_A,complete_correct,request,64,64,9,12400.0,2972.0,15372.0,64.0,,,64,64,64,64,0,0,1377.7777777777778,330.22222222222223,1708.0,7.111111111111111,,
+training,paired/seed_17,single_B,complete_correct,request,64,64,7,12371.0,2979.0,15350.0,64.0,,,64,64,64,64,0,0,1767.2857142857142,425.57142857142856,2192.8571428571427,9.142857142857142,,
+training,paired/seed_27,paired,complete_correct,request,64,64,1,24771.0,7000.0,31771.0,64.0,,,64,64,64,64,0,0,24771.0,7000.0,31771.0,64.0,,
+training,paired/seed_27,renumber,complete_correct,request,16,16,0,6305.0,1750.0,8055.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired/seed_27,se3,complete_correct,request,16,16,0,6224.0,1719.0,7943.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired/seed_27,single_A,complete_correct,request,64,64,4,12400.0,3190.0,15590.0,64.0,,,64,64,64,64,0,0,3100.0,797.5,3897.5,16.0,,
+training,paired/seed_27,single_B,complete_correct,request,64,64,3,12371.0,3266.0,15637.0,64.0,,,64,64,64,64,0,0,4123.666666666667,1088.6666666666667,5212.333333333333,21.333333333333332,,
+training,paired/seed_7,paired,complete_correct,request,64,64,1,24771.0,7078.0,31849.0,64.0,,,64,64,64,64,0,0,24771.0,7078.0,31849.0,64.0,,
+training,paired/seed_7,renumber,complete_correct,request,16,16,1,6305.0,1770.0,8075.0,16.0,,,16,16,16,16,0,0,6305.0,1770.0,8075.0,16.0,,
+training,paired/seed_7,se3,complete_correct,request,16,16,1,6224.0,1754.0,7978.0,16.0,,,16,16,16,16,0,0,6224.0,1754.0,7978.0,16.0,,
+training,paired/seed_7,single_A,complete_correct,request,64,64,9,12400.0,2972.0,15372.0,64.0,,,64,64,64,64,0,0,1377.7777777777778,330.22222222222223,1708.0,7.111111111111111,,
+training,paired/seed_7,single_B,complete_correct,request,64,64,7,12371.0,2920.0,15291.0,64.0,,,64,64,64,64,0,0,1767.2857142857142,417.14285714285717,2184.4285714285716,9.142857142857142,,
+training,paired_plus_evidence/seed_17,paired,complete_correct,request,64,64,2,24771.0,7222.0,31993.0,64.0,,,64,64,64,64,0,0,12385.5,3611.0,15996.5,32.0,,
+training,paired_plus_evidence/seed_17,renumber,complete_correct,request,16,16,1,6305.0,1826.0,8131.0,16.0,,,16,16,16,16,0,0,6305.0,1826.0,8131.0,16.0,,
+training,paired_plus_evidence/seed_17,se3,complete_correct,request,16,16,1,6224.0,1794.0,8018.0,16.0,,,16,16,16,16,0,0,6224.0,1794.0,8018.0,16.0,,
+training,paired_plus_evidence/seed_17,single_A,complete_correct,request,64,64,7,12400.0,3405.0,15805.0,64.0,,,64,64,64,64,0,0,1771.4285714285713,486.42857142857144,2257.8571428571427,9.142857142857142,,
+training,paired_plus_evidence/seed_17,single_B,complete_correct,request,64,64,5,12371.0,3392.0,15763.0,64.0,,,64,64,64,64,0,0,2474.2,678.4,3152.6,12.8,,
+training,paired_plus_evidence/seed_27,paired,complete_correct,request,64,64,2,24771.0,7182.0,31953.0,64.0,,,64,64,64,64,0,0,12385.5,3591.0,15976.5,32.0,,
+training,paired_plus_evidence/seed_27,renumber,complete_correct,request,16,16,0,6305.0,1824.0,8129.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired_plus_evidence/seed_27,se3,complete_correct,request,16,16,1,6224.0,1793.0,8017.0,16.0,,,16,16,16,16,0,0,6224.0,1793.0,8017.0,16.0,,
+training,paired_plus_evidence/seed_27,single_A,complete_correct,request,64,64,2,12400.0,3563.0,15963.0,64.0,,,64,64,64,64,0,0,6200.0,1781.5,7981.5,32.0,,
+training,paired_plus_evidence/seed_27,single_B,complete_correct,request,64,64,0,12371.0,3569.0,15940.0,64.0,,,64,64,64,64,0,0,,,,,,
+training,paired_plus_evidence/seed_7,paired,complete_correct,request,64,64,1,24771.0,7215.0,31986.0,64.0,,,64,64,64,64,0,0,24771.0,7215.0,31986.0,64.0,,
+training,paired_plus_evidence/seed_7,renumber,complete_correct,request,16,16,1,6305.0,1823.0,8128.0,16.0,,,16,16,16,16,0,0,6305.0,1823.0,8128.0,16.0,,
+training,paired_plus_evidence/seed_7,se3,complete_correct,request,16,16,1,6224.0,1785.0,8009.0,16.0,,,16,16,16,16,0,0,6224.0,1785.0,8009.0,16.0,,
+training,paired_plus_evidence/seed_7,single_A,complete_correct,request,64,64,4,12400.0,3448.0,15848.0,64.0,,,64,64,64,64,0,0,3100.0,862.0,3962.0,16.0,,
+training,paired_plus_evidence/seed_7,single_B,complete_correct,request,64,64,2,12371.0,3476.0,15847.0,64.0,,,64,64,64,64,0,0,6185.5,1738.0,7923.5,32.0,,
+training,paired_plus_invariance/seed_17,paired,complete_correct,request,64,64,2,24771.0,7091.0,31862.0,64.0,,,64,64,64,64,0,0,12385.5,3545.5,15931.0,32.0,,
+training,paired_plus_invariance/seed_17,renumber,complete_correct,request,16,16,1,6305.0,1777.0,8082.0,16.0,,,16,16,16,16,0,0,6305.0,1777.0,8082.0,16.0,,
+training,paired_plus_invariance/seed_17,se3,complete_correct,request,16,16,1,6224.0,1749.0,7973.0,16.0,,,16,16,16,16,0,0,6224.0,1749.0,7973.0,16.0,,
+training,paired_plus_invariance/seed_17,single_A,complete_correct,request,64,64,2,12400.0,3313.0,15713.0,64.0,,,64,64,64,64,0,0,6200.0,1656.5,7856.5,32.0,,
+training,paired_plus_invariance/seed_17,single_B,complete_correct,request,64,64,2,12371.0,3286.0,15657.0,64.0,,,64,64,64,64,0,0,6185.5,1643.0,7828.5,32.0,,
+training,paired_plus_invariance/seed_27,paired,complete_correct,request,64,64,1,24771.0,6983.0,31754.0,64.0,,,64,64,64,64,0,0,24771.0,6983.0,31754.0,64.0,,
+training,paired_plus_invariance/seed_27,renumber,complete_correct,request,16,16,0,6305.0,1750.0,8055.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired_plus_invariance/seed_27,se3,complete_correct,request,16,16,0,6224.0,1705.0,7929.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired_plus_invariance/seed_27,single_A,complete_correct,request,64,64,4,12400.0,3197.0,15597.0,64.0,,,64,64,64,64,0,0,3100.0,799.25,3899.25,16.0,,
+training,paired_plus_invariance/seed_27,single_B,complete_correct,request,64,64,3,12371.0,3266.0,15637.0,64.0,,,64,64,64,64,0,0,4123.666666666667,1088.6666666666667,5212.333333333333,21.333333333333332,,
+training,paired_plus_invariance/seed_7,paired,complete_correct,request,64,64,1,24771.0,7083.0,31854.0,64.0,,,64,64,64,64,0,0,24771.0,7083.0,31854.0,64.0,,
+training,paired_plus_invariance/seed_7,renumber,complete_correct,request,16,16,0,6305.0,1775.0,8080.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,paired_plus_invariance/seed_7,se3,complete_correct,request,16,16,1,6224.0,1746.0,7970.0,16.0,,,16,16,16,16,0,0,6224.0,1746.0,7970.0,16.0,,
+training,paired_plus_invariance/seed_7,single_A,complete_correct,request,64,64,7,12400.0,3053.0,15453.0,64.0,,,64,64,64,64,0,0,1771.4285714285713,436.14285714285717,2207.5714285714284,9.142857142857142,,
+training,paired_plus_invariance/seed_7,single_B,complete_correct,request,64,64,6,12371.0,3039.0,15410.0,64.0,,,64,64,64,64,0,0,2061.8333333333335,506.5,2568.3333333333335,10.666666666666666,,
+training,single_state/seed_17,paired,complete_correct,request,64,64,0,24771.0,7118.0,31889.0,64.0,,,64,64,64,64,0,0,,,,,,
+training,single_state/seed_17,renumber,complete_correct,request,16,16,1,6305.0,1780.0,8085.0,16.0,,,16,16,16,16,0,0,6305.0,1780.0,8085.0,16.0,,
+training,single_state/seed_17,se3,complete_correct,request,16,16,1,6224.0,1772.0,7996.0,16.0,,,16,16,16,16,0,0,6224.0,1772.0,7996.0,16.0,,
+training,single_state/seed_17,single_A,complete_correct,request,64,64,9,12400.0,2970.0,15370.0,64.0,,,64,64,64,64,0,0,1377.7777777777778,330.0,1707.7777777777778,7.111111111111111,,
+training,single_state/seed_17,single_B,complete_correct,request,64,64,7,12371.0,2905.0,15276.0,64.0,,,64,64,64,64,0,0,1767.2857142857142,415.0,2182.285714285714,9.142857142857142,,
+training,single_state/seed_27,paired,complete_correct,request,64,64,2,24771.0,7064.0,31835.0,64.0,,,64,64,64,64,0,0,12385.5,3532.0,15917.5,32.0,,
+training,single_state/seed_27,renumber,complete_correct,request,16,16,1,6305.0,1773.0,8078.0,16.0,,,16,16,16,16,0,0,6305.0,1773.0,8078.0,16.0,,
+training,single_state/seed_27,se3,complete_correct,request,16,16,1,6224.0,1756.0,7980.0,16.0,,,16,16,16,16,0,0,6224.0,1756.0,7980.0,16.0,,
+training,single_state/seed_27,single_A,complete_correct,request,64,64,9,12400.0,2972.0,15372.0,64.0,,,64,64,64,64,0,0,1377.7777777777778,330.22222222222223,1708.0,7.111111111111111,,
+training,single_state/seed_27,single_B,complete_correct,request,64,64,7,12371.0,2936.0,15307.0,64.0,,,64,64,64,64,0,0,1767.2857142857142,419.42857142857144,2186.714285714286,9.142857142857142,,
+training,single_state/seed_7,paired,complete_correct,request,64,64,2,24771.0,7043.0,31814.0,64.0,,,64,64,64,64,0,0,12385.5,3521.5,15907.0,32.0,,
+training,single_state/seed_7,renumber,complete_correct,request,16,16,1,6305.0,1773.0,8078.0,16.0,,,16,16,16,16,0,0,6305.0,1773.0,8078.0,16.0,,
+training,single_state/seed_7,se3,complete_correct,request,16,16,0,6224.0,1735.0,7959.0,16.0,,,16,16,16,16,0,0,,,,,,
+training,single_state/seed_7,single_A,complete_correct,request,64,64,7,12400.0,3093.0,15493.0,64.0,,,64,64,64,64,0,0,1771.4285714285713,441.85714285714283,2213.285714285714,9.142857142857142,,
+training,single_state/seed_7,single_B,complete_correct,request,64,64,5,12371.0,3200.0,15571.0,64.0,,,64,64,64,64,0,0,2474.2,640.0,3114.2,12.8,,
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,complete_correct,request,6,6,0,353329.0,281.0,353610.0,6.0,,6900.984,6,6,6,6,0,6,,,,,,
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,complete_correct,request,6,6,0,2580.0,552.0,3132.0,6.0,,47.422000000000025,6,6,6,6,0,6,,,,,,
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,complete_correct,request,6,6,0,367110.0,264.0,367374.0,6.0,,7193.061999999998,6,6,6,6,0,6,,,,,,
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,complete_correct,request,6,6,6,8060.0,275.0,8335.0,6.0,,70.85900000000004,6,6,6,6,0,6,1343.3333333333333,45.833333333333336,1389.1666666666667,1.0,,11.809833333333339
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,complete_correct,request,6,6,5,2802.0,1467.0,4269.0,6.0,,88.36000000000013,6,6,6,6,0,6,560.4,293.4,853.8,1.2,,17.672000000000025
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,complete_correct,request,6,6,0,353329.0,274.0,353603.0,6.0,,7481.485000000001,6,6,6,6,0,6,,,,,,
+contact_tools,27B autonomous tools,coordinates,evidence_pair_correct,paired_question,128,64,46,219452.0,15297.0,234749.0,231.0,103.0,3088.8957306034863,128,128,128,128,128,128,4770.695652173913,332.54347826086956,5103.239130434783,5.021739130434782,2.239130434782609,67.14990718703231
+contact_tools,27B direct,coordinates,evidence_pair_correct,paired_question,128,64,3,80809.0,10810.0,91619.0,128.0,,1798.808456927538,128,128,128,128,0,128,26936.333333333332,3603.3333333333335,30539.666666666668,42.666666666666664,,599.6028189758459
+contact_tools,27B fixed tools,coordinates,evidence_pair_correct,paired_question,128,64,64,47579.0,11857.0,59436.0,128.0,128.0,1812.6648778766394,128,128,128,128,128,128,743.421875,185.265625,928.6875,2.0,2.0,28.32288871682249
+pocket_ppt,base,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,97.04714639298618,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,97.04714639298618
+pocket_ppt,base,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1307.5366632619407,1,1,1,1,0,1,,,,,,
+pocket_ppt,base,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,50.147600332973525,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,50.147600332973525
+pocket_ppt,base,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1377.8568239051383,1,1,1,1,0,1,,,,,,
+pocket_ppt,base,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,33.62351521314122,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,33.62351521314122
+pocket_ppt,base,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,71.08563345693983,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,71.08563345693983
+pocket_ppt,base_sample_17,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,88.04873563395813,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,88.04873563395813
+pocket_ppt,base_sample_17,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,55.91359941801056,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,55.91359941801056
+pocket_ppt,base_sample_27,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,76.5655781829264,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,76.5655781829264
+pocket_ppt,base_sample_27,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,41.736784311942756,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,41.736784311942756
+pocket_ppt,base_sample_7,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,72.38013476901688,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,72.38013476901688
+pocket_ppt,base_sample_7,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,45.57500874600373,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,45.57500874600373
+pocket_ppt,paired_17,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,99.60347804916091,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,99.60347804916091
+pocket_ppt,paired_17,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1351.1919814839493,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_17,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,90.20657311589457,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,90.20657311589457
+pocket_ppt,paired_17,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1447.369635052979,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_17,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,69.0553688579239,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,69.0553688579239
+pocket_ppt,paired_17,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,103.12830523517914,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,103.12830523517914
+pocket_ppt,paired_27,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,119.17262741015293,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,119.17262741015293
+pocket_ppt,paired_27,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1643.3682447010651,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_27,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,81.69044413696975,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,81.69044413696975
+pocket_ppt,paired_27,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1441.8535831610207,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_27,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,63.62646517204121,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,63.62646517204121
+pocket_ppt,paired_27,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,159.16506530204788,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,159.16506530204788
+pocket_ppt,paired_7,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,97.49354383000173,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,97.49354383000173
+pocket_ppt,paired_7,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1572.1588755510747,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_7,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,97.57767697004601,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,97.57767697004601
+pocket_ppt,paired_7,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1569.2656258251518,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_7,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,70.44782564486377,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,70.44782564486377
+pocket_ppt,paired_7,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,92.79924518195912,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,92.79924518195912
+pocket_ppt,paired_plus_evidence_17,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,90.23283263808116,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,90.23283263808116
+pocket_ppt,paired_plus_evidence_17,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1440.9047076620627,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_17,missing_B_facts,complete_correct,request,1,1,0,774.0,93.0,867.0,1.0,,117.12952195503749,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_17,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1415.5733395020943,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_17,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,77.72135931695811,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,77.72135931695811
+pocket_ppt,paired_plus_evidence_17,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,122.31020202883519,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,122.31020202883519
+pocket_ppt,paired_plus_evidence_27,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,109.03786023100838,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,109.03786023100838
+pocket_ppt,paired_plus_evidence_27,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1560.0991699739825,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_27,missing_B_facts,complete_correct,request,1,1,0,774.0,93.0,867.0,1.0,,117.44323920807801,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_27,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1460.0683652819134,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_27,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,90.29571800678968,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,90.29571800678968
+pocket_ppt,paired_plus_evidence_27,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,112.80250441213138,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,112.80250441213138
+pocket_ppt,paired_plus_evidence_7,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,101.63271741406061,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,101.63271741406061
+pocket_ppt,paired_plus_evidence_7,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1569.3308847139124,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_7,missing_B_facts,complete_correct,request,1,1,0,774.0,93.0,867.0,1.0,,81.58878374798223,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_7,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1459.9273269970436,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_evidence_7,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,59.828303968999535,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,59.828303968999535
+pocket_ppt,paired_plus_evidence_7,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,101.53581154695712,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,101.53581154695712
+pocket_ppt,paired_plus_invariance_17,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,97.08732354687527,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,97.08732354687527
+pocket_ppt,paired_plus_invariance_17,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1466.0566180748865,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_17,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,71.04760882095434,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,71.04760882095434
+pocket_ppt,paired_plus_invariance_17,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1451.5025514480658,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_17,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,47.98301189788617,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,47.98301189788617
+pocket_ppt,paired_plus_invariance_17,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,83.80057284492068,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,83.80057284492068
+pocket_ppt,paired_plus_invariance_27,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,106.83447038894519,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,106.83447038894519
+pocket_ppt,paired_plus_invariance_27,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1337.2780542408582,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_27,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,58.95501122321002,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,58.95501122321002
+pocket_ppt,paired_plus_invariance_27,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1475.4415861198213,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_27,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,56.25507339905016,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,56.25507339905016
+pocket_ppt,paired_plus_invariance_27,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,99.02166561107151,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,99.02166561107151
+pocket_ppt,paired_plus_invariance_7,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,90.06330420495942,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,90.06330420495942
+pocket_ppt,paired_plus_invariance_7,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1493.7430582479574,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_7,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,50.51364856609143,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,50.51364856609143
+pocket_ppt,paired_plus_invariance_7,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1389.0672843130305,1,1,1,1,0,1,,,,,,
+pocket_ppt,paired_plus_invariance_7,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,53.54089776915498,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,53.54089776915498
+pocket_ppt,paired_plus_invariance_7,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,91.67614677804522,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,91.67614677804522
+pocket_ppt,single_state_17,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,75.39356008497998,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,75.39356008497998
+pocket_ppt,single_state_17,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1742.7667818800546,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_17,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,41.14764308696613,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,41.14764308696613
+pocket_ppt,single_state_17,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1634.8145555329975,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_17,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,35.1531678000465,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,35.1531678000465
+pocket_ppt,single_state_17,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,64.55172802507877,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,64.55172802507877
+pocket_ppt,single_state_27,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,76.13851524703205,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,76.13851524703205
+pocket_ppt,single_state_27,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1700.7074025589973,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_27,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,39.47794902790338,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,39.47794902790338
+pocket_ppt,single_state_27,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1716.749618240865,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_27,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,30.57077154191211,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,30.57077154191211
+pocket_ppt,single_state_27,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,68.75054194708355,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,68.75054194708355
+pocket_ppt,single_state_7,facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,80.85355929611251,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,80.85355929611251
+pocket_ppt,single_state_7,full_atoms,complete_correct,request,1,1,0,108057.0,67.0,108124.0,1.0,,1558.308681315044,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_7,missing_B_facts,complete_correct,request,1,1,1,774.0,92.0,866.0,1.0,,86.30730937188491,1,1,1,1,0,1,774.0,92.0,866.0,1.0,,86.30730937188491
+pocket_ppt,single_state_7,se3_full_atoms,complete_correct,request,1,1,0,107715.0,67.0,107782.0,1.0,,1675.804435221944,1,1,1,1,0,1,,,,,,
+pocket_ppt,single_state_7,sequence,complete_correct,request,1,1,1,1001.0,67.0,1068.0,1.0,,45.65798299596645,1,1,1,1,0,1,1001.0,67.0,1068.0,1.0,,45.65798299596645
+pocket_ppt,single_state_7,swapped_facts,complete_correct,request,1,1,1,2593.0,113.0,2706.0,1.0,,83.0978951009456,1,1,1,1,0,1,2593.0,113.0,2706.0,1.0,,83.0978951009456
+pocket_prpp,base,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,1430.4413456281181,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,1430.4413456281181
+pocket_prpp,base,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,9574.150924696121,1,1,1,1,0,1,,,,,,
+pocket_prpp,base,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,608.1629539590795,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,608.1629539590795
+pocket_prpp,base,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3043.5141185501125,1,1,1,1,0,1,,,,,,
+pocket_prpp,base,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,675.3741109690163,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,675.3741109690163
+pocket_prpp,base,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,1048.0330198460724,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,1048.0330198460724
+pocket_prpp,base_sample_17,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,117.63642589910887,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,117.63642589910887
+pocket_prpp,base_sample_17,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,28.581683624070138,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,28.581683624070138
+pocket_prpp,base_sample_27,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,63.23834379413165,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,63.23834379413165
+pocket_prpp,base_sample_27,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,28.360195132903755,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,28.360195132903755
+pocket_prpp,base_sample_7,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,423.2461370700039,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,423.2461370700039
+pocket_prpp,base_sample_7,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,30.352303898194805,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,30.352303898194805
+pocket_prpp,paired_17,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,78.38080806098878,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,78.38080806098878
+pocket_prpp,paired_17,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,2901.438100575935,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_17,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,46.981637686956674,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,46.981637686956674
+pocket_prpp,paired_17,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,2890.603424296016,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_17,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,40.58348738611676,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,40.58348738611676
+pocket_prpp,paired_17,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,75.81059575593099,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,75.81059575593099
+pocket_prpp,paired_27,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,102.41735767200589,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,102.41735767200589
+pocket_prpp,paired_27,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3067.256608051015,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_27,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,53.48875497397967,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,53.48875497397967
+pocket_prpp,paired_27,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3000.0412526039872,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_27,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,51.92619533510879,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,51.92619533510879
+pocket_prpp,paired_27,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,86.59250912698917,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,86.59250912698917
+pocket_prpp,paired_7,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,78.51556470803916,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,78.51556470803916
+pocket_prpp,paired_7,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3024.191091144923,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_7,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,44.8405302290339,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,44.8405302290339
+pocket_prpp,paired_7,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3017.804462495027,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_7,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,44.22461647517048,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,44.22461647517048
+pocket_prpp,paired_7,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,76.99298784905113,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,76.99298784905113
+pocket_prpp,paired_plus_evidence_17,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,188.0176682129968,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,188.0176682129968
+pocket_prpp,paired_plus_evidence_17,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,4164.452009737026,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_17,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,138.12758340197615,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,138.12758340197615
+pocket_prpp,paired_plus_evidence_17,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,4010.3119991428684,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_17,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,95.41786637203768,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,95.41786637203768
+pocket_prpp,paired_plus_evidence_17,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,179.62694427906536,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,179.62694427906536
+pocket_prpp,paired_plus_evidence_27,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,232.90032756095752,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,232.90032756095752
+pocket_prpp,paired_plus_evidence_27,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3775.5150996381417,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_27,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,134.04803963494487,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,134.04803963494487
+pocket_prpp,paired_plus_evidence_27,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3124.5417420079466,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_27,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,76.33393803820945,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,76.33393803820945
+pocket_prpp,paired_plus_evidence_27,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,165.59759302181192,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,165.59759302181192
+pocket_prpp,paired_plus_evidence_7,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,148.56811013515107,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,148.56811013515107
+pocket_prpp,paired_plus_evidence_7,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3586.7271326109767,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_7,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,104.02644941606559,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,104.02644941606559
+pocket_prpp,paired_plus_evidence_7,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3478.7117977179587,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_evidence_7,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,57.94801454083063,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,57.94801454083063
+pocket_prpp,paired_plus_evidence_7,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,172.1854398159776,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,172.1854398159776
+pocket_prpp,paired_plus_invariance_17,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,135.52332411985844,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,135.52332411985844
+pocket_prpp,paired_plus_invariance_17,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3185.6405190050136,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_17,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,73.82928233291022,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,73.82928233291022
+pocket_prpp,paired_plus_invariance_17,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3101.761670848122,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_17,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,72.67358001810499,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,72.67358001810499
+pocket_prpp,paired_plus_invariance_17,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,131.95691953995265,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,131.95691953995265
+pocket_prpp,paired_plus_invariance_27,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,127.64263257011771,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,127.64263257011771
+pocket_prpp,paired_plus_invariance_27,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3280.338353655068,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_27,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,81.22658522799611,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,81.22658522799611
+pocket_prpp,paired_plus_invariance_27,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3533.50313954195,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_27,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,85.05403763987124,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,85.05403763987124
+pocket_prpp,paired_plus_invariance_27,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,126.04255716898479,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,126.04255716898479
+pocket_prpp,paired_plus_invariance_7,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,95.68207125086337,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,95.68207125086337
+pocket_prpp,paired_plus_invariance_7,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3446.1991571250837,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_7,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,78.91180798294954,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,78.91180798294954
+pocket_prpp,paired_plus_invariance_7,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3453.944948608987,1,1,1,1,0,1,,,,,,
+pocket_prpp,paired_plus_invariance_7,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,55.838462562067434,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,55.838462562067434
+pocket_prpp,paired_plus_invariance_7,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,93.859334877925,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,93.859334877925
+pocket_prpp,single_state_17,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,77.3528939280659,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,77.3528939280659
+pocket_prpp,single_state_17,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3464.3844665209763,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_17,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,224.89268305408768,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,224.89268305408768
+pocket_prpp,single_state_17,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,5513.058017328847,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_17,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,143.46362049109302,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,143.46362049109302
+pocket_prpp,single_state_17,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,113.02278895606287,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,113.02278895606287
+pocket_prpp,single_state_27,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,566.2287489708979,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,566.2287489708979
+pocket_prpp,single_state_27,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3159.751546838088,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_27,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,400.5244427090511,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,400.5244427090511
+pocket_prpp,single_state_27,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3271.374872665154,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_27,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,428.52118148398586,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,428.52118148398586
+pocket_prpp,single_state_27,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,587.3561256318353,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,587.3561256318353
+pocket_prpp,single_state_7,facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,59.37381506199017,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,59.37381506199017
+pocket_prpp,single_state_7,full_atoms,complete_correct,request,1,1,0,184845.0,67.0,184912.0,1.0,,3027.154039285844,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_7,missing_B_facts,complete_correct,request,1,1,1,707.0,91.0,798.0,1.0,,29.714987562969327,1,1,1,1,0,1,707.0,91.0,798.0,1.0,,29.714987562969327
+pocket_prpp,single_state_7,se3_full_atoms,complete_correct,request,1,1,0,183019.0,67.0,183086.0,1.0,,3027.465011775028,1,1,1,1,0,1,,,,,,
+pocket_prpp,single_state_7,sequence,complete_correct,request,1,1,1,1308.0,67.0,1375.0,1.0,,27.565362436929718,1,1,1,1,0,1,1308.0,67.0,1375.0,1.0,,27.565362436929718
+pocket_prpp,single_state_7,swapped_facts,complete_correct,request,1,1,1,3530.0,112.0,3642.0,1.0,,59.02655395097099,1,1,1,1,0,1,3530.0,112.0,3642.0,1.0,,59.02655395097099
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:coordinates,complete_correct,request,16,16,0,10037.0,1641.0,11678.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:facts,complete_correct,request,16,16,1,5173.0,1836.0,7009.0,16.0,,,16,16,16,16,0,0,5173.0,1836.0,7009.0,16.0,,
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:missing_B,complete_correct,request,16,16,0,7032.0,1682.0,8714.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:se3,complete_correct,request,16,16,0,10036.0,1674.0,11710.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:sequence,complete_correct,request,16,16,16,6566.0,1040.0,7606.0,16.0,,,16,16,16,16,0,0,410.375,65.0,475.375,1.0,,
+composition,Qwen3.5-9B CPU FP32,contact_conjunction:swapped,complete_correct,request,16,16,0,10037.0,1678.0,11715.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:coordinates,complete_correct,request,16,16,0,9859.0,1757.0,11616.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:facts,complete_correct,request,16,16,12,5028.0,2253.0,7281.0,16.0,,,16,16,16,16,0,0,419.0,187.75,606.75,1.3333333333333333,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:missing_B,complete_correct,request,16,16,0,6882.0,1254.0,8136.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:se3,complete_correct,request,16,16,0,9842.0,1765.0,11607.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:sequence,complete_correct,request,16,16,0,6911.0,1104.0,8015.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,contact_ranking:swapped,complete_correct,request,16,16,0,9859.0,1859.0,11718.0,16.0,,,16,16,16,16,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_BSA:missing_B_surface_facts,complete_correct,request,2,2,0,495.0,128.0,623.0,2.0,,,2,2,2,2,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_BSA:missing_all_surface_facts,complete_correct,request,2,2,2,360.0,62.0,422.0,2.0,,,2,2,2,2,0,0,180.0,31.0,211.0,1.0,,
+composition,Qwen3.5-9B CPU FP32,interface_BSA:same_A_surface_facts,complete_correct,request,2,2,0,630.0,172.0,802.0,2.0,,,2,2,2,2,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_BSA:surface_facts,complete_correct,request,2,2,0,631.0,202.0,833.0,2.0,,,2,2,2,2,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_BSA:swapped_surface_facts,complete_correct,request,2,2,0,631.0,200.0,831.0,2.0,,,2,2,2,2,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:coordinates,complete_correct,request,8,8,0,12361.0,591.0,12952.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:facts,complete_correct,request,8,8,7,7540.0,533.0,8073.0,8.0,,,8,8,8,8,0,0,1077.142857142857,76.14285714285714,1153.2857142857142,1.1428571428571428,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:missing_B,complete_correct,request,8,8,0,8201.0,833.0,9034.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:se3,complete_correct,request,8,8,0,12347.0,841.0,13188.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete_correct,request,8,8,8,5736.0,248.0,5984.0,8.0,,,8,8,8,8,0,0,717.0,31.0,748.0,1.0,,
+composition,Qwen3.5-9B CPU FP32,interface_angle:swapped,complete_correct,request,8,8,0,12361.0,680.0,13041.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_count:coordinates,complete_correct,request,8,8,2,12216.0,404.0,12620.0,8.0,,,8,8,8,8,0,0,6108.0,202.0,6310.0,4.0,,
+composition,Qwen3.5-9B CPU FP32,interface_count:facts,complete_correct,request,8,8,0,16546.0,410.0,16956.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete_correct,request,8,8,2,8056.0,381.0,8437.0,8.0,,,8,8,8,8,0,0,4028.0,190.5,4218.5,4.0,,
+composition,Qwen3.5-9B CPU FP32,interface_count:se3,complete_correct,request,8,8,1,12157.0,422.0,12579.0,8.0,,,8,8,8,8,0,0,12157.0,422.0,12579.0,8.0,,
+composition,Qwen3.5-9B CPU FP32,interface_count:sequence,complete_correct,request,8,8,4,5556.0,312.0,5868.0,8.0,,,8,8,8,8,0,0,1389.0,78.0,1467.0,2.0,,
+composition,Qwen3.5-9B CPU FP32,interface_count:swapped,complete_correct,request,8,8,3,12216.0,402.0,12618.0,8.0,,,8,8,8,8,0,0,4072.0,134.0,4206.0,2.6666666666666665,,
+atlas,Qwen3.5-9B CPU FP32,coordinates,free_correct,request,50,50,13,16624.0,200.0,16824.0,50.0,,238.11363096244168,50,50,50,50,0,50,1278.7692307692307,15.384615384615385,1294.1538461538462,3.8461538461538463,,18.316433150957053
+atlas,Qwen3.5-9B CPU FP32,distances,free_correct,request,50,50,45,12263.0,200.0,12463.0,50.0,,197.50922418793198,50,50,50,50,0,50,272.5111111111111,4.444444444444445,276.9555555555556,1.1111111111111112,,4.389093870842933
+atlas,Qwen3.5-9B CPU FP32,sequence,free_correct,request,50,50,50,10768.0,200.0,10968.0,50.0,,210.57311628386378,50,50,50,50,0,50,215.36,4.0,219.36,1.0,,4.211462325677275
+native_interface_json,EvoLlama CPU FP32,anonymous,complete_correct,request,27,27,0,78741.0,3300.0,82041.0,27.0,,2269.3204455454834,27,27,27,27,0,27,,,,,,
+native_interface_json,EvoLlama CPU FP32,facts,complete_correct,request,27,27,0,20853.0,3015.0,23868.0,27.0,,1110.5682165807812,27,27,27,27,0,27,,,,,,
+native_interface_json,EvoLlama CPU FP32,identical_A,complete_correct,request,9,9,0,17541.0,549.0,18090.0,9.0,,338.06443002820015,9,9,9,9,0,9,,,,,,
+native_interface_json,EvoLlama CPU FP32,missing,complete_correct,request,9,9,0,10683.0,198.0,10881.0,9.0,,148.26302169787232,9,9,9,9,0,9,,,,,,
+native_interface_json,EvoLlama CPU FP32,paired,complete_correct,request,27,27,0,78741.0,3429.0,82170.0,27.0,,2132.785412693047,27,27,27,27,0,27,,,,,,
+native_interface_json,EvoLlama CPU FP32,renumber,complete_correct,request,27,27,0,78741.0,3429.0,82170.0,27.0,,2152.5905777419684,27,27,27,27,0,27,,,,,,
+native_interface_json,EvoLlama CPU FP32,se3,complete_correct,request,9,9,0,17541.0,549.0,18090.0,9.0,,340.8756755510112,9,9,9,9,0,9,,,,,,
+native_interface_json,EvoLlama CPU FP32,sequence,complete_correct,request,27,27,0,79047.0,4113.0,83160.0,27.0,,2410.6395237803226,27,27,27,27,0,27,,,,,,
+native_interface_json,EvoLlama CPU FP32,single_A,complete_correct,request,9,9,0,8604.0,653.0,9257.0,9.0,,287.3119960629847,9,9,9,9,0,9,,,,,,
+native_interface_json,EvoLlama CPU FP32,single_B,complete_correct,request,9,9,0,8604.0,369.0,8973.0,9.0,,196.6736095910892,9,9,9,9,0,9,,,,,,
+native_interface_json,EvoLlama CPU FP32,swapped,complete_correct,request,27,27,0,78741.0,3429.0,82170.0,27.0,,2351.8321588567924,27,27,27,27,0,27,,,,,,
+native_interface_choice,EvoLlama CPU FP32,native_AB,free_correct,request,54,54,0,154080.0,54.0,154134.0,54.0,,1239.0519648090703,54,54,54,54,0,54,,,,,,
+native_interface_choice,EvoLlama CPU FP32,sequence,free_correct,request,54,54,0,154692.0,54.0,154746.0,54.0,,1171.5460035466822,54,54,54,54,0,54,,,,,,
+native_interface_choice,EvoLlama CPU FP32,swapped,free_correct,request,54,54,0,154080.0,54.0,154134.0,54.0,,1192.3582273471402,54,54,54,54,0,54,,,,,,
+native_interface_choice,EvoLlama CPU FP32,text_facts,free_correct,request,54,54,12,8442.0,54.0,8496.0,54.0,,68.42873062205035,54,54,54,54,0,54,703.5,4.5,708.0,4.5,,5.702394218504196
+native_regional_count,EvoLlama CPU FP32,interface_count:anonymous,complete_correct,request,3,3,0,1797.0,48.0,1845.0,3.0,,36.594086590921506,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:facts,complete_correct,request,3,3,0,693.0,768.0,1461.0,3.0,,217.7111862071324,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:missing_B,complete_correct,request,3,3,0,1179.0,768.0,1947.0,3.0,,231.15850769728422,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:paired,complete_correct,request,3,3,0,1797.0,36.0,1833.0,3.0,,38.23015305609442,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:renumber,complete_correct,request,3,3,0,1797.0,36.0,1833.0,3.0,,35.40923582832329,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:same_A,complete_correct,request,3,3,0,1797.0,36.0,1833.0,3.0,,34.52966812020168,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:se3,complete_correct,request,3,3,0,1797.0,36.0,1833.0,3.0,,26.934891670010984,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:sequence,complete_correct,request,3,3,0,1785.0,63.0,1848.0,3.0,,34.76645864103921,3,3,3,3,0,3,,,,,,
+native_regional_count,EvoLlama CPU FP32,interface_count:swapped,complete_correct,request,3,3,0,1797.0,36.0,1833.0,3.0,,34.00588331487961,3,3,3,3,0,3,,,,,,
+prot2chat,Prot2Chat FP32,native_replaced,evidence_pair_correct,paired_question,292,146,0,87562.0,32840.0,120402.0,292.0,,1988.2140092286281,292,292,292,292,0,292,,,,,,
+prot2chat,Prot2Chat FP32,native_se3,evidence_pair_correct,paired_question,292,146,0,87562.0,32491.0,120053.0,292.0,,1998.3710768036544,292,292,292,292,0,292,,,,,,
+prot2chat,Prot2Chat FP32,native_structure,evidence_pair_correct,paired_question,292,146,0,87562.0,32840.0,120402.0,292.0,,1977.786073944997,292,292,292,292,0,292,,,,,,
+prot2chat,Prot2Chat FP32,sequence_only,evidence_pair_correct,paired_question,292,146,0,75006.0,149504.0,224510.0,292.0,,7418.182601627894,292,292,292,292,0,292,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,facts,complete_correct,request,3,3,0,844.0,388.0,1232.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,missing,complete_correct,request,3,3,0,1024.0,150.0,1174.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,paired,complete_correct,request,3,3,0,1464.0,399.0,1863.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,se3,complete_correct,request,3,3,0,1486.0,439.0,1925.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,sequence,complete_correct,request,3,3,0,845.0,165.0,1010.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,single_A,complete_correct,request,3,3,0,928.0,206.0,1134.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,single_B,complete_correct,request,3,3,0,941.0,207.0,1148.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_gate,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,3,3,0,1464.0,428.0,1892.0,3.0,,,3,3,3,3,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,facts,complete_correct,request,64,64,64,18527.0,5550.0,24077.0,64.0,,,64,64,64,64,0,0,289.484375,86.71875,376.203125,1.0,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,missing,complete_correct,request,64,64,0,49308.0,4803.0,54111.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,paired,complete_correct,request,64,64,0,83327.0,6175.0,89502.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,se3,complete_correct,request,64,64,0,85067.0,6195.0,91262.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,sequence,complete_correct,request,64,64,46,22210.0,3676.0,25886.0,64.0,,,64,64,64,64,0,0,482.82608695652175,79.91304347826087,562.7391304347826,1.391304347826087,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_A,complete_correct,request,64,64,0,46812.0,2609.0,49421.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,single_B,complete_correct,request,64,64,0,47011.0,2677.0,49688.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heavyatom,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,64,64,0,83327.0,6184.0,89511.0,64.0,,,64,64,64,64,0,0,,,,,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,facts,complete_correct,request,16,16,7,4950.0,1866.0,6816.0,16.0,,,16,16,16,16,0,0,707.1428571428571,266.57142857142856,973.7142857142857,2.2857142857142856,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,missing,complete_correct,request,16,16,0,5822.0,1347.0,7169.0,16.0,,,16,16,16,16,0,0,,,,,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,paired,complete_correct,request,16,16,0,7688.0,1762.0,9450.0,16.0,,,16,16,16,16,0,0,,,,,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,se3,complete_correct,request,16,16,1,7735.0,1745.0,9480.0,16.0,,,16,16,16,16,0,0,7735.0,1745.0,9480.0,16.0,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,sequence,complete_correct,request,16,16,0,5322.0,1264.0,6586.0,16.0,,,16,16,16,16,0,0,,,,,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_A,complete_correct,request,16,16,0,5198.0,865.0,6063.0,16.0,,,16,16,16,16,0,0,,,,,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,single_B,complete_correct,request,16,16,1,5242.0,851.0,6093.0,16.0,,,16,16,16,16,0,0,5242.0,851.0,6093.0,16.0,,
+legacy_heterointerface,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,16,16,0,7688.0,1756.0,9444.0,16.0,,,16,16,16,16,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,facts,complete_correct,request,10,10,2,3128.0,1207.0,4335.0,10.0,,,10,10,10,10,0,0,1564.0,603.5,2167.5,5.0,,
+legacy_atcase,Qwen3.5-9B CPU FP32,missing,complete_correct,request,10,10,0,7313.0,899.0,8212.0,10.0,,,10,10,10,10,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,paired,complete_correct,request,10,10,0,12098.0,1194.0,13292.0,10.0,,,10,10,10,10,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,se3,complete_correct,request,10,10,0,12096.0,1208.0,13304.0,10.0,,,10,10,10,10,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,sequence,complete_correct,request,10,10,0,4890.0,790.0,5680.0,10.0,,,10,10,10,10,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,single_A,complete_correct,request,10,10,1,6923.0,539.0,7462.0,10.0,,,10,10,10,10,0,0,6923.0,539.0,7462.0,10.0,,
+legacy_atcase,Qwen3.5-9B CPU FP32,single_B,complete_correct,request,10,10,0,6895.0,548.0,7443.0,10.0,,,10,10,10,10,0,0,,,,,,
+legacy_atcase,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,10,10,0,12098.0,1303.0,13401.0,10.0,,,10,10,10,10,0,0,,,,,,
+functional_extension,Fold2Reason CPU FP32,agent,complete_correct,request,3,3,0,4008.0,679.0,4687.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Fold2Reason CPU FP32,facts,complete_correct,request,3,3,2,1293.0,788.0,2081.0,3.0,0.0,,3,3,3,3,3,0,646.5,394.0,1040.5,1.5,0.0,
+functional_extension,Fold2Reason CPU FP32,fixed_tools,complete_correct,request,3,3,2,1359.0,788.0,2147.0,3.0,0.0,,3,3,3,3,3,0,679.5,394.0,1073.5,1.5,0.0,
+functional_extension,Fold2Reason CPU FP32,missing,complete_correct,request,3,3,0,2248.0,381.0,2629.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Fold2Reason CPU FP32,paired,complete_correct,request,3,3,0,3843.0,724.0,4567.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Fold2Reason CPU FP32,se3,complete_correct,request,3,3,0,4792.0,750.0,5542.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Fold2Reason CPU FP32,swapped,complete_correct,request,3,3,0,3843.0,191.0,4034.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,agent,complete_correct,request,3,3,0,3095.0,1466.0,4561.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,facts,complete_correct,request,3,3,0,1088.0,1869.0,2957.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,fixed_tools,complete_correct,request,3,3,0,1154.0,2068.0,3222.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,missing,complete_correct,request,3,3,0,1790.0,1312.0,3102.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,paired,complete_correct,request,3,3,0,2933.0,1982.0,4915.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,se3,complete_correct,request,3,3,0,3206.0,1951.0,5157.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Llama3-8B CPU FP32,swapped,complete_correct,request,3,3,0,2933.0,1858.0,4791.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-27B CPU FP32,agent,complete_correct,request,3,3,2,12330.0,843.0,13173.0,7.0,4.0,,3,3,3,3,3,0,6165.0,421.5,6586.5,3.5,2.0,
+functional_extension,Qwen3.5-27B CPU FP32,facts,complete_correct,request,3,3,3,1293.0,911.0,2204.0,3.0,0.0,,3,3,3,3,3,0,431.0,303.6666666666667,734.6666666666666,1.0,0.0,
+functional_extension,Qwen3.5-27B CPU FP32,fixed_tools,complete_correct,request,3,3,3,1359.0,911.0,2270.0,3.0,0.0,,3,3,3,3,3,0,453.0,303.6666666666667,756.6666666666666,1.0,0.0,
+functional_extension,Qwen3.5-27B CPU FP32,missing,complete_correct,request,3,3,1,2248.0,515.0,2763.0,3.0,0.0,,3,3,3,3,3,0,2248.0,515.0,2763.0,3.0,0.0,
+functional_extension,Qwen3.5-27B CPU FP32,paired,complete_correct,request,3,3,0,3843.0,852.0,4695.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-27B CPU FP32,se3,complete_correct,request,3,3,0,4792.0,857.0,5649.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-27B CPU FP32,swapped,complete_correct,request,3,3,0,3843.0,880.0,4723.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,agent,complete_correct,request,3,3,0,4008.0,176.0,4184.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,facts,complete_correct,request,3,3,1,1293.0,872.0,2165.0,3.0,0.0,,3,3,3,3,3,0,1293.0,872.0,2165.0,3.0,0.0,
+functional_extension,Qwen3.5-9B CPU FP32,fixed_tools,complete_correct,request,3,3,0,1359.0,877.0,2236.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,missing,complete_correct,request,3,3,0,2248.0,500.0,2748.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,paired,complete_correct,request,3,3,0,3843.0,742.0,4585.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,se3,complete_correct,request,3,3,0,4792.0,912.0,5704.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+functional_extension,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,3,3,0,3843.0,770.0,4613.0,3.0,0.0,,3,3,3,3,3,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:coordinates,complete_correct,request,8,8,0,5452.0,423.0,5875.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:facts,complete_correct,request,8,8,7,3223.0,436.0,3659.0,8.0,,,8,8,8,8,0,0,460.42857142857144,62.285714285714285,522.7142857142857,1.1428571428571428,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:missing_B,complete_correct,request,8,8,0,3969.0,360.0,4329.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:se3,complete_correct,request,8,8,0,5449.0,674.0,6123.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete_correct,request,8,8,8,3668.0,248.0,3916.0,8.0,,,8,8,8,8,0,0,458.5,31.0,489.5,1.0,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_angle:swapped,complete_correct,request,8,8,0,5452.0,517.0,5969.0,8.0,,,8,8,8,8,0,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:coordinates,complete_correct,request,6,6,1,2998.0,208.0,3206.0,6.0,,,6,6,6,6,0,0,2998.0,208.0,3206.0,6.0,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:facts,complete_correct,request,6,6,5,2174.0,308.0,2482.0,6.0,,,6,6,6,6,0,0,434.8,61.6,496.4,1.2,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete_correct,request,6,6,1,2294.0,288.0,2582.0,6.0,,,6,6,6,6,0,0,2294.0,288.0,2582.0,6.0,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:se3,complete_correct,request,6,6,1,3021.0,186.0,3207.0,6.0,,,6,6,6,6,0,0,3021.0,186.0,3207.0,6.0,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:sequence,complete_correct,request,6,6,0,2356.0,186.0,2542.0,6.0,,,6,6,6,6,0,0,,,,,,
+composition_extension,Qwen3.5-9B CPU FP32,interface_count:swapped,complete_correct,request,6,6,2,2998.0,206.0,3204.0,6.0,,,6,6,6,6,0,0,1499.0,103.0,1602.0,3.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:coordinates,complete_correct,request,4,4,0,2133.0,170.0,2303.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:facts,complete_correct,request,4,4,4,1356.0,223.0,1579.0,4.0,,,4,4,4,4,0,0,339.0,55.75,394.75,1.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:missing_B,complete_correct,request,4,4,0,1647.0,182.0,1829.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:se3,complete_correct,request,4,4,0,2120.0,174.0,2294.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:sequence,complete_correct,request,4,4,4,1616.0,124.0,1740.0,4.0,,,4,4,4,4,0,0,404.0,31.0,435.0,1.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_angle:swapped,complete_correct,request,4,4,0,2133.0,166.0,2299.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:coordinates,complete_correct,request,4,4,0,2037.0,146.0,2183.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:facts,complete_correct,request,4,4,1,1451.0,205.0,1656.0,4.0,,,4,4,4,4,0,0,1451.0,205.0,1656.0,4.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:missing_B,complete_correct,request,4,4,1,1541.0,192.0,1733.0,4.0,,,4,4,4,4,0,0,1541.0,192.0,1733.0,4.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:se3,complete_correct,request,4,4,2,2031.0,124.0,2155.0,4.0,,,4,4,4,4,0,0,1015.5,62.0,1077.5,2.0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:sequence,complete_correct,request,4,4,0,1504.0,124.0,1628.0,4.0,,,4,4,4,4,0,0,,,,,,
+composition_confirmation,Qwen3.5-9B CPU FP32,interface_count:swapped,complete_correct,request,4,4,2,2037.0,168.0,2205.0,4.0,,,4,4,4,4,0,0,1018.5,84.0,1102.5,2.0,,
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,complete_correct,request,1,1,0,112316.0,44.0,112360.0,1.0,,3518.3407966999994,1,1,1,1,0,1,,,,,,
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,complete_correct,request,1,1,0,430.0,92.0,522.0,1.0,,9.129607599999872,1,1,1,1,0,1,,,,,,
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,complete_correct,request,1,1,0,114592.0,42.0,114634.0,1.0,,4467.917119599999,1,1,1,1,0,1,,,,,,
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,complete_correct,request,1,1,1,2308.0,46.0,2354.0,1.0,,18.934105000000272,1,1,1,1,0,1,2308.0,46.0,2354.0,1.0,,18.934105000000272
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,complete_correct,request,1,1,0,467.0,256.0,723.0,1.0,,16.064509900000303,1,1,1,1,0,1,,,,,,
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,complete_correct,request,1,1,0,112316.0,44.0,112360.0,1.0,,3712.992434400001,1,1,1,1,0,1,,,,,,
+guide_gate_controls,Fold2Reason CPU FP32,conflicting_hint,complete_correct,request,5,5,0,2844.0,299.0,3143.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Fold2Reason CPU FP32,identical_context,complete_correct,request,5,5,0,2812.0,316.0,3128.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Fold2Reason CPU FP32,matching_hint,complete_correct,request,5,5,0,2840.0,298.0,3138.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Fold2Reason CPU FP32,outside_only,complete_correct,request,5,5,0,2833.0,310.0,3143.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Fold2Reason CPU FP32,paired,complete_correct,request,5,5,0,2841.0,299.0,3140.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32,conflicting_hint,complete_correct,request,5,5,0,2844.0,464.0,3308.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32,identical_context,complete_correct,request,5,5,0,2812.0,408.0,3220.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32,matching_hint,complete_correct,request,5,5,0,2840.0,457.0,3297.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32,outside_only,complete_correct,request,5,5,0,2833.0,502.0,3335.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32,paired,complete_correct,request,5,5,0,2841.0,455.0,3296.0,5.0,,,5,5,5,5,0,0,,,,,,
+guide_gate_controls,Qwen3.5-9B CPU FP32 agent,paired,complete_correct,request,5,5,3,7969.0,455.0,8424.0,11.0,6.0,,5,5,5,5,5,0,2656.3333333333335,151.66666666666666,2808.0,3.6666666666666665,2.0,
+functional_cinnamomin,Fold2Reason CPU FP32,agent,complete_correct,request,2,2,0,768.0,150.0,918.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Fold2Reason CPU FP32,facts,complete_correct,request,2,2,1,542.0,207.0,749.0,2.0,0.0,,2,2,2,2,2,0,542.0,207.0,749.0,2.0,0.0,
+functional_cinnamomin,Fold2Reason CPU FP32,fixed_tools,complete_correct,request,2,2,1,586.0,205.0,791.0,2.0,0.0,,2,2,2,2,2,0,586.0,205.0,791.0,2.0,0.0,
+functional_cinnamomin,Fold2Reason CPU FP32,missing,complete_correct,request,2,2,0,548.0,94.0,642.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Fold2Reason CPU FP32,paired,complete_correct,request,2,2,0,658.0,163.0,821.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Fold2Reason CPU FP32,se3,complete_correct,request,2,2,0,677.0,195.0,872.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Fold2Reason CPU FP32,swapped,complete_correct,request,2,2,1,658.0,124.0,782.0,2.0,0.0,,2,2,2,2,2,0,658.0,124.0,782.0,2.0,0.0,
+functional_cinnamomin,Llama3-8B CPU FP32,agent,complete_correct,request,2,2,0,702.0,1041.0,1743.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,facts,complete_correct,request,2,2,0,490.0,936.0,1426.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,fixed_tools,complete_correct,request,2,2,0,534.0,1046.0,1580.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,missing,complete_correct,request,2,2,0,514.0,929.0,1443.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,paired,complete_correct,request,2,2,0,594.0,1492.0,2086.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,se3,complete_correct,request,2,2,0,599.0,1555.0,2154.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Llama3-8B CPU FP32,swapped,complete_correct,request,2,2,0,594.0,1552.0,2146.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,agent,complete_correct,request,2,2,0,768.0,182.0,950.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,facts,complete_correct,request,2,2,2,542.0,202.0,744.0,2.0,0.0,,2,2,2,2,2,0,271.0,101.0,372.0,1.0,0.0,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,fixed_tools,complete_correct,request,2,2,2,586.0,202.0,788.0,2.0,0.0,,2,2,2,2,2,0,293.0,101.0,394.0,1.0,0.0,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,missing,complete_correct,request,2,2,0,548.0,140.0,688.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,paired,complete_correct,request,2,2,0,658.0,174.0,832.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,se3,complete_correct,request,2,2,0,677.0,197.0,874.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-27B CPU FP32,swapped,complete_correct,request,2,2,0,658.0,170.0,828.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,agent,complete_correct,request,2,2,0,768.0,123.0,891.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,facts,complete_correct,request,2,2,0,542.0,266.0,808.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,fixed_tools,complete_correct,request,2,2,0,586.0,265.0,851.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,missing,complete_correct,request,2,2,0,548.0,143.0,691.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,paired,complete_correct,request,2,2,0,658.0,184.0,842.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,se3,complete_correct,request,2,2,0,677.0,216.0,893.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+functional_cinnamomin,Qwen3.5-9B CPU FP32,swapped,complete_correct,request,2,2,0,658.0,190.0,848.0,2.0,0.0,,2,2,2,2,2,0,,,,,,
+visual_contact,Qwen3.5-9B full conditional CPU FP32,C,triplet_correct,request,64,64,19,48345.0,2626.0,50971.0,64.0,,4105.868815422058,64,64,64,64,0,64,2544.4736842105262,138.21052631578948,2682.684210526316,3.3684210526315788,,216.0983587064241
+visual_contact,Qwen3.5-9B full conditional CPU FP32,F,triplet_correct,request,64,64,46,16203.0,2671.0,18874.0,64.0,,4081.2149168252945,64,64,64,64,0,64,352.2391304347826,58.06521739130435,410.30434782608694,1.391304347826087,,88.72206340924554
+visual_contact,Qwen3.5-9B full conditional CPU FP32,S,triplet_correct,request,64,64,45,21346.0,2463.0,23809.0,64.0,,4141.077241182327,64,64,64,64,0,64,474.35555555555555,54.733333333333334,529.0888888888888,1.4222222222222223,,92.0239386929406
+visual_contact,Qwen3.5-9B full conditional CPU FP32,V,triplet_correct,request,64,64,0,56510.0,8192.0,64702.0,64.0,,4141.077241182327,64,64,64,64,0,64,,,,,,
+visual_contact,Qwen3.5-9B full conditional CPU FP32,V_SE3,triplet_correct,request,16,16,0,14128.0,2048.0,16176.0,16.0,,1134.1805111169815,16,16,16,16,0,16,,,,,,
+visual_contact,Qwen3.5-9B full conditional CPU FP32,V_missing_B,triplet_correct,request,16,16,0,14128.0,2048.0,16176.0,16.0,,1166.9022137522697,16,16,16,16,0,16,,,,,,
+visual_contact,Qwen3.5-9B full conditional CPU FP32,V_same_A,triplet_correct,request,16,16,0,14128.0,2048.0,16176.0,16.0,,1133.6328436136246,16,16,16,16,0,16,,,,,,
+visual_contact,Qwen3.5-9B full conditional CPU FP32,V_swapped,triplet_correct,request,16,16,0,14128.0,2048.0,16176.0,16.0,,1133.6328436136246,16,16,16,16,0,16,,,,,,
+natural_outside,Qwen3.5-9B full conditional CPU FP32,N_facts,triplet_correct,request,32,32,19,8125.0,1338.0,9463.0,32.0,,1018.8933193683624,32,32,32,32,0,32,427.63157894736844,70.42105263157895,498.05263157894734,1.6842105263157894,,53.625964177282235
+natural_outside,Qwen3.5-9B full conditional CPU FP32,N_local,triplet_correct,request,32,32,19,27361.0,1312.0,28673.0,32.0,,1011.5679571032524,32,32,32,32,0,32,1440.0526315789473,69.05263157894737,1509.1052631578948,1.6842105263157894,,53.240418794908024
+natural_outside,Qwen3.5-9B full conditional CPU FP32,N_outside,triplet_correct,request,32,32,19,36126.0,1312.0,37438.0,32.0,,1046.7877395749092,32,32,32,32,0,32,1901.3684210526317,69.05263157894737,1970.421052631579,1.6842105263157894,,55.09409155657417
+natural_outside,Qwen3.5-9B full conditional CPU FP32,N_outside_SE3,triplet_correct,request,32,32,19,36301.0,1312.0,37613.0,32.0,,1045.1254556179047,32,32,32,32,0,32,1910.578947368421,69.05263157894737,1979.6315789473683,1.6842105263157894,,55.00660292725814
+natural_outside,Qwen3.5-9B full conditional CPU FP32,N_outside_swapped,triplet_correct,request,32,32,19,36126.0,1314.0,37440.0,32.0,,1012.8707657456398,32,32,32,32,0,32,1901.3684210526317,69.15789473684211,1970.5263157894738,1.6842105263157894,,53.30898767082315
+visual_choice,Qwen3.5-9B full conditional CPU FP32,C,free_correct,request,128,128,27,98226.0,128.0,98354.0,128.0,,2016.960082769394,128,128,128,128,0,128,3638.0,4.7407407407407405,3642.740740740741,4.7407407407407405,,74.70222528775533
+visual_choice,Qwen3.5-9B full conditional CPU FP32,F,free_correct,request,128,128,58,33942.0,128.0,34070.0,128.0,,726.3237748146057,128,128,128,128,0,128,585.2068965517242,2.206896551724138,587.4137931034483,2.206896551724138,,12.522823703700098
+visual_choice,Qwen3.5-9B full conditional CPU FP32,S,free_correct,request,128,128,128,44228.0,128.0,44356.0,128.0,,726.3237748146057,128,128,128,128,0,128,345.53125,1.0,346.53125,1.0,,5.674404490739107
+visual_choice,Qwen3.5-9B full conditional CPU FP32,V,free_correct,request,128,128,39,114684.0,128.0,114812.0,128.0,,2016.960082769394,128,128,128,128,0,128,2940.6153846153848,3.282051282051282,2943.897435897436,3.282051282051282,,51.716925199215225

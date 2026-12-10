@@ -2,7 +2,7 @@
   "success": true,
   "manifest": {
     "status": "passed",
-    "files": 579
+    "files": 747
   },
   "geometry": {
     "counts": {
@@ -12,6 +12,7 @@
       "gpt_distance_controls_state_distances": 372,
       "composition_targets": 430,
       "functional_extension_state_distances": 27,
+      "functional_cinnamomin_state_distances": 18,
       "prot2chat_pdb_distances": 876,
       "prot2chat_pdb_files": 64
     },
@@ -144,9 +145,30 @@
       "answer_records": 55,
       "models": 3,
       "raw_scores_recomputed": true
+    },
+    "functional_cinnamomin": {
+      "answer_records": 56,
+      "models": 4,
+      "raw_scores_recomputed": true
+    },
+    "visual_contact": {
+      "answer_records": 320,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "natural_outside": {
+      "answer_records": 160,
+      "models": 1,
+      "raw_scores_recomputed": true
+    },
+    "visual_choice": {
+      "answer_records": 512,
+      "models": 1,
+      "raw_scores_recomputed": true
     }
   },
-  "answer_records": 21531,
+  "answer_records": 22579,
+  "combined_answer_records": 22633,
   "probes": {
     "heads": 28,
     "states_per_head": 4012,
@@ -210,8 +232,8 @@
   },
   "evidence_audit": {
     "e3": {
-      "tables": 266,
-      "failure_examples": 178,
+      "tables": 286,
+      "failure_examples": 198,
       "guide_responses": 55
     },
     "single_dual": {
@@ -225,9 +247,9 @@
     },
     "data": {
       "primary": 59,
-      "current_clear_primary": 57,
+      "current_clear_primary": 54,
       "token_hash_multiple_prompts": 0,
-      "prompt_metadata_verified": 21495
+      "prompt_metadata_verified": 22543
     },
     "pocket_intake": {
       "archive_members_verified": 164,
@@ -239,6 +261,146 @@
       "exclusion": "CATH:3.10.200.10 in frozen historical pocket exclusion registry"
     }
   },
+  "completion": {
+    "status": "passed",
+    "responses": 1048,
+    "coverage": {
+      "questions": 19,
+      "families": 11,
+      "E6_clear_questions": 12,
+      "E6_clear_families": 9
+    },
+    "visual_questions": 64,
+    "natural_pairs": 32,
+    "strict_pocket_new_families": 0
+  },
+  "delivery": {
+    "status": "passed",
+    "numeric_fields": 1257,
+    "numeric_summary_rows": 860,
+    "cost_conditions": 513,
+    "answer_records": 22579,
+    "zero_success_conditions": 248
+  },
+  "delivery_review": {
+    "strata": 170,
+    "sampled_requests": 335,
+    "pocket_BSA_cases": 9,
+    "distance_quality_exclusions": 13,
+    "full_grid_rejections": 8,
+    "qwen27b_recovered_answers": 128,
+    "qwen9b_full_hash_recovered": true,
+    "qwen9b_recovered_answers": 4012,
+    "qwen9b_provenance_checks": 44
+  },
+  "common_panels": {
+    "common_qa_questions": 146,
+    "common_probe_questions": 1991,
+    "archived_probe_estimates_verified": 42,
+    "qa_rows": 48,
+    "probe_rows": 84
+  },
+  "answer_disposition": {
+    "status": "passed",
+    "responses": 22633,
+    "datasets": 30,
+    "summary_rows": 2056,
+    "response_status_counts": {
+      "valid_answer": 16884,
+      "abstention": 730,
+      "technical_failure": 5019
+    }
+  },
+  "confirmation_precision": {
+    "status": "passed",
+    "contrasts": 21,
+    "primary_families": {
+      "functional": 3,
+      "strict_pocket": 0,
+      "BSA": 1,
+      "interface_angle": 1,
+      "interface_count": 1
+    },
+    "functional_class_rows": 12,
+    "all_primary_targets_met": false
+  },
+  "probe_family_audit": {
+    "status": "passed",
+    "overlapping_current_families": [
+      "family/0011323ab35876968dda",
+      "family/00f92be8cec4b6fa6591"
+    ],
+    "excluded_questions": 722,
+    "excluded_pairs": 80,
+    "family_isolated_questions": 1284,
+    "family_isolated_pairs": 143,
+    "family_isolated_families": 127,
+    "family_isolated_common_support_questions": 1269
+  },
+  "visual_information_audit": {
+    "status": "passed",
+    "reviewer_type": "AI visual review",
+    "audit_record_sha256": "5d8d12b88caa4e8266e6812392c66618e7f7624ef25d4312c10d2ceb9616077f",
+    "image_count": 128,
+    "main_images": 64,
+    "control_images": 64,
+    "sufficient_images": 112,
+    "deliberately_insufficient_images": 16,
+    "reviewed_contact_sheets": 32,
+    "single_image_rechecks": 4,
+    "main_images_with_resolved_local_overlap": 17,
+    "removed_main_questions": 0,
+    "retained_main_denominator": 64,
+    "linked_single_letter_presentations": 128,
+    "main_pngs_shared_with_single_letter_protocol": 64,
+    "conditions": {
+      "V": {
+        "images": 64,
+        "sufficient": 64,
+        "insufficient_state_B": 0
+      },
+      "V_swapped": {
+        "images": 16,
+        "sufficient": 16,
+        "insufficient_state_B": 0
+      },
+      "V_SE3": {
+        "images": 16,
+        "sufficient": 16,
+        "insufficient_state_B": 0
+      },
+      "V_missing_B": {
+        "images": 16,
+        "sufficient": 0,
+        "insufficient_state_B": 16
+      },
+      "V_same_A": {
+        "images": 16,
+        "sufficient": 16,
+        "insufficient_state_B": 0
+      }
+    },
+    "scope": "Archived PNG visual information at original resolution; AI review decisions remain frozen."
+  },
+  "sequence_controls": {
+    "status": "partially_completed",
+    "completed": false,
+    "observed_response_records": 54,
+    "completed_response_records": 54,
+    "combined_completed_response_records": 22633
+  },
   "python": "3.13.5",
-  "numpy": "2.4.4"
+  "numpy": "2.5.3",
+  "raw_structures": {
+    "files": 438,
+    "pairs": 223,
+    "state_labels": 4012,
+    "parsers": [
+      "Gemmi",
+      "Bio.PDB.MMCIF2Dict"
+    ],
+    "parser_coordinate_max_error": 0.0,
+    "label_distance_max_error": 7.105427357601002e-15,
+    "full_chemical_sequences_equal": true
+  }
 }

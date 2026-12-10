@@ -1,0 +1,15 @@
+{
+  "verified_files": 23,
+  "checkpoint_manifest_sha256": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de",
+  "source_revision": "8ee5435f4c700c6d8d4bb69efbf2e60c46b3e23e",
+  "live_source_check": {
+    "repo": "Qwen/Qwen3.5-27B",
+    "reference_huggingface_revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+    "matching_modelscope_revision": "8ee5435f4c700c6d8d4bb69efbf2e60c46b3e23e",
+    "checkpoint_manifest_sha256": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de",
+    "verified_metadata_files": 23,
+    "checkpoint_bytes": 55586166412,
+    "license_bytes_verified": 11343
+  },
+  "complete": true
+}

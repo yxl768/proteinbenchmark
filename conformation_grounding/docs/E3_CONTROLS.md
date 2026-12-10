@@ -4,11 +4,11 @@
 
 本轮补入变化方向提示与背景坐标对照55条回答，涉及5题／3组。Qwen9B与Fold2Reason各运行五种条件，9B agent另运行中性条件5条。直接配置为CPU FP32、贪心、512输出token；50条直接请求的预定输入token哈希均与运行记录一致，55条提示的110个状态距离已从题面复算。
 
-变化方向提示的中性、正确、错误版本使用相同坐标。`identical_context`令全部坐标相同；`outside_only`固定查询原子，只改变四个背景原子，属于合成局部不变性对照。天然区域外构象变化对照仍待建立。
+变化方向提示的中性、正确、错误版本使用相同坐标。`identical_context`令全部坐标相同；`outside_only`固定查询原子，只改变四个背景原子，属于合成局部不变性对照。32题天然区域外变化对照已完成，来源与条件见[视觉和天然对照](VISUAL_AND_NATURAL.md)。
 
-距离任务的交换、SE(3)和缺失条件使用冻结的57组代表题，各组一题；这与最新家族图筛出的57道隔离距离题是两个集合。
+距离任务的交换、SE(3)和缺失条件使用冻结的57组代表题，各组一题；这与最新家族图筛出的54道隔离距离题是两个集合。
 
-[完整CSV](../results/e3_controls.csv) · [数值与置信区间](../results/e3_controls.json) · [178条可回查失败示例](../results/e3_failure_examples.json) · [原始55条答卷](../results/responses/guide_gate_controls.jsonl)
+[完整CSV](../results/e3_controls.csv) · [数值与置信区间](../results/e3_controls.json) · [198条可回查失败示例](../results/e3_failure_examples.json) · [原始55条答卷](../results/responses/guide_gate_controls.jsonl)
 
 ## 提示与背景变化
 
@@ -94,6 +94,18 @@ MalE同态重复的请求`590fdb52dfb14c08d5c5075c`判断为stable，却把非�
 | functional | Qwen3.5-9B CPU FP32 | missing | 10；10 | 0/10 | 0/10 | 0/10（0.00%） | 0.00% [0.00, 0.00] |
 | functional | Qwen3.5-9B CPU FP32 | se3 | 10；10 | 4/10 | 0/10 | 0/10（0.00%） | 0.00% [0.00, 0.00] |
 | functional | Qwen3.5-9B CPU FP32 | swapped | 10；10 | 6/10 | 1/10 | 0/10（0.00%） | 0.00% [0.00, 0.00] |
+| functional_cinnamomin | Fold2Reason CPU FP32 | missing | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Fold2Reason CPU FP32 | se3 | 2；1 | 2/2 | 1/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Fold2Reason CPU FP32 | swapped | 2；1 | 2/2 | 1/2 | 1/2（50.00%） | 50.00% — |
+| functional_cinnamomin | Llama3-8B CPU FP32 | missing | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Llama3-8B CPU FP32 | se3 | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Llama3-8B CPU FP32 | swapped | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-27B CPU FP32 | missing | 2；1 | 2/2 | 2/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-27B CPU FP32 | se3 | 2；1 | 2/2 | 1/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-27B CPU FP32 | swapped | 2；1 | 2/2 | 1/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-9B CPU FP32 | missing | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-9B CPU FP32 | se3 | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
+| functional_cinnamomin | Qwen3.5-9B CPU FP32 | swapped | 2；1 | 0/2 | 0/2 | 0/2（0.00%） | 0.00% — |
 | functional_extension | Fold2Reason CPU FP32 | missing | 3；2 | 0/3 | 0/3 | 0/3（0.00%） | 0.00% — |
 | functional_extension | Fold2Reason CPU FP32 | se3 | 3；2 | 3/3 | 2/3 | 0/3（0.00%） | 0.00% — |
 | functional_extension | Fold2Reason CPU FP32 | swapped | 3；2 | 2/3 | 1/3 | 0/3（0.00%） | 0.00% — |
@@ -152,6 +164,9 @@ MalE同态重复的请求`590fdb52dfb14c08d5c5075c`判断为stable，却把非�
 | native_regional_count | EvoLlama CPU FP32 | se3／interface_count | 3；1 | 0/3 | 0/3 | 0/3（0.00%） | 0.00% — |
 | native_regional_count | EvoLlama CPU FP32 | sequence／interface_count | 3；1 | 0/3 | 0/3 | 0/3（0.00%） | 0.00% — |
 | native_regional_count | EvoLlama CPU FP32 | swapped／interface_count | 3；1 | 0/3 | 0/3 | 0/3（0.00%） | 0.00% — |
+| natural_outside | Qwen3.5-9B full conditional CPU FP32 | N_outside | 32；32 | 32/32 | 19/32 | 19/32（59.38%） | 59.38% [40.62, 75.00] |
+| natural_outside | Qwen3.5-9B full conditional CPU FP32 | N_outside_SE3 | 32；32 | 32/32 | 19/32 | 19/32（59.38%） | 59.38% [40.62, 75.00] |
+| natural_outside | Qwen3.5-9B full conditional CPU FP32 | N_outside_swapped | 32；32 | 32/32 | 19/32 | 19/32（59.38%） | 59.38% [40.62, 75.00] |
 | pocket_ppt | base | missing_B_facts／strict_pocket | 1；1 | 1/1 | 1/1 | 1/1（100.00%） | 100.00% — |
 | pocket_ppt | base | se3_full_atoms／strict_pocket | 1；1 | 0/1 | 0/1 | 0/1（0.00%） | 0.00% — |
 | pocket_ppt | base | sequence／strict_pocket | 1；1 | 1/1 | 1/1 | 1/1（100.00%） | 100.00% — |
@@ -291,6 +306,11 @@ MalE同态重复的请求`590fdb52dfb14c08d5c5075c`判断为stable，却把非�
 | training | single_state/seed_27 | se3 | 16；8 | 16/16 | 6/16 | 1/16（6.25%） | 6.25% [0.00, 18.75] |
 | training | single_state/seed_7 | renumber | 16；8 | 15/16 | 3/16 | 1/16（6.25%） | 6.25% [0.00, 18.75] |
 | training | single_state/seed_7 | se3 | 16；8 | 16/16 | 6/16 | 0/16（0.00%） | 0.00% [0.00, 0.00] |
+| visual_contact | Qwen3.5-9B full conditional CPU FP32 | S | 64；32 | 45/64 | 45/64 | 45/64（70.31%） | 70.31% [56.25, 82.81] |
+| visual_contact | Qwen3.5-9B full conditional CPU FP32 | V_SE3 | 16；14 | 0/16 | 0/16 | 0/16（0.00%） | 0.00% [0.00, 0.00] |
+| visual_contact | Qwen3.5-9B full conditional CPU FP32 | V_missing_B | 16；14 | 0/16 | 0/16 | 0/16（0.00%） | 0.00% [0.00, 0.00] |
+| visual_contact | Qwen3.5-9B full conditional CPU FP32 | V_same_A | 16；14 | 0/16 | 0/16 | 0/16（0.00%） | 0.00% [0.00, 0.00] |
+| visual_contact | Qwen3.5-9B full conditional CPU FP32 | V_swapped | 16；14 | 0/16 | 0/16 | 0/16（0.00%） | 0.00% [0.00, 0.00] |
 
 选择题表中的标签与完整正确指自由生成；候选概率读出的分母与得分在JSON的`restricted`字段单列。交换与刚体变换的两侧同时正确率、标签与数值一致性见[原有控制复算](../results/extended_metrics.json)的`controls`。
 
@@ -298,4 +318,4 @@ MalE同态重复的请求`590fdb52dfb14c08d5c5075c`判断为stable，却把非�
 
 失败示例按数据集、模型、条件取请求哈希最小的失败记录，保存原始全文、预测、真值、评分与请求ID。距离agent的`19d83b8da744ecba1798aef3`和`cf36d172d7004b8c30a54d58`都取得正确工具返回，最终JSON带有代码框，按冻结格式规则失败；去外框后两题均完整正确。
 
-E2当前覆盖S序列、C坐标、E结构编码、F派生事实和T工具。V多视图图像轨道尚未运行。
+E2现有S/C/E/V/F/T六种访问方式；视觉轨道的128-token自由输出与单字母补测单独统计，见[视觉输入与天然对照](VISUAL_AND_NATURAL.md)。

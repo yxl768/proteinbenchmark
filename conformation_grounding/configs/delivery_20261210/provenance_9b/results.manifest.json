@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "080144a4f97d5ade6db5ab9fd6addf2b9ed90a0bb06d018f771f1ed6540d368e",
+  "bytes": 785133,
+  "packet_lock_sha256": "dfbb21e24ea089e4f3a81d0215914cc1bb2cb58b6cfbd95e75a5ddee8525ada7",
+  "files": {
+    "runs/qwen35_9b_heldout_coordinates_20261027/responses.jsonl": "ef7899cb6c53967a846b84416824a189f146e8ec87eb9445dfe6ae4c6eb8f82a",
+    "runs/qwen35_9b_heldout_coordinates_20261027/run_config.json": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2",
+    "runs/qwen35_9b_heldout_coordinates_20261027/runtime.json": "00e7923e119c53fb8e81bfc061574a128b11b204121a09ff8484119730a5a445",
+    "runs/qwen35_9b_heldout_coordinates_20261027/completion.json": "a32823354b9d6e9bd893fbac0843fcebe27e8c63354c7f5bc90cfa683b093025",
+    "runs/qwen35_9b_heldout_coordinates_20261027/preflight.json": "56d6caf9ec219f02ae6f092ffbc919c2ddfeb421e444022ffe49ca6467369bfd",
+    "accounting_before.json": "7f624a273f72d040bbdb90a473d2d8ee8d236317645935fd03ed695d7070b814"
+  }
+}

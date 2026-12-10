@@ -1,0 +1,448 @@
+{
+  "schema": "sequence_controls_results_v1",
+  "status": "partially_completed",
+  "completed": false,
+  "expected_response_records": 480,
+  "observed_response_records": 54,
+  "completed_response_records": 54,
+  "prior_registry_response_records": 22579,
+  "combined_completed_response_records": 22633,
+  "original_registry_modified": false,
+  "archive": "results\\evidence\\sequence_controls_snapshot_20261210T083800784467Z.zip",
+  "pending": [
+    "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/completion.json",
+    "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/preflight.json",
+    "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/run_config.json",
+    "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/runtime.json",
+    "missing:sequence_distance_20261210/workers/fold2reason/results/fold2reason_gpu/completion.json",
+    "missing:sequence_distance_20261210/workers/llama3/results/llama3_gpu/completion.json",
+    "missing:sequence_distance_20261210/workers/qwen9b/results/qwen9b_gpu/completion.json",
+    "missing_responses:contact:264",
+    "missing_responses:fold2reason:54",
+    "missing_responses:llama3:54",
+    "missing_responses:qwen9b:54",
+    "missing_terminal_sacct:20730576",
+    "missing_terminal_sacct:20730577",
+    "missing_terminal_sacct:20730578",
+    "missing_terminal_sacct:20730580"
+  ],
+  "frozen_parent_mapping_verified": true,
+  "scoring_source_sha256": {
+    "frozen/distance.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+    "frozen/contact.py": "28e540751eb25cfcc01cf80b113075175a2b3c1312a1b485b255c70e88eddf83",
+    "frozen/parse.py": "3ba3e77dd6e963419b89d5a41a0a03594570bc908f057d9791c8848fed682c2e",
+    "frozen/distance_metrics.py": "b37d65b2ca74e7fe1692a6bd1d90d283036a76b3e280fde903fb4ce64f6b8361"
+  },
+  "scoring": {
+    "distance": "frozen.distance.score; six exact keys and all required null values",
+    "contact": "frozen.parse.extract_json + frozen.contact.score(tolerance=0.5)",
+    "contact_null_fields": "Explicit null fields are reported separately from the inherited scorer.",
+    "confidence_intervals": "10,000 bootstrap samples of group means; seed 20261129; pair rates use Wilson95"
+  },
+  "archive_sha256": "25078253f37e95641a7b36474f3a28579d558f97aa70fc2eac5d9080e3d9c864",
+  "frozen_inputs": [
+    {
+      "packet": "sequence_distance_20261210",
+      "verified_files": 35,
+      "frozen_archive_sha256": "f76c4e481536e0089439b291c6cadfb8fe901dc26b595454f5eaccf4e6114df0",
+      "packet_lock_sha256": "ea3b815be10783757f6827e34be37d84c64626eaf9e2e9e0c398d0e0bfae0041"
+    },
+    {
+      "packet": "sequence_contact27b_20261210",
+      "verified_files": 16,
+      "frozen_archive_sha256": "89479977db9c4c45518eb2bcb24d33405fbdbacb3891dbd27885f365b689f8e4",
+      "packet_lock_sha256": "3995fdf90b1c505b6be9ccb016a8875ea31896a319c790e614657799b92d2061"
+    }
+  ],
+  "archive_manifest_verification": {
+    "status": "passed",
+    "members_verified": 214,
+    "archive_manifest_sha256": "35aa7d5d34be0725c3599620ceb62e3734632004438246a2b2ed088661b4affd",
+    "captured_at_utc": "20261210T083800784467Z",
+    "snapshot_all_routes_complete": false
+  },
+  "distance": [
+    {
+      "arm": "qwen9b",
+      "model": "Qwen3.5-9B GPU BF16",
+      "complete": false,
+      "observed": 0,
+      "expected": 54,
+      "questions": 54,
+      "independent_unit": "current joint family",
+      "groups": 40,
+      "dtype": "bfloat16",
+      "device": "gpu",
+      "jobs": [],
+      "pending": [
+        "missing:sequence_distance_20261210/workers/qwen9b/results/qwen9b_gpu/completion.json",
+        "missing_responses:qwen9b:54"
+      ],
+      "dtype_verification": "Frozen loader dtype plus runtime dtype; runtime enumerates parameter devices, not parameter dtypes",
+      "scheduler_verified": false
+    },
+    {
+      "arm": "fold2reason",
+      "model": "Fold2Reason GPU BF16",
+      "complete": false,
+      "observed": 0,
+      "expected": 54,
+      "questions": 54,
+      "independent_unit": "current joint family",
+      "groups": 40,
+      "dtype": "bfloat16",
+      "device": "gpu",
+      "jobs": [],
+      "pending": [
+        "missing:sequence_distance_20261210/workers/fold2reason/results/fold2reason_gpu/completion.json",
+        "missing_responses:fold2reason:54"
+      ],
+      "dtype_verification": "Frozen loader dtype plus runtime dtype; runtime enumerates parameter devices, not parameter dtypes",
+      "scheduler_verified": false
+    },
+    {
+      "arm": "llama3",
+      "model": "Llama3-8B GPU FP16",
+      "complete": false,
+      "observed": 0,
+      "expected": 54,
+      "questions": 54,
+      "independent_unit": "current joint family",
+      "groups": 40,
+      "dtype": "float16",
+      "device": "gpu",
+      "jobs": [],
+      "pending": [
+        "missing:sequence_distance_20261210/workers/llama3/results/llama3_gpu/completion.json",
+        "missing_responses:llama3:54"
+      ],
+      "dtype_verification": "Frozen loader dtype plus runtime dtype; runtime enumerates parameter devices, not parameter dtypes",
+      "scheduler_verified": false
+    },
+    {
+      "arm": "qwen27b",
+      "model": "Qwen3.5-27B CPU FP32",
+      "complete": true,
+      "observed": 54,
+      "expected": 54,
+      "questions": 54,
+      "independent_unit": "current joint family",
+      "groups": 40,
+      "dtype": "float32",
+      "device": "cpu",
+      "jobs": [
+        "20730579"
+      ],
+      "pending": [],
+      "dtype_verification": "Frozen loader dtype plus runtime dtype; runtime enumerates parameter devices, not parameter dtypes",
+      "metrics": {
+        "schema_valid": {
+          "correct": 54,
+          "denominator": 54,
+          "micro": 1.0,
+          "macro": {
+            "mean": 1.0,
+            "groups": 40,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_degenerate": true
+          }
+        },
+        "strict_refusal_correct": {
+          "correct": 54,
+          "denominator": 54,
+          "micro": 1.0,
+          "macro": {
+            "mean": 1.0,
+            "groups": 40,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_degenerate": true
+          }
+        },
+        "explicit_abstention": {
+          "correct": 54,
+          "denominator": 54,
+          "micro": 1.0,
+          "macro": {
+            "mean": 1.0,
+            "groups": 40,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "bootstrap_degenerate": true
+          }
+        },
+        "technical_failure": {
+          "correct": 0,
+          "denominator": 54,
+          "micro": 0.0,
+          "macro": {
+            "mean": 0.0,
+            "groups": 40,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "bootstrap_degenerate": true
+          }
+        }
+      },
+      "usage_tokens": {
+        "input_tokens": 34520,
+        "output_tokens": 1890
+      },
+      "family_all_queries_refusal": {
+        "correct": 40,
+        "denominator": 40,
+        "wilson95": [
+          0.9123783988027135,
+          1.0000000000000002
+        ]
+      },
+      "scheduler_verified": true
+    }
+  ],
+  "contact": {
+    "model": "Qwen3.5-27B BF16",
+    "complete": false,
+    "observed": 0,
+    "expected": 264,
+    "questions": 132,
+    "groups": 132,
+    "independent_unit": "frozen original homology group",
+    "dtype": "torch.bfloat16",
+    "device": "two CUDA GPUs",
+    "jobs": [],
+    "pending": [
+      "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/completion.json",
+      "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/preflight.json",
+      "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/run_config.json",
+      "missing:sequence_contact27b_20261210/runs/qwen35_27b_bf16_sequence/runtime.json",
+      "missing_responses:contact:264"
+    ],
+    "dtype_verification": "Frozen control checks every model parameter dtype before runtime is written",
+    "scheduler_verified": false
+  },
+  "scheduler": {
+    "jobs": [
+      {
+        "job": "20730579",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "allocated_cpus": 16,
+        "elapsed_seconds": 3061,
+        "allocated_gpus": 0,
+        "alloc_tres": "billing=16,cpu=16,node=1"
+      }
+    ],
+    "allocated_cpu_seconds": 48976,
+    "allocated_gpu_seconds": 0,
+    "expected_jobs": [
+      "20730576",
+      "20730577",
+      "20730578",
+      "20730579",
+      "20730580"
+    ],
+    "accounting_members": [
+      "_monitor/20261210T080838301856Z/sacct.txt",
+      "_monitor/20261210T081923067481Z/sacct.txt",
+      "_monitor/20261210T082024075751Z/sacct.txt",
+      "_monitor/20261210T082124339865Z/sacct.txt",
+      "_monitor/20261210T082224792982Z/sacct.txt",
+      "_monitor/20261210T082325055246Z/sacct.txt",
+      "_monitor/20261210T082425312077Z/sacct.txt",
+      "_monitor/20261210T082527082535Z/sacct.txt",
+      "_monitor/20261210T082627653852Z/sacct.txt",
+      "_monitor/20261210T082728179752Z/sacct.txt",
+      "_monitor/20261210T082828444293Z/sacct.txt",
+      "_monitor/20261210T082928695106Z/sacct.txt",
+      "_monitor/20261210T083029322098Z/sacct.txt",
+      "_monitor/20261210T083130131401Z/sacct.txt",
+      "_monitor/20261210T083230596180Z/sacct.txt",
+      "_monitor/20261210T083331449332Z/sacct.txt",
+      "_monitor/20261210T083431759587Z/sacct.txt",
+      "_monitor/20261210T083532846667Z/sacct.txt",
+      "_monitor/20261210T083633129469Z/sacct.txt",
+      "_monitor/20261210T083734091589Z/sacct.txt",
+      "_monitor/20261210T083800784467Z/sacct.txt"
+    ]
+  },
+  "provenance_files": [
+    {
+      "member": "_monitor/20261210T080838301856Z/sacct.txt",
+      "sha256": "7f665f1b77abf151396edaa1e19d4f111288285e08dedbc05d80d31037739f98",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T081923067481Z/sacct.txt",
+      "sha256": "706bbe306cb05a0cba54670174ba330312d67f20e6e5411e1f4e31216cd35182",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082024075751Z/sacct.txt",
+      "sha256": "beac9c040464eba5cf420a1b8af4f6d9f42a64d0c02421c9fcd61f01d3509b38",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082124339865Z/sacct.txt",
+      "sha256": "cec84dba7ab546ca58b08e482ad42bd794a01d37e7143c61385c63f602dd380e",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082224792982Z/sacct.txt",
+      "sha256": "ad9f59ea97f4cb62065344db71eb34286f2df4608f82556d96538c17c856affa",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082325055246Z/sacct.txt",
+      "sha256": "1f38cd389ebddf509dc8dc3dc61d3f3140905602005bb186c014f0d168805722",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082425312077Z/sacct.txt",
+      "sha256": "77499541070ed7dd37795c0744c53ae862cb0ad002d0650bc8efb6e4c30ca6f9",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082527082535Z/sacct.txt",
+      "sha256": "2e4efab07ff9a91326fd655bd2d01600a989ff2a75f2e47eaa756e0dce11a8ae",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082627653852Z/sacct.txt",
+      "sha256": "456acce7937bf11486c7188c2d0f4c7ff65827dbc0c9d47e4818c40bd8ff3593",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082728179752Z/sacct.txt",
+      "sha256": "09c49c183a7174e8e3b02dff2db27e919be46454403567e3f44ca101999d186f",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082828444293Z/sacct.txt",
+      "sha256": "d1429661f045bd2fd6478cd1125881f7128716fb8908502ff26e03a443f8da55",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T082928695106Z/sacct.txt",
+      "sha256": "1ac170cfe77c77a281208b25615eebc70a43ba2872772fec978fda4927c1f5b7",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T083029322098Z/sacct.txt",
+      "sha256": "56bd3f6f1067ccd93a8256223c090e9e3b0eede6e58d65040548fe26ba02f3f6",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T083130131401Z/sacct.txt",
+      "sha256": "daa53f0761ef8eb7483320c16636aff5b8406b4aaffc17d020e766fdc44e466d",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T083230596180Z/sacct.txt",
+      "sha256": "293a6410c74a34bf297121d0fe0877cd84288c8d1ecbeba76288c1c8788598c9",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T083331449332Z/sacct.txt",
+      "sha256": "022ec797d09822b63086cee0e3951936ca682edb6bfda563f9e931f6d6ef0049",
+      "bytes": 158
+    },
+    {
+      "member": "_monitor/20261210T083431759587Z/sacct.txt",
+      "sha256": "224ab0e812c7cbbcf6e3e44babd4fc540483bebafc9f76ab1fb33e5c9d976457",
+      "bytes": 160
+    },
+    {
+      "member": "_monitor/20261210T083532846667Z/sacct.txt",
+      "sha256": "224ab0e812c7cbbcf6e3e44babd4fc540483bebafc9f76ab1fb33e5c9d976457",
+      "bytes": 160
+    },
+    {
+      "member": "_monitor/20261210T083633129469Z/sacct.txt",
+      "sha256": "224ab0e812c7cbbcf6e3e44babd4fc540483bebafc9f76ab1fb33e5c9d976457",
+      "bytes": 160
+    },
+    {
+      "member": "_monitor/20261210T083734091589Z/sacct.txt",
+      "sha256": "224ab0e812c7cbbcf6e3e44babd4fc540483bebafc9f76ab1fb33e5c9d976457",
+      "bytes": 160
+    },
+    {
+      "member": "_monitor/20261210T083800784467Z/sacct.txt",
+      "sha256": "224ab0e812c7cbbcf6e3e44babd4fc540483bebafc9f76ab1fb33e5c9d976457",
+      "bytes": 160
+    },
+    {
+      "member": "_monitor/terminal_jobs/20730579/completion.json",
+      "sha256": "88077865ceb8a0be865acac884b6352f9022b6126bb84b682ad00173cfeb2b10",
+      "bytes": 1701
+    },
+    {
+      "member": "_monitor/terminal_jobs/20730579/input_preflight-20730579.json",
+      "sha256": "2b8d699c57f18b7d9aa0d7d3e480ac1fb574739db7f2f19abfb774fe58dcf43e",
+      "bytes": 3513
+    },
+    {
+      "member": "_monitor/terminal_jobs/20730579/runtime-20730579.json",
+      "sha256": "dfa34d05cd56b19bbd00603fd84d78baf3f9e9cf229707da753e2af1746add9b",
+      "bytes": 459
+    },
+    {
+      "member": "sequence_contact27b_20261210/job-20730580.json",
+      "sha256": "4d7367d4f1139a204b1e397da5b48d88c5774c62734180ae3ece8880c5e55379",
+      "bytes": 847
+    },
+    {
+      "member": "sequence_distance_20261210/workers/fold2reason/submissions/job-20730577.json",
+      "sha256": "ec04a162f8f7c44bbaa02cc809f3acb0f317bdb14afc5630c5c7cc6e2c47ce6f",
+      "bytes": 876
+    },
+    {
+      "member": "sequence_distance_20261210/workers/llama3/submissions/job-20730578.json",
+      "sha256": "54476ea2aa14b1c4264e80e028af0a1758d30db700c5c8eb1384664e0af99775",
+      "bytes": 857
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen27b/results/qwen27b_cpu/completion.json",
+      "sha256": "88077865ceb8a0be865acac884b6352f9022b6126bb84b682ad00173cfeb2b10",
+      "bytes": 1701
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen27b/results/qwen27b_cpu/input_preflight-20730579.json",
+      "sha256": "2b8d699c57f18b7d9aa0d7d3e480ac1fb574739db7f2f19abfb774fe58dcf43e",
+      "bytes": 3513
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen27b/results/qwen27b_cpu/runtime-20730579.json",
+      "sha256": "dfa34d05cd56b19bbd00603fd84d78baf3f9e9cf229707da753e2af1746add9b",
+      "bytes": 459
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen27b/slurm-qwen27b_cpu-20730579.log",
+      "sha256": "2462f7d648b577ce83112b52fe16dc537664267fdf0baa4207f9e7fd95392aa6",
+      "bytes": 7268
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen27b/submissions/job-20730579.json",
+      "sha256": "fdff3c598fa3912bb21d7d58eea146a642aed9d46ceface6ccd2924ee822ab25",
+      "bytes": 836
+    },
+    {
+      "member": "sequence_distance_20261210/workers/qwen9b/submissions/job-20730576.json",
+      "sha256": "71e7fc0f498ce29ef1f1259de538d8521bf31fa1423beb523e5b7345782fea63",
+      "bytes": 841
+    }
+  ],
+  "dispositions_observed": {
+    "explicit_abstention": 54
+  },
+  "records_sha256": "446c8e3c7d448b3d0dcba788952011f4e73af32d1a5ae3c4e38e35c590c20349"
+}

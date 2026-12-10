@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "completed_at_utc": "2026-10-29T10:41:20.299931+00:00",
+  "selected_requests": 4012,
+  "attempt_records": 4012,
+  "responses_sha256": "ef7899cb6c53967a846b84416824a189f146e8ec87eb9445dfe6ae4c6eb8f82a",
+  "config_sha256": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2",
+  "stop_reason": "complete"
+}

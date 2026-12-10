@@ -1,0 +1,35 @@
+{
+  "schema": "sequence_control_browser_observation_v1",
+  "evidence_kind": "Observed terminal output; native receipts and response files remain in the remote snapshot",
+  "observed_at_beijing": "2026-12-10 16:38:00",
+  "root": "/public/home/hpc8205250602/sequence_controls_20261210",
+  "jobs": [
+    {"job": "20730576", "route": "Qwen3.5-9B BF16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
+    {"job": "20730577", "route": "Fold2Reason BF16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
+    {"job": "20730578", "route": "Llama3-8B FP16 distance S", "planned": 54, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 120, "updated_minutes": 30},
+    {"job": "20730579", "route": "Qwen3.5-27B CPU FP32 distance S", "planned": 54, "observed": 54, "state": "COMPLETED", "exit_code": "0:0", "elapsed_seconds": 3061, "allocated_cpus": 16, "completion_verified_by_remote_monitor": true, "minutes": 360},
+    {"job": "20730580", "route": "Qwen3.5-27B BF16 contact S", "planned": 264, "observed": 0, "state": "PENDING", "reason": "Priority", "initial_minutes": 180, "updated_minutes": 90}
+  ],
+  "snapshot": {
+    "filename": "sequence_controls_snapshot_20261210T083800784467Z.zip",
+    "sha256": "25078253f37e95641a7b36474f3a28579d558f97aa70fc2eac5d9080e3d9c864",
+    "bytes": 438208,
+    "files": 214,
+    "member_hashes_verified_by_remote_monitor": true,
+    "local_transfer_status": "downloaded_sha256_verified",
+    "local_replay_status": "passed_54_responses_214_archive_members",
+    "local_imported_at_utc": "2026-12-10T09:50:17Z"
+  },
+  "current_public_replay_responses": 22633,
+  "new_remote_response_records": 54,
+  "new_locally_replayed_responses": 54,
+  "remaining_scheduled_responses": 426,
+  "queue_recheck": {
+    "observed_at_beijing": "2026-12-10 18:00:54",
+    "source": "Refreshed terminal: date -Iseconds, squeue and monitor.log",
+    "pending_jobs": ["20730576", "20730577", "20730578", "20730580"],
+    "reason": "Priority",
+    "returned_responses": 54,
+    "remaining_responses": 426
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "archive_sha256": "25078253f37e95641a7b36474f3a28579d558f97aa70fc2eac5d9080e3d9c864",
+  "archive_bytes": 438208,
+  "archive_manifest_sha256": "35aa7d5d34be0725c3599620ceb62e3734632004438246a2b2ed088661b4affd",
+  "members_verified": 214,
+  "captured_at_utc": "20261210T083800784467Z",
+  "snapshot_all_routes_complete": false
+}

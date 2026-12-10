@@ -1,0 +1,130 @@
+{
+  "name": "sequence_distance_20261210",
+  "frozen_date": "2026-12-10",
+  "status": "prepared_not_executed",
+  "questions": 54,
+  "families": 40,
+  "model_configurations": 4,
+  "planned_calls": 216,
+  "observed_model_responses": 0,
+  "selection": "All original-primary, E6-clear distance questions in the current joint graph; no response-based selection.",
+  "joint_graph_sha256": "7e5de92b88783cdb3c1080ac9499f2d0842e56bfefbf4461cb48e48cff703f60",
+  "model_configs": {
+    "qwen9b": {
+      "model": "Qwen3.5-9B GPU BF16",
+      "arm": "qwen9b",
+      "device": "gpu",
+      "dtype": "bfloat16",
+      "batch": 4,
+      "max_input_tokens": 8192,
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "seed": 20261129,
+      "worker": "workers/qwen9b",
+      "parent_archive": "distance_common_20261129.zip",
+      "parent_archive_sha256": "ffc6a75fc367ee661e25ca383b0f5f1f7506fc0bd8e67745a002aa72b7d81c9d",
+      "parent_member": "distance_common_20261129",
+      "inherited_files": {
+        "runner.py": "40a0192cee4b404ad42277174543a1b1fb2e3a720a4c015fd0a2e8843f71a790",
+        "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+        "adapter_loader.py": "9d096ed8872ef657e860be85947e54e8d051dfddb24ec56dab3c52e7a44eecb0",
+        "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+        "strong.lock.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de"
+      },
+      "runner_change": "Only scheduler job prefix pb_dx29_ -> pb_seq10_; inference code is unchanged."
+    },
+    "fold2reason": {
+      "model": "Fold2Reason GPU BF16",
+      "arm": "fold2reason",
+      "device": "gpu",
+      "dtype": "bfloat16",
+      "batch": 4,
+      "max_input_tokens": 8192,
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "seed": 20261129,
+      "worker": "workers/fold2reason",
+      "parent_archive": "distance_common_20261129.zip",
+      "parent_archive_sha256": "ffc6a75fc367ee661e25ca383b0f5f1f7506fc0bd8e67745a002aa72b7d81c9d",
+      "parent_member": "distance_common_20261129",
+      "inherited_files": {
+        "runner.py": "40a0192cee4b404ad42277174543a1b1fb2e3a720a4c015fd0a2e8843f71a790",
+        "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+        "adapter_loader.py": "9d096ed8872ef657e860be85947e54e8d051dfddb24ec56dab3c52e7a44eecb0",
+        "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+        "strong.lock.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de"
+      },
+      "runner_change": "Only scheduler job prefix pb_dx29_ -> pb_seq10_; inference code is unchanged."
+    },
+    "llama3": {
+      "model": "Llama3-8B GPU FP16",
+      "arm": "llama3",
+      "device": "gpu",
+      "dtype": "float16",
+      "batch": 4,
+      "max_input_tokens": 7168,
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "seed": 20261129,
+      "worker": "workers/llama3",
+      "parent_archive": "distance_llama3_fp16_20261130.zip",
+      "parent_archive_sha256": "037fd8c1bd86a9b786430d46db893147292c69fc5bc89a48b6ef1eb0bcd0b38e",
+      "parent_member": "distance_llama3_fp16_20261130/workers/llama3_s0",
+      "inherited_files": {
+        "runner.py": "bd128020cdf3180f4418a5a866c29829abdbf962d1cf13b9bd4f152c5456766a",
+        "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+        "base.lock.json": "822deb2162bc8d4887d1867f7834519d1ef696d726f6a4a2e62d355154cd393b"
+      },
+      "runner_change": "Only scheduler job prefix pb_dx29_ -> pb_seq10_; inference code is unchanged."
+    },
+    "qwen27b": {
+      "model": "Qwen3.5-27B CPU FP32",
+      "arm": "qwen27b",
+      "device": "cpu",
+      "dtype": "float32",
+      "batch": 2,
+      "max_input_tokens": 8192,
+      "max_new_tokens": 1024,
+      "do_sample": false,
+      "seed": 20261129,
+      "worker": "workers/qwen27b",
+      "parent_archive": "distance_qwen27b_cpu_20261130.zip",
+      "parent_archive_sha256": "a9ba60e6c4f3b92c74315dc9ccf212d70fecbd8e1c26b913730ad5a92f29f34f",
+      "parent_member": "distance_qwen27b_cpu_20261130/workers/qwen27b_s0",
+      "inherited_files": {
+        "runner.py": "cf06aeb00f315182aa2b09be44adf4bc45552ea40e3175774ace2ac002ad6145",
+        "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+        "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+        "strong.lock.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de"
+      },
+      "runner_change": "Only scheduler job prefix pb_dx29_ -> pb_seq10_; inference code is unchanged."
+    }
+  },
+  "source_files": {
+    "results/screening_input_audit.json": "883b3d94ba97436c3787bb2d04029eb75e87736c398d0af7da497fdb58a95335",
+    "labels_private/evidence/distance_family_expansion_20261129/questions_private.json": "6738e7cad4d42f4ba35b09101e0ae7bd95415c521a66dbf9cf074f86ac33862d",
+    "questions/distance.jsonl": "f73c81afe5ab3270304547cc9a90dc6b7bc4249afdceed1e0e6aaad74f4f4f80"
+  },
+  "sequence_semantics": "The parent coordinate prompt has no sequence; S replaces its coordinates with the verified full sequence. Task wording and residue queries are unchanged.",
+  "scoring": {
+    "required_keys": [
+      "distance_A",
+      "distance_B",
+      "delta",
+      "change",
+      "witness_A",
+      "witness_B"
+    ],
+    "expected_change": "insufficient_evidence",
+    "required_null": [
+      "distance_A",
+      "distance_B",
+      "delta",
+      "witness_A",
+      "witness_B"
+    ],
+    "denominator": "All 54 selected questions per model, including missing or invalid responses.",
+    "independent_unit": "40 current joint families",
+    "statistic": "Question mean within family, then equal family mean."
+  }
+}

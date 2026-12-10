@@ -1,0 +1,132 @@
+{
+  "qwen27b": {
+    "status": "recovered_historical_preflight_chain",
+    "job": "20503582",
+    "answers": 128,
+    "exact_original_answer_matches": 128,
+    "verified_files": 23,
+    "weight_shards": 11,
+    "matching_runtime_config_hashes": [
+      "preprocessor_config.json",
+      "generation_config.json",
+      "vocab.json",
+      "tokenizer_config.json",
+      "model.safetensors.index.json",
+      "video_preprocessor_config.json",
+      "config.json",
+      "tokenizer.json"
+    ],
+    "checkpoint_manifest_sha256": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de",
+    "files": {
+      "checkpoint_expected.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de",
+      "completion.json": "7534150d8c041b8d01e80847f5754036421241d2d4cdb448ee0ba9f130846b8c",
+      "modelscope_weights_verified.json": "9a0fba86464bd2b7ce66a486a3fddb10e464a1ef9055cab408b8468ba46549b8",
+      "packet.lock.json": "236da332ebdde7e449bfe9546a1ec6beb884cc1c79947e2e2109ae3e3dbf7df4",
+      "preflight.json": "35058cbfd42f82b656ab7246dd93febecdba939353a09fa8112e5fb286ae7a84",
+      "responses.jsonl": "054790a6c111622bafc8e2663d5324ffd95f4fe82bb50a1d3b9f6622e7d565c7",
+      "runtime.json": "77a40efb8830775d1c13d13280a2761eb63c46b25e9e9f992fa0cba4ec7d13ee",
+      "run_config.json": "8bc91726b0fc2b431d733cc8a9f7075a2bdd4467459ddd6479ce3a8a4f3219b9"
+    }
+  },
+  "qwen9b": {
+    "status": "recovered_historical_preflight_chain",
+    "job": "20458916",
+    "answers": 4012,
+    "exact_original_answer_matches": 4012,
+    "verified_files": 13,
+    "weight_shards": 4,
+    "checked_at_utc": "2026-10-29T05:10:25.568644+00:00",
+    "completed_at_utc": "2026-10-29T10:41:20.299931+00:00",
+    "checkpoint_identity_sha256": "452f94126f5fab63f3b623c2bf3781e30600740d8b733b5f622ed618332ea46e",
+    "weight_files": {
+      "model.safetensors-00001-of-00004.safetensors": {
+        "bytes": 5276436216,
+        "sha256": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e"
+      },
+      "model.safetensors-00002-of-00004.safetensors": {
+        "bytes": 5335161512,
+        "sha256": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330"
+      },
+      "model.safetensors-00003-of-00004.safetensors": {
+        "bytes": 5368717440,
+        "sha256": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec"
+      },
+      "model.safetensors-00004-of-00004.safetensors": {
+        "bytes": 3325995712,
+        "sha256": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+      }
+    },
+    "checkpoint_manifest_sha256": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+    "preflight_sha256": "56d6caf9ec219f02ae6f092ffbc919c2ddfeb421e444022ffe49ca6467369bfd",
+    "packet_lock_sha256": "dfbb21e24ea089e4f3a81d0215914cc1bb2cb58b6cfbd95e75a5ddee8525ada7",
+    "input_archive_path": "baselines/packets/provenance_9b_original_20261029.zip",
+    "input_archive_sha256": "671b46e6a6e44969ec865e9ee5708e3e253257552a084dbf05bee293723ab616",
+    "output_archive_path": "results/evidence/delivery_20261210/provenance_9b_results_20261029.zip",
+    "output_archive_sha256": "080144a4f97d5ade6db5ab9fd6addf2b9ed90a0bb06d018f771f1ed6540d368e",
+    "responses_sha256": "ef7899cb6c53967a846b84416824a189f146e8ec87eb9445dfe6ae4c6eb8f82a",
+    "prompt_and_cache_identities_verified": 4012,
+    "runtime_weight_sha256_status": "not_computed; record with cluster/hash_checkpoint.py before publication",
+    "weight_verification_source": "preflight.json/checkpoint; extension_runner.execute -> week3.verify_checkpoint",
+    "independent_rerun": {
+      "status": "not_submitted",
+      "new_model_answers": 0
+    },
+    "files": {
+      "checkpoint_expected.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+      "completion.json": "a32823354b9d6e9bd893fbac0843fcebe27e8c63354c7f5bc90cfa683b093025",
+      "import_receipt.json": "d9d77bd2fe8c4c28ac03eea7cd1ca11a89c84de9e372701bf03e0da59f476f37",
+      "packet.lock.json": "dfbb21e24ea089e4f3a81d0215914cc1bb2cb58b6cfbd95e75a5ddee8525ada7",
+      "preflight.json": "56d6caf9ec219f02ae6f092ffbc919c2ddfeb421e444022ffe49ca6467369bfd",
+      "results.manifest.json": "4295ef5b07162c8e0677ecad0aa98ec93bc3953aa90d8927d24865b9029e5b45",
+      "run_config.json": "1dd488b0a19a85af6af294d11e0ad50f7bfaf00dad480cae6e219f318629d5e2",
+      "runtime.json": "00e7923e119c53fb8e81bfc061574a128b11b204121a09ff8484119730a5a445"
+    },
+    "checks_passed": 44,
+    "checks": [
+      "delivery_index_identity",
+      "delivery_index_file_hashes",
+      "original_input_archive_sha256",
+      "original_output_archive_sha256",
+      "unique_input_members",
+      "unique_output_members",
+      "original_packet_lock_sha256",
+      "input_member_inventory",
+      "frozen_input_file_hashes",
+      "output_manifest_and_import_receipt",
+      "output_archive_size",
+      "imported_packet_identity",
+      "output_member_inventory",
+      "output_member_hashes",
+      "imported_run",
+      "original_copy/preflight.json",
+      "original_copy/runtime.json",
+      "original_copy/run_config.json",
+      "original_copy/completion.json",
+      "original_copy/checkpoint_expected.json",
+      "original_copy/packet.lock.json",
+      "historical_full_checkpoint_preflight",
+      "complete_four_shard_inventory",
+      "checkpoint_identity",
+      "run_config_packet_identity",
+      "same_checkpoint_path",
+      "historical_job",
+      "runtime_weight_inventory",
+      "runtime_config_hashes",
+      "gpu_bf16_runtime",
+      "frozen_decoding_configuration",
+      "unique_4012_requests",
+      "selected_requests",
+      "complete_ordered_answer_inventory",
+      "request_prompt_hashes",
+      "public_questions_match_frozen_inputs",
+      "answer_prompt_hashes",
+      "answer_cache_identities",
+      "complete_token_preflight",
+      "complete_4012_answers",
+      "completion_hashes",
+      "preflight_precedes_inference",
+      "public_answer_inventory",
+      "public_answers_exact_original_matches"
+    ]
+  }
+}

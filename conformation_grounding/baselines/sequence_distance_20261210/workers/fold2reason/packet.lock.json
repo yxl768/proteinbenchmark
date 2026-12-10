@@ -1,0 +1,16 @@
+{
+  "files": {
+    "adapter_loader.py": "9d096ed8872ef657e860be85947e54e8d051dfddb24ec56dab3c52e7a44eecb0",
+    "base.lock.json": "258a2327c67e129ef6b86ad8d6b848b5741f56da5136beedac7cbcf5702e0ed6",
+    "protocol.json": "7fb1673bea50f826baa2f28f127a7d1a65005f4ac6a36becf94951c458c073a3",
+    "protocol.py": "5903df750f2b78c92fa6f7168c09171d8e175a1ea2ed33e25d408b790ad564ac",
+    "requests.jsonl": "d1dc1766caeb70cb61189fcf0e947dfdb80fc17e82bc67f373779d95d8a43001",
+    "runner.py": "80c94a2ecfd9bfd0a1c614769af1829a0ef26e8e94972f67214eb97e27a554f9",
+    "strong.lock.json": "ff5ed1739e55bd4f4483d11f79eee57817e974a22a87fa69e2dd370db78f70de"
+  },
+  "private_labels_in_packet": false,
+  "adapter": {
+    "adapter_model.safetensors": "0636a4e9da024c1b202b1e5612ceb37315f04450a0080c5ff4d22e265d6ff8d5",
+    "adapter_config.json": "f8e43a32971164a2967939b2d4fc1aa394ab2d9a3e57ef41cff7e53e704c931d"
+  }
+}

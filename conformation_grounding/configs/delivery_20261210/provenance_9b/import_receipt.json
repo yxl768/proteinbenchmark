@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "080144a4f97d5ade6db5ab9fd6addf2b9ed90a0bb06d018f771f1ed6540d368e",
+  "packet_lock_sha256": "dfbb21e24ea089e4f3a81d0215914cc1bb2cb58b6cfbd95e75a5ddee8525ada7",
+  "verified_runs": [
+    "qwen35_9b_heldout_coordinates_20261027"
+  ],
+  "raw_responses_preserved": true,
+  "scoring_recomputed_locally": true
+}

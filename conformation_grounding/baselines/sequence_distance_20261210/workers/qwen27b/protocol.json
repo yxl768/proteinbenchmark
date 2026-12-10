@@ -1,0 +1,27 @@
+{
+  "name": "sequence_distance_20261210",
+  "models": [
+    "qwen27b"
+  ],
+  "questions": 54,
+  "groups": 40,
+  "requests_per_model": 54,
+  "conditions": {
+    "sequence_only": 54
+  },
+  "max_input_tokens": 8192,
+  "max_new_tokens": 1024,
+  "do_sample": false,
+  "seed": 20261129,
+  "batch": 2,
+  "execution_device": "cpu",
+  "precision": "float32",
+  "training": false,
+  "private_labels_in_packet": false,
+  "profile_request_ids": [],
+  "parent_archive": "distance_qwen27b_cpu_20261130.zip",
+  "parent_member": "distance_qwen27b_cpu_20261130/workers/qwen27b_s0",
+  "parent_protocol_sha256": "4da9eabeded11dfe0e553ae3f1ca7086dafbbaa3355dc1e8a3c1f5f845fa082d",
+  "instruction_change": "none",
+  "input_change": "Replace coordinates with source sequence; preserve both query_patches lists."
+}

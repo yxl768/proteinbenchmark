@@ -1,35 +1,52 @@
 # 同序列异构象条件下大语言模型的蛋白质三维结构依据能力评测
 
-项目固定蛋白质序列与问题，改变实际输入构象，评价残基接触与距离变化、口袋开放程度和界面几何。实验按原方案E1核心能力、E2输入消融、E3必要对照、E4工具作用、E5表示瓶颈、E6迁移与改进组织。
+固定蛋白质序列与问题，改变实际输入构象，评价残基接触、距离变化、口袋开放程度和界面几何。2026年12月10日版包含223个接触构象对、2,006道配对题、22,633条已核验模型回答和28个探针。
 
-[原研究方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [实验进度](conformation_grounding/docs/PROGRESS_REPORT.md)
+[交付与下载](conformation_grounding/docs/DELIVERY.md) · [实验报告](conformation_grounding/docs/PROGRESS_REPORT.md) · [原方案逐项对照](conformation_grounding/docs/PLAN_COMPLETION.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md)
 
-接触测试集包含223对构象、2,006道配对题，按同源关系和数据复用情况合并为132组。项目保存21,531条模型回答、28个探针及438份接触原始结构的引用与校验和，扩展来源另保存17份mmCIF。
+## 实验与结果
 
-原生多链问答覆盖四个复合物体系、30道几何题和450条回答。实验设置与分体系结果见[补充材料S10](conformation_grounding/docs/SUPPLEMENT.md#s10-原生多链问答)，原生读出与交换对照见[复算结果](conformation_grounding/results/native_results.json)。
-
-12月9日[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)完成222条新答卷：功能距离新增两个确认家族，BSA新增一个，角度与计数新增一个；另两个界面体系作为诊断集。家族级样本量设计已完成，严格口袋新增合格家族为零，各端点仍未达到93个确认家族的目标。
-
-12月10日补入55条E3原始答卷，并统一[统计口径](conformation_grounding/docs/STATISTICS.md)、[对照总表](conformation_grounding/docs/E3_CONTROLS.md)、[筛选与输入审核](conformation_grounding/docs/DATA_AUDIT.md)。最新图的距离隔离敏感性子集为57题／43家族。[同检查点单态／双态比较及工具拆解](conformation_grounding/docs/SINGLE_DUAL_AND_TOOLS.md)覆盖13个检查点与357次工具返回。V图像轨道尚未运行。
-
-| 目录 | 原方案中的用途 |
+| 原方案实验 | 本版结果 |
 |---|---|
-| [data_manifest](conformation_grounding/data_manifest) | 原始来源、版本、精确序列组和排除日志 |
-| [splits](conformation_grounding/splits) | 蛋白／家族隔离的训练、开发、冻结测试划分 |
-| [structures](conformation_grounding/structures) | 原始结构引用与标准化结构，附校验和 |
-| [mapping](conformation_grounding/mapping) | 原始链和残基编号的双向映射 |
-| [labels_private](conformation_grounding/labels_private) | 评测器侧几何真值和独立复算记录 |
-| [questions](conformation_grounding/questions) | 不含答案的单态及双态问题 |
-| [baselines](conformation_grounding/baselines) | 模型适配与固定工具流程 |
-| [evaluation](conformation_grounding/evaluation) | 评分、置信区间和失败分类 |
-| [configs](conformation_grounding/configs) | 阈值、工具版本、模型版本和预算 |
-| [results](conformation_grounding/results) | 原始模型响应、工具日志和汇总表 |
-| [docs](conformation_grounding/docs) | 数据卡、模型接入说明、重现实验说明 |
+| E1 核心能力 | 三个通用配置各2,006道接触题；Prot2Chat覆盖共同146题。另有86道一般距离题及19道功能相关距离题 |
+| E2 输入消融 | S/C/E/V/F/T六类访问均有运行；同一完整视觉模型比较64题V/C/F/S，并完成512次单字母补测 |
+| E3 必要对照 | 286行条件成绩、198条失败案例；交换、SE(3)、重编号、匿名化、重复构象、缺失证据及32题天然区域外变化 |
+| E4 工具作用 | 固定几何工作流与agent比较，357次历史工具返回从坐标复算 |
+| E5 表示瓶颈 | 28个冻结探针、结构重建及共同支持比较；按最新家族图另报隔离敏感性 |
+| E6 迁移与改进 | 四种监督×三个种子，12次训练；原测试集及32题／16家族隔离子集分别评分 |
 
-数据来源、划分与数值容差见数据卡，结果表及失败类型见补充材料。重现实验说明提供重新评分、独立几何复算和绘图命令。
+接触PairAcc Micro为Qwen3.5-9B BF16 659/2,006、Qwen3.5-27B BF16 741/2,006、GPT-OSS-20B MXFP4 1,449/2,006。Macro、证据正确率和区间见实验报告。派生几何事实改善距离回答，配对监督相对单态监督的准确率差值区间包含零。
 
-[数据卡](conformation_grounding/docs/DATA_CARD.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md) · [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md) · [重现实验说明](conformation_grounding/docs/REPRODUCE.md)
+功能距离现有19题／11个联合家族，其中E6隔离12题／9家族。BSA统一面板为七构象对／四家族；角度和区域计数各覆盖三个家族。严格口袋保留PPT、PRPP两个独立案例，四批1,081条筛查记录未新增合格家族。原生多链问答另覆盖四个复合物体系、450条回答。
 
-438份原始mmCIF通过GitHub Release提供，交付文件由SHA-256清单校验。
+[共同题集比较](conformation_grounding/docs/COMMON_PANELS.md) · [实答、拒答与技术失败](conformation_grounding/docs/ANSWER_DISPOSITION.md) · [统计口径](conformation_grounding/docs/STATISTICS.md) · [连续误差与成本](conformation_grounding/docs/NUMERIC_AND_COST.md)
 
-[原始结构归档](https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03) · [文件校验和](conformation_grounding/data_manifest/MANIFEST.json)
+## 数据与来源
+
+| 目录 | 交付内容 |
+|---|---|
+| [data_manifest](conformation_grounding/data_manifest) | 来源、版本、精确序列组、排除日志与SHA清单 |
+| [splits](conformation_grounding/splits) | 冻结训练、开发、测试索引 |
+| [structures](conformation_grounding/structures) | 原始结构引用、标准化坐标与校验和 |
+| [mapping](conformation_grounding/mapping) | 链和残基编号的双向映射 |
+| [labels_private](conformation_grounding/labels_private) | 评测器真值及独立复算记录 |
+| [questions](conformation_grounding/questions) | 无答案的单态与双态问题 |
+| [baselines](conformation_grounding/baselines) | 模型适配、固定工具流程及冻结请求包 |
+| [evaluation](conformation_grounding/evaluation) | 评分、置信区间、失败分类与打包 |
+| [configs](conformation_grounding/configs) | 阈值、工具和模型版本、预算与种子 |
+| [results](conformation_grounding/results) | 原始答卷、工具日志、逐题分数与汇总 |
+| [docs](conformation_grounding/docs) | 报告、数据卡、模型接入及重现说明 |
+
+原始mmCIF按SHA去重共535份；其中438份接触来源由[既有Release](https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03)提供，扩展来源包随本版保存。历史9B全部4,012条及27B早期128条回答已恢复完整权重预检来源链。分层数据核验按项目修订由AI执行。
+
+[数据卡](conformation_grounding/docs/DATA_CARD.md) · [筛选与泄漏审核](conformation_grounding/docs/DATA_AUDIT.md) · [探针家族复核](conformation_grounding/docs/PROBE_FAMILY_AUDIT.md) · [历史运行来源](conformation_grounding/docs/HISTORICAL_PROVENANCE.md)
+
+## 重现与版本范围
+
+在`conformation_grounding`目录安装`configs/requirements-replay.txt`，运行`python evaluation/reproduce.py --output ../reproduced`。程序核对文件SHA、重新评分原注册表22,579条与新S对照54条，并重建28个探针的预测。完整命令见[重现实验说明](conformation_grounding/docs/REPRODUCE.md)。
+
+同配置S补测共480条计划请求，已收回54条，全部合规拒答；截至12月10日18:00的调度记录，其余426条等待GPU。部分历史资源记录和货币账单仍待补回。[作业状态与原始证据](conformation_grounding/docs/SEQUENCE_CONTROLS_STATUS.md)。
+
+[原方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md)以E1–E4为最小完整研究，允许将界面作为小规模外部验证。93／39／171家族为追加区间精度规划，结果与后续设计见[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)。
+
+[机器可读交付记录](conformation_grounding/data_manifest/delivery_20261210.json) · [逐文件SHA-256](conformation_grounding/data_manifest/MANIFEST.json) · [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md)

@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "reviewer_type": "AI visual review",
+  "audit_record_sha256": "5d8d12b88caa4e8266e6812392c66618e7f7624ef25d4312c10d2ceb9616077f",
+  "image_count": 128,
+  "main_images": 64,
+  "control_images": 64,
+  "sufficient_images": 112,
+  "deliberately_insufficient_images": 16,
+  "reviewed_contact_sheets": 32,
+  "single_image_rechecks": 4,
+  "main_images_with_resolved_local_overlap": 17,
+  "removed_main_questions": 0,
+  "retained_main_denominator": 64,
+  "linked_single_letter_presentations": 128,
+  "main_pngs_shared_with_single_letter_protocol": 64,
+  "conditions": {
+    "V": {
+      "images": 64,
+      "sufficient": 64,
+      "insufficient_state_B": 0
+    },
+    "V_swapped": {
+      "images": 16,
+      "sufficient": 16,
+      "insufficient_state_B": 0
+    },
+    "V_SE3": {
+      "images": 16,
+      "sufficient": 16,
+      "insufficient_state_B": 0
+    },
+    "V_missing_B": {
+      "images": 16,
+      "sufficient": 0,
+      "insufficient_state_B": 16
+    },
+    "V_same_A": {
+      "images": 16,
+      "sufficient": 16,
+      "insufficient_state_B": 0
+    }
+  },
+  "scope": "Archived PNG visual information at original resolution; AI review decisions remain frozen."
+}

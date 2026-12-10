@@ -3372,6 +3372,522 @@
       }
     },
     {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "missing",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "se3",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "condition": "swapped",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "missing",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "se3",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "condition": "swapped",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "missing",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "se3",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "swapped",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 2.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 1.0,
+          "micro": 0.5,
+          "macro": 0.5,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "missing",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "se3",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "swapped",
+      "task": "",
+      "requests": 2,
+      "questions": 2,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "label": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "evidence": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        },
+        "complete": {
+          "n": 2,
+          "groups": 1,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": null
+        }
+      }
+    },
+    {
       "dataset": "functional_extension",
       "model": "Fold2Reason CPU FP32",
       "condition": "missing",
@@ -5946,6 +6462,138 @@
           "micro": 0.0,
           "macro": 0.0,
           "ci95": null
+        }
+      }
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside",
+      "task": "",
+      "requests": 32,
+      "questions": 32,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 32,
+          "groups": 32,
+          "sum": 32.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "label": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
+        },
+        "complete": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_SE3",
+      "task": "",
+      "requests": 32,
+      "questions": 32,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 32,
+          "groups": 32,
+          "sum": 32.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "label": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
+        },
+        "complete": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "natural_outside",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "N_outside_swapped",
+      "task": "",
+      "requests": 32,
+      "questions": 32,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 32,
+          "groups": 32,
+          "sum": 32.0,
+          "micro": 1.0,
+          "macro": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "label": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
+        },
+        "complete": {
+          "n": 32,
+          "groups": 32,
+          "sum": 19.0,
+          "micro": 0.59375,
+          "macro": 0.59375,
+          "ci95": [
+            0.40625,
+            0.75
+          ]
         }
       }
     },
@@ -12264,6 +12912,226 @@
         "complete": {
           "n": 16,
           "groups": 8,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "task": "",
+      "requests": 64,
+      "questions": 64,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 64,
+          "groups": 32,
+          "sum": 45.0,
+          "micro": 0.703125,
+          "macro": 0.703125,
+          "ci95": [
+            0.5625,
+            0.828125
+          ]
+        },
+        "label": {
+          "n": 64,
+          "groups": 32,
+          "sum": 45.0,
+          "micro": 0.703125,
+          "macro": 0.703125,
+          "ci95": [
+            0.5625,
+            0.828125
+          ]
+        },
+        "complete": {
+          "n": 64,
+          "groups": 32,
+          "sum": 45.0,
+          "micro": 0.703125,
+          "macro": 0.703125,
+          "ci95": [
+            0.5625,
+            0.828125
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_SE3",
+      "task": "",
+      "requests": 16,
+      "questions": 16,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "label": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_missing_B",
+      "task": "",
+      "requests": 16,
+      "questions": 16,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "label": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_same_A",
+      "task": "",
+      "requests": 16,
+      "questions": 16,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "label": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V_swapped",
+      "task": "",
+      "requests": 16,
+      "questions": 16,
+      "unit": "question",
+      "metrics": {
+        "schema": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "label": {
+          "n": 16,
+          "groups": 14,
+          "sum": 0.0,
+          "micro": 0.0,
+          "macro": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "complete": {
+          "n": 16,
+          "groups": 14,
           "sum": 0.0,
           "micro": 0.0,
           "macro": 0.0,

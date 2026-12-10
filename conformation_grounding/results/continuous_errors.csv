@@ -1,0 +1,861 @@
+﻿dataset,model,condition,task,unit,field,responses,fields,expected_numeric,numeric_available,relative_available,zero_truth,MAE,mean_relative_absolute_error
+BSA_matched,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_B,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,delta_B_minus_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,states_A_B,7,14,14,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_A,7,7,7,7,7,0,18559.707843253647,16.30045441930335
+BSA_matched,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_B,7,7,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,delta_B_minus_A,7,7,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,states_A_B,7,14,7,7,7,0,18559.707843253647,16.30045441930335
+BSA_matched,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_B,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,delta_B_minus_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,states_A_B,7,14,14,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_A,7,7,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_B,7,7,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,delta_B_minus_A,7,7,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,states_A_B,7,14,0,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_A,7,7,7,5,5,0,2.0005651821856874,0.0011288496019788775
+BSA_matched,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_B,7,7,7,5,5,0,0.0008746458994323802,1.7186124126535768e-06
+BSA_matched,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,delta_B_minus_A,7,7,7,5,5,0,2.0016905362866226,0.007605306146004065
+BSA_matched,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,states_A_B,7,14,14,10,10,0,1.0007199140425598,0.0005652841071957655
+BSA_matched,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_B,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,delta_B_minus_A,7,7,7,0,0,0,,
+BSA_matched,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,states_A_B,7,14,14,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_B,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,delta_B_minus_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,states_A_B,1,2,2,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_A,1,1,1,1,1,0,30568.07565861109,33.39251289832375
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_B,1,1,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,delta_B_minus_A,1,1,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,states_A_B,1,2,1,1,1,0,30568.07565861109,33.39251289832375
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_B,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,delta_B_minus_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,states_A_B,1,2,2,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_A,1,1,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_B,1,1,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,delta_B_minus_A,1,1,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,states_A_B,1,2,0,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_B,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,delta_B_minus_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,states_A_B,1,2,2,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_B,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,delta_B_minus_A,1,1,1,0,0,0,,
+bsa_extension,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,states_A_B,1,2,2,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,area_B,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,delta_B_minus_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,full_atoms,BSA,angstrom^2,states_A_B,6,12,12,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_A,6,6,6,6,6,0,16558.313207360738,13.451778006133281
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,area_B,6,6,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,delta_B_minus_A,6,6,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,missing_B,BSA,angstrom^2,states_A_B,6,12,6,6,6,0,16558.313207360738,13.451778006133281
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,area_B,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,delta_B_minus_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,se3_atoms,BSA,angstrom^2,states_A_B,6,12,12,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_A,6,6,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,area_B,6,6,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,delta_B_minus_A,6,6,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,sequence_only,BSA,angstrom^2,states_A_B,6,12,0,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_A,6,6,6,5,5,0,2.0005651821856874,0.0011288496019788775
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,area_B,6,6,6,5,5,0,0.0008746458994323802,1.7186124126535768e-06
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,delta_B_minus_A,6,6,6,5,5,0,2.0016905362866226,0.007605306146004065
+bsa_six_groups,GPT-OSS-20B MXFP4,surface_facts,BSA,angstrom^2,states_A_B,6,12,12,10,10,0,1.0007199140425598,0.0005652841071957655
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,area_B,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,delta_B_minus_A,6,6,6,0,0,0,,
+bsa_six_groups,GPT-OSS-20B MXFP4,swapped_atoms,BSA,angstrom^2,states_A_B,6,12,12,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,delta_B_minus_A,8,8,8,5,5,0,6.1234525080499065,16.72125598073222
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,states_A_B,8,16,16,10,10,0,51.255254361943706,0.9205770932789028
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_A,8,8,8,5,5,0,50.394216114086774,0.943362984702808
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_B,8,8,8,5,5,0,52.116292609800645,0.8977912018549977
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,delta_B_minus_A,8,8,8,8,4,4,4.0,1.4166666666666667
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,states_A_B,8,16,16,16,12,4,3.0,0.4166666666666667
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_A,8,8,8,8,5,3,3.25,0.2
+composition,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_B,8,8,8,8,7,1,2.75,0.5714285714285714
+composition,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,delta_B_minus_A,8,8,8,7,7,0,4.575607294542745e-07,2.516649650849627e-06
+composition,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,states_A_B,8,16,16,14,14,0,2.3281522538403416e-07,5.750472850396294e-09
+composition,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_A,8,8,8,7,7,0,2.0403031239116638e-07,4.694898078119514e-09
+composition,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_B,8,8,8,7,7,0,2.616001383769019e-07,6.8060476226730745e-09
+composition,Qwen3.5-9B CPU FP32,facts,interface_count,count,delta_B_minus_A,8,8,8,8,4,4,2.375,0.625
+composition,Qwen3.5-9B CPU FP32,facts,interface_count,count,states_A_B,8,16,16,16,12,4,4.5625,0.7083333333333334
+composition,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_A,8,8,8,8,5,3,4.0,0.6666666666666667
+composition,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_B,8,8,8,8,7,1,5.125,0.7380952380952381
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,delta_B_minus_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,states_A_B,8,16,8,5,5,0,46.69798908283246,0.7540089933829016
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_A,8,8,8,5,5,0,46.69798908283246,0.7540089933829016
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_B,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,delta_B_minus_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,states_A_B,8,16,8,8,5,3,3.25,0.2
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_A,8,8,8,8,5,3,3.25,0.2
+composition,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_B,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_B_surface_facts,interface_BSA,angstrom^2,delta_B_minus_A,2,2,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_B_surface_facts,interface_BSA,angstrom^2,states_A_B,2,4,2,2,2,0,18485.721636061582,7.273903211489686
+composition,Qwen3.5-9B CPU FP32,missing_B_surface_facts,interface_BSA,angstrom^2,value_A,2,2,2,2,2,0,18485.721636061582,7.273903211489686
+composition,Qwen3.5-9B CPU FP32,missing_B_surface_facts,interface_BSA,angstrom^2,value_B,2,2,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_all_surface_facts,interface_BSA,angstrom^2,delta_B_minus_A,2,2,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_all_surface_facts,interface_BSA,angstrom^2,states_A_B,2,4,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_all_surface_facts,interface_BSA,angstrom^2,value_A,2,2,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,missing_all_surface_facts,interface_BSA,angstrom^2,value_B,2,2,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,same_A_surface_facts,interface_BSA,angstrom^2,delta_B_minus_A,2,2,2,2,0,2,0.0,
+composition,Qwen3.5-9B CPU FP32,same_A_surface_facts,interface_BSA,angstrom^2,states_A_B,2,4,4,4,4,0,22140.39216042527,8.588137061236434
+composition,Qwen3.5-9B CPU FP32,same_A_surface_facts,interface_BSA,angstrom^2,value_A,2,2,2,2,2,0,22140.39216042527,8.588137061236434
+composition,Qwen3.5-9B CPU FP32,same_A_surface_facts,interface_BSA,angstrom^2,value_B,2,2,2,2,2,0,22140.39216042527,8.588137061236434
+composition,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,delta_B_minus_A,8,8,8,3,3,0,5.957763416996143,22.56185744095983
+composition,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,states_A_B,8,16,16,6,6,0,47.916981109057865,1.0729505969961688
+composition,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_A,8,8,8,3,3,0,48.04122307233087,1.1459762502465483
+composition,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_B,8,8,8,3,3,0,47.79273914578485,0.9999249437457891
+composition,Qwen3.5-9B CPU FP32,se3,interface_count,count,delta_B_minus_A,8,8,8,8,4,4,3.5,1.0
+composition,Qwen3.5-9B CPU FP32,se3,interface_count,count,states_A_B,8,16,16,16,12,4,3.0,0.34722222222222227
+composition,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_A,8,8,8,8,5,3,3.25,0.4
+composition,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_B,8,8,8,8,7,1,2.75,0.3095238095238095
+composition,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,delta_B_minus_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,states_A_B,8,16,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_B,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_count,count,delta_B_minus_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_count,count,states_A_B,8,16,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_A,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_B,8,8,0,0,0,0,,
+composition,Qwen3.5-9B CPU FP32,surface_facts,interface_BSA,angstrom^2,delta_B_minus_A,2,2,2,2,2,0,952.6691756595591,5.134571924017084
+composition,Qwen3.5-9B CPU FP32,surface_facts,interface_BSA,angstrom^2,states_A_B,2,4,4,4,4,0,18439.190948000323,7.607357682520684
+composition,Qwen3.5-9B CPU FP32,surface_facts,interface_BSA,angstrom^2,value_A,2,2,2,2,2,0,18485.721636061582,7.273903211489686
+composition,Qwen3.5-9B CPU FP32,surface_facts,interface_BSA,angstrom^2,value_B,2,2,2,2,2,0,18392.66025993906,7.940812153551682
+composition,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,delta_B_minus_A,8,8,8,4,4,0,4.893531992192523,0.9877509812244327
+composition,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,states_A_B,8,16,16,8,8,0,40.08351655222552,0.6367343569628615
+composition,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_A,8,8,8,4,4,0,39.57773036504805,0.6427212807362676
+composition,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_B,8,8,8,4,4,0,40.58930273940299,0.6307474331894555
+composition,Qwen3.5-9B CPU FP32,swapped,interface_count,count,delta_B_minus_A,8,8,8,8,4,4,3.25,0.75
+composition,Qwen3.5-9B CPU FP32,swapped,interface_count,count,states_A_B,8,16,16,16,12,4,2.625,0.2916666666666667
+composition,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_A,8,8,8,8,7,1,1.75,0.07142857142857142
+composition,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_B,8,8,8,8,5,3,3.5,0.6
+composition,Qwen3.5-9B CPU FP32,swapped_surface_facts,interface_BSA,angstrom^2,delta_B_minus_A,2,2,2,2,2,0,512.7662195107116,3.6088564301186987
+composition,Qwen3.5-9B CPU FP32,swapped_surface_facts,interface_BSA,angstrom^2,states_A_B,2,4,4,4,4,0,9187.925034595643,3.8660058355478166
+composition,Qwen3.5-9B CPU FP32,swapped_surface_facts,interface_BSA,angstrom^2,value_A,2,2,2,2,2,0,8967.541924840285,3.8811397540592467
+composition,Qwen3.5-9B CPU FP32,swapped_surface_facts,interface_BSA,angstrom^2,value_B,2,2,2,2,2,0,9408.308144351002,3.8508719170363865
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,delta_B_minus_A,4,4,4,4,4,0,3.7975254795026743,1.0
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,states_A_B,4,8,8,8,8,0,80.07371961540618,0.926177448580357
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_A,4,4,4,4,4,0,81.77246426773229,0.9678805599919098
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_B,4,4,4,4,4,0,78.37497496308008,0.8844743371688043
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,delta_B_minus_A,4,4,4,4,2,2,1.0,1.25
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,states_A_B,4,8,8,8,6,2,1.5,0.8333333333333334
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_A,4,4,4,4,2,2,1.5,0.75
+composition_confirmation,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_B,4,4,4,4,4,0,1.5,0.875
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,delta_B_minus_A,4,4,4,4,4,0,2.3130029055268286e-07,5.493314020247148e-07
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,states_A_B,4,8,8,8,8,0,2.5665889147319376e-07,3.826438588046753e-09
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_A,4,4,4,4,4,0,2.851003948478592e-07,4.787150588443281e-09
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_B,4,4,4,4,4,0,2.2821738809852832e-07,2.865726587650224e-09
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_count,count,delta_B_minus_A,4,4,4,4,2,2,0.5,0.5
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_count,count,states_A_B,4,8,8,8,6,2,0.75,0.5
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_A,4,4,4,4,2,2,0.5,0.5
+composition_confirmation,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_B,4,4,4,4,4,0,1.0,0.5
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,delta_B_minus_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,states_A_B,4,8,4,4,4,0,80.83246426773229,0.961041970228016
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_A,4,4,4,4,4,0,80.83246426773229,0.961041970228016
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_B,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,delta_B_minus_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,states_A_B,4,8,4,4,2,2,1.25,0.25
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_A,4,4,4,4,2,2,1.25,0.25
+composition_confirmation,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_B,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,delta_B_minus_A,4,4,4,4,4,0,3.405025479502674,0.9462027857929289
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,states_A_B,4,8,8,8,8,0,80.42746961540618,0.9345191912186436
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_A,4,4,4,4,4,0,81.92996426773229,0.9688672775374463
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_B,4,4,4,4,4,0,78.92497496308007,0.900171104899841
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_count,count,delta_B_minus_A,4,4,4,4,2,2,0.75,1.0
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_count,count,states_A_B,4,8,8,8,6,2,0.375,0.16666666666666666
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_A,4,4,4,4,2,2,0.25,0.0
+composition_confirmation,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_B,4,4,4,4,4,0,0.5,0.25
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,delta_B_minus_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,states_A_B,4,8,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_B,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_count,count,delta_B_minus_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_count,count,states_A_B,4,8,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_A,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_B,4,4,0,0,0,0,,
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,delta_B_minus_A,4,4,4,4,4,0,3.7975254795026743,1.0
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,states_A_B,4,8,8,8,8,0,70.16476032927342,0.7140406279400199
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_A,4,4,4,4,4,0,70.30673577440015,0.7183555845249703
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_B,4,4,4,4,4,0,70.0227848841467,0.7097256713550695
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_count,count,delta_B_minus_A,4,4,4,4,2,2,1.0,0.5
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_count,count,states_A_B,4,8,8,8,6,2,0.5,0.25
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_A,4,4,4,4,4,0,0.25,0.125
+composition_confirmation,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_B,4,4,4,4,2,2,0.75,0.5
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,delta_B_minus_A,8,8,8,5,5,1,2.541360928895132,0.9550955596475748
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,states_A_B,8,16,16,11,11,0,68.82626853586451,0.9013265849851103
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_A,8,8,8,6,6,0,67.91305313267715,0.8954786197126908
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_B,8,8,8,5,5,0,69.92212701968934,0.9083441433120137
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,delta_B_minus_A,6,6,6,6,2,4,0.5,1.0
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,states_A_B,6,12,12,12,11,1,1.0833333333333333,1.0
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_A,6,6,6,6,5,1,1.1666666666666667,1.0
+composition_extension,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_B,6,6,6,6,6,0,1.0,1.0
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,delta_B_minus_A,8,8,8,8,7,1,3.941587489314502e-07,6.332748177789326e-07
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,states_A_B,8,16,16,16,16,0,2.4812509158422813e-07,3.168071603965762e-09
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_A,8,8,8,8,8,0,2.6541764874821183e-07,3.6123775387941316e-09
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_B,8,8,8,8,8,0,2.3083253442024443e-07,2.723765669137392e-09
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_count,count,delta_B_minus_A,6,6,6,6,2,4,0.0,0.0
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_count,count,states_A_B,6,12,12,12,11,1,0.16666666666666666,0.09090909090909091
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_A,6,6,6,6,5,1,0.16666666666666666,0.1
+composition_extension,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_B,6,6,6,6,6,0,0.16666666666666666,0.08333333333333333
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,delta_B_minus_A,8,8,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,states_A_B,8,16,8,8,8,0,48.460198196877215,0.6593367764299713
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_A,8,8,8,8,8,0,48.460198196877215,0.6593367764299713
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_B,8,8,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,delta_B_minus_A,6,6,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,states_A_B,6,12,6,6,5,1,1.0,0.8
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_A,6,6,6,6,5,1,1.0,0.8
+composition_extension,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_B,6,6,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,delta_B_minus_A,8,8,8,4,3,1,3.017336261654549,1.0117516281604573
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,states_A_B,8,16,16,9,9,0,58.59470212755772,0.7164920421328057
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_A,8,8,8,5,5,0,61.22910695294006,0.7517253598085376
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_B,8,8,8,4,4,0,55.30169609582977,0.6724503950381407
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_count,count,delta_B_minus_A,6,6,6,6,2,4,0.3333333333333333,1.0
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_count,count,states_A_B,6,12,12,12,11,1,0.6666666666666666,0.6363636363636364
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_A,6,6,6,6,5,1,0.8333333333333334,0.8
+composition_extension,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_B,6,6,6,6,6,0,0.5,0.5
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,delta_B_minus_A,8,8,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,states_A_B,8,16,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_A,8,8,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_B,8,8,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_count,count,delta_B_minus_A,6,6,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_count,count,states_A_B,6,12,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_A,6,6,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_B,6,6,0,0,0,0,,
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,delta_B_minus_A,8,8,8,5,5,1,2.5513609288951318,1.2344774210265217
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,states_A_B,8,16,16,10,10,0,56.1007777428993,0.7436212308586075
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_A,8,8,8,5,5,0,55.08507951843312,0.7260943136656871
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_B,8,8,8,5,5,0,57.116475967365474,0.761148148051528
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_count,count,delta_B_minus_A,6,6,6,6,2,4,0.3333333333333333,1.0
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_count,count,states_A_B,6,12,12,12,11,1,1.0,0.9090909090909091
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_A,6,6,6,6,6,0,0.8333333333333334,0.8333333333333334
+composition_extension,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_B,6,6,6,6,5,1,1.1666666666666667,1.0
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,delta_B_minus_A,20,20,20,14,14,1,4.179583507338278,6.5986969787070695
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,states_A_B,20,40,40,29,29,0,65.87004325645503,0.9148201019402793
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_A,20,20,20,15,15,0,65.76928376249506,0.9307472587838549
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_angle,degree,value_B,20,20,20,14,14,0,65.97799985712645,0.8977552910364482
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,delta_B_minus_A,18,18,18,18,8,10,2.1666666666666665,1.2708333333333333
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,states_A_B,18,36,36,36,29,7,2.0277777777777777,0.7241379310344828
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_A,18,18,18,18,12,6,2.1666666666666665,0.625
+interface_matched,Qwen3.5-9B CPU FP32,coordinates,interface_count,count,value_B,18,18,18,18,17,1,1.8888888888888888,0.7941176470588235
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,delta_B_minus_A,20,20,20,19,18,1,3.8323138209696077e-07,1.3470442715832654e-06
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,states_A_B,20,40,40,38,38,0,2.442812040134126e-07,4.258086165088798e-09
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_A,20,20,20,19,19,0,2.4694499769027873e-07,4.258521537419093e-09
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_angle,degree,value_B,20,20,20,19,19,0,2.4161741033654646e-07,4.257650792758503e-09
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_count,count,delta_B_minus_A,18,18,18,18,8,10,1.1666666666666667,0.4375
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_count,count,states_A_B,18,36,36,36,29,7,2.25,0.43103448275862066
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_A,18,18,18,18,12,6,1.9444444444444444,0.40277777777777773
+interface_matched,Qwen3.5-9B CPU FP32,facts,interface_count,count,value_B,18,18,18,18,17,1,2.5555555555555554,0.45098039215686275
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,delta_B_minus_A,20,20,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,states_A_B,20,40,20,17,17,0,55.55890518000643,0.7581710034862554
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_A,20,20,20,17,17,0,55.55890518000643,0.7581710034862554
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_angle,degree,value_B,20,20,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,delta_B_minus_A,18,18,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,states_A_B,18,36,18,18,12,6,2.0555555555555554,0.4583333333333333
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_A,18,18,18,18,12,6,2.0555555555555554,0.4583333333333333
+interface_matched,Qwen3.5-9B CPU FP32,missing_B,interface_count,count,value_B,18,18,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,delta_B_minus_A,20,20,20,11,10,1,3.9602488377833933,7.4505638350532575
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,states_A_B,20,40,40,23,23,0,63.403215770678955,0.885316760474844
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_A,20,20,20,12,12,0,64.83242175438518,0.9226687216610098
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_angle,degree,value_B,20,20,20,11,11,0,61.84408197027217,0.8445691664535723
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_count,count,delta_B_minus_A,18,18,18,18,8,10,1.8333333333333333,1.0
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_count,count,states_A_B,18,36,36,36,29,7,1.6388888888888888,0.41954022988505746
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_A,18,18,18,18,12,6,1.7777777777777777,0.5
+interface_matched,Qwen3.5-9B CPU FP32,se3,interface_count,count,value_B,18,18,18,18,17,1,1.5,0.36274509803921573
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,delta_B_minus_A,20,20,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,states_A_B,20,40,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_A,20,20,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_angle,degree,value_B,20,20,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_count,count,delta_B_minus_A,18,18,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_count,count,states_A_B,18,36,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_A,18,18,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,sequence,interface_count,count,value_B,18,18,0,0,0,0,,
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,delta_B_minus_A,20,20,20,13,13,1,3.6554641947120343,1.0864146946177184
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,states_A_B,20,40,40,26,26,0,55.499768941576335,0.7016312379926587
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_A,20,20,20,13,13,0,54.99717401153526,0.6980599253364144
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_angle,degree,value_B,20,20,20,13,13,0,56.00236387161739,0.705202550648903
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_count,count,delta_B_minus_A,18,18,18,18,8,10,1.7777777777777777,0.75
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_count,count,states_A_B,18,36,36,36,29,7,1.6111111111111112,0.5172413793103449
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_A,18,18,18,18,17,1,1.1111111111111112,0.35294117647058826
+interface_matched,Qwen3.5-9B CPU FP32,swapped,interface_count,count,value_B,18,18,18,18,12,6,2.111111111111111,0.75
+native_regional_count,EvoLlama CPU FP32,anonymous,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,anonymous,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,anonymous,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,anonymous,interface_count,count,value_B,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,facts,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,facts,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,facts,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,facts,interface_count,count,value_B,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,missing_B,interface_count,count,delta_B_minus_A,3,3,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,missing_B,interface_count,count,states_A_B,3,6,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,missing_B,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,missing_B,interface_count,count,value_B,3,3,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,paired,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,paired,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,paired,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,paired,interface_count,count,value_B,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,renumber,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,renumber,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,renumber,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,renumber,interface_count,count,value_B,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,same_A,interface_count,count,delta_B_minus_A,3,3,3,0,0,3,,
+native_regional_count,EvoLlama CPU FP32,same_A,interface_count,count,states_A_B,3,6,6,0,0,2,,
+native_regional_count,EvoLlama CPU FP32,same_A,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,same_A,interface_count,count,value_B,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,se3,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,se3,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,se3,interface_count,count,value_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,se3,interface_count,count,value_B,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,sequence,interface_count,count,delta_B_minus_A,3,3,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,sequence,interface_count,count,states_A_B,3,6,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,sequence,interface_count,count,value_A,3,3,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,sequence,interface_count,count,value_B,3,3,0,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,swapped,interface_count,count,delta_B_minus_A,3,3,3,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,swapped,interface_count,count,states_A_B,3,6,6,0,0,1,,
+native_regional_count,EvoLlama CPU FP32,swapped,interface_count,count,value_A,3,3,3,0,0,0,,
+native_regional_count,EvoLlama CPU FP32,swapped,interface_count,count,value_B,3,3,3,0,0,1,,
+pocket_ppt,base,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,base,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,base,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,base,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,base,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,base,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,base,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,base,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,base,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,base,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,base,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,base,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,base,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,base,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,base_sample_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,base_sample_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,base_sample_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,base_sample_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,base_sample_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,base_sample_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,base_sample_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,base_sample_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,base_sample_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,base_sample_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,base_sample_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,base_sample_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,fixed_13_configurations,facts,pocket_volume,angstrom^3,states_A_B,13,26,26,26,26,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,facts,pocket_volume,angstrom^3,volume_B,13,13,13,13,13,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,states_A_B,13,26,26,0,0,0,,
+pocket_ppt,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,volume_A,13,13,13,0,0,0,,
+pocket_ppt,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,volume_B,13,13,13,0,0,0,,
+pocket_ppt,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,states_A_B,13,26,13,13,13,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,volume_B,13,13,0,0,0,0,,
+pocket_ppt,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,13,26,26,0,0,0,,
+pocket_ppt,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,volume_A,13,13,13,0,0,0,,
+pocket_ppt,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,volume_B,13,13,13,0,0,0,,
+pocket_ppt,fixed_13_configurations,sequence,pocket_volume,angstrom^3,states_A_B,13,26,0,0,0,0,,
+pocket_ppt,fixed_13_configurations,sequence,pocket_volume,angstrom^3,volume_A,13,13,0,0,0,0,,
+pocket_ppt,fixed_13_configurations,sequence,pocket_volume,angstrom^3,volume_B,13,13,0,0,0,0,,
+pocket_ppt,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,states_A_B,13,26,26,26,26,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_ppt,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,volume_B,13,13,13,13,13,0,0.0,0.0
+pocket_ppt,paired_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,single_state_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,single_state_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,single_state_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,single_state_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_ppt,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_ppt,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_ppt,single_state_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_ppt,single_state_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_ppt,single_state_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_ppt,single_state_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_ppt,single_state_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_ppt,single_state_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,base,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,base,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,base,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,base,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,base,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,base,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,base,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,base,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,base,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,base,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,base,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,base,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,base,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,base_sample_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,base_sample_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,base_sample_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,base_sample_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,base_sample_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,base_sample_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,base_sample_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,base_sample_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,base_sample_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,base_sample_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,base_sample_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,base_sample_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,fixed_13_configurations,facts,pocket_volume,angstrom^3,states_A_B,13,26,26,26,26,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,facts,pocket_volume,angstrom^3,volume_B,13,13,13,13,13,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,states_A_B,13,26,26,0,0,0,,
+pocket_prpp,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,volume_A,13,13,13,0,0,0,,
+pocket_prpp,fixed_13_configurations,full_atoms,pocket_volume,angstrom^3,volume_B,13,13,13,0,0,0,,
+pocket_prpp,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,states_A_B,13,26,13,13,13,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,missing_B_facts,pocket_volume,angstrom^3,volume_B,13,13,0,0,0,0,,
+pocket_prpp,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,13,26,26,0,0,0,,
+pocket_prpp,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,volume_A,13,13,13,0,0,0,,
+pocket_prpp,fixed_13_configurations,se3_full_atoms,pocket_volume,angstrom^3,volume_B,13,13,13,0,0,0,,
+pocket_prpp,fixed_13_configurations,sequence,pocket_volume,angstrom^3,states_A_B,13,26,0,0,0,0,,
+pocket_prpp,fixed_13_configurations,sequence,pocket_volume,angstrom^3,volume_A,13,13,0,0,0,0,,
+pocket_prpp,fixed_13_configurations,sequence,pocket_volume,angstrom^3,volume_B,13,13,0,0,0,0,,
+pocket_prpp,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,states_A_B,13,26,26,26,26,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,volume_A,13,13,13,13,13,0,0.0,0.0
+pocket_prpp,fixed_13_configurations,swapped_facts,pocket_volume,angstrom^3,volume_B,13,13,13,13,13,0,0.0,0.0
+pocket_prpp,paired_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_evidence_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,paired_plus_invariance_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_17,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_17,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_17,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_17,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_17,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_17,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,single_state_17,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,single_state_17,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_17,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_17,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_17,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_27,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_27,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_27,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_27,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_27,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_27,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,single_state_27,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,single_state_27,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_27,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_27,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_27,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_7,facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_7,full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_7,full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_7,missing_B_facts,pocket_volume,angstrom^3,states_A_B,1,2,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,missing_B_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,missing_B_facts,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,states_A_B,1,2,2,0,0,0,,
+pocket_prpp,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,volume_A,1,1,1,0,0,0,,
+pocket_prpp,single_state_7,se3_full_atoms,pocket_volume,angstrom^3,volume_B,1,1,1,0,0,0,,
+pocket_prpp,single_state_7,sequence,pocket_volume,angstrom^3,states_A_B,1,2,0,0,0,0,,
+pocket_prpp,single_state_7,sequence,pocket_volume,angstrom^3,volume_A,1,1,0,0,0,0,,
+pocket_prpp,single_state_7,sequence,pocket_volume,angstrom^3,volume_B,1,1,0,0,0,0,,
+pocket_prpp,single_state_7,swapped_facts,pocket_volume,angstrom^3,states_A_B,1,2,2,2,2,0,0.0,0.0
+pocket_prpp,single_state_7,swapped_facts,pocket_volume,angstrom^3,volume_A,1,1,1,1,1,0,0.0,0.0
+pocket_prpp,single_state_7,swapped_facts,pocket_volume,angstrom^3,volume_B,1,1,1,1,1,0,0.0,0.0

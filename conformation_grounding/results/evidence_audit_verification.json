@@ -1,7 +1,7 @@
 {
   "e3": {
-    "tables": 266,
-    "failure_examples": 178,
+    "tables": 286,
+    "failure_examples": 198,
     "guide_responses": 55
   },
   "single_dual": {
@@ -15,9 +15,9 @@
   },
   "data": {
     "primary": 59,
-    "current_clear_primary": 57,
+    "current_clear_primary": 54,
     "token_hash_multiple_prompts": 0,
-    "prompt_metadata_verified": 21495
+    "prompt_metadata_verified": 22543
   },
   "pocket_intake": {
     "archive_members_verified": 164,

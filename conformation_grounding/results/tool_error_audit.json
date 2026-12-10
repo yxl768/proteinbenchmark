@@ -241,6 +241,82 @@
       "final_error_fields_overlap": {}
     },
     {
+      "dataset": "functional_cinnamomin",
+      "model": "Fold2Reason CPU FP32",
+      "counts": {
+        "n": 2,
+        "calls": 0,
+        "complete": 0,
+        "called_questions": 0,
+        "no_call": 2,
+        "complete_without_call": 0,
+        "partial_or_invalid_selection": 0,
+        "both_states_returned": 0,
+        "both_states_then_complete": 0,
+        "both_states_then_failed": 0,
+        "fixed_complete": 1,
+        "fixed_n": 2
+      },
+      "final_error_fields_overlap": {}
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Llama3-8B CPU FP32",
+      "counts": {
+        "n": 2,
+        "calls": 0,
+        "complete": 0,
+        "called_questions": 0,
+        "no_call": 2,
+        "complete_without_call": 0,
+        "partial_or_invalid_selection": 0,
+        "both_states_returned": 0,
+        "both_states_then_complete": 0,
+        "both_states_then_failed": 0,
+        "fixed_complete": 0,
+        "fixed_n": 2
+      },
+      "final_error_fields_overlap": {}
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "counts": {
+        "n": 2,
+        "calls": 0,
+        "complete": 0,
+        "called_questions": 0,
+        "no_call": 2,
+        "complete_without_call": 0,
+        "partial_or_invalid_selection": 0,
+        "both_states_returned": 0,
+        "both_states_then_complete": 0,
+        "both_states_then_failed": 0,
+        "fixed_complete": 2,
+        "fixed_n": 2
+      },
+      "final_error_fields_overlap": {}
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-9B CPU FP32",
+      "counts": {
+        "n": 2,
+        "calls": 0,
+        "complete": 0,
+        "called_questions": 0,
+        "no_call": 2,
+        "complete_without_call": 0,
+        "partial_or_invalid_selection": 0,
+        "both_states_returned": 0,
+        "both_states_then_complete": 0,
+        "both_states_then_failed": 0,
+        "fixed_complete": 0,
+        "fixed_n": 2
+      },
+      "final_error_fields_overlap": {}
+    },
+    {
       "dataset": "guide_gate_controls",
       "model": "Qwen3.5-9B CPU FP32 agent",
       "counts": {

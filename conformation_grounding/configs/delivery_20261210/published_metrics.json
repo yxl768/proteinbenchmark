@@ -1,0 +1,602 @@
+{
+  "numeric_rows": [
+    {
+      "dataset": "BSA_matched",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "full_atoms",
+      "task": "BSA",
+      "unit": "angstrom^2",
+      "field": "states_A_B",
+      "responses": 7,
+      "fields": 14,
+      "expected_numeric": 14,
+      "numeric_available": 0,
+      "relative_available": 0,
+      "zero_truth": 0,
+      "MAE": null,
+      "mean_relative_absolute_error": null
+    },
+    {
+      "dataset": "BSA_matched",
+      "model": "GPT-OSS-20B MXFP4",
+      "condition": "surface_facts",
+      "task": "BSA",
+      "unit": "angstrom^2",
+      "field": "states_A_B",
+      "responses": 7,
+      "fields": 14,
+      "expected_numeric": 14,
+      "numeric_available": 10,
+      "relative_available": 10,
+      "zero_truth": 0,
+      "MAE": 1.0007199140425598,
+      "mean_relative_absolute_error": 0.0005652841071957655
+    },
+    {
+      "dataset": "interface_matched",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "task": "interface_angle",
+      "unit": "degree",
+      "field": "states_A_B",
+      "responses": 20,
+      "fields": 40,
+      "expected_numeric": 40,
+      "numeric_available": 29,
+      "relative_available": 29,
+      "zero_truth": 0,
+      "MAE": 65.87004325645503,
+      "mean_relative_absolute_error": 0.9148201019402793
+    },
+    {
+      "dataset": "interface_matched",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "coordinates",
+      "task": "interface_count",
+      "unit": "count",
+      "field": "states_A_B",
+      "responses": 18,
+      "fields": 36,
+      "expected_numeric": 36,
+      "numeric_available": 36,
+      "relative_available": 29,
+      "zero_truth": 7,
+      "MAE": 2.0277777777777777,
+      "mean_relative_absolute_error": 0.7241379310344828
+    },
+    {
+      "dataset": "interface_matched",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "task": "interface_angle",
+      "unit": "degree",
+      "field": "states_A_B",
+      "responses": 20,
+      "fields": 40,
+      "expected_numeric": 40,
+      "numeric_available": 38,
+      "relative_available": 38,
+      "zero_truth": 0,
+      "MAE": 2.442812040134126e-07,
+      "mean_relative_absolute_error": 4.258086165088798e-09
+    },
+    {
+      "dataset": "interface_matched",
+      "model": "Qwen3.5-9B CPU FP32",
+      "condition": "facts",
+      "task": "interface_count",
+      "unit": "count",
+      "field": "states_A_B",
+      "responses": 18,
+      "fields": 36,
+      "expected_numeric": 36,
+      "numeric_available": 36,
+      "relative_available": 29,
+      "zero_truth": 7,
+      "MAE": 2.25,
+      "mean_relative_absolute_error": 0.43103448275862066
+    },
+    {
+      "dataset": "pocket_ppt",
+      "model": "fixed_13_configurations",
+      "condition": "facts",
+      "task": "pocket_volume",
+      "unit": "angstrom^3",
+      "field": "states_A_B",
+      "responses": 13,
+      "fields": 26,
+      "expected_numeric": 26,
+      "numeric_available": 26,
+      "relative_available": 26,
+      "zero_truth": 0,
+      "MAE": 0.0,
+      "mean_relative_absolute_error": 0.0
+    },
+    {
+      "dataset": "pocket_ppt",
+      "model": "fixed_13_configurations",
+      "condition": "full_atoms",
+      "task": "pocket_volume",
+      "unit": "angstrom^3",
+      "field": "states_A_B",
+      "responses": 13,
+      "fields": 26,
+      "expected_numeric": 26,
+      "numeric_available": 0,
+      "relative_available": 0,
+      "zero_truth": 0,
+      "MAE": null,
+      "mean_relative_absolute_error": null
+    },
+    {
+      "dataset": "pocket_prpp",
+      "model": "fixed_13_configurations",
+      "condition": "facts",
+      "task": "pocket_volume",
+      "unit": "angstrom^3",
+      "field": "states_A_B",
+      "responses": 13,
+      "fields": 26,
+      "expected_numeric": 26,
+      "numeric_available": 26,
+      "relative_available": 26,
+      "zero_truth": 0,
+      "MAE": 0.0,
+      "mean_relative_absolute_error": 0.0
+    },
+    {
+      "dataset": "pocket_prpp",
+      "model": "fixed_13_configurations",
+      "condition": "full_atoms",
+      "task": "pocket_volume",
+      "unit": "angstrom^3",
+      "field": "states_A_B",
+      "responses": 13,
+      "fields": 26,
+      "expected_numeric": 26,
+      "numeric_available": 0,
+      "relative_available": 0,
+      "zero_truth": 0,
+      "MAE": null,
+      "mean_relative_absolute_error": null
+    }
+  ],
+  "cost_rows": [
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "agent",
+      "endpoint": "complete_correct",
+      "unit": "request",
+      "responses": 2,
+      "n": 2,
+      "success": 0,
+      "totals": {
+        "input_tokens": 768.0,
+        "output_tokens": 182.0,
+        "total_tokens": 950.0,
+        "model_calls": 2.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "coverage": {
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "total_tokens": 2,
+        "model_calls": 2,
+        "tool_calls": 2,
+        "seconds": 0
+      },
+      "per_success": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "model_calls": null,
+        "tool_calls": null,
+        "seconds": null
+      },
+      "seconds_methods": []
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "facts",
+      "endpoint": "complete_correct",
+      "unit": "request",
+      "responses": 2,
+      "n": 2,
+      "success": 2,
+      "totals": {
+        "input_tokens": 542.0,
+        "output_tokens": 202.0,
+        "total_tokens": 744.0,
+        "model_calls": 2.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "coverage": {
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "total_tokens": 2,
+        "model_calls": 2,
+        "tool_calls": 2,
+        "seconds": 0
+      },
+      "per_success": {
+        "input_tokens": 271.0,
+        "output_tokens": 101.0,
+        "total_tokens": 372.0,
+        "model_calls": 1.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "seconds_methods": []
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "fixed_tools",
+      "endpoint": "complete_correct",
+      "unit": "request",
+      "responses": 2,
+      "n": 2,
+      "success": 2,
+      "totals": {
+        "input_tokens": 586.0,
+        "output_tokens": 202.0,
+        "total_tokens": 788.0,
+        "model_calls": 2.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "coverage": {
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "total_tokens": 2,
+        "model_calls": 2,
+        "tool_calls": 2,
+        "seconds": 0
+      },
+      "per_success": {
+        "input_tokens": 293.0,
+        "output_tokens": 101.0,
+        "total_tokens": 394.0,
+        "model_calls": 1.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "seconds_methods": []
+    },
+    {
+      "dataset": "functional_cinnamomin",
+      "model": "Qwen3.5-27B CPU FP32",
+      "condition": "paired",
+      "endpoint": "complete_correct",
+      "unit": "request",
+      "responses": 2,
+      "n": 2,
+      "success": 0,
+      "totals": {
+        "input_tokens": 658.0,
+        "output_tokens": 174.0,
+        "total_tokens": 832.0,
+        "model_calls": 2.0,
+        "tool_calls": 0.0,
+        "seconds": null
+      },
+      "coverage": {
+        "input_tokens": 2,
+        "output_tokens": 2,
+        "total_tokens": 2,
+        "model_calls": 2,
+        "tool_calls": 2,
+        "seconds": 0
+      },
+      "per_success": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "model_calls": null,
+        "tool_calls": null,
+        "seconds": null
+      },
+      "seconds_methods": []
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "endpoint": "triplet_correct",
+      "unit": "request",
+      "responses": 64,
+      "n": 64,
+      "success": 19,
+      "totals": {
+        "input_tokens": 48345.0,
+        "output_tokens": 2626.0,
+        "total_tokens": 50971.0,
+        "model_calls": 64.0,
+        "tool_calls": null,
+        "seconds": 4105.868815422058
+      },
+      "coverage": {
+        "input_tokens": 64,
+        "output_tokens": 64,
+        "total_tokens": 64,
+        "model_calls": 64,
+        "tool_calls": 0,
+        "seconds": 64
+      },
+      "per_success": {
+        "input_tokens": 2544.4736842105262,
+        "output_tokens": 138.21052631578948,
+        "total_tokens": 2682.684210526316,
+        "model_calls": 3.3684210526315788,
+        "tool_calls": null,
+        "seconds": 216.0983587064241
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "endpoint": "triplet_correct",
+      "unit": "request",
+      "responses": 64,
+      "n": 64,
+      "success": 46,
+      "totals": {
+        "input_tokens": 16203.0,
+        "output_tokens": 2671.0,
+        "total_tokens": 18874.0,
+        "model_calls": 64.0,
+        "tool_calls": null,
+        "seconds": 4081.2149168252945
+      },
+      "coverage": {
+        "input_tokens": 64,
+        "output_tokens": 64,
+        "total_tokens": 64,
+        "model_calls": 64,
+        "tool_calls": 0,
+        "seconds": 64
+      },
+      "per_success": {
+        "input_tokens": 352.2391304347826,
+        "output_tokens": 58.06521739130435,
+        "total_tokens": 410.30434782608694,
+        "model_calls": 1.391304347826087,
+        "tool_calls": null,
+        "seconds": 88.72206340924554
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "endpoint": "triplet_correct",
+      "unit": "request",
+      "responses": 64,
+      "n": 64,
+      "success": 45,
+      "totals": {
+        "input_tokens": 21346.0,
+        "output_tokens": 2463.0,
+        "total_tokens": 23809.0,
+        "model_calls": 64.0,
+        "tool_calls": null,
+        "seconds": 4141.077241182327
+      },
+      "coverage": {
+        "input_tokens": 64,
+        "output_tokens": 64,
+        "total_tokens": 64,
+        "model_calls": 64,
+        "tool_calls": 0,
+        "seconds": 64
+      },
+      "per_success": {
+        "input_tokens": 474.35555555555555,
+        "output_tokens": 54.733333333333334,
+        "total_tokens": 529.0888888888888,
+        "model_calls": 1.4222222222222223,
+        "tool_calls": null,
+        "seconds": 92.0239386929406
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_contact",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "endpoint": "triplet_correct",
+      "unit": "request",
+      "responses": 64,
+      "n": 64,
+      "success": 0,
+      "totals": {
+        "input_tokens": 56510.0,
+        "output_tokens": 8192.0,
+        "total_tokens": 64702.0,
+        "model_calls": 64.0,
+        "tool_calls": null,
+        "seconds": 4141.077241182327
+      },
+      "coverage": {
+        "input_tokens": 64,
+        "output_tokens": 64,
+        "total_tokens": 64,
+        "model_calls": 64,
+        "tool_calls": 0,
+        "seconds": 64
+      },
+      "per_success": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "model_calls": null,
+        "tool_calls": null,
+        "seconds": null
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "C",
+      "endpoint": "free_correct",
+      "unit": "request",
+      "responses": 128,
+      "n": 128,
+      "success": 27,
+      "totals": {
+        "input_tokens": 98226.0,
+        "output_tokens": 128.0,
+        "total_tokens": 98354.0,
+        "model_calls": 128.0,
+        "tool_calls": null,
+        "seconds": 2016.960082769394
+      },
+      "coverage": {
+        "input_tokens": 128,
+        "output_tokens": 128,
+        "total_tokens": 128,
+        "model_calls": 128,
+        "tool_calls": 0,
+        "seconds": 128
+      },
+      "per_success": {
+        "input_tokens": 3638.0,
+        "output_tokens": 4.7407407407407405,
+        "total_tokens": 3642.740740740741,
+        "model_calls": 4.7407407407407405,
+        "tool_calls": null,
+        "seconds": 74.70222528775533
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "F",
+      "endpoint": "free_correct",
+      "unit": "request",
+      "responses": 128,
+      "n": 128,
+      "success": 58,
+      "totals": {
+        "input_tokens": 33942.0,
+        "output_tokens": 128.0,
+        "total_tokens": 34070.0,
+        "model_calls": 128.0,
+        "tool_calls": null,
+        "seconds": 726.3237748146057
+      },
+      "coverage": {
+        "input_tokens": 128,
+        "output_tokens": 128,
+        "total_tokens": 128,
+        "model_calls": 128,
+        "tool_calls": 0,
+        "seconds": 128
+      },
+      "per_success": {
+        "input_tokens": 585.2068965517242,
+        "output_tokens": 2.206896551724138,
+        "total_tokens": 587.4137931034483,
+        "model_calls": 2.206896551724138,
+        "tool_calls": null,
+        "seconds": 12.522823703700098
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "S",
+      "endpoint": "free_correct",
+      "unit": "request",
+      "responses": 128,
+      "n": 128,
+      "success": 128,
+      "totals": {
+        "input_tokens": 44228.0,
+        "output_tokens": 128.0,
+        "total_tokens": 44356.0,
+        "model_calls": 128.0,
+        "tool_calls": null,
+        "seconds": 726.3237748146057
+      },
+      "coverage": {
+        "input_tokens": 128,
+        "output_tokens": 128,
+        "total_tokens": 128,
+        "model_calls": 128,
+        "tool_calls": 0,
+        "seconds": 128
+      },
+      "per_success": {
+        "input_tokens": 345.53125,
+        "output_tokens": 1.0,
+        "total_tokens": 346.53125,
+        "model_calls": 1.0,
+        "tool_calls": null,
+        "seconds": 5.674404490739107
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    },
+    {
+      "dataset": "visual_choice",
+      "model": "Qwen3.5-9B full conditional CPU FP32",
+      "condition": "V",
+      "endpoint": "free_correct",
+      "unit": "request",
+      "responses": 128,
+      "n": 128,
+      "success": 39,
+      "totals": {
+        "input_tokens": 114684.0,
+        "output_tokens": 128.0,
+        "total_tokens": 114812.0,
+        "model_calls": 128.0,
+        "tool_calls": null,
+        "seconds": 2016.960082769394
+      },
+      "coverage": {
+        "input_tokens": 128,
+        "output_tokens": 128,
+        "total_tokens": 128,
+        "model_calls": 128,
+        "tool_calls": 0,
+        "seconds": 128
+      },
+      "per_success": {
+        "input_tokens": 2940.6153846153848,
+        "output_tokens": 3.282051282051282,
+        "total_tokens": 2943.897435897436,
+        "model_calls": 3.282051282051282,
+        "tool_calls": null,
+        "seconds": 51.716925199215225
+      },
+      "seconds_methods": [
+        "batch_wall_seconds_equal_share"
+      ]
+    }
+  ]
+}

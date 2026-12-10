@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "completed_at_utc": "2026-11-07T00:11:20.251530+00:00",
+  "selected_requests": 128,
+  "attempt_records": 128,
+  "responses_sha256": "054790a6c111622bafc8e2663d5324ffd95f4fe82bb50a1d3b9f6622e7d565c7",
+  "config_sha256": "8bc91726b0fc2b431d733cc8a9f7075a2bdd4467459ddd6479ce3a8a4f3219b9",
+  "stop_reason": "complete"
+}
