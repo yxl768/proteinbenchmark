@@ -1,9 +1,9 @@
 {
-  "version": "20261210",
+  "version": "20261210.1",
   "updated": "2026-12-10",
   "status": "verified_delivery",
   "repository": "https://github.com/yxl768/proteinbenchmark",
-  "release_tag": "v2026.12.10",
+  "release_tag": "v2026.12.10.1",
   "delivery_index": "data_manifest/delivery_20261210.json",
   "report": "docs/PROGRESS_REPORT.md",
   "raw_structure_release": "https://github.com/yxl768/proteinbenchmark/releases/tag/v2026.12.03",
@@ -12,13 +12,16 @@
     "responses": 22633,
     "registry_responses": 22579,
     "additional_S_responses": 54,
-    "probe_heads": 28
+    "probe_heads": 28,
+    "program_requests_separate": 601,
+    "frequency_control_questions": 2006,
+    "calibration_answers_separate": 18
   },
   "remaining": {
     "S_control_planned": 480,
     "S_control_verified": 54,
     "S_control_pending": 426,
-    "queue_observed_at": "2026-12-10T18:00:54+08:00",
+    "queue_observed_at": "2026-12-10T19:30:41+08:00",
     "job_records": "docs/SEQUENCE_CONTROLS_STATUS.md",
     "cost_records": "docs/NUMERIC_AND_COST.md"
   },

@@ -1,5 +1,7 @@
 # 重现实验说明
 
+[完整实验索引](EXPERIMENT_INDEX.md)对应全部30个正式问答数据集，并单列28个探针、非模型基线及校准记录。统一入口同时生成`experiment_inventory.json`和`reference_baselines.json`，核对答卷数量并重现2,006题频率对照及601个程序请求的原始结果。
+
 [本版交付索引](DELIVERY.md)列出下载文件、十一类目录和结果范围；[交付记录](../data_manifest/delivery_20261210.json)保存版本、原方案SHA及原始结构包SHA。
 
 独立家族扩展的样本量可单独复算：`python evaluation/design_joint_family_extension.py --output ../recomputed_joint_sample_size.json`。程序合并完整联合图中的先导记录，再按冻结区间宽度计算规划数量。初版先导评分保留在`design_family_extension.py`与`design_composition_extension.py`。[扩展来源归档](../data_manifest/family_extension_evidence_20261209.zip)保存候选、几何筛查及新输入所需的原始结构。
@@ -105,7 +107,7 @@ python evaluation/make_figures.py --output ../reproduced_figures
 在仓库外选择尚不存在的输出文件：
 
 ```sh
-python evaluation/package_delivery.py --output ../../proteinbenchmark-v2026.12.10.zip
+python evaluation/package_delivery.py --output ../../proteinbenchmark-v2026.12.10.1.zip
 ```
 
 程序核对MANIFEST中的每个文件及完整目录清单，打包原字节，逐成员读回验证，并生成同名`.sha256`文件。438份接触原始mmCIF沿用Release单独下载。

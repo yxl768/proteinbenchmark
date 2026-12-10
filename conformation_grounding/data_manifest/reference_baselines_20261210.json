@@ -1,0 +1,138 @@
+{
+  "schema": "historical_program_baseline_sources_v1",
+  "date": "2026-12-10",
+  "model_calls": 0,
+  "contact_frequency": {
+    "summary": {
+      "path": "results/evidence/reference_baselines_20261210/contact_frequency/summary.json",
+      "sha256": "e22d8af3855f87790d3c103385fab8f8989716b208e50e072dc71f388a6bce3e",
+      "bytes": 2808
+    },
+    "paired_scores": {
+      "path": "results/evidence/reference_baselines_20261210/contact_frequency/paired_scores.jsonl",
+      "sha256": "3c213ace1c67b52f16c98c0fb4ff67613f0ee0d084900074f1f3f2754372b6d1",
+      "bytes": 783652
+    },
+    "protocol": {
+      "path": "results/evidence/reference_baselines_20261210/contact_frequency/protocol.json",
+      "sha256": "db4cd2456ccc61b55b30819a09d92951db43891c60895db32a8a24386c4353a8",
+      "bytes": 1347
+    },
+    "predictions": {
+      "path": "results/evidence/reference_baselines_20261210/contact_frequency/predictions.json",
+      "sha256": "c623f1ebe1704fb6c56051c61868a7bd730bbc7c1a113c751548425fac7e5111",
+      "bytes": 236176
+    },
+    "source_code": {
+      "path": "results/evidence/reference_baselines_20261210/contact_frequency/contact_frequency_reference_20261121.py",
+      "sha256": "c1d35684700cc3dcb8579e13836ce13779291bfdc8a79b2b44b6cc6e89526368",
+      "bytes": 5204
+    },
+    "inputs": {
+      "experiments/e6_development100_20261120/development.jsonl": {
+        "path": "labels_private/evidence/reference_baselines_20261210/development.jsonl",
+        "sha256": "84060eb912c062fb70844eca2c6b2ae10b8635176987a65b9b6e391570d10bd3",
+        "bytes": 762500
+      },
+      "experiments/heldout_representations_20261106/scored/evaluation_rows_private.jsonl": {
+        "path": "labels_private/probes/evaluation_rows_private.jsonl",
+        "sha256": "de86dddb09ad85c740f856d96433c108e24cd6a4bb46da7ce3ddddff7ea2b027",
+        "bytes": 2490247
+      },
+      "review/contact_change_metrics_20261121/main_derived_changes.jsonl": {
+        "path": "results/evidence/reference_baselines_20261210/contact_frequency/inputs/main_derived_changes.jsonl",
+        "sha256": "b8026e85c7af50ee2a11e3850d84322ef4533b5422976c19844bea69ea664bc6",
+        "bytes": 391684
+      }
+    }
+  },
+  "visible_program": {
+    "visible_program_baseline.json": {
+      "path": "results/evidence/reference_baselines_20261210/visible_program/visible_program_baseline.json",
+      "sha256": "a7cc3b370eeaffcf826cde59e31561fa65480971cbd99f39ffeabfcdae30478b",
+      "bytes": 89910
+    },
+    "visible_program_predictions.jsonl": {
+      "path": "results/evidence/reference_baselines_20261210/visible_program/visible_program_predictions.jsonl",
+      "sha256": "576ed71b20a73c0d9f3ff940a0998431c9047c9e5d99e1a879ccd8a79461b337",
+      "bytes": 405189
+    },
+    "main_visible_program_scores.jsonl": {
+      "path": "results/evidence/reference_baselines_20261210/visible_program/main_visible_program_scores.jsonl",
+      "sha256": "3f92446ef177bfdd28f7550bb951ac5f310422267e5f0a44c25ba339a6ffbe22",
+      "bytes": 791859
+    },
+    "functional_visible_program_scores.jsonl": {
+      "path": "results/evidence/reference_baselines_20261210/visible_program/functional_visible_program_scores.jsonl",
+      "sha256": "a8ec330d34a77248eb0d0ce62f407513f96e43ba062d756a7ce59700a35d4f07",
+      "bytes": 120588
+    },
+    "source_code": {
+      "path": "results/evidence/reference_baselines_20261210/visible_program/source.py",
+      "sha256": "c7bf9759f817613c26aebd91c9010459443540873e13756aa90554a25502d759",
+      "bytes": 5738
+    },
+    "inputs": {
+      "distance_family_expansion_20261129": {
+        "requests_sha256": {
+          "path": "baselines/reference_inputs_20261210/distance_family_expansion_20261129/requests.jsonl",
+          "sha256": "2e5dadebfb1587d5284dd8b71dda638cffdef63beda0c6bd97ede3a6fd45e803",
+          "bytes": 1108638
+        },
+        "targets_sha256": {
+          "path": "labels_private/evidence/reference_baselines_20261210/distance_family_expansion_20261129/targets_private.jsonl",
+          "sha256": "d5476dca5c0d5547698d4a71138970d08d9a15c279112d02bd8b14d2c6b1560a",
+          "bytes": 381985
+        }
+      },
+      "functional_panel_expansion_20261129": {
+        "requests_sha256": {
+          "path": "baselines/reference_inputs_20261210/functional_panel_expansion_20261129/requests.jsonl",
+          "sha256": "34f43946e498ff9123e55695dfa7f6897c2afd0961dfb73f8e11a90285531868",
+          "bytes": 82566
+        },
+        "targets_sha256": {
+          "path": "labels_private/evidence/functional_panel_expansion_20261129/targets_private.jsonl",
+          "sha256": "4d8ba87bab102cd4392e41b283134256072d678ba01e73206602e149a537c4be",
+          "bytes": 34412
+        }
+      },
+      "functional_wave2_20261130": {
+        "requests_sha256": {
+          "path": "baselines/reference_inputs_20261210/functional_wave2_20261130/requests.jsonl",
+          "sha256": "50dfee785c2271c8ef1bc69dd364d84bc3dbeb13c8911bc8c34169dfd4a281c2",
+          "bytes": 14215
+        },
+        "targets_sha256": {
+          "path": "labels_private/evidence/functional_wave2_20261130/targets_private.jsonl",
+          "sha256": "5880d6fdab5c6947b75d0ed7bdba6e102ad994cc703c6f082084d939f590cd44",
+          "bytes": 6583
+        }
+      },
+      "functional_wave3_20261130": {
+        "requests_sha256": {
+          "path": "baselines/reference_inputs_20261210/functional_wave3_20261130/requests.jsonl",
+          "sha256": "e46fa8d385e881823982026f2fcef14e021d0e49327949750cb252050288bc36",
+          "bytes": 25040
+        },
+        "targets_sha256": {
+          "path": "labels_private/evidence/functional_wave3_20261130/targets_private.jsonl",
+          "sha256": "5d4cfed28b3a4e12044b3d3b58f5d0de3c6610e5f19dfb6cd210d2e7257c4f5f",
+          "bytes": 8290
+        }
+      },
+      "functional_wave45_20261201": {
+        "requests_sha256": {
+          "path": "baselines/reference_inputs_20261210/functional_wave45_20261201/requests.jsonl",
+          "sha256": "be58cba0305ad8cb5a35d824813c116b47f43ecf5d7e16aabf29e9426a59b44b",
+          "bytes": 32679
+        },
+        "targets_sha256": {
+          "path": "labels_private/evidence/functional_wave45_20261201/targets_private.jsonl",
+          "sha256": "fc671aa8f2c05efdacdf64a9aff301f87bb35d2cca639d9a147e5f656ad7be91",
+          "bytes": 12158
+        }
+      }
+    }
+  }
+}

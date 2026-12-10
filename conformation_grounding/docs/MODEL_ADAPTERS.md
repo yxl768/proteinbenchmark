@@ -1,5 +1,7 @@
 # 模型接入说明
 
+已归档模型配置与原始答卷见[完整实验索引](EXPERIMENT_INDEX.md)。非模型的标签频率／恒定预测及题面几何程序由`evaluation/reference_baselines.py`复算，运行不调用模型；其原始代码、输入与输出由[来源索引](../data_manifest/reference_baselines_20261210.json)关联。
+
 运行模型时，从questions读取相应输入条件的JSONL，以request_id记录回答，保留prompt与prompt_sha256。评分器从labels_private读取标准答案，通过请求ID和提示哈希关联模型响应。
 
 原方案定义单态隔离协议和双态比较协议，并按可见信息划分S序列与问题、C显式坐标、E结构编码器、V结构图像、F派生几何特征、T工具agent。当前接触实验采用单态隔离协议，距离变化实验采用双态比较协议。

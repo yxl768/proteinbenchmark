@@ -483,6 +483,10 @@ def main():
     probe_family_audit=compute_probe_family_audit(BASE,output)
     from visual_information_audit import compute as compute_visual_information_audit
     visual_information_audit=compute_visual_information_audit(BASE,output)
+    from reference_baselines import compute as compute_reference_baselines
+    reference_baselines=compute_reference_baselines(BASE,output)
+    from experiment_inventory import compute as compute_experiment_inventory
+    experiment_inventory=compute_experiment_inventory(BASE,output)
     family_sources=None
     if family_extension['status']=='passed':
         from verify_family_sources import verify_sources
@@ -498,6 +502,7 @@ def main():
                 extended_metrics=extended,family_extension=family_extension,family_sources=family_sources,evidence_audit=evidence_audit,completion=completion,delivery=delivery,delivery_review=delivery_review,
                 common_panels=common_panels,answer_disposition=disposition,confirmation_precision=confirmation_precision,
                 probe_family_audit=probe_family_audit,visual_information_audit=visual_information_audit,
+                reference_baselines=reference_baselines,experiment_inventory=experiment_inventory,
                 sequence_controls=dict(status=sequence_controls['status'],completed=sequence_controls['completed'],
                     observed_response_records=sequence_controls['observed_response_records'],
                     completed_response_records=sequence_controls['completed_response_records'],

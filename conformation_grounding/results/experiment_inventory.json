@@ -1,0 +1,880 @@
+{
+  "schema": "published_experiment_inventory_v1",
+  "status": "passed",
+  "registry_question_answer_datasets": 29,
+  "registry_answer_records": 22579,
+  "additional_sequence_records": 54,
+  "question_answer_datasets": 30,
+  "model_answer_records": 22633,
+  "question_answer_datasets_detail": [
+    {
+      "id": "contact",
+      "description": "残基接触主测试",
+      "questions": 2006,
+      "responses": 12036,
+      "report": "docs/PROGRESS_REPORT.md#1-残基接触与证据可靠性",
+      "response_path": "results/responses/contact.jsonl",
+      "labels_path": "labels_private/contact.jsonl",
+      "response_sha256": "5187f4417f1a3249f988f2dc5f5f605bfe98308ece54ea029c9a9194c9cfef9f",
+      "models": {
+        "Qwen3.5-9B BF16": 4012,
+        "Qwen3.5-27B BF16": 4012,
+        "GPT-OSS-20B MXFP4": 4012
+      },
+      "conditions": {
+        "coordinates": 12036
+      }
+    },
+    {
+      "id": "distance",
+      "description": "一般距离与输入／工具对照",
+      "questions": 86,
+      "responses": 2060,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/distance.jsonl",
+      "labels_path": "labels_private/distance.jsonl",
+      "response_sha256": "5b2d62c37c926cf8d6dc17ac3d09d1638676bcf2155e8c0f362a20cfbcff116d",
+      "models": {
+        "Qwen3.5-9B GPU BF16": 515,
+        "Fold2Reason GPU BF16": 515,
+        "Llama3-8B GPU FP16": 515,
+        "Qwen3.5-27B CPU FP32": 515
+      },
+      "conditions": {
+        "paired": 344,
+        "facts": 344,
+        "fixed_tools": 344,
+        "agent": 344,
+        "swapped": 228,
+        "se3": 228,
+        "missing": 228
+      }
+    },
+    {
+      "id": "functional",
+      "description": "原功能距离面板",
+      "questions": 14,
+      "responses": 344,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/functional.jsonl",
+      "labels_path": "labels_private/functional.jsonl",
+      "response_sha256": "983fed7c0a3a0aa35d0ae196305d00d7417f9efacbe1d25ad12e7ac3d1ea3302",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 86,
+        "Fold2Reason CPU FP32": 86,
+        "Llama3-8B CPU FP32": 86,
+        "Qwen3.5-27B CPU FP32": 86
+      },
+      "conditions": {
+        "paired": 56,
+        "facts": 56,
+        "fixed_tools": 56,
+        "agent": 56,
+        "swapped": 40,
+        "se3": 40,
+        "missing": 40
+      }
+    },
+    {
+      "id": "gpt_distance_controls",
+      "description": "GPT-OSS距离与功能位点对照",
+      "questions": 62,
+      "responses": 248,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/gpt_distance_controls.jsonl",
+      "labels_path": "labels_private/gpt_distance_controls.jsonl",
+      "response_sha256": "438e4d176dbfe5b3c87e3b0b269a20802c7ac3b2cc81d2b659db71e595185dfd",
+      "models": {
+        "GPT-OSS-20B MXFP4": 248
+      },
+      "conditions": {
+        "paired": 62,
+        "sequence_only": 62,
+        "identical_A": 62,
+        "renumbered": 62
+      }
+    },
+    {
+      "id": "fullchain",
+      "description": "局部与完整结构输入",
+      "questions": 64,
+      "responses": 256,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/fullchain.jsonl",
+      "labels_path": "labels_private/fullchain.jsonl",
+      "response_sha256": "2acb840fb980b16ec2e8f7b9ac32f95c2aaa9d960fb82d973dbcbcb9ab252855",
+      "models": {
+        "Qwen3.5-9B FP16": 256
+      },
+      "conditions": {
+        "coordinates": 256
+      }
+    },
+    {
+      "id": "training",
+      "description": "四种监督及三个训练种子",
+      "questions": 64,
+      "responses": 2912,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/training.jsonl",
+      "labels_path": "labels_private/training.jsonl",
+      "response_sha256": "989476860174da31af157fb044ce1e963df18dfb68a7d85c21c47c6f0b68974a",
+      "models": {
+        "single_state/seed_7": 224,
+        "base": 224,
+        "single_state/seed_17": 224,
+        "single_state/seed_27": 224,
+        "paired/seed_7": 224,
+        "paired/seed_17": 224,
+        "paired/seed_27": 224,
+        "paired_plus_invariance/seed_7": 224,
+        "paired_plus_invariance/seed_17": 224,
+        "paired_plus_invariance/seed_27": 224,
+        "paired_plus_evidence/seed_7": 224,
+        "paired_plus_evidence/seed_17": 224,
+        "paired_plus_evidence/seed_27": 224
+      },
+      "conditions": {
+        "single_A": 832,
+        "single_B": 832,
+        "paired": 832,
+        "se3": 208,
+        "renumber": 208
+      }
+    },
+    {
+      "id": "bsa_six_groups",
+      "description": "原六对界面面积面板",
+      "questions": 6,
+      "responses": 36,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/bsa_six_groups.jsonl",
+      "labels_path": "labels_private/bsa_six_groups.jsonl",
+      "response_sha256": "c651e61866c414f6fc6752909081927f649ce79a7c92f202a9650a0a6afbf55c",
+      "models": {
+        "GPT-OSS-20B MXFP4": 36
+      },
+      "conditions": {
+        "full_atoms": 6,
+        "swapped_atoms": 6,
+        "se3_atoms": 6,
+        "surface_facts": 6,
+        "sequence_only": 6,
+        "missing_B": 6
+      }
+    },
+    {
+      "id": "contact_tools",
+      "description": "接触固定工具与agent",
+      "questions": 64,
+      "responses": 384,
+      "report": "docs/PROGRESS_REPORT.md#4-对照证据与输入协议",
+      "response_path": "results/responses/contact_tools.jsonl",
+      "labels_path": "labels_private/contact_tools.jsonl",
+      "response_sha256": "6b68a25b19cd85e1b741f47118a92ce457f9582403c5610525c984e1f3a85686",
+      "models": {
+        "27B direct": 128,
+        "27B fixed tools": 128,
+        "27B autonomous tools": 128
+      },
+      "conditions": {
+        "coordinates": 384
+      }
+    },
+    {
+      "id": "pocket_ppt",
+      "description": "PPT口袋六条件及采样",
+      "questions": 1,
+      "responses": 84,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/pocket_ppt.jsonl",
+      "labels_path": "labels_private/pocket_ppt.jsonl",
+      "response_sha256": "e6a6582091f96c6c86b45e6f8926e34daeee0d9ed2f842486ceeff67ee5bfd98",
+      "models": {
+        "base": 6,
+        "base_sample_17": 2,
+        "base_sample_27": 2,
+        "base_sample_7": 2,
+        "single_state_17": 6,
+        "single_state_27": 6,
+        "single_state_7": 6,
+        "paired_17": 6,
+        "paired_27": 6,
+        "paired_7": 6,
+        "paired_plus_invariance_17": 6,
+        "paired_plus_invariance_27": 6,
+        "paired_plus_invariance_7": 6,
+        "paired_plus_evidence_17": 6,
+        "paired_plus_evidence_27": 6,
+        "paired_plus_evidence_7": 6
+      },
+      "conditions": {
+        "sequence": 16,
+        "swapped_facts": 13,
+        "full_atoms": 13,
+        "missing_B_facts": 13,
+        "se3_full_atoms": 13,
+        "facts": 16
+      }
+    },
+    {
+      "id": "pocket_prpp",
+      "description": "PRPP口袋六条件及采样",
+      "questions": 1,
+      "responses": 84,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/pocket_prpp.jsonl",
+      "labels_path": "labels_private/pocket_prpp.jsonl",
+      "response_sha256": "1ed6ec4fae1b0c2bea76e0a3a5addc061d208ddc0b73777d61aac400f05997da",
+      "models": {
+        "base": 6,
+        "base_sample_17": 2,
+        "base_sample_27": 2,
+        "base_sample_7": 2,
+        "single_state_17": 6,
+        "single_state_27": 6,
+        "single_state_7": 6,
+        "paired_17": 6,
+        "paired_27": 6,
+        "paired_7": 6,
+        "paired_plus_invariance_17": 6,
+        "paired_plus_invariance_27": 6,
+        "paired_plus_invariance_7": 6,
+        "paired_plus_evidence_17": 6,
+        "paired_plus_evidence_27": 6,
+        "paired_plus_evidence_7": 6
+      },
+      "conditions": {
+        "swapped_facts": 13,
+        "full_atoms": 13,
+        "se3_full_atoms": 13,
+        "missing_B_facts": 13,
+        "facts": 16,
+        "sequence": 16
+      }
+    },
+    {
+      "id": "composition",
+      "description": "原组合推理面板",
+      "questions": 50,
+      "responses": 298,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/composition.jsonl",
+      "labels_path": "labels_private/composition.jsonl",
+      "response_sha256": "beccfd6e8dd69bc69172b3d001ce5a03e19c48d5b19b96da15006b2395a3fdda",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 298
+      },
+      "conditions": {
+        "coordinates": 48,
+        "se3": 48,
+        "sequence": 48,
+        "missing_B_surface_facts": 2,
+        "same_A_surface_facts": 2,
+        "missing_all_surface_facts": 2,
+        "surface_facts": 2,
+        "swapped_surface_facts": 2,
+        "facts": 48,
+        "swapped": 48,
+        "missing_B": 48
+      }
+    },
+    {
+      "id": "atlas",
+      "description": "ATLAS模拟压力测试",
+      "questions": 50,
+      "responses": 150,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/atlas.jsonl",
+      "labels_path": "labels_private/atlas.jsonl",
+      "response_sha256": "6b070a039f95fb5b8fa57d96240df361beca8f8f29ef2c04def991fc48923c76",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 150
+      },
+      "conditions": {
+        "sequence": 50,
+        "distances": 50,
+        "coordinates": 50
+      }
+    },
+    {
+      "id": "native_interface_json",
+      "description": "原生多链自由问答",
+      "questions": 27,
+      "responses": 207,
+      "report": "docs/PROGRESS_REPORT.md#原生多链问答",
+      "response_path": "results/responses/native_interface_json.jsonl",
+      "labels_path": "labels_private/native_interface_json.jsonl",
+      "response_sha256": "80b478f0d65dce9a938b82e53808b206b2d09a21f1ece669e87fb20c7c22b8b8",
+      "models": {
+        "EvoLlama CPU FP32": 207
+      },
+      "conditions": {
+        "anonymous": 27,
+        "missing": 9,
+        "swapped": 27,
+        "sequence": 27,
+        "identical_A": 9,
+        "renumber": 27,
+        "se3": 9,
+        "single_A": 9,
+        "single_B": 9,
+        "facts": 27,
+        "paired": 27
+      }
+    },
+    {
+      "id": "native_interface_choice",
+      "description": "原生多链选择题与选项交换",
+      "questions": 27,
+      "responses": 216,
+      "report": "docs/PROGRESS_REPORT.md#原生多链问答",
+      "response_path": "results/responses/native_interface_choice.jsonl",
+      "labels_path": "labels_private/native_interface_choice.jsonl",
+      "response_sha256": "393d1fcf06c8ac4a2bed4e2761a1519475a8d880fb30c020658e991fe9e4d605",
+      "models": {
+        "EvoLlama CPU FP32": 216
+      },
+      "conditions": {
+        "swapped": 54,
+        "native_AB": 54,
+        "sequence": 54,
+        "text_facts": 54
+      }
+    },
+    {
+      "id": "native_regional_count",
+      "description": "原生多链区域计数",
+      "questions": 3,
+      "responses": 27,
+      "report": "docs/PROGRESS_REPORT.md#原生多链问答",
+      "response_path": "results/responses/native_regional_count.jsonl",
+      "labels_path": "labels_private/native_regional_count.jsonl",
+      "response_sha256": "215034d42d77d3f616936047793f316e3c3494038c3fcccca5b9dbf3f0a2a233",
+      "models": {
+        "EvoLlama CPU FP32": 27
+      },
+      "conditions": {
+        "facts": 3,
+        "sequence": 3,
+        "se3": 3,
+        "renumber": 3,
+        "paired": 3,
+        "swapped": 3,
+        "anonymous": 3,
+        "same_A": 3,
+        "missing_B": 3
+      }
+    },
+    {
+      "id": "prot2chat",
+      "description": "Prot2Chat原生单链四条件",
+      "questions": 146,
+      "responses": 1168,
+      "report": "docs/PROGRESS_REPORT.md#1-残基接触与证据可靠性",
+      "response_path": "results/responses/prot2chat.jsonl",
+      "labels_path": "labels_private/prot2chat.jsonl",
+      "response_sha256": "df0fe18c17d94f7203823323f025a0ff42f4d5615e70859764c2cdf17acec626",
+      "models": {
+        "Prot2Chat FP32": 1168
+      },
+      "conditions": {
+        "native_structure": 292,
+        "sequence_only": 292,
+        "native_se3": 292,
+        "native_replaced": 292
+      }
+    },
+    {
+      "id": "legacy_gate",
+      "description": "历史门控距离",
+      "questions": 3,
+      "responses": 24,
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用",
+      "response_path": "results/responses/legacy_gate.jsonl",
+      "labels_path": "labels_private/legacy_gate.jsonl",
+      "response_sha256": "72dffba6ec70734f9470f0c2ff9986b1ed02c1c075aea8d9dadcfd4735438877",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 24
+      },
+      "conditions": {
+        "single_A": 3,
+        "single_B": 3,
+        "paired": 3,
+        "facts": 3,
+        "swapped": 3,
+        "se3": 3,
+        "sequence": 3,
+        "missing": 3
+      }
+    },
+    {
+      "id": "legacy_heavyatom",
+      "description": "历史重原子接触",
+      "questions": 64,
+      "responses": 512,
+      "report": "docs/PROGRESS_REPORT.md#二已运行实验",
+      "response_path": "results/responses/legacy_heavyatom.jsonl",
+      "labels_path": "labels_private/legacy_heavyatom.jsonl",
+      "response_sha256": "ffb606ce7792907ee7680f81649de93323903f0724456a263171bbfa369cbb06",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 512
+      },
+      "conditions": {
+        "single_A": 64,
+        "single_B": 64,
+        "paired": 64,
+        "facts": 64,
+        "swapped": 64,
+        "se3": 64,
+        "sequence": 64,
+        "missing": 64
+      }
+    },
+    {
+      "id": "legacy_heterointerface",
+      "description": "历史异源界面接触",
+      "questions": 16,
+      "responses": 128,
+      "report": "docs/PROGRESS_REPORT.md#二已运行实验",
+      "response_path": "results/responses/legacy_heterointerface.jsonl",
+      "labels_path": "labels_private/legacy_heterointerface.jsonl",
+      "response_sha256": "aed94a007b0c434e24c8bca42ea7e117900a5e8658abdf0a3f121eb49a12ef8b",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 128
+      },
+      "conditions": {
+        "single_A": 16,
+        "single_B": 16,
+        "paired": 16,
+        "facts": 16,
+        "swapped": 16,
+        "se3": 16,
+        "sequence": 16,
+        "missing": 16
+      }
+    },
+    {
+      "id": "legacy_atcase",
+      "description": "ATCase跨链接触",
+      "questions": 10,
+      "responses": 80,
+      "report": "docs/PROGRESS_REPORT.md#二已运行实验",
+      "response_path": "results/responses/legacy_atcase.jsonl",
+      "labels_path": "labels_private/legacy_atcase.jsonl",
+      "response_sha256": "fdcce9b0b3bc0e611a20574b838aaefb4412e3aa2f3bde12ae13d613ba66a4ca",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 80
+      },
+      "conditions": {
+        "single_A": 10,
+        "single_B": 10,
+        "paired": 10,
+        "facts": 10,
+        "swapped": 10,
+        "se3": 10,
+        "sequence": 10,
+        "missing": 10
+      }
+    },
+    {
+      "id": "functional_extension",
+      "description": "核糖激酶与T4功能距离",
+      "questions": 3,
+      "responses": 84,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/functional_extension.jsonl",
+      "labels_path": "labels_private/functional_extension.jsonl",
+      "response_sha256": "02b6453be3f481396a091adc0bd21513f7fe29a9947602e066d987e52f373dc1",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 21,
+        "Fold2Reason CPU FP32": 21,
+        "Llama3-8B CPU FP32": 21,
+        "Qwen3.5-27B CPU FP32": 21
+      },
+      "conditions": {
+        "agent": 12,
+        "se3": 12,
+        "missing": 12,
+        "facts": 12,
+        "swapped": 12,
+        "paired": 12,
+        "fixed_tools": 12
+      }
+    },
+    {
+      "id": "composition_extension",
+      "description": "界面角度／计数诊断体系",
+      "questions": 14,
+      "responses": 84,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/composition_extension.jsonl",
+      "labels_path": "labels_private/composition_extension.jsonl",
+      "response_sha256": "284f16b34f862318bd4dab7f4a6ede98298e4c6c054dbd967e43bdd3d6baac3b",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 84
+      },
+      "conditions": {
+        "coordinates": 14,
+        "sequence": 14,
+        "se3": 14,
+        "swapped": 14,
+        "missing_B": 14,
+        "facts": 14
+      }
+    },
+    {
+      "id": "composition_confirmation",
+      "description": "barnase–barstar确认体系",
+      "questions": 8,
+      "responses": 48,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/composition_confirmation.jsonl",
+      "labels_path": "labels_private/composition_confirmation.jsonl",
+      "response_sha256": "a27751bd28332dcf00207627ab4acc6cf0a5dd22735ad7ee9fa228ace1a46e78",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 48
+      },
+      "conditions": {
+        "sequence": 8,
+        "coordinates": 8,
+        "se3": 8,
+        "swapped": 8,
+        "missing_B": 8,
+        "facts": 8
+      }
+    },
+    {
+      "id": "bsa_extension",
+      "description": "BSA独立家族补测",
+      "questions": 1,
+      "responses": 6,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/bsa_extension.jsonl",
+      "labels_path": "labels_private/bsa_extension.jsonl",
+      "response_sha256": "4a97f8d8faa92fb9f1422d1ae0e092928e3d794a31ac898b54a3406424cb33f1",
+      "models": {
+        "GPT-OSS-20B MXFP4": 6
+      },
+      "conditions": {
+        "sequence_only": 1,
+        "surface_facts": 1,
+        "missing_B": 1,
+        "full_atoms": 1,
+        "swapped_atoms": 1,
+        "se3_atoms": 1
+      }
+    },
+    {
+      "id": "guide_gate_controls",
+      "description": "方向提示与合成背景对照",
+      "questions": 5,
+      "responses": 55,
+      "report": "docs/PROGRESS_REPORT.md#4-对照证据与输入协议",
+      "response_path": "results/responses/guide_gate_controls.jsonl",
+      "labels_path": "labels_private/guide_gate_controls.jsonl",
+      "response_sha256": "07d6039339fa3b62a1cea3103e1ff8d05537fafd8e39cb0178d49e2abc2cb679",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 25,
+        "Fold2Reason CPU FP32": 25,
+        "Qwen3.5-9B CPU FP32 agent": 5
+      },
+      "conditions": {
+        "paired": 15,
+        "matching_hint": 10,
+        "conflicting_hint": 10,
+        "identical_context": 10,
+        "outside_only": 10
+      }
+    },
+    {
+      "id": "functional_cinnamomin",
+      "description": "β-cinnamomin功能距离",
+      "questions": 2,
+      "responses": 56,
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进",
+      "response_path": "results/responses/functional_cinnamomin.jsonl",
+      "labels_path": "labels_private/functional_cinnamomin.jsonl",
+      "response_sha256": "c1c134d945d687aa137bfd59b07386cc2c8da43aee64cab0d31e3f32ec442c3a",
+      "models": {
+        "Qwen3.5-9B CPU FP32": 14,
+        "Fold2Reason CPU FP32": 14,
+        "Llama3-8B CPU FP32": 14,
+        "Qwen3.5-27B CPU FP32": 14
+      },
+      "conditions": {
+        "swapped": 8,
+        "missing": 8,
+        "agent": 8,
+        "facts": 8,
+        "se3": 8,
+        "paired": 8,
+        "fixed_tools": 8
+      }
+    },
+    {
+      "id": "visual_contact",
+      "description": "V/C/F/S及视觉必要对照",
+      "questions": 64,
+      "responses": 320,
+      "report": "docs/PROGRESS_REPORT.md#视觉输入",
+      "response_path": "results/responses/visual_contact.jsonl",
+      "labels_path": "labels_private/visual_contact.jsonl",
+      "response_sha256": "6a2429d666a604388fa73496e384c3607a1b1f9d8189a3698c75476912b38b82",
+      "models": {
+        "Qwen3.5-9B full conditional CPU FP32": 320
+      },
+      "conditions": {
+        "V": 64,
+        "C": 64,
+        "F": 64,
+        "S": 64,
+        "V_swapped": 16,
+        "V_SE3": 16,
+        "V_missing_B": 16,
+        "V_same_A": 16
+      }
+    },
+    {
+      "id": "natural_outside",
+      "description": "天然区域外变化",
+      "questions": 32,
+      "responses": 160,
+      "report": "docs/PROGRESS_REPORT.md#天然区域外变化",
+      "response_path": "results/responses/natural_outside.jsonl",
+      "labels_path": "labels_private/natural_outside.jsonl",
+      "response_sha256": "32c0db71df03414ed948058fa24e810e12346e57f3f5cc298f68b1d3a881ff95",
+      "models": {
+        "Qwen3.5-9B full conditional CPU FP32": 160
+      },
+      "conditions": {
+        "N_local": 32,
+        "N_outside": 32,
+        "N_outside_SE3": 32,
+        "N_outside_swapped": 32,
+        "N_facts": 32
+      }
+    },
+    {
+      "id": "visual_choice",
+      "description": "视觉单字母自由生成与受限读出",
+      "questions": 64,
+      "responses": 512,
+      "report": "docs/PROGRESS_REPORT.md#视觉输入",
+      "response_path": "results/responses/visual_choice.jsonl",
+      "labels_path": "labels_private/visual_choice.jsonl",
+      "response_sha256": "a6ec14fc0e0b23c72c77bbfae24a74d11525f30bd32a29ea5109b3de32d3eed2",
+      "models": {
+        "Qwen3.5-9B full conditional CPU FP32": 512
+      },
+      "conditions": {
+        "C": 128,
+        "V": 128,
+        "F": 128,
+        "S": 128
+      }
+    },
+    {
+      "id": "sequence_27b_cpu_20261210",
+      "description": "27B CPU同配置序列阴性对照",
+      "questions": 54,
+      "responses": 54,
+      "report": "docs/PROGRESS_REPORT.md#6-序列对照与待完成项",
+      "response_path": "results/sequence_controls_records.jsonl",
+      "source_manifest": "data_manifest/sequence_controls_20261210.json",
+      "response_sha256": "446c8e3c7d448b3d0dcba788952011f4e73af32d1a5ae3c4e38e35c590c20349"
+    }
+  ],
+  "non_answer_analyses": [
+    {
+      "id": "probes",
+      "description": "结构表示与序列对照探针",
+      "heads": 28,
+      "questions": 2006,
+      "states_per_head": 4012,
+      "artifact": "results/probes/predictions.npz",
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进"
+    },
+    {
+      "id": "ESM3_reconstruction",
+      "description": "清晰接触与近阈值重建诊断",
+      "questions": 146,
+      "boundary_questions": 430,
+      "artifact": "labels_private/evidence/local_completion_20261108/boundary_results_private.jsonl",
+      "report": "docs/PROGRESS_REPORT.md#3-表示瓶颈与迁移和改进"
+    },
+    {
+      "id": "contact_frequency",
+      "description": "训练标签频率与恒定预测事后对照",
+      "questions": 2006,
+      "model_calls": 0,
+      "artifact": "results/reference_baselines.json",
+      "sources": "data_manifest/reference_baselines_20261210.json",
+      "report": "docs/PROGRESS_REPORT.md#1-残基接触与证据可靠性"
+    },
+    {
+      "id": "visible_program",
+      "description": "仅使用题面信息的确定性距离程序",
+      "requests": 601,
+      "model_calls": 0,
+      "artifact": "results/reference_baselines.json",
+      "report": "docs/PROGRESS_REPORT.md#2-输入消融与工具作用"
+    },
+    {
+      "id": "strict_pocket_screen",
+      "description": "四批严格口袋物理筛查",
+      "records": 1081,
+      "unique_sites": 1080,
+      "artifact": "results/completion_metrics.json",
+      "report": "docs/PROGRESS_REPORT.md#5-口袋筛选与数据核验"
+    },
+    {
+      "id": "paired_and_family_analyses",
+      "description": "共同支持、隔离敏感性与家族配对区间",
+      "artifacts": [
+        "results/common_panel_metrics.json",
+        "results/probe_family_audit.json",
+        "results/confirmation_precision.json",
+        "results/single_dual_comparison.json",
+        "results/tool_error_audit.json",
+        "results/continuous_errors.json",
+        "results/success_cost.json"
+      ]
+    }
+  ],
+  "calibration": {
+    "responses": 18,
+    "included_in_formal_answer_total": false,
+    "archive": "results/evidence/completion_responses_20261210.zip",
+    "source_manifest": "data_manifest/completion_results_20261210.json",
+    "members": [
+      {
+        "member": "calibration-0/results/responses/06c7b4455362b9fcdd021087.json",
+        "request_id": "06c7b4455362b9fcdd021087"
+      },
+      {
+        "member": "calibration-0/results/responses/269583f54196dfc50d5eb72c.json",
+        "request_id": "269583f54196dfc50d5eb72c"
+      },
+      {
+        "member": "calibration-0/results/responses/2a1cbb542926adb5a9917a63.json",
+        "request_id": "2a1cbb542926adb5a9917a63"
+      },
+      {
+        "member": "calibration-0/results/responses/49569c4c16614eca10d18181.json",
+        "request_id": "49569c4c16614eca10d18181"
+      },
+      {
+        "member": "calibration-0/results/responses/9a2bc287f82ee13d364f02a5.json",
+        "request_id": "9a2bc287f82ee13d364f02a5"
+      },
+      {
+        "member": "calibration-0/results/responses/c71d4e03c77e15d0d0470f4e.json",
+        "request_id": "c71d4e03c77e15d0d0470f4e"
+      },
+      {
+        "member": "visual/results/profile/responses/06c7b4455362b9fcdd021087.json",
+        "request_id": "06c7b4455362b9fcdd021087"
+      },
+      {
+        "member": "visual/results/profile/responses/269583f54196dfc50d5eb72c.json",
+        "request_id": "269583f54196dfc50d5eb72c"
+      },
+      {
+        "member": "visual/results/profile/responses/2a1cbb542926adb5a9917a63.json",
+        "request_id": "2a1cbb542926adb5a9917a63"
+      },
+      {
+        "member": "visual/results/profile/responses/49569c4c16614eca10d18181.json",
+        "request_id": "49569c4c16614eca10d18181"
+      },
+      {
+        "member": "visual/results/profile/responses/9a2bc287f82ee13d364f02a5.json",
+        "request_id": "9a2bc287f82ee13d364f02a5"
+      },
+      {
+        "member": "visual/results/profile/responses/c71d4e03c77e15d0d0470f4e.json",
+        "request_id": "c71d4e03c77e15d0d0470f4e"
+      },
+      {
+        "member": "choice/results/profile/responses/29bc336c28774a76e0105c27.json",
+        "request_id": "29bc336c28774a76e0105c27"
+      },
+      {
+        "member": "choice/results/profile/responses/4d5f080e2932dce9c2383153.json",
+        "request_id": "4d5f080e2932dce9c2383153"
+      },
+      {
+        "member": "choice/results/profile/responses/4fcde9220769b46871c235d2.json",
+        "request_id": "4fcde9220769b46871c235d2"
+      },
+      {
+        "member": "choice/results/profile/responses/5711fdf14d1cfa00dba73a3d.json",
+        "request_id": "5711fdf14d1cfa00dba73a3d"
+      },
+      {
+        "member": "choice/results/profile/responses/5ab26c06ebe229fddd50a645.json",
+        "request_id": "5ab26c06ebe229fddd50a645"
+      },
+      {
+        "member": "choice/results/profile/responses/a30b70ac8c6edf5850d27bb6.json",
+        "request_id": "a30b70ac8c6edf5850d27bb6"
+      }
+    ]
+  },
+  "pending": {
+    "sequence_requests": 426,
+    "included_in_completed_answer_total": false
+  },
+  "result_artifacts": [
+    "results/ai_review_evidence.json",
+    "results/answer_disposition.csv",
+    "results/answer_disposition.json",
+    "results/answer_disposition_records.jsonl",
+    "results/claims_verification.json",
+    "results/common_panel_metrics.json",
+    "results/common_probes.csv",
+    "results/common_qa.csv",
+    "results/completion_metrics.json",
+    "results/confirmation_precision.json",
+    "results/contact_classification_rows.jsonl",
+    "results/continuous_errors.csv",
+    "results/continuous_errors.json",
+    "results/e3_controls.csv",
+    "results/e3_controls.json",
+    "results/e3_failure_examples.json",
+    "results/evidence_audit_verification.json",
+    "results/experiment_inventory.json",
+    "results/extended_metrics.csv",
+    "results/extended_metrics.json",
+    "results/failure_records.csv",
+    "results/failure_summary.csv",
+    "results/family_extension_metrics.json",
+    "results/family_source_verification.json",
+    "results/format_diagnostic_rows.jsonl",
+    "results/historical_provenance.json",
+    "results/native_results.json",
+    "results/pocket_intake_verification.json",
+    "results/probe_family_audit.json",
+    "results/probe_family_scores.csv",
+    "results/probe_results.csv",
+    "results/reference_baselines.json",
+    "results/results.csv",
+    "results/results.json",
+    "results/screening_input_audit.json",
+    "results/sequence_archive_verification.json",
+    "results/sequence_controls_records.jsonl",
+    "results/sequence_controls_results.json",
+    "results/single_dual_comparison.json",
+    "results/single_dual_question_scores.json",
+    "results/success_cost.csv",
+    "results/success_cost.json",
+    "results/tool_error_audit.json",
+    "results/training_results.json",
+    "results/verification.json",
+    "results/visual_choice_metrics.json",
+    "results/visual_information_audit.json",
+    "results/visual_information_audit_verification.json",
+    "results/visual_natural_metrics.json"
+  ]
+}

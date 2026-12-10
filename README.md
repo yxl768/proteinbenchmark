@@ -1,6 +1,8 @@
 # 同序列异构象条件下大语言模型的蛋白质三维结构依据能力评测
 
-固定蛋白质序列与问题，改变实际输入构象，评价残基接触、距离变化、口袋开放程度和界面几何。2026年12月10日版包含223个接触构象对、2,006道配对题、22,633条已核验模型回答和28个探针。
+当前交付版本：[v2026.12.10.1](https://github.com/yxl768/proteinbenchmark/tree/v2026.12.10.1)。[完整实验索引](conformation_grounding/docs/EXPERIMENT_INDEX.md)对应30个正式问答数据集，并单列表示探针、程序基线与校准记录。
+
+固定蛋白质序列与问题，改变实际输入构象，评价残基接触、距离变化、口袋开放程度和界面几何。2026年12月10日版包含223个接触构象对、2,006道配对题、22,633条正式模型回答和28个探针。
 
 [交付与下载](conformation_grounding/docs/DELIVERY.md) · [实验报告](conformation_grounding/docs/PROGRESS_REPORT.md) · [原方案逐项对照](conformation_grounding/docs/PLAN_COMPLETION.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md)
 
@@ -9,6 +11,7 @@
 | 原方案实验 | 本版结果 |
 |---|---|
 | E1 核心能力 | 三个通用配置各2,006道接触题；Prot2Chat覆盖共同146题。另有86道一般距离题及19道功能相关距离题 |
+| 非模型基线 | 2,006题标签频率／恒定预测，以及601个题面几何程序请求；原始记录与复算入口随包提供 |
 | E2 输入消融 | S/C/E/V/F/T六类访问均有运行；同一完整视觉模型比较64题V/C/F/S，并完成512次单字母补测 |
 | E3 必要对照 | 286行条件成绩、198条失败案例；交换、SE(3)、重编号、匿名化、重复构象、缺失证据及32题天然区域外变化 |
 | E4 工具作用 | 固定几何工作流与agent比较，357次历史工具返回从坐标复算 |
@@ -45,8 +48,8 @@
 
 在`conformation_grounding`目录安装`configs/requirements-replay.txt`，运行`python evaluation/reproduce.py --output ../reproduced`。程序核对文件SHA、重新评分原注册表22,579条与新S对照54条，并重建28个探针的预测。完整命令见[重现实验说明](conformation_grounding/docs/REPRODUCE.md)。
 
-同配置S补测共480条计划请求，已收回54条，全部合规拒答；截至12月10日18:00的调度记录，其余426条等待GPU。部分历史资源记录和货币账单仍待补回。[作业状态与原始证据](conformation_grounding/docs/SEQUENCE_CONTROLS_STATUS.md)。
+同配置S补测共480条计划请求，已收回54条，全部合规拒答；12月10日19:30刷新作业表，其余426条对应的四个作业仍在等待GPU。部分历史资源记录和货币账单仍待补回。[作业状态与原始证据](conformation_grounding/docs/SEQUENCE_CONTROLS_STATUS.md)。
 
-[原方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md)以E1–E4为最小完整研究，允许将界面作为小规模外部验证。93／39／171家族为追加区间精度规划，结果与后续设计见[独立家族扩展](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)。
+[原方案](conformation_grounding/docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md)以E1–E4为最小完整研究，E5–E6为可选实验。口袋与界面按实际独立体系数报告，[家族与筛选记录](conformation_grounding/docs/INDEPENDENT_FAMILIES.md)保存已完成的补测和排除结果。
 
 [机器可读交付记录](conformation_grounding/data_manifest/delivery_20261210.json) · [逐文件SHA-256](conformation_grounding/data_manifest/MANIFEST.json) · [模型接入说明](conformation_grounding/docs/MODEL_ADAPTERS.md)

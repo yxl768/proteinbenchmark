@@ -28,7 +28,11 @@ def main():
 
     manifest_path = BASE / 'data_manifest/MANIFEST.json'
     manifest = json.loads(manifest_path.read_bytes())
-    prefix = 'proteinbenchmark-v' + manifest['date'].replace('-', '.')
+    delivery_path = BASE / 'data_manifest/delivery_20261210.json'
+    release_tag = json.loads(delivery_path.read_bytes())['release_tag']
+    if not release_tag or release_tag in ('.', '..') or '/' in release_tag or '\\' in release_tag:
+        raise ValueError('Invalid delivery release tag')
+    prefix = 'proteinbenchmark-' + release_tag
     expected = {}
     for name, entry in manifest['files'].items():
         relative = PurePosixPath(name)

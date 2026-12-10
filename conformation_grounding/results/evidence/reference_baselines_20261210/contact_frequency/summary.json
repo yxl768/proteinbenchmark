@@ -1,0 +1,107 @@
+{
+  "complete": true,
+  "main_questions": 2006,
+  "structure_pairs": 223,
+  "conservative_groups": 132,
+  "training_pairs": 92,
+  "training_questions": 942,
+  "training_state_counts": {
+    "no_contact": 942,
+    "contact": 942
+  },
+  "training_change_counts": {
+    "gained": 208,
+    "lost": 182,
+    "retained": 276,
+    "absent": 276
+  },
+  "training_contact_probability": 0.5,
+  "reference_distributions": {
+    "independent_isolated": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "paired": [
+      0.2929936305732484,
+      0.2208067940552017,
+      0.1932059447983015,
+      0.2929936305732484
+    ]
+  },
+  "class_order": [
+    "absent",
+    "gained",
+    "lost",
+    "retained"
+  ],
+  "scores": {
+    "qwen": {
+      "pooled": 0.3285144566301097,
+      "group_macro": 0.3388697277800362,
+      "qwen_minus_control": 0.0,
+      "paired_group_CI95": [
+        0.0,
+        0.0
+      ]
+    },
+    "always_contact": {
+      "pooled": 0.33150548354935194,
+      "group_macro": 0.34282886050337347,
+      "qwen_minus_control": -0.003959132723337269,
+      "paired_group_CI95": [
+        -0.009850741246337837,
+        0.0015938991169814948
+      ]
+    },
+    "always_no_contact": {
+      "pooled": 0.33349950149551344,
+      "group_macro": 0.34611168878620174,
+      "qwen_minus_control": -0.0072419610061655515,
+      "paired_group_CI95": [
+        -0.014345865821362979,
+        -0.0007041746264047426
+      ]
+    },
+    "sampled_isolated": {
+      "pooled": 0.2333000997008973,
+      "group_macro": 0.2373371396470693,
+      "qwen_minus_control": 0.10153258813296692,
+      "paired_group_CI95": [
+        0.07601543176590525,
+        0.12678732856999902
+      ]
+    },
+    "sampled_pair": {
+      "pooled": 0.2647058823529412,
+      "group_macro": 0.2595452185651049,
+      "qwen_minus_control": 0.0793245092149313,
+      "paired_group_CI95": [
+        0.05259755949843207,
+        0.10638907856913808
+      ]
+    },
+    "expected_isolated": {
+      "pooled": 0.25,
+      "group_macro": 0.25,
+      "qwen_minus_control": 0.08886972778003621,
+      "paired_group_CI95": [
+        0.07723306233959641,
+        0.1007719897609305
+      ]
+    },
+    "expected_pair": {
+      "pooled": 0.26403697612047083,
+      "group_macro": 0.26613755897057517,
+      "qwen_minus_control": 0.07273216880946101,
+      "paired_group_CI95": [
+        0.06276455650245065,
+        0.08315672585592931
+      ]
+    }
+  },
+  "source_protocol_sha256": "db4cd2456ccc61b55b30819a09d92951db43891c60895db32a8a24386c4353a8",
+  "predictions_sha256": "c623f1ebe1704fb6c56051c61868a7bd730bbc7c1a113c751548425fac7e5111",
+  "paired_scores_sha256": "3c213ace1c67b52f16c98c0fb4ff67613f0ee0d084900074f1f3f2754372b6d1"
+}

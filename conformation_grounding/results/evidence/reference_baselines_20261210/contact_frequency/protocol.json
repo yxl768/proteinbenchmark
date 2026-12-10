@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "experiments/e6_development100_20261120/development.jsonl": "84060eb912c062fb70844eca2c6b2ae10b8635176987a65b9b6e391570d10bd3",
+    "experiments/heldout_representations_20261106/scored/evaluation_rows_private.jsonl": "de86dddb09ad85c740f856d96433c108e24cd6a4bb46da7ce3ddddff7ea2b027",
+    "review/contact_change_metrics_20261121/main_derived_changes.jsonl": "b8026e85c7af50ee2a11e3850d84322ef4533b5422976c19844bea69ea664bc6"
+  },
+  "code_sha256": "c1d35684700cc3dcb8579e13836ce13779291bfdc8a79b2b44b6cc6e89526368",
+  "seed": 20261121,
+  "prescribed_control": "Guide section 9.3",
+  "comparison": "Estimate the probability of contact using A and B state labels of the 92 training pairs only. Draw independent isolated-state answers from that marginal for every held-out presentation using a keyed deterministic hash. Also report exact expectations for this rule and a paired four-class draw from the training change-label distribution. Report constant references as checks. No sequence, coordinates, test outcomes or models enter the predictions. The main test was previously analysed; this is a post hoc diagnostic. For paired differences average within physical pair then conservative group, bootstrap those group means 5000 times, fixed seed; sampling noise is integrated out in the expected comparison."
+}
