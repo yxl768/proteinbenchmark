@@ -1119,16 +1119,16 @@
       "sha256": "7b25c29a514c048effbe5652978f52db48bb416fbb16df69a4db42eea081346a"
     },
     "docs/PLAN_COMPLETION.md": {
-      "bytes": 8529,
-      "sha256": "8c1429b1dd282d30b9e70f144018c5143bc507072c9f00b92fab92c3d49038c2"
+      "bytes": 8556,
+      "sha256": "9f3639b03c5baa94763b6e18db525d980db8a5b5e5616f2131fbb420dbc315f6"
     },
     "docs/PROBE_FAMILY_AUDIT.md": {
       "bytes": 3374,
       "sha256": "a79bc220da28b5bb9830a4ba339ad0799ca5f17dccc001335b069fdfa37187fe"
     },
     "docs/PROGRESS_REPORT.md": {
-      "bytes": 18615,
-      "sha256": "19e7374c5b662a462cc57b60de026f85f39c964c14d89d7e6d1658d146b7c86f"
+      "bytes": 15169,
+      "sha256": "7adf033029f76ddeed3449ccf2fcfb03b535b6c38721836ca68dce9a97da3f94"
     },
     "docs/reference/contact_paper_20261109/TOOL_RESULTS.md": {
       "bytes": 5357,
@@ -1163,8 +1163,8 @@
       "sha256": "c7ee84b4055b17df687a570cbb84519c6f804022bb7bb6de64113903648a4fdd"
     },
     "docs/SEQUENCE_CONTROLS_STATUS.md": {
-      "bytes": 3467,
-      "sha256": "e3430a271f9d9ae05124792b1054adcd8e5fb666263ec1add25fd62f6b48a3e0"
+      "bytes": 3520,
+      "sha256": "692c974d071911ebf6ec1ffce4a9b0773ecf9fc19d19930464448fa5a5109ec7"
     },
     "docs/SINGLE_DUAL_AND_TOOLS.md": {
       "bytes": 5707,
