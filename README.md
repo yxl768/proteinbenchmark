@@ -4,7 +4,7 @@
 
 固定蛋白质序列与问题，改变实际输入构象，评价残基接触、距离变化、口袋开放程度和界面几何。2026年12月10日版包含223个接触构象对、2,006道配对题、22,633条正式模型回答和28个探针。
 
-[交付与下载](conformation_grounding/docs/DELIVERY.md) · [实验报告](conformation_grounding/docs/PROGRESS_REPORT.md) · [原方案逐项对照](conformation_grounding/docs/PLAN_COMPLETION.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md)
+[交付与下载](conformation_grounding/docs/DELIVERY.md) · [实验报告](conformation_grounding/docs/PROGRESS_REPORT.md) · [研究主稿](conformation_grounding/docs/MANUSCRIPT.md) · [补充材料](conformation_grounding/docs/SUPPLEMENT.md)
 
 ## 实验与结果
 

@@ -959,8 +959,8 @@
       "sha256": "c67a81f9a1814729ee05f4140beeb8d8394155b277130a5a0f25dea06522bdbd"
     },
     "data_manifest/delivery_20261210.json": {
-      "bytes": 4805,
-      "sha256": "b32447ed35eb630c340dd3af5c7460bd152ea5593f74dff3ca94baf6ac639db0"
+      "bytes": 4728,
+      "sha256": "e741090eeeb3fdd2080e6dfb343b7c5e5baa4e982bb02b661b6ff6cb9ccff08a"
     },
     "data_manifest/exact_sequence_groups.jsonl": {
       "bytes": 96024,
@@ -1071,8 +1071,8 @@
       "sha256": "c7817ca1c06e139b1c3f646c2cab8fda23d5951a2f0ae54cbc4aaad0bf3d28c3"
     },
     "docs/DELIVERY.md": {
-      "bytes": 5888,
-      "sha256": "350d4f70fa2cba27a099514f6d9ea3724f4fd85bf85227a49d003a97de60620f"
+      "bytes": 5827,
+      "sha256": "5900825dbbdd84e45f8b6200d3452440c466a492e794a622e5777069cba0732f"
     },
     "docs/E3_CONTROLS.md": {
       "bytes": 36712,
@@ -1131,12 +1131,12 @@
       "sha256": "9549a4e3ea166120b65629b98a49dccd8504ff08711df24704fc1356d839add8"
     },
     "docs/INDEPENDENT_FAMILIES.md": {
-      "bytes": 9826,
-      "sha256": "1aff5a5899a7a777881bff73047ede538294dacd7c954072c7245a5ec693b64e"
+      "bytes": 9817,
+      "sha256": "f68494173206b9825d51f6efa41917935a63663a5be43ecd5b4c8a5d98696ffa"
     },
     "docs/MANUSCRIPT.md": {
-      "bytes": 27166,
-      "sha256": "e5e7699cc24b6c50173105c45bf7207caf27ba49f7c3a360a869890b514cd708"
+      "bytes": 27087,
+      "sha256": "0eec29a9fa29ec19587dc8eafe974f28ae64a0c951e2b3bebd4e078ddef9ee70"
     },
     "docs/MODEL_ADAPTERS.md": {
       "bytes": 6106,
@@ -1146,17 +1146,13 @@
       "bytes": 5551,
       "sha256": "7b25c29a514c048effbe5652978f52db48bb416fbb16df69a4db42eea081346a"
     },
-    "docs/PLAN_COMPLETION.md": {
-      "bytes": 8556,
-      "sha256": "9f3639b03c5baa94763b6e18db525d980db8a5b5e5616f2131fbb420dbc315f6"
-    },
     "docs/PROBE_FAMILY_AUDIT.md": {
       "bytes": 3374,
       "sha256": "a79bc220da28b5bb9830a4ba339ad0799ca5f17dccc001335b069fdfa37187fe"
     },
     "docs/PROGRESS_REPORT.md": {
-      "bytes": 16176,
-      "sha256": "0d410d92f6e4d06e24c113bd84903a8fcf80219b04660d91c3153f25cebcfb98"
+      "bytes": 16117,
+      "sha256": "83767b0179685abd2461158f9098e97446145f3021e1d95a3ad7772838fb5edd"
     },
     "docs/reference/contact_paper_20261109/TOOL_RESULTS.md": {
       "bytes": 5357,
@@ -1175,8 +1171,8 @@
       "sha256": "9937c3c66a0ea0bba02f5eaac236d2c3d25e33185373ce761266f5c58f1d228c"
     },
     "docs/reference/README.md": {
-      "bytes": 410,
-      "sha256": "d9b8d228a652d96ced461cd970c5dfaa3a9fbf334b868b57d786808e7849f5bc"
+      "bytes": 361,
+      "sha256": "942c07a37210f1a28a8d102f8775aa5afb23d3343c4098c2f172663dc5949114"
     },
     "docs/reference/同序列异构象_蛋白质3D空间理解Benchmark研究方案_20261006.md": {
       "bytes": 56776,
@@ -1191,8 +1187,8 @@
       "sha256": "c7ee84b4055b17df687a570cbb84519c6f804022bb7bb6de64113903648a4fdd"
     },
     "docs/SEQUENCE_CONTROLS_STATUS.md": {
-      "bytes": 3587,
-      "sha256": "b70a7b7fa3c92c3d23381894009c406bb584bbf6cb1cb711e487e1490e035838"
+      "bytes": 3543,
+      "sha256": "84437ef0bd0815a766815a1cdf6e44363f3ec36484ba2110ac505f9779cff516"
     },
     "docs/SINGLE_DUAL_AND_TOOLS.md": {
       "bytes": 5707,
@@ -1203,8 +1199,8 @@
       "sha256": "25fb78e25479e152957da9565096363ee86f29247d68d2fd25be694ba66eb13d"
     },
     "docs/SUPPLEMENT.md": {
-      "bytes": 33899,
-      "sha256": "129355228cb041580d808e9eba55c800b5a8a9430dc358ca0c3c2f6166f79149"
+      "bytes": 33852,
+      "sha256": "03ba59e42c9246aaab32b5d28cf3405c3ea7c28ffce78e24d4fe9bed4b422e0d"
     },
     "docs/VISUAL_AND_NATURAL.md": {
       "bytes": 7363,

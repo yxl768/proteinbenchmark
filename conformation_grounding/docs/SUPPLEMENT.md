@@ -1,6 +1,6 @@
 # 补充材料
 
-[原方案逐项对照](PLAN_COMPLETION.md) · [最新实验报告](PROGRESS_REPORT.md)
+[最新实验报告](PROGRESS_REPORT.md)
 
 [同配置S对照](SEQUENCE_CONTROLS_STATUS.md)新增27B CPU距离54条已核验答卷，全部合规拒答；与原注册表22,579条合计22,633条。快照中其余426条计划请求等待GPU。
 

@@ -31,7 +31,6 @@
   "entrypoints": {
     "delivery": "docs/DELIVERY.md",
     "report": "docs/PROGRESS_REPORT.md",
-    "plan_checklist": "docs/PLAN_COMPLETION.md",
     "data_card": "docs/DATA_CARD.md",
     "reproduction": "docs/REPRODUCE.md",
     "checksum_inventory": "data_manifest/MANIFEST.json",
@@ -100,7 +99,6 @@
       "DATA_CARD.md",
       "MODEL_ADAPTERS.md",
       "REPRODUCE.md",
-      "PLAN_COMPLETION.md",
       "EXPERIMENT_INDEX.md"
     ]
   },

@@ -32,4 +32,4 @@
 
 快照保留原字节。[归档与复算说明](SEQUENCE_CONTROLS_IMPORT.md)提供统一入口；每个完整配置通过来源和终态调度核验后计入新增完成数。
 
-[距离运行包](../baselines/sequence_distance_20261210/README.md) · [接触运行包](../baselines/sequence_contact27b_20261210/README.md) · [原方案剩余项](PLAN_COMPLETION.md)
+[距离运行包](../baselines/sequence_distance_20261210/README.md) · [接触运行包](../baselines/sequence_contact27b_20261210/README.md)
