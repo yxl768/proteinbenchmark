@@ -18,7 +18,7 @@ Prot2Chat将问题、序列与结构融合用于问答，ESM3和DPLM-2提供序�
 
 [共同题集](COMMON_PANELS.md)、[回答状态](ANSWER_DISPOSITION.md)和[确认家族配对精度](CONFIRMATION_PRECISION.md)补充完整覆盖、可比性与样本量分析。
 
-[连续数值误差与成本补充](NUMERIC_AND_COST.md)提供角度、面积、体积的绝对／相对误差、数值回答覆盖及每成功答案成本；AI数据审核记录本轮审核方式与逐项决定。
+[连续数值误差与成本补充](NUMERIC_AND_COST.md)提供角度、面积、体积的绝对／相对误差、数值回答覆盖及每成功答案成本；[审核记录](../results/ai_review_evidence.json)记录本轮审核方式与逐项决定。
 
 ## 2 数据与评价方法
 

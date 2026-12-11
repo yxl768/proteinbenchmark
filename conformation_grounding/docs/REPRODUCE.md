@@ -21,7 +21,7 @@ python evaluation/verify_claims.py --results ../reproduced --output ../reproduce
 
 统一入口生成`sequence_controls_results.json`及逐条表，核对新增S批次的输入锁、来源和严格拒答。当前状态为`partially_completed`：27B CPU的54条通过完整核验，快照中其余426条等待GPU，见[补测状态](SEQUENCE_CONTROLS_STATUS.md)。[导入规则](SEQUENCE_CONTROLS_IMPORT.md)按每个完整配置计入已核验新增数。`verification.json`保留原注册表的`answer_records=22579`，合计数为`combined_answer_records=22633`。
 
-本轮入口另生成`continuous_errors.json/csv`、`success_cost.json/csv`、`ai_review_evidence.json`和`historical_provenance.json`，分别复算连续误差、全部条件成本、分层审核证据及27B历史来源链。AI审核决定保存在`configs/delivery_20261210/ai_review_decisions.json`，人工复核由AI审核替代的协议修订见审核页。
+本轮入口另生成`continuous_errors.json/csv`、`success_cost.json/csv`、`ai_review_evidence.json`和`historical_provenance.json`，分别复算连续误差、全部条件成本、分层审核证据及27B历史来源链。AI审核决定保存在`configs/delivery_20261210/ai_review_decisions.json`。
 
 接触与距离实验重新按分组bootstrap计算置信区间。探针和训练主表重新计算点估计及逐题预测，置信区间读取原实验保存的统计结果；补充分类、分层和TripletAcc的区间重新计算。结果表中的n记录该项分母，groups记录分组数。
 

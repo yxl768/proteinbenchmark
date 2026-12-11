@@ -1067,8 +1067,8 @@
       "sha256": "31d32956c752e85983e80bcb6c23b4e06120ff0da9ce8eaff962f3d1b922db27"
     },
     "docs/DATA_CARD.md": {
-      "bytes": 9177,
-      "sha256": "c7817ca1c06e139b1c3f646c2cab8fda23d5951a2f0ae54cbc4aaad0bf3d28c3"
+      "bytes": 9215,
+      "sha256": "20bdeccb615dd6e0f21927d77b2099cda834fe96f1c9dca960079fb27c6e8e69"
     },
     "docs/DELIVERY.md": {
       "bytes": 5827,
@@ -1135,8 +1135,8 @@
       "sha256": "f68494173206b9825d51f6efa41917935a63663a5be43ecd5b4c8a5d98696ffa"
     },
     "docs/MANUSCRIPT.md": {
-      "bytes": 27087,
-      "sha256": "0eec29a9fa29ec19587dc8eafe974f28ae64a0c951e2b3bebd4e078ddef9ee70"
+      "bytes": 27123,
+      "sha256": "e8c533e2dfbfd4683d133c4af4bc6a03f52488a84edc8b03fc7a37869b2b041d"
     },
     "docs/MODEL_ADAPTERS.md": {
       "bytes": 6106,
@@ -1151,8 +1151,8 @@
       "sha256": "a79bc220da28b5bb9830a4ba339ad0799ca5f17dccc001335b069fdfa37187fe"
     },
     "docs/PROGRESS_REPORT.md": {
-      "bytes": 16117,
-      "sha256": "83767b0179685abd2461158f9098e97446145f3021e1d95a3ad7772838fb5edd"
+      "bytes": 16155,
+      "sha256": "41c88a018809458902354bf9cc017309d76d9ff7d375423f20c0428ef23590df"
     },
     "docs/reference/contact_paper_20261109/TOOL_RESULTS.md": {
       "bytes": 5357,
@@ -1179,8 +1179,8 @@
       "sha256": "e337320e36460e75cf049ba05ec9ab85dd10e293063874336241b364787f3e2d"
     },
     "docs/REPRODUCE.md": {
-      "bytes": 10262,
-      "sha256": "b7cc598dbae255b10a49ea5eb9377ca7ed2ef8ba8987a56cb6f5848537079e60"
+      "bytes": 10203,
+      "sha256": "fb8bce8a8a378990e14f81863c996cf8d18f3c605a5a26dbe5e087e8e0a069d7"
     },
     "docs/SEQUENCE_CONTROLS_IMPORT.md": {
       "bytes": 4201,
