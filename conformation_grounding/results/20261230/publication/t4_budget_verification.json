@@ -1,0 +1,14 @@
+{
+  "scope": "T4的12道新题，仅C轨",
+  "actual_new_responses": 12,
+  "archive_c_baseline_rows": 12,
+  "families": 6,
+  "full_correct_transitions": {
+    "0→1": 8,
+    "0→0": 3,
+    "1→1": 1
+  },
+  "fixed_baseline_label_count": 1,
+  "outcome_file_sha256": "62c571e892eebbe427fe695adc0ec643e7a3ac338190fffcdd8921ddc8e2a248",
+  "outcome_summary_sha256": "f619c04681b8a6b61b05c0b5386e592b581c7ffc4f05658e12c0e9ea93efa66b"
+}

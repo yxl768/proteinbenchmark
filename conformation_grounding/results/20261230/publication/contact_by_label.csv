@@ -1,0 +1,13 @@
+﻿配置,真值,题数,标签正确,完整正确
+GPT-OSS-20B MXFP4,lost,128,94,70
+GPT-OSS-20B MXFP4,retained,293,212,170
+GPT-OSS-20B MXFP4,absent,294,209,161
+GPT-OSS-20B MXFP4,gained,124,89,71
+Qwen3.5-27B BF16,lost,128,23,4
+Qwen3.5-27B BF16,retained,293,279,34
+Qwen3.5-27B BF16,absent,294,14,1
+Qwen3.5-27B BF16,gained,124,14,0
+Qwen3.5-9B BF16,lost,128,2,0
+Qwen3.5-9B BF16,retained,293,287,5
+Qwen3.5-9B BF16,absent,294,1,1
+Qwen3.5-9B BF16,gained,124,0,0

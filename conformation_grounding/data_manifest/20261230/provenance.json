@@ -611,5 +611,130 @@
         "source_sha256": "e723c2a4f14d4672c1d917f9580a4e50ff532672269b63bc50f63cc24fa49e2c"
       }
     ]
+  },
+  "docs/MANUSCRIPT.md": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/论文初稿.md",
+    "source_sha256": "b56c2f9deee4facbf1e7d06c0f12a0b5ecb6e4ff28eecdfe4f3648b540a51f69",
+    "bibliography_sha256": "3764cc6752fbac6be63f2ebd58a1dbafe5c232c75045499a23d3e7d91b8debb9"
+  },
+  "configs/20261230/t1_gpt_oss_main.json": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/补充分析/T1_GPT主测配置.json",
+    "source_sha256": "fc35808c80a5e4f1916a2a2b4604b560f1f6b570b6d1a7634cfe3d57b0e2f9bd"
+  },
+  "configs/20261230/t1_qwen_runs.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/补充分析/T1_Qwen配置摘要.csv",
+    "source_sha256": "1ca50f992e02ff8ff49f03b79a90830dde56a909e4f09d3112ebc690008ab93e"
+  },
+  "results/20261230/publication/archived_panel_results.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/历史分项成绩.csv",
+    "source_sha256": "d8b8066b7c1ebe850bcd66a41c11c17cff8516af8d51d0ee688d4500cf7080f1"
+  },
+  "results/20261230/publication/contact_by_label.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/接触分标签成绩.csv",
+    "source_sha256": "c55c151f7f4a5408a490c0410f971db5587ea1438146a7ed4eaba7a95b38daa0"
+  },
+  "results/20261230/publication/contact_by_sequence_length.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/接触按序列长度分层.csv",
+    "source_sha256": "4e4a54bbfbb1f13efdc5cc71695399d7f161300f46295f0fe3e7524d38d6719b"
+  },
+  "results/20261230/publication/contact_change_stability.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/数据质量复核/25_T1变化与稳定分层.csv",
+    "source_sha256": "09b5cedf913b1c818522c4a853f4c5dc7cbbc37f7966d1060e32e804ae09d956"
+  },
+  "results/20261230/publication/contact_conservative_results.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/数据质量复核/12_T1既有答卷分层.csv",
+    "source_sha256": "64750a1e517e6a00132dd80d105c8cb1486c2cf5c836640adfd6b110100fdd44"
+  },
+  "results/20261230/publication/contact_distance_tolerance.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/接触距离容差.csv",
+    "source_sha256": "d544e9a6b776e3ad4b0606b050dc397bb1f935f43fbc8986b897f4eee3dad5bb"
+  },
+  "results/20261230/publication/contact_equivariance_controls.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/变换同题成绩.csv",
+    "source_sha256": "e52303094ff8e02e53ea17b626cbaf02b4604e79702c71d446eaed7b0372a1b7"
+  },
+  "results/20261230/publication/contact_pair_stratification.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/分层统计/同构象对变化与稳定.csv",
+    "source_sha256": "2121228245a2d5087634f474e2b931cbb884f888a09804cfed07e70073c78c3f"
+  },
+  "results/20261230/publication/contact_paired_intervals.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/B_距离对照/B_配对区间.csv",
+    "source_sha256": "504eed7e99e8453fe60ba367f88aa133d74cb6dc785aec366151f5e917c7b012"
+  },
+  "results/20261230/publication/contact_quality_strata.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/数据质量复核/24_T1分层构成.csv",
+    "source_sha256": "3390168bdfc3b3ebe774ba88c5be6c732b85b3b74495b2ca148e249d874c05c0"
+  },
+  "results/20261230/publication/contact_single_state_inconsistencies.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/补充分析/单态冲突分解.csv",
+    "source_sha256": "cbed51e0a01fe1e4c81e7dcbd72ef687fe1e8daeb8113bccc655b5c529e11bf3"
+  },
+  "results/20261230/publication/core_panel_results.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/核心评测分批.csv",
+    "source_sha256": "2a4414003f7d4607b16f5d3e4a9d73a20c1414e2d8d3afa4b0b20a0555786132"
+  },
+  "results/20261230/publication/distance_error.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/支撑材料/距离误差.csv",
+    "source_sha256": "51ea1423f8fbd91c4ff0b5d75af04d4a20fae51a3c3ca5fdbf766819c760ae83"
+  },
+  "results/20261230/publication/isolation_checks_baseline.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/数据质量复核/08_独立性核对.csv",
+    "source_sha256": "2204681c5e7bd799d4e665d8fb56f701c8f00b06964d9087bb832800b3d6e042"
+  },
+  "results/20261230/publication/t4_budget_verification.json": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/T4坐标轨预算对照/完成核验.json",
+    "source_sha256": "816e5f8341daa20980b6dcdfe08ebfc7add3a17e33afebcec143ec21b99e8976"
+  },
+  "results/20261230/publication/threshold_sensitivity.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/本轮材料/数据质量复核/16_阈值敏感性汇总.csv",
+    "source_sha256": "5149a9a963d68b3b83086529345bc3758b975316e1a99ebb3641ff347d3b9965"
+  },
+  "docs/20261230/figures/conjunction_retest.png": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/图表/05_组合题复测.png",
+    "source_sha256": "0fbc262584ec398239175449ad21d168711c0a2db4911272c596e870cf64eeac"
+  },
+  "docs/20261230/figures/contact_accuracy.png": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/补充分析/图2_接触判断与证据.png",
+    "source_sha256": "19a54b55d0f340edaf571973d7ab615abf6f1a699a66dd7ae77f1c0c02985d12"
+  },
+  "docs/20261230/figures/contact_example.png": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/实测材料/原稿/图表/01_接触样题.png",
+    "source_sha256": "9a41588f675fec3bb6cee97420a1ee96b8011da91fd3ad46e6d42d53370e35df"
+  },
+  "docs/20261230/figures/failure_breakdown.png": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/实验归档/跨模型分析/图8_跨模型失分分解.png",
+    "source_sha256": "2fbc28af6e87380b8bf3737c20ba05ce546e025157413056cb2d855b4b4aed9b"
+  },
+  "docs/20261230/figures/task_design.png": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_论文与汇报更新_20261230/图表/图1_同序列构象配对评测.png",
+    "source_sha256": "465758086086cf5d9d90d98df9a5c7cdc65c6d6b5fca30aa1d50de3b79d3a301"
+  },
+  "docs/20261230/MANUSCRIPT.pdf": {
+    "derived_from": "docs/MANUSCRIPT.md",
+    "source_sha256": "c80b71c096b82e6a879630c2f26baf9bcc5f67a6309f6307640678ed8e006330"
   }
 }

@@ -1,0 +1,13 @@
+﻿集合A,集合B,题号交集,PDB交集,完整选链序列交集,联合家族交集,补注释后家族交集,B中共享家族
+T1,T2,0,0,0,0,0,
+T1,T4,0,0,0,0,0,
+T1,T5,0,0,0,0,0,
+T2,T4,0,0,0,0,0,
+T2,T5,0,0,0,0,0,
+T4,T5,0,0,0,0,0,
+全量,先导30,未比,0,0,0,0,
+全量,开发试测43,0,0,0,0,0,
+全量,既有开发100,未比,0,0,0,0,
+全量,候选31,0,0,0,0,0,
+历史937,首批77,0,49,28,28,28,"family/000f1e9698aaffae370f,family/06b72499888467135669,family/07c699464215041a2ad0,family/0b77930f7cc4a6ff8c9c,family/0efc22e718cbb0bcd1d0,family/10e5bb65b4ed9e7b0e16,family/1e44fb40123c6457005d,family/21a37a37b2011d9f937f,family/2629a31a4b595f6a53a8,family/2674eb7f4d12d715342a,family/26e311e0c139c507526a,family/273efbca54900267f2fd,family/2cbee3a1bc2f528e2622,family/2dda001c8d3fc6f0e075,family/316059d02c62d592f5b0,family/391fcc41eaf4eb65b3dd,family/41d32cbef0564f4e6085,family/506bd23b48adb857aef4,family/531737a6608f653b0c16,family/623ff0e40735a164a730,family/7ade6ae29c3be56c180a,family/7ae3ba5fb08c1052a56d,family/bc26bad80a35ab2ca9dc,family/bed1968f8057e4cb23d8,family/bf55b780c3cc0327f50b,family/c0cf9f62149982de9770,family/de190e8a858486a57fae,family/e828d434234283bf1d5c"
+回顾1014,新增6,0,0,0,0,0,
