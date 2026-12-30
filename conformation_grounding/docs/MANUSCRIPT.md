@@ -1,6 +1,6 @@
 # 同序列不同构象下语言模型的局部几何判断与证据核验
 
-[PDF 版](20261230/MANUSCRIPT.pdf) · [四任务交付](20261230/README.md) · [逐题证据与评分记录](../labels_private/20261230/README.md)
+[PDF 版](20261230/MANUSCRIPT.pdf) · [四任务交付](20261230/README.md)
 
 ## 摘要
 
