@@ -1,0 +1,23 @@
+{
+  "T1": {
+    "contact_cutoff_angstrom_exclusive": 8,
+    "minimum_sequence_separation": 6,
+    "reported_distance_tolerance_angstrom": 0.5,
+    "aggregate_two_single_state_requests": true
+  },
+  "T2": {
+    "delta": "B minus A",
+    "stable_absolute_delta_angstrom_inclusive": 0.5,
+    "endpoints": "geometric centroids of listed C-alpha atoms"
+  },
+  "T4": {
+    "stable_angle_delta_degrees_inclusive": 1,
+    "regional_contact_cutoff_angstrom_exclusive": 8,
+    "regional_contact_counts_require_integers": true,
+    "stable_buried_surface_area_delta_square_angstrom_inclusive": 50
+  },
+  "T5": {
+    "rank_by": "descending absolute B minus A",
+    "conjunction_contact_cutoff_angstrom_exclusive": 8
+  }
+}

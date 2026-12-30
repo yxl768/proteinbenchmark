@@ -1,0 +1,19 @@
+{
+  "scope": "T4新题显式坐标C轨",
+  "planned_requests": 12,
+  "old_budget": 512,
+  "new_budget": 2048,
+  "effective_context": 4096,
+  "seed": 20261127,
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "backend": "本地 llama.cpp SYCL",
+  "model": "GPT-OSS-20B MXFP4 low",
+  "parallel": 8,
+  "checkpoint_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+  "server_sha256": "6936ff313954ab53316cd5b441c1429bc1e8ff608ef45ffde43689d77b83fb99",
+  "old_results_sha256": "fef7e3bab6a1f9992ec778191b0bdfe948c2bac816770abdf261a4e686f9671a",
+  "prompt_sha256": "e2c6bf87875a3270f86a5b418e099f18fb0ab1a835eb14efc8c8faad3868d932",
+  "targets_sha256": "a65c5f23f9339d96bb76a7dbe136fbb1b89269293f0f7dc53105875167abccd3",
+  "original_study_configuration_sha256": "5400b8be21d37b60e8b287c80c535e008c7cfca9bb7bd647b880feb661d95d44"
+}

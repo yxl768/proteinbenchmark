@@ -1,0 +1,17 @@
+{
+  "question_count": 1034,
+  "prompts": {
+    "C": {
+      "requests": 1873,
+      "sha256": "055e6733339999d119fda24ae140f6010ba8b374f63a96d2f8b82a5b6113d151"
+    },
+    "F": {
+      "requests": 195,
+      "sha256": "763b9823c633aaa5b7c2f37fb3316a98ed45395487b1bda94c993b0eba9d94d0"
+    }
+  },
+  "model_input_fields": [
+    "id",
+    "prompt"
+  ]
+}

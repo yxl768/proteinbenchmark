@@ -1,0 +1,14 @@
+{
+  "model": "GPT-OSS-20B MXFP4 low",
+  "checkpoint": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+  "binary": "6936ff313954ab53316cd5b441c1429bc1e8ff608ef45ffde43689d77b83fb99",
+  "max_output_tokens": 512,
+  "parallel": 8,
+  "context_per_slot": 4096,
+  "seed": 20261127,
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "benchmark_configuration_sha256": "5400b8be21d37b60e8b287c80c535e008c7cfca9bb7bd647b880feb661d95d44",
+  "input_sha256": "5c2bcd28b812edfaf566f3de1aefeb2fe7faa0cb2f9ced89911a4ecc1c23a817",
+  "requests": 24
+}

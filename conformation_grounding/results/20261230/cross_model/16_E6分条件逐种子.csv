@@ -1,0 +1,14 @@
+﻿监督条件,种子,题数,无效输出,漏判变化,方向相反,稳定误报变化,稳定类别混淆,标签正确,完整正确
+base,,26,0,7,3,5,0,11,0
+paired,17,26,1,5,3,4,0,13,0
+paired,27,26,3,8,2,4,1,8,0
+paired,7,26,1,7,3,6,0,9,0
+paired_plus_evidence,17,26,2,5,3,5,0,11,0
+paired_plus_evidence,27,26,3,8,2,4,1,8,1
+paired_plus_evidence,7,26,4,7,3,6,0,6,0
+paired_plus_invariance,17,26,1,6,3,4,0,12,0
+paired_plus_invariance,27,26,3,8,2,4,1,8,0
+paired_plus_invariance,7,26,1,7,3,6,0,9,0
+single_state,17,26,0,9,2,3,4,8,0
+single_state,27,26,1,8,3,4,0,10,0
+single_state,7,26,1,9,2,3,1,10,0

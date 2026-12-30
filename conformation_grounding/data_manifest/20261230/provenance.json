@@ -1,0 +1,615 @@
+{
+  "structures/20261230/raw_sources.json": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "数据质量复核_20261230/05_实验结构414.csv",
+        "source_sha256": "ae214b0246025b7e8efaf8337e78b336db496ba31b6134819210d64c5bf6b221"
+      },
+      {
+        "archive": "delivery",
+        "source_path": "数据质量复核_20261230/06_选链质量.csv",
+        "source_sha256": "b68ba0358bd40a9b7d24f1ebd21f5ffdc6fb5d22e35f2f92aa71e8d0d88271fc"
+      },
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/新增与复用_几何凭据.json",
+        "source_sha256": "16ee2a7f03979e6951b03ae3e245b8cf0f23c36a1ea137a74ad5271112a3da52"
+      }
+    ]
+  },
+  "mapping/20261230/t4_assembly_query_crosswalk.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/新增与复用_几何凭据.json",
+        "source_sha256": "16ee2a7f03979e6951b03ae3e245b8cf0f23c36a1ea137a74ad5271112a3da52"
+      }
+    ]
+  },
+  "splits/20261230/frozen_test.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/合并题单索引.csv",
+        "source_sha256": "693759d0c2921e0bdc22dd7e8397c11a181601bcc49000c3bb008b03bff758ba"
+      }
+    ]
+  },
+  "splits/20261230/t1_conservative_membership.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "数据质量复核_20261230/09_逐题独立性.csv",
+        "source_sha256": "a86227b3a98f2b563e1bec1795178312baa10cca4ce611a3604bff61a30d6256"
+      }
+    ]
+  },
+  "splits/20261230/legacy_training/contact_train_dev_test.jsonl": {
+    "archive": "project",
+    "source_path": "proteinbenchmark/followup_20261213/outputs/splits/contact_train_dev_test.jsonl",
+    "source_sha256": "2b4eb563913899ade898b7b874c6682dd820ed24de6eabf37126ed2a90915e19"
+  },
+  "splits/20261230/legacy_training/e6_train_dev_test.jsonl": {
+    "archive": "project",
+    "source_path": "proteinbenchmark/followup_20261213/outputs/splits/e6_train_dev_test.jsonl",
+    "source_sha256": "1bad5da15c51232ff16016b4ac9f93154990655be59a4996e55fc90fbb905d27"
+  },
+  "splits/20261230/legacy_training/probe_train_dev_test.jsonl": {
+    "archive": "project",
+    "source_path": "proteinbenchmark/followup_20261213/outputs/splits/probe_train_dev_test.jsonl",
+    "source_sha256": "3d821f31215c0dcf33bfac86a822955cda8a560f6ce256e05350195dc8839776"
+  },
+  "splits/20261230/legacy_training/partition_audit.json": {
+    "archive": "project",
+    "source_path": "proteinbenchmark/followup_20261213/outputs/splits/partition_audit.json",
+    "source_sha256": "ee6cb296678ad8d07aee70daa7fabf10f1364eae681fdf5b3515d2c74f6cf2d2"
+  },
+  "splits/20261230/legacy_training/assignment_ledger.csv": {
+    "archive": "project",
+    "source_path": "proteinbenchmark/followup_20261213/outputs/splits/assignment_ledger.csv",
+    "source_sha256": "8a8ee387c47246787b49e162340bd7429511d22b779b640400237d23022514a6"
+  },
+  "questions/20261230/request_index.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/请求与题号对照.csv",
+        "source_sha256": "c9e552a4878ce41cc7e8a1ab946b42f402e86db601043fd4d42a3acf149f7a95"
+      }
+    ]
+  },
+  "questions/20261230/C.jsonl": {
+    "archive": "delivery",
+    "source_path": "T4独立家族补充_20261230/合并题面_C.jsonl",
+    "source_sha256": "055e6733339999d119fda24ae140f6010ba8b374f63a96d2f8b82a5b6113d151"
+  },
+  "questions/20261230/F.jsonl": {
+    "archive": "delivery",
+    "source_path": "T4独立家族补充_20261230/合并题面_F.jsonl",
+    "source_sha256": "763b9823c633aaa5b7c2f37fb3316a98ed45395487b1bda94c993b0eba9d94d0"
+  },
+  "data_manifest/20261230/frozen_version.json": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/合并请求版本.json",
+        "source_sha256": "891dd4d2f3bf4082d7bc78336e4cec9895a193639ad28015501c26532493dca5"
+      }
+    ]
+  },
+  "data_manifest/20261230/audit_coverage.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/合并AI审核覆盖.csv",
+        "source_sha256": "c595116d9463fcb2f957a4eb853ae3176710d9a1ecd4a5a3b980b61787a5dbd0"
+      }
+    ]
+  },
+  "data_manifest/20261230/exclusions.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "T4独立家族补充_20261230/候选保留29题.csv",
+        "source_sha256": "04cfdfaae685521bb2f00b810d0a7d67f37bc180cd5f7f61b47e0ddb4ad836ee"
+      },
+      {
+        "archive": "delivery",
+        "source_path": "数据质量复核_20261230/09_逐题独立性.csv",
+        "source_sha256": "a86227b3a98f2b563e1bec1795178312baa10cca4ce611a3604bff61a30d6256"
+      }
+    ]
+  },
+  "configs/20261230/t4_run_512.json": {
+    "archive": "delivery",
+    "source_path": "T4独立家族补充_20261230/本地运行/实测配置.json",
+    "source_sha256": "09506422616c1295e212f8150a8b235734f8a10b1eaa66633bc5ac0435a9eec7"
+  },
+  "configs/20261230/t4_run_2048.json": {
+    "archive": "project",
+    "source_path": "review/T4新题C轨2048补测_20261230/实验锁定.json",
+    "source_sha256": "95ce16307ec9eb287e096c69d14d5df06f12c879105b19e5555be2f14669648a"
+  },
+  "configs/20261230/development_run.json": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/开发试测/试测冻结.json",
+    "source_sha256": "0bd079896caf7fdae5bfcdcdafaa518f4785e8b75c4c877eff01b1edec0d184c"
+  },
+  "configs/20261230/t2_tool_protocol.json": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/冻结协议.json",
+    "source_sha256": "9e020d40b00be3e7bf75445268f24dd5cc8ba7b4b200cd0bca9e945c7f5a6102"
+  },
+  "results/20261230/t4_512_summary.csv": {
+    "archive": "delivery",
+    "source_path": "T4独立家族补充_20261230/实测汇总.csv",
+    "source_sha256": "92691630c880588fd6b57c48a0230cf0a027adc922d4b5c125988b18dfcdc135"
+  },
+  "results/20261230/t4_budget_comparison.csv": {
+    "archive": "project",
+    "source_path": "review/T4新题C轨2048补测_20261230/预算对照汇总.csv",
+    "source_sha256": "f619c04681b8a6b61b05c0b5386e592b581c7ffc4f05658e12c0e9ea93efa66b"
+  },
+  "results/20261230/development_summary.csv": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/开发试测/成绩.csv",
+    "source_sha256": "7d7d2492e0326a9e8a5987e4a50f767b8b4846a6f030824dba1f333943af8319"
+  },
+  "results/20261230/t2_tools_summary.csv": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/工具成绩与成本.csv",
+    "source_sha256": "d0469926678db80cd40a311287c4a8fd8d0c516086345140722b17c7702b3d1e"
+  },
+  "evaluation/20261230/failure_breakdown.csv": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/四类失败/四类任务失败统计.csv",
+    "source_sha256": "39a6e3c2418a6d80d90dd1da0446883c58d8c9c8722fd9e792e4f706b5325a59"
+  },
+  "evaluation/20261230/paired_family_intervals.csv": {
+    "archive": "project",
+    "source_path": "review/meeting_gap_20261224/四任务执行/四类失败/同题家族差值与区间.csv",
+    "source_sha256": "7eae30f917c7c73c435213af2a1f5638e7eb350ebcbe2f2a5ac9d1555e367217"
+  },
+  "evaluation/20261230/t1_baselines_and_intervals.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_P1实测_20261225/补充分析/基线与区间.csv",
+    "source_sha256": "d2053202f96fd8e6f37937194d2dc3e6afc825d16f10320d810fcd9d9f778ca3"
+  },
+  "evaluation/20261230/t1_model_vs_rule_intervals.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_P1实测_20261225/补充分析/模型与逐轴规则配对.csv",
+    "source_sha256": "411b56196f581f5e37f24d5bf72654f68162832928d72806d52f1f8e9af5748f"
+  },
+  "results/20261230/cross_model/03_主测分批总表.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/03_主测分批总表.csv",
+    "source_sha256": "ea05d3dc702454ac29fcc0a9898843c6bc45104cfd0434c27dc9b691575c0356"
+  },
+  "results/20261230/cross_model/04_主测分任务题型.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/04_主测分任务题型.csv",
+    "source_sha256": "e0683e3d9aa5117ace3bbf5d0e0d6ed24808eb88353b2e360244721bd7ddc633"
+  },
+  "results/20261230/cross_model/05_对照分批总表.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/05_对照分批总表.csv",
+    "source_sha256": "2fe7dc7a85e8d834039e6a67d5bf761f34588a060aad300de9644feaf0f5c203"
+  },
+  "results/20261230/cross_model/06_原生接口及三种坐标配置53题.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/06_原生接口及三种坐标配置53题.csv",
+    "source_sha256": "0be0b333d9a27ea9c6248d41daca904384d0b5cded36334700633974f1b9d64f"
+  },
+  "results/20261230/cross_model/10_T5组合分步汇总.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/10_T5组合分步汇总.csv",
+    "source_sha256": "c50aa62f63a388db16e3c221686da51226c1df0a8f26a2eb174aa116ff9bc515"
+  },
+  "results/20261230/cross_model/11_同题交集与计数上下限.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/11_同题交集与计数上下限.csv",
+    "source_sha256": "ccc22b3abc85d8879c1eadcae5b7990a590ae55867f4795af9782f0b6f0e672d"
+  },
+  "results/20261230/cross_model/14_首批77题坐标与事实转移汇总.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/14_首批77题坐标与事实转移汇总.csv",
+    "source_sha256": "96bfc83c2b3dbe94263aa712a257e141b0046e99df727d14dab9148714d177a3"
+  },
+  "results/20261230/cross_model/15_E5探针标签诊断.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/15_E5探针标签诊断.csv",
+    "source_sha256": "faa085b6a9a25b31c314c04073a85fa6f67165c1a189b4281b60d67a4b3fefbe"
+  },
+  "results/20261230/cross_model/16_E6分条件逐种子.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/16_E6分条件逐种子.csv",
+    "source_sha256": "9f71e9f83509ac96f1bb5d6f3944e03b5009c205e82d0db7e2f3bb58112dbd60"
+  },
+  "results/20261230/cross_model/17_T1按家族与共同实答敏感性.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/17_T1按家族与共同实答敏感性.csv",
+    "source_sha256": "5cd7e7c8735520ac2a14ccdb15836b708c170f925cef8cef6d854fbe19bd3195"
+  },
+  "results/20261230/cross_model/18_六种问答配置覆盖.csv": {
+    "archive": "delivery",
+    "source_path": "同序列异构象_交付版_20261226/跨模型分析/统计表/18_六种问答配置覆盖.csv",
+    "source_sha256": "252e3c78feb03c3f30471e27dc476cd2d15757826e0393b8096f9475d78e8cd8"
+  },
+  "results/20261230/t4_model_responses_512.jsonl": {
+    "inputs": [
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/04aa12b335c426a5d1591f30.json",
+        "source_sha256": "fb8f5075b6c64038cf24ba433aeec76b2269693e5e8a1fc7e120f95fe0e2c75f"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/0c0f9cafde62c4d5d3bfb053.json",
+        "source_sha256": "5e0df3d78a23c03f3331e3708f918daa01d545976d2eded62dbd707454ec9117"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/2488fde85a3a774d93ab8220.json",
+        "source_sha256": "ec02d6728d4e1039944473c7c63c6742b951bbf9db911e9edc028190e15c515d"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/27abe8d47ef64d9ec474eb18.json",
+        "source_sha256": "c95463c71d92019d88814e1debe82292b77c4a3f87fb3d41de0737845d4c9b4f"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/356a6efb53d72054f8a582cd.json",
+        "source_sha256": "4f6dac95275c8e8cb6c4a3747059ec772835b1f5ff9140714107a7c5a428bb4a"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/37f01296ffa9d82db977c9a6.json",
+        "source_sha256": "eb2e80d81b461527053824a384fd1e1faf3a17f8bde87c4d5a25cdbad0090be8"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/4064f0f8a63c82e955766256.json",
+        "source_sha256": "06ca22db6bc89cfcd163f0f5af9f907344bf1a5988a149235f7f5863a59f8553"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/4a9a7b961752f787c17f77c7.json",
+        "source_sha256": "d986bd8ec42954571560d03e3dbc5c053cf33dce22191f03304c5303aca0500b"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/53f15efa32c1405865cb832e.json",
+        "source_sha256": "41e51700e12fd9f6207cebf25d874b9e9baa94b606134473b2c06d16059823bc"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/5a03b69cd137e4b9d6636a82.json",
+        "source_sha256": "73f7d40ae9f5b22cc2da109aeb9fa7dddeb96cb220b69a30c3a9f8077e4bdb1b"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/61f690a7358f1023dfb63ebc.json",
+        "source_sha256": "0bdb13552138ef18708c42560592f1965cbb070cf189345c9927bc5af9537cc0"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/620b813b75444434e46b2f22.json",
+        "source_sha256": "ef43641f90f6f4e9c3c2ce1319130d353dcab719b1eb6a6813180044811ac2f2"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/7e1093ff8016c2c2794a1b4c.json",
+        "source_sha256": "8efdfe44e70c6b8bc2a5525e5b88f0f8d8f16e71f4a32cd30213380217c5b11e"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/8598ac3cee6c3fac4a83cd47.json",
+        "source_sha256": "7895b890550d1850c56b9ac6a2f6ad4a0c0fb868b5b341c3b1674f4e7adcb44c"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/869a5e7ba671ba4ef7b666b2.json",
+        "source_sha256": "e4d54cebf3ebe6802ef731c179869c7f8e89d0a700e40d75fd5719709b85609e"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/a8bd8fe7808bf2168fb4d7a9.json",
+        "source_sha256": "c666cdc12361a227b64eeca2ff1036610b8f0630929de151a35caeba223b7bb0"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/b6e0221de9bb7460a5e865cf.json",
+        "source_sha256": "b20f33a6e3a019a8d5d3b2b08b1b5d0d7c1ec4f6968bfdf166cbee4adb51739d"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/c3caf63028bfb51d8f6790b4.json",
+        "source_sha256": "19c74679a75cf091df36b20d90b732006ad5dd7436a6524bafb57aa894ab5c18"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/c83e1ad14570e763027f3f5d.json",
+        "source_sha256": "b57a47ee77cd05caa80f4338fd73fc03e32d36f325e10ea97728d7431e469b3f"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/c90b2ac501976178c66b4c83.json",
+        "source_sha256": "ac40fb3a6a2a1559bf73dce31f5e42852b86d8d33dbcd342a068d70b0d8149d0"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/d07cd2a73fdb4b833e62bbdd.json",
+        "source_sha256": "b582dddd3fc7227972c11ea07c7ae9a99a6a131fbca05563d48d402c8e7030d5"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/d5ef0263c6e41c2352008837.json",
+        "source_sha256": "252778bc6f5228ca025266deec6f2745fa6d2e2b0a039335c91d1c4140203c1b"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/f07a799e8d36900cfc4597ee.json",
+        "source_sha256": "22eee123e6e42a130b0792f0590b00c5d57498f791541954ef5f8381fc97e0ba"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4独立家族补充_20261230/本地运行/attempts/f64cb7d684edb6e614eae13d.json",
+        "source_sha256": "765205f7e741119f7b9990844e0898fe80c486007e197b9004e7f5c2cc016ced"
+      }
+    ]
+  },
+  "results/20261230/t4_model_responses_2048.jsonl": {
+    "inputs": [
+      {
+        "archive": "delivery",
+        "source_path": "proteinbenchmark_release_20261230/conformation_grounding/questions/20261230/request_index.jsonl",
+        "source_sha256": "7c36381cd4f7e77ee1e46f21fc7f799000701edee5b8aca8e89a810367bfc082"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/054c7a1a7dedd44c8807482c.json",
+        "source_sha256": "c9e82ba00cc72428d344deb31bb03088869e3bc9b9d8daa36d3c49b1536b2f3e"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/063d06af319ca38264955882.json",
+        "source_sha256": "7cea3c96eb4d3e826121d67f32519c0f4ceee674dac742e890f2f701e4917aa9"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/15e1a212c01bf7cad7670ac2.json",
+        "source_sha256": "59978c33e49bc7c9b1ea429279327fc1710a12bf53d0e71a21e744f0728df652"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/3341f8c377cbbb8681aa8e88.json",
+        "source_sha256": "b61654292412f519c051841abc8754bab0f34cf01357db3899cb2fae19c9eb5d"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/3bf043d7b7bc65001f39402d.json",
+        "source_sha256": "08309bc78f9debb5053a69d19ac8eb7fec958561e27fa339b7be9cde21064a05"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/57d1bd408a7be7bbea487ae8.json",
+        "source_sha256": "88eba27a96bf5c692d5482c12ea1f11e10b99b45d8c3b498693779460ec83769"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/7eaf9ef3c92e247889f5e0f1.json",
+        "source_sha256": "f10936454c7ca1d50a65ca05eea5f3935dee1a6919bc4210a5a44b2c2d9372f1"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/8a820ea3806840ee3635282b.json",
+        "source_sha256": "683924282eddb3d942e883e2f1880b99f5f0bf9be33728837be2ec04989a4c76"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/90d351fd6ceab5df07a0d1ba.json",
+        "source_sha256": "5773838482c94f166798a53c4dcab77cc7fd1decfd6e202e1222d306ef3f4b25"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/a9e6db1eb9823248fadb12c9.json",
+        "source_sha256": "17a2cd471fc62fdc90df60757ab9f3e4c57d5786dec6df46672dcdd14a8ac2df"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/cb2cf48ae62b40eb6e945607.json",
+        "source_sha256": "bdad2de0b201391ef36db1d7b725c5c812e46af20d6395c946324addc0275acd"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/T4新题C轨2048补测_20261230/本次答卷/f2f88523d4b364a3c9abeae6.json",
+        "source_sha256": "c698702c708eb21a63e058736f930e077444a2454bd450b6d803e11391721621"
+      }
+    ]
+  },
+  "results/20261230/t2_tool_log_metadata.jsonl": {
+    "inputs": [
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX002ba4b3c3a71659d992-agent.json",
+        "source_sha256": "b843266904b68f36e32399c09418b4930c8839f738fe14c44d66038bce9bdde8"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX002ba4b3c3a71659d992-fixed.json",
+        "source_sha256": "c2ac673b9704bd19e0b9468fe6c59d7adfa847d84d8034cdad7231b7857b8f66"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX04cbeb32453fca00996e-agent.json",
+        "source_sha256": "129a42a4b879bdca7a5b751f5613f5294480442bb070de3e1213a120c8f9f660"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX04cbeb32453fca00996e-fixed.json",
+        "source_sha256": "0a9951aca9e14be196a793380c74dcabc49dc1537217b4ce611b12fce991fa91"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX111181bf825542d33dec-agent.json",
+        "source_sha256": "0466bdcbb1168f5e445cf85d4ed5900474eab0e49eebee45377461271d13001f"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX111181bf825542d33dec-fixed.json",
+        "source_sha256": "03a561fcbe55100c21f625e39f6650a9134a61b9bb601ab6064a4408ac9334e5"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX156638a08a3059b6859e-agent.json",
+        "source_sha256": "8aed9691aac73ab9fa28c0399d079dbc5f83709bc844719cf765b597aad1bc6f"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX156638a08a3059b6859e-fixed.json",
+        "source_sha256": "8d326f1ce1ed8ae7bb1c20f49ab1f38cf7e6ec8af2ac352ba24f4dead7c6a7a3"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX1d993dc5ae847e172398-agent.json",
+        "source_sha256": "ec51252c708ef2daad78c92b3fee011600ccdfb9d414b8b7902d8121c240bf2d"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX1d993dc5ae847e172398-fixed.json",
+        "source_sha256": "f2b6766496cdfa3b4ac9d5f980b5c7600577c7e7bd1510881cb64c1b4ddd5a2c"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX1ea97dfdbb9894f265f6-agent.json",
+        "source_sha256": "eb3aa0ea1f6f54e365036a1796c64ccc4a3a4a155f6d4c65a6b5aaca0fc206bb"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX1ea97dfdbb9894f265f6-fixed.json",
+        "source_sha256": "a980147c1ff48fe77585355886eec52ed2c060bd6386036aaff766f544a66fba"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX304344693b6e9d9b03f3-agent.json",
+        "source_sha256": "791f93e4e4cfd44efbcfa493b8703028091ce29109c2f228144be169024a519a"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX304344693b6e9d9b03f3-fixed.json",
+        "source_sha256": "c432bac986bea3a0ba541e4075201e4befe871e869f3362ce3bea9c5aa472b2a"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX34ec2824e8e3560fd977-agent.json",
+        "source_sha256": "e1e4dc15b9a7b0fef2228ab844156b390ae2129ff26b980dfe034f3cfa40016a"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX34ec2824e8e3560fd977-fixed.json",
+        "source_sha256": "d39aa183abc4cc05779b2b8e218f73131fa74829fa780565bb1fd083006c43a0"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX38b2cb61427cd18d9727-agent.json",
+        "source_sha256": "00784b2db7b85d7e5d94a77e812c5411397a7e597bac42722320124deca56a27"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX38b2cb61427cd18d9727-fixed.json",
+        "source_sha256": "1ef239d523d3c26957f60bf8b7b94fba4e81ea5cac646b2359abfb26ae49271b"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX45c24fbf38c87e39a1c6-agent.json",
+        "source_sha256": "bb16dc0aa78639ac9d57701020eddbf2d6b759194fd14dc639d168751499aca9"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX45c24fbf38c87e39a1c6-fixed.json",
+        "source_sha256": "fb8d221a56a6234ddd0bace3104ce25c239f1554ea4ca16125b663c35686ce52"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX4b71726c5b46aefbeac3-agent.json",
+        "source_sha256": "81dd9fd113cf2f994ac06ac7e35a987fb61865df407e4c12bded0b61df86b145"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX4b71726c5b46aefbeac3-fixed.json",
+        "source_sha256": "63e449032f8cf360bbfd802e8c9a62c2de9825795191b1e6d83331876b553420"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX5610c64c834de19b35fe-agent.json",
+        "source_sha256": "b3ca2ef0cca2496f3da5c5bc649b064bd3b62aee83b2f0e7a05420c262f4cf81"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX5610c64c834de19b35fe-fixed.json",
+        "source_sha256": "be2cdd2c0ef73bc531587ef96a9042320df7593e7853526a88f4045b2b2f69e3"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX70635699d1675eebb572-agent.json",
+        "source_sha256": "7fc68ba5614631ab521ff6f244d653c1f4e8f4061676291dca6c6267dde563fa"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX70635699d1675eebb572-fixed.json",
+        "source_sha256": "6c3baf85ff1f3837f4dde6e4f54b51ca4f7e170e8b91c8aead257c28cb8a654a"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX8a9caf706b9e0eca585d-agent.json",
+        "source_sha256": "523f12b71744f4f7b70d09cd94bff6b2fab731abc2000900a6229290d40d0479"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX8a9caf706b9e0eca585d-fixed.json",
+        "source_sha256": "f456bfc3a2e5509d3f969044acb9ccf8bba5e7ae2069202e855b05dc67a95411"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX9114689d0204739fa277-agent.json",
+        "source_sha256": "d0122fca4a4870a7a0698cb691d371a8d28eb588aa0714215e69eb908a5a5d9e"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX9114689d0204739fa277-fixed.json",
+        "source_sha256": "54761b5729b807e2c446e90ac7eb2e7be56a99235f085d83e520d6e73f770b1b"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX916c646aa4cc648c75b2-agent.json",
+        "source_sha256": "c6c9eb4d3a821f6df3681163fefe2a0aec0c15156840fb444fc01e82fe0a22d7"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DX916c646aa4cc648c75b2-fixed.json",
+        "source_sha256": "f56a3f3055a61bf21ddebd83b9ebe3d3cd1b7d3136a6d11c8fd94fac611c897c"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DXeb963e481815464b2a83-agent.json",
+        "source_sha256": "6458929dd4ce03f506b88393d30cfadd3cd714de10b2667e8dd634ff1a298f6c"
+      },
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/工具同题/DXeb963e481815464b2a83-fixed.json",
+        "source_sha256": "5aebd8d2e7794b840ee028297f881d1445dbed2dd082703ebb7d465f9f610457"
+      }
+    ]
+  },
+  "splits/20261230/development_panel.jsonl": {
+    "inputs": [
+      {
+        "archive": "project",
+        "source_path": "review/meeting_gap_20261224/四任务执行/开发试测/判分索引.jsonl",
+        "source_sha256": "e723c2a4f14d4672c1d917f9580a4e50ff532672269b63bc50f63cc24fa49e2c"
+      }
+    ]
+  }
+}

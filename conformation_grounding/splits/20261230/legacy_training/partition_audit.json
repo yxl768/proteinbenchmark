@@ -1,0 +1,594 @@
+{
+  "bridge_sha256": "7e65c6f4595236a0f106d0421822d1eb7fbf66ed505c5701ebdd535702ea3f9a",
+  "extra_links": {
+    "PDB:7Z80": [
+      "family/316059d02c62d592f5b0",
+      "family/a892cefb0b3f305edc75"
+    ]
+  },
+  "graph": {
+    "accepted_alignment_records": 34892,
+    "components": 1012,
+    "member": "experiments/completion_joint_20261210/family_components.json",
+    "parent_graphs": 12,
+    "reconstructed_exact": true,
+    "sequences": 4081,
+    "sha256": "7e5de92b88783cdb3c1080ac9499f2d0842e56bfefbf4461cb48e48cff703f60",
+    "unique_nonself_sequence_edges": 15670
+  },
+  "panels": {
+    "contact": {
+      "before": {
+        "excluded": {},
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 2,
+            "family": 2,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 128,
+            "family": 129,
+            "pair_id": 223,
+            "pdb": 438,
+            "question_id": 2006,
+            "raw_sha256": 438,
+            "sequence_sha256": 223
+          },
+          "train": {
+            "block": 17,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 4,
+            "family": 4,
+            "pair_id": 8,
+            "pdb": 13,
+            "question_id": 82,
+            "raw_sha256": 13,
+            "sequence_sha256": 4
+          }
+        }
+      },
+      "conservative": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 830,
+          "validation/exclude_train_connected": 14
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 93,
+            "family": 113,
+            "pair_id": 129,
+            "pdb": 257,
+            "question_id": 1176,
+            "raw_sha256": 257,
+            "sequence_sha256": 129
+          },
+          "train": {
+            "block": 15,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 3,
+            "family": 3,
+            "pair_id": 6,
+            "pdb": 10,
+            "question_id": 68,
+            "raw_sha256": 10,
+            "sequence_sha256": 3
+          }
+        }
+      },
+      "joint": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 722,
+          "validation/exclude_train_connected": 14
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 126,
+            "family": 127,
+            "pair_id": 143,
+            "pdb": 285,
+            "question_id": 1284,
+            "raw_sha256": 285,
+            "sequence_sha256": 143
+          },
+          "train": {
+            "block": 17,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 3,
+            "family": 3,
+            "pair_id": 6,
+            "pdb": 10,
+            "question_id": 68,
+            "raw_sha256": 10,
+            "sequence_sha256": 3
+          }
+        }
+      }
+    },
+    "e6": {
+      "before": {
+        "excluded": {},
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 17,
+            "family": 17,
+            "pair_id": 32,
+            "pdb": 64,
+            "question_id": 64,
+            "raw_sha256": 64,
+            "sequence_sha256": 32
+          },
+          "train": {
+            "block": 17,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 4,
+            "family": 4,
+            "pair_id": 8,
+            "pdb": 13,
+            "question_id": 82,
+            "raw_sha256": 13,
+            "sequence_sha256": 4
+          }
+        }
+      },
+      "conservative": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 32,
+          "validation/exclude_train_connected": 14
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 16,
+            "family": 16,
+            "pair_id": 16,
+            "pdb": 32,
+            "question_id": 32,
+            "raw_sha256": 32,
+            "sequence_sha256": 16
+          },
+          "train": {
+            "block": 15,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 3,
+            "family": 3,
+            "pair_id": 6,
+            "pdb": 10,
+            "question_id": 68,
+            "raw_sha256": 10,
+            "sequence_sha256": 3
+          }
+        }
+      },
+      "joint": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 32,
+          "validation/exclude_train_connected": 14
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 16,
+            "family": 16,
+            "pair_id": 16,
+            "pdb": 32,
+            "question_id": 32,
+            "raw_sha256": 32,
+            "sequence_sha256": 16
+          },
+          "train": {
+            "block": 17,
+            "family": 17,
+            "pair_id": 92,
+            "pdb": 159,
+            "question_id": 942,
+            "raw_sha256": 159,
+            "sequence_sha256": 59
+          },
+          "validation": {
+            "block": 3,
+            "family": 3,
+            "pair_id": 6,
+            "pdb": 10,
+            "question_id": 68,
+            "raw_sha256": 10,
+            "sequence_sha256": 3
+          }
+        }
+      }
+    },
+    "probe": {
+      "before": {
+        "excluded": {},
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 2,
+            "family": 2,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 1,
+            "family": 1,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 128,
+            "family": 129,
+            "pair_id": 223,
+            "pdb": 438,
+            "question_id": 2006,
+            "raw_sha256": 438,
+            "sequence_sha256": 223
+          },
+          "train": {
+            "block": 14,
+            "family": 14,
+            "pair_id": 54,
+            "pdb": 108,
+            "question_id": 575,
+            "raw_sha256": 108,
+            "sequence_sha256": 54
+          },
+          "validation": {
+            "block": 3,
+            "family": 3,
+            "pair_id": 3,
+            "pdb": 6,
+            "question_id": 31,
+            "raw_sha256": 6,
+            "sequence_sha256": 3
+          }
+        }
+      },
+      "conservative": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 830,
+          "validation/exclude_train_connected": 7
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 93,
+            "family": 113,
+            "pair_id": 129,
+            "pdb": 257,
+            "question_id": 1176,
+            "raw_sha256": 257,
+            "sequence_sha256": 129
+          },
+          "train": {
+            "block": 12,
+            "family": 14,
+            "pair_id": 54,
+            "pdb": 108,
+            "question_id": 575,
+            "raw_sha256": 108,
+            "sequence_sha256": 54
+          },
+          "validation": {
+            "block": 2,
+            "family": 2,
+            "pair_id": 2,
+            "pdb": 4,
+            "question_id": 24,
+            "raw_sha256": 4,
+            "sequence_sha256": 2
+          }
+        }
+      },
+      "joint": {
+        "excluded": {
+          "frozen_test/exclude_train_connected": 722,
+          "validation/exclude_train_connected": 7
+        },
+        "overlaps": {
+          "train/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "train/validation": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          },
+          "validation/frozen_test": {
+            "block": 0,
+            "family": 0,
+            "pair_id": 0,
+            "pdb": 0,
+            "question_id": 0,
+            "raw_sha256": 0,
+            "sequence_sha256": 0
+          }
+        },
+        "sizes": {
+          "frozen_test": {
+            "block": 126,
+            "family": 127,
+            "pair_id": 143,
+            "pdb": 285,
+            "question_id": 1284,
+            "raw_sha256": 285,
+            "sequence_sha256": 143
+          },
+          "train": {
+            "block": 14,
+            "family": 14,
+            "pair_id": 54,
+            "pdb": 108,
+            "question_id": 575,
+            "raw_sha256": 108,
+            "sequence_sha256": 54
+          },
+          "validation": {
+            "block": 2,
+            "family": 2,
+            "pair_id": 2,
+            "pdb": 4,
+            "question_id": 24,
+            "raw_sha256": 4,
+            "sequence_sha256": 2
+          }
+        }
+      }
+    }
+  }
+}

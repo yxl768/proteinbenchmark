@@ -1,6 +1,8 @@
 # 同序列异构象条件下大语言模型的蛋白质三维结构依据能力评测
 
-当前交付版本：[v2026.12.10.1](https://github.com/yxl768/proteinbenchmark/tree/v2026.12.10.1)。[完整实验索引](conformation_grounding/docs/EXPERIMENT_INDEX.md)对应30个正式问答数据集，并单列表示探针、程序基线与校准记录。
+[2026 年 12 月 30 日四任务交付](conformation_grounding/docs/20261230/README.md)覆盖 1,034 题、185 个联合家族与 428 个 PDB 条目，包含冻结题面、结构和映射、家族划分及 T4 新题预算复测。
+
+历史交付版本 [v2026.12.10.1](https://github.com/yxl768/proteinbenchmark/tree/v2026.12.10.1) 的[完整实验索引](conformation_grounding/docs/EXPERIMENT_INDEX.md)对应30个正式问答数据集，并单列表示探针、程序基线与校准记录。
 
 固定蛋白质序列与问题，改变实际输入构象，评价残基接触、距离变化、口袋开放程度和界面几何。2026年12月10日版包含223个接触构象对、2,006道配对题、22,633条正式模型回答和28个探针。
 
