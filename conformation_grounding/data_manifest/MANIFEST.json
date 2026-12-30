@@ -1235,8 +1235,8 @@
       "sha256": "f68494173206b9825d51f6efa41917935a63663a5be43ecd5b4c8a5d98696ffa"
     },
     "docs/MANUSCRIPT.md": {
-      "bytes": 52971,
-      "sha256": "e5262ec5ec40556866692d2fc81a801b13ffaa36a9cff88096448c465410f345"
+      "bytes": 50830,
+      "sha256": "7240782a89d48075669d344c2bb126da949f8f5e1c08c0e029c13843f932a0dc"
     },
     "docs/MODEL_ADAPTERS.md": {
       "bytes": 6106,

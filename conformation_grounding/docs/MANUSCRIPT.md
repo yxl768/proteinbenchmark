@@ -1,6 +1,6 @@
 # 同序列不同构象下语言模型的局部几何判断与证据核验
 
-[PDF 版](20261230/MANUSCRIPT.pdf) · [四任务交付](20261230/README.md)
+[四任务交付](20261230/README.md)
 
 ## 摘要
 
@@ -164,32 +164,6 @@ GPT-OSS-20B 在不超过 200 个残基的一组中，两态标签正确率为 84
 ## 5　讨论
 
 该基准评估大语言模型基于蛋白结构开展构象几何比较的能力。在 839 道接触题上，GPT‑OSS‑20B 家族配对标签正确率为 72.38%，两态证据核验通过率为 57.08%。将坐标替换为预计算几何量、扩大上下文长度后，距离、排序等任务正确率明显提升，但夹角判断仍存在超差；即便中间数值正确，模型在条件组合任务中也可能输出错误标签。接触变化与稳定题给出的模型排名不一致，汇总指标受题目配比影响。题库存在界面家族分布不均、部分题型样本偏少等局限，且无法排除预训练数据泄露风险。结果表明，评估构象比较能力需同时校验作答有效性、几何判断与支撑证据。
-
-## 参考文献
-
-[1] Monzón A M, et al. *CoDNaS: a database of conformational diversity in the native state of proteins*. Bioinformatics, 2013. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23846747/)
-
-[2] Ku B, Kim S, Kim Y, Park H, Seok C. *ProMiSE: Protein Multi-State Evaluation Benchmark in Biological Contexts*. ICML, 2026. [PMLR](https://proceedings.mlr.press/v306/ku26a.html)
-
-[3] Rao R, et al. *Evaluating Protein Transfer Learning with TAPE*. NeurIPS, 2019. [arXiv](https://arxiv.org/abs/1906.08230)
-
-[4] Xiao Y, et al. *ProteinGPT: Multimodal LLM for Protein Property Prediction and Structure Understanding*. arXiv, 2024. [arXiv](https://arxiv.org/abs/2408.11363)
-
-[5] Wang Z, et al. *Prot2Chat: protein large language model with early fusion of text, sequence, and structure*. Bioinformatics, 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40720216/)
-
-[6] Wang Z, Wang J, Wang Q, Xu Y, Du G, Hou T, Zhang O. *EpiBench: Can LLMs Understand Epitopes for Antibody Drug Discovery?* arXiv:2608.06022v1, 2026. [arXiv](https://arxiv.org/abs/2608.06022v1)
-
-[7] Škrhák V, et al. *CryptoBench: cryptic protein–ligand binding sites dataset and benchmark*. Bioinformatics, 2025. [期刊页面](https://academic.oup.com/bioinformatics/article/41/1/btae745/7927823)
-
-[8] Hayes T, et al. *Simulating 500 million years of evolution with a language model*. Science, 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39818825/)
-
-[9] Wang X, et al. *DPLM-2: A Multimodal Diffusion Protein Language Model*. ICLR, 2025. [会议论文](https://proceedings.iclr.cc/paper_files/paper/2025/hash/57c30b677add9aa78e1745f0643104d0-Abstract-Conference.html)
-
-[10] Liu Y, et al. *Does Learning Protein Folding Generalize to Broader Reasoning?* arXiv, 2026. [arXiv](https://arxiv.org/abs/2609.38879)
-
-[11] Mandiga A, et al. *ProtStructQA: A Denotation Threshold in Protein Structural Reasoning*. arXiv, 2026. [arXiv](https://arxiv.org/abs/2606.00451)
-
-[12] Turk M, et al. *ProteinGeoBench: Frontier Structural-Biology Agents Are Fluent at Lookup but Lost in Geometry*. arXiv, 2026. [arXiv](https://arxiv.org/abs/2610.26829)
 
 ## 附录 A　几何量与任务定义
 
